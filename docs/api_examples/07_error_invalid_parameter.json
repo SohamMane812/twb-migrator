@@ -1,0 +1,15 @@
+{
+  "error": {
+    "code": "invalid_parameter",
+    "message": "p_parameter_1: 'Profit' is not one of ['Sales', 'Quantity']",
+    "details": {
+      "parameter": "p_parameter_1",
+      "expected_type": "VARCHAR",
+      "allowed_values": [
+        "Sales",
+        "Quantity"
+      ],
+      "nullable": false
+    }
+  }
+}

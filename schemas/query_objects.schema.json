@@ -1,0 +1,1354 @@
+{
+  "$defs": {
+    "Aggregation": {
+      "additionalProperties": false,
+      "properties": {
+        "output_name": {
+          "title": "Output Name",
+          "type": "string"
+        },
+        "function": {
+          "title": "Function",
+          "type": "string"
+        },
+        "input": {
+          "title": "Input",
+          "type": "string"
+        }
+      },
+      "required": [
+        "output_name",
+        "function",
+        "input"
+      ],
+      "title": "Aggregation",
+      "type": "object"
+    },
+    "CalculatedExpression": {
+      "additionalProperties": false,
+      "properties": {
+        "field": {
+          "title": "Field",
+          "type": "string"
+        },
+        "caption": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Caption"
+        },
+        "calc_class": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Calc Class"
+        },
+        "formula": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Formula"
+        },
+        "translator": {
+          "title": "Translator",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "translated",
+            "unsupported"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "sql": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sql"
+        },
+        "is_aggregate": {
+          "default": false,
+          "title": "Is Aggregate",
+          "type": "boolean"
+        },
+        "parameters": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Parameters",
+          "type": "array"
+        },
+        "references": {
+          "items": {
+            "type": "string"
+          },
+          "title": "References",
+          "type": "array"
+        },
+        "notes": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Notes",
+          "type": "array"
+        },
+        "reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reason"
+        },
+        "source": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/SourceRef"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "field",
+        "translator",
+        "status"
+      ],
+      "title": "CalculatedExpression",
+      "type": "object"
+    },
+    "ClientSideRequirement": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "geocode",
+          "title": "Kind",
+          "type": "string"
+        },
+        "output_column": {
+          "title": "Output Column",
+          "type": "string"
+        },
+        "semantic_role": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Semantic Role"
+        },
+        "generated_fields": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Generated Fields",
+          "type": "array"
+        },
+        "note": {
+          "title": "Note",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "output_column",
+        "note"
+      ],
+      "title": "ClientSideRequirement",
+      "type": "object"
+    },
+    "Dimension": {
+      "additionalProperties": false,
+      "properties": {
+        "output_name": {
+          "title": "Output Name",
+          "type": "string"
+        },
+        "caption": {
+          "title": "Caption",
+          "type": "string"
+        },
+        "field_instance": {
+          "title": "Field Instance",
+          "type": "string"
+        },
+        "base_field": {
+          "title": "Base Field",
+          "type": "string"
+        },
+        "derivation": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Derivation"
+        },
+        "role_type": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Role Type"
+        },
+        "sql": {
+          "title": "Sql",
+          "type": "string"
+        },
+        "used_in": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Used In",
+          "type": "array"
+        }
+      },
+      "required": [
+        "output_name",
+        "caption",
+        "field_instance",
+        "base_field",
+        "sql"
+      ],
+      "title": "Dimension",
+      "type": "object"
+    },
+    "FieldDependency": {
+      "additionalProperties": false,
+      "properties": {
+        "key": {
+          "title": "Key",
+          "type": "string"
+        },
+        "caption": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Caption"
+        },
+        "kind": {
+          "enum": [
+            "physical",
+            "calculation",
+            "group",
+            "table_count",
+            "parameter"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "table_object_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Table Object Id"
+        },
+        "column": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Column"
+        },
+        "datatype": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Datatype"
+        },
+        "via": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Via",
+          "type": "array"
+        }
+      },
+      "required": [
+        "key",
+        "kind"
+      ],
+      "title": "FieldDependency",
+      "type": "object"
+    },
+    "FilterSpec": {
+      "additionalProperties": false,
+      "properties": {
+        "filter_id": {
+          "title": "Filter Id",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "categorical",
+            "date_range",
+            "quantitative_range",
+            "action",
+            "measure_names"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "scope": {
+          "enum": [
+            "datasource",
+            "worksheet",
+            "action"
+          ],
+          "title": "Scope",
+          "type": "string"
+        },
+        "field_instance": {
+          "title": "Field Instance",
+          "type": "string"
+        },
+        "field_caption": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Field Caption"
+        },
+        "sql_expression": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sql Expression"
+        },
+        "predicate_sql": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Predicate Sql"
+        },
+        "via_relationship": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Via Relationship"
+        },
+        "runtime_parameters": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Runtime Parameters",
+          "type": "array"
+        },
+        "default": {
+          "type": "object",
+          "additionalProperties": true,
+          "title": "Default"
+        },
+        "include_nulls": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Include Nulls"
+        },
+        "action_source_worksheet": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Action Source Worksheet"
+        },
+        "status": {
+          "default": "compiled",
+          "enum": [
+            "compiled",
+            "static",
+            "unsupported"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reason"
+        },
+        "source": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/SourceRef"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "filter_id",
+        "kind",
+        "scope",
+        "field_instance"
+      ],
+      "title": "FilterSpec",
+      "type": "object"
+    },
+    "JoinSpec": {
+      "additionalProperties": false,
+      "properties": {
+        "join_id": {
+          "title": "Join Id",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "physical_join",
+            "relationship_left_join",
+            "relationship_semi_join"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "left_table": {
+          "title": "Left Table",
+          "type": "string"
+        },
+        "right_table": {
+          "title": "Right Table",
+          "type": "string"
+        },
+        "on_sql": {
+          "title": "On Sql",
+          "type": "string"
+        },
+        "tableau_join_type": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Tableau Join Type"
+        },
+        "applied": {
+          "default": "always",
+          "enum": [
+            "always",
+            "when_filter_active"
+          ],
+          "title": "Applied",
+          "type": "string"
+        },
+        "for_filters": {
+          "items": {
+            "type": "string"
+          },
+          "title": "For Filters",
+          "type": "array"
+        },
+        "declared_cardinality": {
+          "additionalProperties": {
+            "additionalProperties": {
+              "type": "string"
+            },
+            "type": "object"
+          },
+          "title": "Declared Cardinality",
+          "type": "object"
+        },
+        "validated": {
+          "default": false,
+          "title": "Validated",
+          "type": "boolean"
+        },
+        "notes": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Notes",
+          "type": "array"
+        },
+        "source": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/SourceRef"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "join_id",
+        "kind",
+        "left_table",
+        "right_table",
+        "on_sql"
+      ],
+      "title": "JoinSpec",
+      "type": "object"
+    },
+    "Measure": {
+      "additionalProperties": false,
+      "properties": {
+        "output_name": {
+          "title": "Output Name",
+          "type": "string"
+        },
+        "caption": {
+          "title": "Caption",
+          "type": "string"
+        },
+        "field_instance": {
+          "title": "Field Instance",
+          "type": "string"
+        },
+        "base_field": {
+          "title": "Base Field",
+          "type": "string"
+        },
+        "aggregation": {
+          "title": "Aggregation",
+          "type": "string"
+        },
+        "sql": {
+          "title": "Sql",
+          "type": "string"
+        },
+        "hidden": {
+          "default": false,
+          "title": "Hidden",
+          "type": "boolean"
+        },
+        "used_in": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Used In",
+          "type": "array"
+        }
+      },
+      "required": [
+        "output_name",
+        "caption",
+        "field_instance",
+        "base_field",
+        "aggregation",
+        "sql"
+      ],
+      "title": "Measure",
+      "type": "object"
+    },
+    "MeasureNamesEntry": {
+      "additionalProperties": false,
+      "properties": {
+        "output_name": {
+          "title": "Output Name",
+          "type": "string"
+        },
+        "measure_names_member": {
+          "title": "Measure Names Member",
+          "type": "string"
+        },
+        "caption": {
+          "title": "Caption",
+          "type": "string"
+        },
+        "order": {
+          "title": "Order",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "output_name",
+        "measure_names_member",
+        "caption",
+        "order"
+      ],
+      "title": "MeasureNamesEntry",
+      "type": "object"
+    },
+    "OutputColumn": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "role": {
+          "enum": [
+            "dimension",
+            "measure"
+          ],
+          "title": "Role",
+          "type": "string"
+        },
+        "sql_type": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sql Type"
+        },
+        "caption": {
+          "title": "Caption",
+          "type": "string"
+        },
+        "field_instance": {
+          "title": "Field Instance",
+          "type": "string"
+        },
+        "hidden": {
+          "default": false,
+          "title": "Hidden",
+          "type": "boolean"
+        },
+        "semantic_role": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Semantic Role"
+        }
+      },
+      "required": [
+        "name",
+        "role",
+        "caption",
+        "field_instance"
+      ],
+      "title": "OutputColumn",
+      "type": "object"
+    },
+    "QueryObject": {
+      "additionalProperties": false,
+      "properties": {
+        "query_id": {
+          "title": "Query Id",
+          "type": "string"
+        },
+        "worksheet_id": {
+          "title": "Worksheet Id",
+          "type": "string"
+        },
+        "worksheet_name": {
+          "title": "Worksheet Name",
+          "type": "string"
+        },
+        "datasource_id": {
+          "title": "Datasource Id",
+          "type": "string"
+        },
+        "datasource_caption": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Datasource Caption"
+        },
+        "source_tables": {
+          "items": {
+            "$ref": "#/$defs/SourceTable"
+          },
+          "title": "Source Tables",
+          "type": "array"
+        },
+        "base_table": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Base Table"
+        },
+        "required_columns": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Required Columns",
+          "type": "array"
+        },
+        "field_dependencies": {
+          "items": {
+            "$ref": "#/$defs/FieldDependency"
+          },
+          "title": "Field Dependencies",
+          "type": "array"
+        },
+        "dimensions": {
+          "items": {
+            "$ref": "#/$defs/Dimension"
+          },
+          "title": "Dimensions",
+          "type": "array"
+        },
+        "measures": {
+          "items": {
+            "$ref": "#/$defs/Measure"
+          },
+          "title": "Measures",
+          "type": "array"
+        },
+        "aggregations": {
+          "items": {
+            "$ref": "#/$defs/Aggregation"
+          },
+          "title": "Aggregations",
+          "type": "array"
+        },
+        "calculated_expressions": {
+          "items": {
+            "$ref": "#/$defs/CalculatedExpression"
+          },
+          "title": "Calculated Expressions",
+          "type": "array"
+        },
+        "joins": {
+          "items": {
+            "$ref": "#/$defs/JoinSpec"
+          },
+          "title": "Joins",
+          "type": "array"
+        },
+        "filters": {
+          "items": {
+            "$ref": "#/$defs/FilterSpec"
+          },
+          "title": "Filters",
+          "type": "array"
+        },
+        "runtime_parameters": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Runtime Parameters",
+          "type": "array"
+        },
+        "sort": {
+          "items": {
+            "$ref": "#/$defs/SortSpec"
+          },
+          "title": "Sort",
+          "type": "array"
+        },
+        "measure_names": {
+          "items": {
+            "$ref": "#/$defs/MeasureNamesEntry"
+          },
+          "title": "Measure Names",
+          "type": "array"
+        },
+        "client_side": {
+          "items": {
+            "$ref": "#/$defs/ClientSideRequirement"
+          },
+          "title": "Client Side",
+          "type": "array"
+        },
+        "output_schema": {
+          "items": {
+            "$ref": "#/$defs/OutputColumn"
+          },
+          "title": "Output Schema",
+          "type": "array"
+        },
+        "sql_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sql Id"
+        },
+        "dialect": {
+          "default": "duckdb",
+          "title": "Dialect",
+          "type": "string"
+        },
+        "source_refs": {
+          "additionalProperties": {
+            "$ref": "#/$defs/SourceRef"
+          },
+          "title": "Source Refs",
+          "type": "object"
+        },
+        "validation": {
+          "$ref": "#/$defs/Validation"
+        },
+        "warnings": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Warnings",
+          "type": "array"
+        },
+        "unsupported": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Unsupported",
+          "type": "array"
+        }
+      },
+      "required": [
+        "query_id",
+        "worksheet_id",
+        "worksheet_name",
+        "datasource_id",
+        "source_tables",
+        "required_columns",
+        "field_dependencies",
+        "dimensions",
+        "measures",
+        "aggregations",
+        "calculated_expressions",
+        "joins",
+        "filters",
+        "runtime_parameters",
+        "sort",
+        "output_schema",
+        "source_refs",
+        "validation"
+      ],
+      "title": "QueryObject",
+      "type": "object"
+    },
+    "SortSpec": {
+      "additionalProperties": false,
+      "properties": {
+        "output_name": {
+          "title": "Output Name",
+          "type": "string"
+        },
+        "direction": {
+          "enum": [
+            "ASC",
+            "DESC"
+          ],
+          "title": "Direction",
+          "type": "string"
+        },
+        "origin": {
+          "enum": [
+            "shelf-sort",
+            "default-ascending"
+          ],
+          "title": "Origin",
+          "type": "string"
+        },
+        "source": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/SourceRef"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "output_name",
+        "direction",
+        "origin"
+      ],
+      "title": "SortSpec",
+      "type": "object"
+    },
+    "SourceColumn": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "tableau_datatype": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Tableau Datatype"
+        },
+        "sql_type": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sql Type"
+        },
+        "collation": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "title": "Collation",
+          "type": "object"
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "title": "SourceColumn",
+      "type": "object"
+    },
+    "SourceFile": {
+      "additionalProperties": false,
+      "properties": {
+        "file": {
+          "title": "File",
+          "type": "string"
+        },
+        "sha256": {
+          "title": "Sha256",
+          "type": "string"
+        },
+        "bytes": {
+          "title": "Bytes",
+          "type": "integer"
+        },
+        "tableau_version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Tableau Version"
+        },
+        "original_version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Original Version"
+        },
+        "source_build": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Build"
+        },
+        "source_platform": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Platform"
+        }
+      },
+      "required": [
+        "file",
+        "sha256",
+        "bytes"
+      ],
+      "title": "SourceFile",
+      "type": "object"
+    },
+    "SourceRef": {
+      "additionalProperties": false,
+      "description": "Pointer to the originating XML element.",
+      "properties": {
+        "xpath": {
+          "title": "Xpath",
+          "type": "string"
+        },
+        "line": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Line"
+        }
+      },
+      "required": [
+        "xpath"
+      ],
+      "title": "SourceRef",
+      "type": "object"
+    },
+    "SourceTable": {
+      "additionalProperties": false,
+      "properties": {
+        "object_id": {
+          "title": "Object Id",
+          "type": "string"
+        },
+        "tableau_name": {
+          "title": "Tableau Name",
+          "type": "string"
+        },
+        "sql_name": {
+          "title": "Sql Name",
+          "type": "string"
+        },
+        "relation_type": {
+          "default": "table",
+          "enum": [
+            "table",
+            "text"
+          ],
+          "title": "Relation Type",
+          "type": "string"
+        },
+        "custom_sql": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Custom Sql"
+        },
+        "custom_sql_dialect": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Custom Sql Dialect"
+        },
+        "declared_location": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Declared Location"
+        },
+        "data_availability": {
+          "default": "unknown",
+          "title": "Data Availability",
+          "type": "string"
+        },
+        "text_format": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "title": "Text Format",
+          "type": "object"
+        },
+        "columns": {
+          "items": {
+            "$ref": "#/$defs/SourceColumn"
+          },
+          "title": "Columns",
+          "type": "array"
+        },
+        "source": {
+          "$ref": "#/$defs/SourceRef"
+        }
+      },
+      "required": [
+        "object_id",
+        "tableau_name",
+        "sql_name",
+        "source"
+      ],
+      "title": "SourceTable",
+      "type": "object"
+    },
+    "Validation": {
+      "additionalProperties": false,
+      "properties": {
+        "metadata_extracted": {
+          "default": true,
+          "title": "Metadata Extracted",
+          "type": "boolean"
+        },
+        "sql_generated": {
+          "default": false,
+          "title": "Sql Generated",
+          "type": "boolean"
+        },
+        "sql_syntax_validated": {
+          "default": false,
+          "title": "Sql Syntax Validated",
+          "type": "boolean"
+        },
+        "sql_schema_bound": {
+          "default": false,
+          "title": "Sql Schema Bound",
+          "type": "boolean"
+        },
+        "sql_execution_validated": {
+          "default": false,
+          "title": "Sql Execution Validated",
+          "type": "boolean"
+        },
+        "execution_data": {
+          "anyOf": [
+            {
+              "enum": [
+                "user-supplied",
+                "synthetic-fixture"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Execution Data"
+        },
+        "results_validated_against_tableau": {
+          "default": false,
+          "title": "Results Validated Against Tableau",
+          "type": "boolean"
+        },
+        "highest_level": {
+          "default": "metadata_extracted",
+          "title": "Highest Level",
+          "type": "string"
+        },
+        "status": {
+          "default": "blocked_missing_data",
+          "enum": [
+            "executable",
+            "blocked_missing_data",
+            "unsupported"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "blockers": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Blockers",
+          "type": "array"
+        },
+        "details": {
+          "additionalProperties": true,
+          "title": "Details",
+          "type": "object"
+        }
+      },
+      "title": "Validation",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "default": "0.3.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "generator": {
+      "title": "Generator",
+      "type": "string"
+    },
+    "phase1_schema_version": {
+      "title": "Phase1 Schema Version",
+      "type": "string"
+    },
+    "phase2_schema_version": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Phase2 Schema Version"
+    },
+    "source": {
+      "$ref": "#/$defs/SourceFile"
+    },
+    "queries": {
+      "items": {
+        "$ref": "#/$defs/QueryObject"
+      },
+      "title": "Queries",
+      "type": "array"
+    }
+  },
+  "required": [
+    "generator",
+    "phase1_schema_version",
+    "source",
+    "queries"
+  ],
+  "title": "QueryDocument",
+  "type": "object"
+}

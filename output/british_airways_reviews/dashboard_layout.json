@@ -1,0 +1,2261 @@
+{
+  "schema_version": "0.2.0",
+  "generator": "twb-migrator/layout 0.2.0",
+  "phase1_schema_version": "0.1.0",
+  "source": {
+    "file": "British Airways Reviews.twb",
+    "sha256": "c42dc5e0e6eedeb3c6c83a49df18c6e17020e0cc49c7e8a5e519c5c288dd577d",
+    "bytes": 173236,
+    "tableau_version": "18.1",
+    "original_version": "18.1",
+    "source_build": "2024.3.0 (20243.24.1010.1014)",
+    "source_platform": "win"
+  },
+  "dashboards": [
+    {
+      "name": "Dashboard 1",
+      "sizing": {
+        "mode": "fixed",
+        "min_width": 1200,
+        "min_height": 700,
+        "max_width": 1200,
+        "max_height": 700,
+        "reference_canvas": {
+          "width": 1200,
+          "height": 700
+        },
+        "reference_source": "fixed-size",
+        "raw_attributes": {
+          "maxheight": "700",
+          "maxwidth": "1200",
+          "minheight": "700",
+          "minwidth": "1200",
+          "sizing-mode": "fixed"
+        },
+        "source": {
+          "xpath": "/workbook/dashboards/dashboard/size",
+          "line": 2475
+        }
+      },
+      "coordinate_system": {
+        "units": "normalized",
+        "scale": 100000,
+        "origin": "top-left",
+        "y_axis": "down",
+        "zones_attributes": {},
+        "max_right": 99917.0,
+        "max_bottom": 100000.0,
+        "pixel_grid_max_residual": 0.004,
+        "evidence": [
+          "<zones> has no is-pixels='true': zone x/y/w/h are normalized units (0..100000 of the canvas).",
+          "Observed extents: max right=99917, max bottom=100000 (<= 100000).",
+          "On the 1200x700 canvas every top-level zone edge is within 0.004px of an integer pixel (tiled children excluded: containers divide their space proportionally)."
+        ]
+      },
+      "root_ids": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "10",
+        "11",
+        "12"
+      ],
+      "component_order": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "10",
+        "9",
+        "5",
+        "7",
+        "6",
+        "8",
+        "13",
+        "11",
+        "12"
+      ],
+      "components": {
+        "1": {
+          "component_id": "1",
+          "component_type": "text",
+          "tableau_kind": "text",
+          "label": "British Airways Reviews",
+          "parent_id": null,
+          "children": [],
+          "depth": 0,
+          "sibling_index": 0,
+          "path": [],
+          "render_order": 0,
+          "positioning": {
+            "mode": "floating",
+            "evidence_level": "inferred",
+            "basis": "dashboard has no tiled root (layout-basic) container; top-level zone is positioned only by its own stored x/y/w/h"
+          },
+          "geometry": {
+            "raw": {
+              "x": 0.0,
+              "y": 0.0,
+              "w": 16667.0,
+              "h": 14286.0
+            },
+            "fraction": {
+              "x": 0.0,
+              "y": 0.0,
+              "w": 0.16667,
+              "h": 0.14286
+            },
+            "pixels": {
+              "x": 0.0,
+              "y": 0.0,
+              "w": 200.004,
+              "h": 100.002
+            },
+            "pixels_snapped": {
+              "x": 0.0,
+              "y": 0.0,
+              "w": 200.0,
+              "h": 100.0
+            },
+            "parent_relative_fraction": null,
+            "parent_relative_pixels": null
+          },
+          "container": null,
+          "constraints": {
+            "is_fixed": null,
+            "fixed_size": null,
+            "hidden": null,
+            "hidden_by_user": null,
+            "layout_cache": {}
+          },
+          "box": {
+            "margin": {
+              "top": null,
+              "right": null,
+              "bottom": null,
+              "left": null
+            },
+            "padding": {
+              "top": null,
+              "right": null,
+              "bottom": null,
+              "left": null
+            },
+            "border": {
+              "width": {
+                "top": 0.0,
+                "right": 0.0,
+                "bottom": 0.0,
+                "left": 0.0
+              },
+              "style": {
+                "top": "none",
+                "right": "none",
+                "bottom": "none",
+                "left": "none"
+              },
+              "color": {
+                "top": "#000000",
+                "right": "#000000",
+                "bottom": "#000000",
+                "left": "#000000"
+              }
+            },
+            "background_color": "#013220",
+            "background_transparency": null,
+            "halign": null,
+            "valign": null,
+            "raw_formats": {
+              "border-color": "#000000",
+              "border-style": "none",
+              "border-width": "0",
+              "background-color": "#013220"
+            },
+            "unmapped_formats": {},
+            "sources": [
+              {
+                "xpath": "/workbook/dashboards/dashboard/zones/zone[1]/zone-style/format[1]",
+                "line": 2657
+              },
+              {
+                "xpath": "/workbook/dashboards/dashboard/zones/zone[1]/zone-style/format[2]",
+                "line": 2658
+              },
+              {
+                "xpath": "/workbook/dashboards/dashboard/zones/zone[1]/zone-style/format[3]",
+                "line": 2659
+              },
+              {
+                "xpath": "/workbook/dashboards/dashboard/zones/zone[1]/zone-style/format[4]",
+                "line": 2660
+              }
+            ]
+          },
+          "content": {
+            "worksheet": null,
+            "show_title": null,
+            "text": {
+              "text": "British Airways Reviews",
+              "runs": [
+                {
+                  "text": "British Airways Reviews",
+                  "attributes": {
+                    "bold": "true",
+                    "fontalignment": "1",
+                    "fontcolor": "#ffffff",
+                    "fontsize": "18"
+                  }
+                }
+              ],
+              "field_refs": [],
+              "source": {
+                "xpath": "/workbook/dashboards/dashboard/zones/zone[1]/formatted-text",
+                "line": 2653
+              }
+            },
+            "control_field": null,
+            "control_mode": null,
+            "filter_id": null,
+            "filter_scope": null,
+            "card_origin_sheet": null,
+            "parameter_id": null,
+            "legend_kind": null,
+            "url": null,
+            "image": {},
+            "control_options": {}
+          },
+          "dependencies": {
+            "datasources": [],
+            "fields": [],
+            "parameters": [],
+            "filters": [],
+            "action_sources": [],
+            "action_targets": [],
+            "affects_components": []
+          },
+          "raw_attributes": {
+            "forceUpdate": "true",
+            "h": "14286",
+            "id": "1",
+            "type-v2": "text",
+            "w": "16667",
+            "x": "0",
+            "y": "0"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[1]",
+            "line": 2652
+          }
+        },
+        "2": {
+          "component_id": "2",
+          "component_type": "visualization",
+          "tableau_kind": "worksheet",
+          "label": "summary",
+          "parent_id": null,
+          "children": [],
+          "depth": 0,
+          "sibling_index": 1,
+          "path": [],
+          "render_order": 1,
+          "positioning": {
+            "mode": "floating",
+            "evidence_level": "inferred",
+            "basis": "dashboard has no tiled root (layout-basic) container; top-level zone is positioned only by its own stored x/y/w/h"
+          },
+          "geometry": {
+            "raw": {
+              "x": 16667.0,
+              "y": 0.0,
+              "w": 83250.0,
+              "h": 14286.0
+            },
+            "fraction": {
+              "x": 0.16667,
+              "y": 0.0,
+              "w": 0.8325,
+              "h": 0.14286
+            },
+            "pixels": {
+              "x": 200.004,
+              "y": 0.0,
+              "w": 999.0,
+              "h": 100.002
+            },
+            "pixels_snapped": {
+              "x": 200.0,
+              "y": 0.0,
+              "w": 999.0,
+              "h": 100.0
+            },
+            "parent_relative_fraction": null,
+            "parent_relative_pixels": null
+          },
+          "container": null,
+          "constraints": {
+            "is_fixed": null,
+            "fixed_size": null,
+            "hidden": null,
+            "hidden_by_user": null,
+            "layout_cache": {}
+          },
+          "box": {
+            "margin": {
+              "top": null,
+              "right": null,
+              "bottom": null,
+              "left": null
+            },
+            "padding": {
+              "top": null,
+              "right": null,
+              "bottom": null,
+              "left": null
+            },
+            "border": {
+              "width": {
+                "top": null,
+                "right": null,
+                "bottom": null,
+                "left": null
+              },
+              "style": {},
+              "color": {}
+            },
+            "background_color": null,
+            "background_transparency": null,
+            "halign": null,
+            "valign": null,
+            "raw_formats": {},
+            "unmapped_formats": {},
+            "sources": []
+          },
+          "content": {
+            "worksheet": "summary",
+            "show_title": false,
+            "text": null,
+            "control_field": null,
+            "control_mode": null,
+            "filter_id": null,
+            "filter_scope": null,
+            "card_origin_sheet": null,
+            "parameter_id": null,
+            "legend_kind": null,
+            "url": null,
+            "image": {},
+            "control_options": {}
+          },
+          "dependencies": {
+            "datasources": [
+              "federated.1pcnwoo1g4pvph10ksfk00hadk1e"
+            ],
+            "fields": [
+              "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[:Measure Names]",
+              "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Multiple Values]"
+            ],
+            "parameters": [],
+            "filters": [
+              "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:1",
+              "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:2",
+              "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:3",
+              "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:4",
+              "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:5",
+              "summary:1",
+              "summary:2",
+              "summary:3",
+              "summary:4"
+            ],
+            "action_sources": [],
+            "action_targets": [
+              "[Action1_D25CC4D590C54A01B6CDE1855BCAB3EB]",
+              "[Action2_60AF29553D0E48678329F444BEA25D5C]",
+              "[Action3_809D254237F0479284DABC1762A343DB]"
+            ],
+            "affects_components": []
+          },
+          "raw_attributes": {
+            "h": "14286",
+            "id": "2",
+            "name": "summary",
+            "show-title": "false",
+            "w": "83250",
+            "x": "16667",
+            "y": "0"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[2]",
+            "line": 2663
+          }
+        },
+        "3": {
+          "component_id": "3",
+          "component_type": "visualization",
+          "tableau_kind": "worksheet",
+          "label": "Month",
+          "parent_id": null,
+          "children": [],
+          "depth": 0,
+          "sibling_index": 2,
+          "path": [],
+          "render_order": 2,
+          "positioning": {
+            "mode": "floating",
+            "evidence_level": "inferred",
+            "basis": "dashboard has no tiled root (layout-basic) container; top-level zone is positioned only by its own stored x/y/w/h"
+          },
+          "geometry": {
+            "raw": {
+              "x": 18333.0,
+              "y": 15714.0,
+              "w": 37000.0,
+              "h": 40000.0
+            },
+            "fraction": {
+              "x": 0.18333,
+              "y": 0.15714,
+              "w": 0.37,
+              "h": 0.4
+            },
+            "pixels": {
+              "x": 219.996,
+              "y": 109.998,
+              "w": 444.0,
+              "h": 280.0
+            },
+            "pixels_snapped": {
+              "x": 220.0,
+              "y": 110.0,
+              "w": 444.0,
+              "h": 280.0
+            },
+            "parent_relative_fraction": null,
+            "parent_relative_pixels": null
+          },
+          "container": null,
+          "constraints": {
+            "is_fixed": null,
+            "fixed_size": null,
+            "hidden": null,
+            "hidden_by_user": null,
+            "layout_cache": {}
+          },
+          "box": {
+            "margin": {
+              "top": null,
+              "right": null,
+              "bottom": null,
+              "left": null
+            },
+            "padding": {
+              "top": null,
+              "right": null,
+              "bottom": null,
+              "left": null
+            },
+            "border": {
+              "width": {
+                "top": null,
+                "right": null,
+                "bottom": null,
+                "left": null
+              },
+              "style": {},
+              "color": {}
+            },
+            "background_color": null,
+            "background_transparency": null,
+            "halign": null,
+            "valign": null,
+            "raw_formats": {},
+            "unmapped_formats": {},
+            "sources": []
+          },
+          "content": {
+            "worksheet": "Month",
+            "show_title": null,
+            "text": null,
+            "control_field": null,
+            "control_mode": null,
+            "filter_id": null,
+            "filter_scope": null,
+            "card_origin_sheet": null,
+            "parameter_id": null,
+            "legend_kind": null,
+            "url": null,
+            "image": {},
+            "control_options": {}
+          },
+          "dependencies": {
+            "datasources": [
+              "federated.1pcnwoo1g4pvph10ksfk00hadk1e"
+            ],
+            "fields": [
+              "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]",
+              "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[date]"
+            ],
+            "parameters": [
+              "[Parameters].[Parameter 1]"
+            ],
+            "filters": [
+              "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:1",
+              "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:2",
+              "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:3",
+              "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:4",
+              "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:5",
+              "Month:1",
+              "Month:2"
+            ],
+            "action_sources": [
+              "[Action1_D25CC4D590C54A01B6CDE1855BCAB3EB]"
+            ],
+            "action_targets": [
+              "[Action2_60AF29553D0E48678329F444BEA25D5C]",
+              "[Action3_809D254237F0479284DABC1762A343DB]"
+            ],
+            "affects_components": []
+          },
+          "raw_attributes": {
+            "h": "40000",
+            "id": "3",
+            "name": "Month",
+            "w": "37000",
+            "x": "18333",
+            "y": "15714"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[3]",
+            "line": 2664
+          }
+        },
+        "4": {
+          "component_id": "4",
+          "component_type": "visualization",
+          "tableau_kind": "worksheet",
+          "label": "Map",
+          "parent_id": null,
+          "children": [],
+          "depth": 0,
+          "sibling_index": 3,
+          "path": [],
+          "render_order": 3,
+          "positioning": {
+            "mode": "floating",
+            "evidence_level": "inferred",
+            "basis": "dashboard has no tiled root (layout-basic) container; top-level zone is positioned only by its own stored x/y/w/h"
+          },
+          "geometry": {
+            "raw": {
+              "x": 56250.0,
+              "y": 15714.0,
+              "w": 43083.0,
+              "h": 40000.0
+            },
+            "fraction": {
+              "x": 0.5625,
+              "y": 0.15714,
+              "w": 0.43083,
+              "h": 0.4
+            },
+            "pixels": {
+              "x": 675.0,
+              "y": 109.998,
+              "w": 516.996,
+              "h": 280.0
+            },
+            "pixels_snapped": {
+              "x": 675.0,
+              "y": 110.0,
+              "w": 517.0,
+              "h": 280.0
+            },
+            "parent_relative_fraction": null,
+            "parent_relative_pixels": null
+          },
+          "container": null,
+          "constraints": {
+            "is_fixed": null,
+            "fixed_size": null,
+            "hidden": null,
+            "hidden_by_user": null,
+            "layout_cache": {}
+          },
+          "box": {
+            "margin": {
+              "top": null,
+              "right": null,
+              "bottom": null,
+              "left": null
+            },
+            "padding": {
+              "top": null,
+              "right": null,
+              "bottom": null,
+              "left": null
+            },
+            "border": {
+              "width": {
+                "top": null,
+                "right": null,
+                "bottom": null,
+                "left": null
+              },
+              "style": {},
+              "color": {}
+            },
+            "background_color": null,
+            "background_transparency": null,
+            "halign": null,
+            "valign": null,
+            "raw_formats": {},
+            "unmapped_formats": {},
+            "sources": []
+          },
+          "content": {
+            "worksheet": "Map",
+            "show_title": null,
+            "text": null,
+            "control_field": null,
+            "control_mode": null,
+            "filter_id": null,
+            "filter_scope": null,
+            "card_origin_sheet": null,
+            "parameter_id": null,
+            "legend_kind": null,
+            "url": null,
+            "image": {},
+            "control_options": {}
+          },
+          "dependencies": {
+            "datasources": [
+              "federated.1pcnwoo1g4pvph10ksfk00hadk1e"
+            ],
+            "fields": [
+              "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Latitude (generated)]",
+              "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Longitude (generated)]",
+              "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]",
+              "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[place]",
+              "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F]",
+              "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Geometry (generated)]"
+            ],
+            "parameters": [
+              "[Parameters].[Parameter 1]"
+            ],
+            "filters": [
+              "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:1",
+              "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:2",
+              "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:3",
+              "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:4",
+              "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:5",
+              "Map:1",
+              "Map:2"
+            ],
+            "action_sources": [
+              "[Action2_60AF29553D0E48678329F444BEA25D5C]"
+            ],
+            "action_targets": [
+              "[Action1_D25CC4D590C54A01B6CDE1855BCAB3EB]",
+              "[Action3_809D254237F0479284DABC1762A343DB]"
+            ],
+            "affects_components": []
+          },
+          "raw_attributes": {
+            "h": "40000",
+            "id": "4",
+            "name": "Map",
+            "w": "43083",
+            "x": "56250",
+            "y": "15714"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[4]",
+            "line": 2665
+          }
+        },
+        "10": {
+          "component_id": "10",
+          "component_type": "container",
+          "tableau_kind": "layout-flow",
+          "label": null,
+          "parent_id": null,
+          "children": [
+            "9",
+            "5",
+            "7",
+            "6",
+            "8",
+            "13"
+          ],
+          "depth": 0,
+          "sibling_index": 4,
+          "path": [],
+          "render_order": 4,
+          "positioning": {
+            "mode": "floating",
+            "evidence_level": "inferred",
+            "basis": "dashboard has no tiled root (layout-basic) container; top-level zone is positioned only by its own stored x/y/w/h"
+          },
+          "geometry": {
+            "raw": {
+              "x": 0.0,
+              "y": 14571.0,
+              "w": 16667.0,
+              "h": 85000.0
+            },
+            "fraction": {
+              "x": 0.0,
+              "y": 0.14571,
+              "w": 0.16667,
+              "h": 0.85
+            },
+            "pixels": {
+              "x": 0.0,
+              "y": 101.997,
+              "w": 200.004,
+              "h": 595.0
+            },
+            "pixels_snapped": {
+              "x": 0.0,
+              "y": 102.0,
+              "w": 200.0,
+              "h": 595.0
+            },
+            "parent_relative_fraction": null,
+            "parent_relative_pixels": null
+          },
+          "container": {
+            "tableau_type": "layout-flow",
+            "orientation": "vertical",
+            "layout_strategy": null,
+            "child_ids": [
+              "9",
+              "5",
+              "7",
+              "6",
+              "8",
+              "13"
+            ],
+            "tiling": {
+              "axis": "vertical",
+              "order_matches_document": true,
+              "start_gap_units": 0.0,
+              "end_gap_units": 0.0,
+              "gaps": [],
+              "overlaps": [],
+              "cross_axis_mismatches": [],
+              "exact": true
+            }
+          },
+          "constraints": {
+            "is_fixed": null,
+            "fixed_size": null,
+            "hidden": null,
+            "hidden_by_user": null,
+            "layout_cache": {}
+          },
+          "box": {
+            "margin": {
+              "top": null,
+              "right": null,
+              "bottom": null,
+              "left": null
+            },
+            "padding": {
+              "top": null,
+              "right": null,
+              "bottom": null,
+              "left": null
+            },
+            "border": {
+              "width": {
+                "top": null,
+                "right": null,
+                "bottom": null,
+                "left": null
+              },
+              "style": {},
+              "color": {}
+            },
+            "background_color": null,
+            "background_transparency": null,
+            "halign": null,
+            "valign": null,
+            "raw_formats": {},
+            "unmapped_formats": {},
+            "sources": []
+          },
+          "content": {
+            "worksheet": null,
+            "show_title": null,
+            "text": null,
+            "control_field": null,
+            "control_mode": null,
+            "filter_id": null,
+            "filter_scope": null,
+            "card_origin_sheet": null,
+            "parameter_id": null,
+            "legend_kind": null,
+            "url": null,
+            "image": {},
+            "control_options": {}
+          },
+          "dependencies": {
+            "datasources": [],
+            "fields": [],
+            "parameters": [],
+            "filters": [],
+            "action_sources": [],
+            "action_targets": [],
+            "affects_components": []
+          },
+          "raw_attributes": {
+            "h": "85000",
+            "id": "10",
+            "param": "vert",
+            "type-v2": "layout-flow",
+            "w": "16667",
+            "x": "0",
+            "y": "14571"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[5]",
+            "line": 2666
+          }
+        },
+        "9": {
+          "component_id": "9",
+          "component_type": "parameter_control",
+          "tableau_kind": "paramctrl",
+          "label": "Pick a metric",
+          "parent_id": "10",
+          "children": [],
+          "depth": 1,
+          "sibling_index": 0,
+          "path": [
+            "10"
+          ],
+          "render_order": 5,
+          "positioning": {
+            "mode": "tiled",
+            "evidence_level": "structural",
+            "basis": "nested in container #10 (layout-flow, vertical)"
+          },
+          "geometry": {
+            "raw": {
+              "x": 0.0,
+              "y": 14571.0,
+              "w": 16667.0,
+              "h": 19047.0
+            },
+            "fraction": {
+              "x": 0.0,
+              "y": 0.14571,
+              "w": 0.16667,
+              "h": 0.19047
+            },
+            "pixels": {
+              "x": 0.0,
+              "y": 101.997,
+              "w": 200.004,
+              "h": 133.329
+            },
+            "pixels_snapped": {
+              "x": 0.0,
+              "y": 102.0,
+              "w": 200.0,
+              "h": 133.0
+            },
+            "parent_relative_fraction": {
+              "x": 0.0,
+              "y": 0.0,
+              "w": 1.0,
+              "h": 0.224082
+            },
+            "parent_relative_pixels": {
+              "x": 0.0,
+              "y": 0.0,
+              "w": 200.0,
+              "h": 133.0
+            }
+          },
+          "container": null,
+          "constraints": {
+            "is_fixed": null,
+            "fixed_size": null,
+            "hidden": null,
+            "hidden_by_user": null,
+            "layout_cache": {}
+          },
+          "box": {
+            "margin": {
+              "top": 4.0,
+              "right": 4.0,
+              "bottom": 4.0,
+              "left": 4.0
+            },
+            "padding": {
+              "top": null,
+              "right": null,
+              "bottom": null,
+              "left": null
+            },
+            "border": {
+              "width": {
+                "top": 0.0,
+                "right": 0.0,
+                "bottom": 0.0,
+                "left": 0.0
+              },
+              "style": {
+                "top": "none",
+                "right": "none",
+                "bottom": "none",
+                "left": "none"
+              },
+              "color": {
+                "top": "#000000",
+                "right": "#000000",
+                "bottom": "#000000",
+                "left": "#000000"
+              }
+            },
+            "background_color": null,
+            "background_transparency": null,
+            "halign": null,
+            "valign": null,
+            "raw_formats": {
+              "border-color": "#000000",
+              "border-style": "none",
+              "border-width": "0",
+              "margin": "4"
+            },
+            "unmapped_formats": {},
+            "sources": [
+              {
+                "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[1]/zone-style/format[1]",
+                "line": 2669
+              },
+              {
+                "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[1]/zone-style/format[2]",
+                "line": 2670
+              },
+              {
+                "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[1]/zone-style/format[3]",
+                "line": 2671
+              },
+              {
+                "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[1]/zone-style/format[4]",
+                "line": 2672
+              }
+            ]
+          },
+          "content": {
+            "worksheet": null,
+            "show_title": null,
+            "text": null,
+            "control_field": {
+              "raw": "[Parameters].[Parameter 1]",
+              "datasource": "Parameters",
+              "instance": "Parameter 1",
+              "field": "Parameter 1",
+              "derivation_code": null,
+              "derivation": null,
+              "type_code": null,
+              "role_type": null,
+              "is_table_object": false,
+              "special": null
+            },
+            "control_mode": "list",
+            "filter_id": null,
+            "filter_scope": null,
+            "card_origin_sheet": null,
+            "parameter_id": "[Parameters].[Parameter 1]",
+            "legend_kind": null,
+            "url": null,
+            "image": {},
+            "control_options": {}
+          },
+          "dependencies": {
+            "datasources": [],
+            "fields": [],
+            "parameters": [
+              "[Parameters].[Parameter 1]"
+            ],
+            "filters": [],
+            "action_sources": [],
+            "action_targets": [],
+            "affects_components": [
+              "3",
+              "4",
+              "11"
+            ]
+          },
+          "raw_attributes": {
+            "h": "19047",
+            "id": "9",
+            "mode": "list",
+            "param": "[Parameters].[Parameter 1]",
+            "type-v2": "paramctrl",
+            "w": "16667",
+            "x": "0",
+            "y": "14571"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[1]",
+            "line": 2667
+          }
+        },
+        "5": {
+          "component_id": "5",
+          "component_type": "filter_control",
+          "tableau_kind": "filter",
+          "label": "Month-Trunc(Date)",
+          "parent_id": "10",
+          "children": [],
+          "depth": 1,
+          "sibling_index": 1,
+          "path": [
+            "10"
+          ],
+          "render_order": 6,
+          "positioning": {
+            "mode": "tiled",
+            "evidence_level": "structural",
+            "basis": "nested in container #10 (layout-flow, vertical)"
+          },
+          "geometry": {
+            "raw": {
+              "x": 0.0,
+              "y": 33618.0,
+              "w": 16667.0,
+              "h": 10429.0
+            },
+            "fraction": {
+              "x": 0.0,
+              "y": 0.33618,
+              "w": 0.16667,
+              "h": 0.10429
+            },
+            "pixels": {
+              "x": 0.0,
+              "y": 235.326,
+              "w": 200.004,
+              "h": 73.003
+            },
+            "pixels_snapped": {
+              "x": 0.0,
+              "y": 235.0,
+              "w": 200.0,
+              "h": 73.0
+            },
+            "parent_relative_fraction": {
+              "x": 0.0,
+              "y": 0.224082,
+              "w": 1.0,
+              "h": 0.122694
+            },
+            "parent_relative_pixels": {
+              "x": 0.0,
+              "y": 133.0,
+              "w": 200.0,
+              "h": 73.0
+            }
+          },
+          "container": null,
+          "constraints": {
+            "is_fixed": null,
+            "fixed_size": null,
+            "hidden": null,
+            "hidden_by_user": null,
+            "layout_cache": {}
+          },
+          "box": {
+            "margin": {
+              "top": 4.0,
+              "right": 4.0,
+              "bottom": 4.0,
+              "left": 4.0
+            },
+            "padding": {
+              "top": null,
+              "right": null,
+              "bottom": null,
+              "left": null
+            },
+            "border": {
+              "width": {
+                "top": 0.0,
+                "right": 0.0,
+                "bottom": 0.0,
+                "left": 0.0
+              },
+              "style": {
+                "top": "none",
+                "right": "none",
+                "bottom": "none",
+                "left": "none"
+              },
+              "color": {
+                "top": "#000000",
+                "right": "#000000",
+                "bottom": "#000000",
+                "left": "#000000"
+              }
+            },
+            "background_color": null,
+            "background_transparency": null,
+            "halign": null,
+            "valign": null,
+            "raw_formats": {
+              "border-color": "#000000",
+              "border-style": "none",
+              "border-width": "0",
+              "margin": "4"
+            },
+            "unmapped_formats": {},
+            "sources": [
+              {
+                "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[2]/zone-style/format[1]",
+                "line": 2677
+              },
+              {
+                "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[2]/zone-style/format[2]",
+                "line": 2678
+              },
+              {
+                "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[2]/zone-style/format[3]",
+                "line": 2679
+              },
+              {
+                "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[2]/zone-style/format[4]",
+                "line": 2680
+              }
+            ]
+          },
+          "content": {
+            "worksheet": null,
+            "show_title": null,
+            "text": null,
+            "control_field": {
+              "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[tmn:date:qk]",
+              "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+              "instance": "tmn:date:qk",
+              "field": "date",
+              "derivation_code": "tmn",
+              "derivation": "Month-Trunc",
+              "type_code": "qk",
+              "role_type": "quantitative",
+              "is_table_object": false,
+              "special": null
+            },
+            "control_mode": null,
+            "filter_id": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:5",
+            "filter_scope": "datasource",
+            "card_origin_sheet": "Map",
+            "parameter_id": null,
+            "legend_kind": null,
+            "url": null,
+            "image": {},
+            "control_options": {
+              "show-domain": "false",
+              "show-null-ctrls": "false"
+            }
+          },
+          "dependencies": {
+            "datasources": [
+              "federated.1pcnwoo1g4pvph10ksfk00hadk1e"
+            ],
+            "fields": [
+              "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[tmn:date:qk]"
+            ],
+            "parameters": [],
+            "filters": [
+              "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:5"
+            ],
+            "action_sources": [],
+            "action_targets": [],
+            "affects_components": [
+              "2",
+              "3",
+              "4",
+              "11"
+            ]
+          },
+          "raw_attributes": {
+            "h": "10429",
+            "id": "5",
+            "name": "Map",
+            "param": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[tmn:date:qk]",
+            "show-domain": "false",
+            "show-null-ctrls": "false",
+            "type-v2": "filter",
+            "w": "16667",
+            "x": "0",
+            "y": "33618"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[2]",
+            "line": 2675
+          }
+        },
+        "7": {
+          "component_id": "7",
+          "component_type": "filter_control",
+          "tableau_kind": "filter",
+          "label": "Seat Type",
+          "parent_id": "10",
+          "children": [],
+          "depth": 1,
+          "sibling_index": 2,
+          "path": [
+            "10"
+          ],
+          "render_order": 7,
+          "positioning": {
+            "mode": "tiled",
+            "evidence_level": "structural",
+            "basis": "nested in container #10 (layout-flow, vertical)"
+          },
+          "geometry": {
+            "raw": {
+              "x": 0.0,
+              "y": 44047.0,
+              "w": 16667.0,
+              "h": 19047.0
+            },
+            "fraction": {
+              "x": 0.0,
+              "y": 0.44047,
+              "w": 0.16667,
+              "h": 0.19047
+            },
+            "pixels": {
+              "x": 0.0,
+              "y": 308.329,
+              "w": 200.004,
+              "h": 133.329
+            },
+            "pixels_snapped": {
+              "x": 0.0,
+              "y": 308.0,
+              "w": 200.0,
+              "h": 134.0
+            },
+            "parent_relative_fraction": {
+              "x": 0.0,
+              "y": 0.346776,
+              "w": 1.0,
+              "h": 0.224082
+            },
+            "parent_relative_pixels": {
+              "x": 0.0,
+              "y": 206.0,
+              "w": 200.0,
+              "h": 134.0
+            }
+          },
+          "container": null,
+          "constraints": {
+            "is_fixed": null,
+            "fixed_size": null,
+            "hidden": null,
+            "hidden_by_user": null,
+            "layout_cache": {}
+          },
+          "box": {
+            "margin": {
+              "top": 4.0,
+              "right": 4.0,
+              "bottom": 4.0,
+              "left": 4.0
+            },
+            "padding": {
+              "top": null,
+              "right": null,
+              "bottom": null,
+              "left": null
+            },
+            "border": {
+              "width": {
+                "top": 0.0,
+                "right": 0.0,
+                "bottom": 0.0,
+                "left": 0.0
+              },
+              "style": {
+                "top": "none",
+                "right": "none",
+                "bottom": "none",
+                "left": "none"
+              },
+              "color": {
+                "top": "#000000",
+                "right": "#000000",
+                "bottom": "#000000",
+                "left": "#000000"
+              }
+            },
+            "background_color": null,
+            "background_transparency": null,
+            "halign": null,
+            "valign": null,
+            "raw_formats": {
+              "border-color": "#000000",
+              "border-style": "none",
+              "border-width": "0",
+              "margin": "4"
+            },
+            "unmapped_formats": {},
+            "sources": [
+              {
+                "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[3]/zone-style/format[1]",
+                "line": 2685
+              },
+              {
+                "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[3]/zone-style/format[2]",
+                "line": 2686
+              },
+              {
+                "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[3]/zone-style/format[3]",
+                "line": 2687
+              },
+              {
+                "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[3]/zone-style/format[4]",
+                "line": 2688
+              }
+            ]
+          },
+          "content": {
+            "worksheet": null,
+            "show_title": null,
+            "text": null,
+            "control_field": {
+              "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:seat_type:nk]",
+              "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+              "instance": "none:seat_type:nk",
+              "field": "seat_type",
+              "derivation_code": "none",
+              "derivation": "None",
+              "type_code": "nk",
+              "role_type": "nominal",
+              "is_table_object": false,
+              "special": null
+            },
+            "control_mode": "radiolist",
+            "filter_id": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:3",
+            "filter_scope": "datasource",
+            "card_origin_sheet": "Map",
+            "parameter_id": null,
+            "legend_kind": null,
+            "url": null,
+            "image": {},
+            "control_options": {}
+          },
+          "dependencies": {
+            "datasources": [
+              "federated.1pcnwoo1g4pvph10ksfk00hadk1e"
+            ],
+            "fields": [
+              "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:seat_type:nk]"
+            ],
+            "parameters": [],
+            "filters": [
+              "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:3"
+            ],
+            "action_sources": [],
+            "action_targets": [],
+            "affects_components": [
+              "2",
+              "3",
+              "4",
+              "11"
+            ]
+          },
+          "raw_attributes": {
+            "h": "19047",
+            "id": "7",
+            "mode": "radiolist",
+            "name": "Map",
+            "param": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:seat_type:nk]",
+            "type-v2": "filter",
+            "w": "16667",
+            "x": "0",
+            "y": "44047"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[3]",
+            "line": 2683
+          }
+        },
+        "6": {
+          "component_id": "6",
+          "component_type": "filter_control",
+          "tableau_kind": "filter",
+          "label": "Traveller Type",
+          "parent_id": "10",
+          "children": [],
+          "depth": 1,
+          "sibling_index": 3,
+          "path": [
+            "10"
+          ],
+          "render_order": 8,
+          "positioning": {
+            "mode": "tiled",
+            "evidence_level": "structural",
+            "basis": "nested in container #10 (layout-flow, vertical)"
+          },
+          "geometry": {
+            "raw": {
+              "x": 0.0,
+              "y": 63094.0,
+              "w": 16667.0,
+              "h": 19047.0
+            },
+            "fraction": {
+              "x": 0.0,
+              "y": 0.63094,
+              "w": 0.16667,
+              "h": 0.19047
+            },
+            "pixels": {
+              "x": 0.0,
+              "y": 441.658,
+              "w": 200.004,
+              "h": 133.329
+            },
+            "pixels_snapped": {
+              "x": 0.0,
+              "y": 442.0,
+              "w": 200.0,
+              "h": 133.0
+            },
+            "parent_relative_fraction": {
+              "x": 0.0,
+              "y": 0.570859,
+              "w": 1.0,
+              "h": 0.224082
+            },
+            "parent_relative_pixels": {
+              "x": 0.0,
+              "y": 340.0,
+              "w": 200.0,
+              "h": 133.0
+            }
+          },
+          "container": null,
+          "constraints": {
+            "is_fixed": null,
+            "fixed_size": null,
+            "hidden": null,
+            "hidden_by_user": null,
+            "layout_cache": {}
+          },
+          "box": {
+            "margin": {
+              "top": 4.0,
+              "right": 4.0,
+              "bottom": 4.0,
+              "left": 4.0
+            },
+            "padding": {
+              "top": null,
+              "right": null,
+              "bottom": null,
+              "left": null
+            },
+            "border": {
+              "width": {
+                "top": 0.0,
+                "right": 0.0,
+                "bottom": 0.0,
+                "left": 0.0
+              },
+              "style": {
+                "top": "none",
+                "right": "none",
+                "bottom": "none",
+                "left": "none"
+              },
+              "color": {
+                "top": "#000000",
+                "right": "#000000",
+                "bottom": "#000000",
+                "left": "#000000"
+              }
+            },
+            "background_color": null,
+            "background_transparency": null,
+            "halign": null,
+            "valign": null,
+            "raw_formats": {
+              "border-color": "#000000",
+              "border-style": "none",
+              "border-width": "0",
+              "margin": "4"
+            },
+            "unmapped_formats": {},
+            "sources": [
+              {
+                "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[4]/zone-style/format[1]",
+                "line": 2693
+              },
+              {
+                "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[4]/zone-style/format[2]",
+                "line": 2694
+              },
+              {
+                "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[4]/zone-style/format[3]",
+                "line": 2695
+              },
+              {
+                "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[4]/zone-style/format[4]",
+                "line": 2696
+              }
+            ]
+          },
+          "content": {
+            "worksheet": null,
+            "show_title": null,
+            "text": null,
+            "control_field": {
+              "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:traveller_type:nk]",
+              "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+              "instance": "none:traveller_type:nk",
+              "field": "traveller_type",
+              "derivation_code": "none",
+              "derivation": "None",
+              "type_code": "nk",
+              "role_type": "nominal",
+              "is_table_object": false,
+              "special": null
+            },
+            "control_mode": "radiolist",
+            "filter_id": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:4",
+            "filter_scope": "datasource",
+            "card_origin_sheet": "Map",
+            "parameter_id": null,
+            "legend_kind": null,
+            "url": null,
+            "image": {},
+            "control_options": {}
+          },
+          "dependencies": {
+            "datasources": [
+              "federated.1pcnwoo1g4pvph10ksfk00hadk1e"
+            ],
+            "fields": [
+              "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:traveller_type:nk]"
+            ],
+            "parameters": [],
+            "filters": [
+              "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:4"
+            ],
+            "action_sources": [],
+            "action_targets": [],
+            "affects_components": [
+              "2",
+              "3",
+              "4",
+              "11"
+            ]
+          },
+          "raw_attributes": {
+            "h": "19047",
+            "id": "6",
+            "mode": "radiolist",
+            "name": "Map",
+            "param": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:traveller_type:nk]",
+            "type-v2": "filter",
+            "w": "16667",
+            "x": "0",
+            "y": "63094"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[4]",
+            "line": 2691
+          }
+        },
+        "8": {
+          "component_id": "8",
+          "component_type": "filter_control",
+          "tableau_kind": "filter",
+          "label": "Aircraft (group)",
+          "parent_id": "10",
+          "children": [],
+          "depth": 1,
+          "sibling_index": 4,
+          "path": [
+            "10"
+          ],
+          "render_order": 9,
+          "positioning": {
+            "mode": "tiled",
+            "evidence_level": "structural",
+            "basis": "nested in container #10 (layout-flow, vertical)"
+          },
+          "geometry": {
+            "raw": {
+              "x": 0.0,
+              "y": 82141.0,
+              "w": 16667.0,
+              "h": 8714.0
+            },
+            "fraction": {
+              "x": 0.0,
+              "y": 0.82141,
+              "w": 0.16667,
+              "h": 0.08714
+            },
+            "pixels": {
+              "x": 0.0,
+              "y": 574.987,
+              "w": 200.004,
+              "h": 60.998
+            },
+            "pixels_snapped": {
+              "x": 0.0,
+              "y": 575.0,
+              "w": 200.0,
+              "h": 61.0
+            },
+            "parent_relative_fraction": {
+              "x": 0.0,
+              "y": 0.794941,
+              "w": 1.0,
+              "h": 0.102518
+            },
+            "parent_relative_pixels": {
+              "x": 0.0,
+              "y": 473.0,
+              "w": 200.0,
+              "h": 61.0
+            }
+          },
+          "container": null,
+          "constraints": {
+            "is_fixed": null,
+            "fixed_size": null,
+            "hidden": null,
+            "hidden_by_user": null,
+            "layout_cache": {}
+          },
+          "box": {
+            "margin": {
+              "top": 4.0,
+              "right": 4.0,
+              "bottom": 4.0,
+              "left": 4.0
+            },
+            "padding": {
+              "top": null,
+              "right": null,
+              "bottom": null,
+              "left": null
+            },
+            "border": {
+              "width": {
+                "top": 0.0,
+                "right": 0.0,
+                "bottom": 0.0,
+                "left": 0.0
+              },
+              "style": {
+                "top": "none",
+                "right": "none",
+                "bottom": "none",
+                "left": "none"
+              },
+              "color": {
+                "top": "#000000",
+                "right": "#000000",
+                "bottom": "#000000",
+                "left": "#000000"
+              }
+            },
+            "background_color": null,
+            "background_transparency": null,
+            "halign": null,
+            "valign": null,
+            "raw_formats": {
+              "border-color": "#000000",
+              "border-style": "none",
+              "border-width": "0",
+              "margin": "4"
+            },
+            "unmapped_formats": {},
+            "sources": [
+              {
+                "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[5]/zone-style/format[1]",
+                "line": 2701
+              },
+              {
+                "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[5]/zone-style/format[2]",
+                "line": 2702
+              },
+              {
+                "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[5]/zone-style/format[3]",
+                "line": 2703
+              },
+              {
+                "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[5]/zone-style/format[4]",
+                "line": 2704
+              }
+            ]
+          },
+          "content": {
+            "worksheet": null,
+            "show_title": null,
+            "text": null,
+            "control_field": {
+              "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]",
+              "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+              "instance": "Aircraft (group)",
+              "field": "Aircraft (group)",
+              "derivation_code": null,
+              "derivation": null,
+              "type_code": null,
+              "role_type": null,
+              "is_table_object": false,
+              "special": null
+            },
+            "control_mode": "dropdown",
+            "filter_id": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:1",
+            "filter_scope": "datasource",
+            "card_origin_sheet": "Map",
+            "parameter_id": null,
+            "legend_kind": null,
+            "url": null,
+            "image": {},
+            "control_options": {}
+          },
+          "dependencies": {
+            "datasources": [
+              "federated.1pcnwoo1g4pvph10ksfk00hadk1e"
+            ],
+            "fields": [
+              "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]"
+            ],
+            "parameters": [],
+            "filters": [
+              "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:1"
+            ],
+            "action_sources": [],
+            "action_targets": [],
+            "affects_components": [
+              "2",
+              "3",
+              "4",
+              "11"
+            ]
+          },
+          "raw_attributes": {
+            "h": "8714",
+            "id": "8",
+            "mode": "dropdown",
+            "name": "Map",
+            "param": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]",
+            "type-v2": "filter",
+            "w": "16667",
+            "x": "0",
+            "y": "82141"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[5]",
+            "line": 2699
+          }
+        },
+        "13": {
+          "component_id": "13",
+          "component_type": "filter_control",
+          "tableau_kind": "filter",
+          "label": "Continent",
+          "parent_id": "10",
+          "children": [],
+          "depth": 1,
+          "sibling_index": 5,
+          "path": [
+            "10"
+          ],
+          "render_order": 10,
+          "positioning": {
+            "mode": "tiled",
+            "evidence_level": "structural",
+            "basis": "nested in container #10 (layout-flow, vertical)"
+          },
+          "geometry": {
+            "raw": {
+              "x": 0.0,
+              "y": 90855.0,
+              "w": 16667.0,
+              "h": 8716.0
+            },
+            "fraction": {
+              "x": 0.0,
+              "y": 0.90855,
+              "w": 0.16667,
+              "h": 0.08716
+            },
+            "pixels": {
+              "x": 0.0,
+              "y": 635.985,
+              "w": 200.004,
+              "h": 61.012
+            },
+            "pixels_snapped": {
+              "x": 0.0,
+              "y": 636.0,
+              "w": 200.0,
+              "h": 61.0
+            },
+            "parent_relative_fraction": {
+              "x": 0.0,
+              "y": 0.897459,
+              "w": 1.0,
+              "h": 0.102541
+            },
+            "parent_relative_pixels": {
+              "x": 0.0,
+              "y": 534.0,
+              "w": 200.0,
+              "h": 61.0
+            }
+          },
+          "container": null,
+          "constraints": {
+            "is_fixed": null,
+            "fixed_size": null,
+            "hidden": null,
+            "hidden_by_user": null,
+            "layout_cache": {}
+          },
+          "box": {
+            "margin": {
+              "top": 4.0,
+              "right": 4.0,
+              "bottom": 4.0,
+              "left": 4.0
+            },
+            "padding": {
+              "top": null,
+              "right": null,
+              "bottom": null,
+              "left": null
+            },
+            "border": {
+              "width": {
+                "top": 0.0,
+                "right": 0.0,
+                "bottom": 0.0,
+                "left": 0.0
+              },
+              "style": {
+                "top": "none",
+                "right": "none",
+                "bottom": "none",
+                "left": "none"
+              },
+              "color": {
+                "top": "#000000",
+                "right": "#000000",
+                "bottom": "#000000",
+                "left": "#000000"
+              }
+            },
+            "background_color": null,
+            "background_transparency": null,
+            "halign": null,
+            "valign": null,
+            "raw_formats": {
+              "border-color": "#000000",
+              "border-style": "none",
+              "border-width": "0",
+              "margin": "4"
+            },
+            "unmapped_formats": {},
+            "sources": [
+              {
+                "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[6]/zone-style/format[1]",
+                "line": 2709
+              },
+              {
+                "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[6]/zone-style/format[2]",
+                "line": 2710
+              },
+              {
+                "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[6]/zone-style/format[3]",
+                "line": 2711
+              },
+              {
+                "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[6]/zone-style/format[4]",
+                "line": 2712
+              }
+            ]
+          },
+          "content": {
+            "worksheet": null,
+            "show_title": null,
+            "text": null,
+            "control_field": {
+              "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:Continent:nk]",
+              "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+              "instance": "none:Continent:nk",
+              "field": "Continent",
+              "derivation_code": "none",
+              "derivation": "None",
+              "type_code": "nk",
+              "role_type": "nominal",
+              "is_table_object": false,
+              "special": null
+            },
+            "control_mode": "dropdown",
+            "filter_id": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:2",
+            "filter_scope": "datasource",
+            "card_origin_sheet": "Map",
+            "parameter_id": null,
+            "legend_kind": null,
+            "url": null,
+            "image": {},
+            "control_options": {
+              "values": "database"
+            }
+          },
+          "dependencies": {
+            "datasources": [
+              "federated.1pcnwoo1g4pvph10ksfk00hadk1e"
+            ],
+            "fields": [
+              "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:Continent:nk]"
+            ],
+            "parameters": [],
+            "filters": [
+              "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:2"
+            ],
+            "action_sources": [],
+            "action_targets": [],
+            "affects_components": [
+              "2",
+              "3",
+              "4",
+              "11"
+            ]
+          },
+          "raw_attributes": {
+            "h": "8716",
+            "id": "13",
+            "mode": "dropdown",
+            "name": "Map",
+            "param": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:Continent:nk]",
+            "type-v2": "filter",
+            "values": "database",
+            "w": "16667",
+            "x": "0",
+            "y": "90855"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[6]",
+            "line": 2707
+          }
+        },
+        "11": {
+          "component_id": "11",
+          "component_type": "visualization",
+          "tableau_kind": "worksheet",
+          "label": "Aircraft",
+          "parent_id": null,
+          "children": [],
+          "depth": 0,
+          "sibling_index": 5,
+          "path": [],
+          "render_order": 11,
+          "positioning": {
+            "mode": "floating",
+            "evidence_level": "inferred",
+            "basis": "dashboard has no tiled root (layout-basic) container; top-level zone is positioned only by its own stored x/y/w/h"
+          },
+          "geometry": {
+            "raw": {
+              "x": 18333.0,
+              "y": 56429.0,
+              "w": 80917.0,
+              "h": 42857.0
+            },
+            "fraction": {
+              "x": 0.18333,
+              "y": 0.56429,
+              "w": 0.80917,
+              "h": 0.42857
+            },
+            "pixels": {
+              "x": 219.996,
+              "y": 395.003,
+              "w": 971.004,
+              "h": 299.999
+            },
+            "pixels_snapped": {
+              "x": 220.0,
+              "y": 395.0,
+              "w": 971.0,
+              "h": 300.0
+            },
+            "parent_relative_fraction": null,
+            "parent_relative_pixels": null
+          },
+          "container": null,
+          "constraints": {
+            "is_fixed": null,
+            "fixed_size": null,
+            "hidden": null,
+            "hidden_by_user": null,
+            "layout_cache": {}
+          },
+          "box": {
+            "margin": {
+              "top": null,
+              "right": null,
+              "bottom": null,
+              "left": null
+            },
+            "padding": {
+              "top": null,
+              "right": null,
+              "bottom": null,
+              "left": null
+            },
+            "border": {
+              "width": {
+                "top": null,
+                "right": null,
+                "bottom": null,
+                "left": null
+              },
+              "style": {},
+              "color": {}
+            },
+            "background_color": null,
+            "background_transparency": null,
+            "halign": null,
+            "valign": null,
+            "raw_formats": {},
+            "unmapped_formats": {},
+            "sources": []
+          },
+          "content": {
+            "worksheet": "Aircraft",
+            "show_title": null,
+            "text": null,
+            "control_field": null,
+            "control_mode": null,
+            "filter_id": null,
+            "filter_scope": null,
+            "card_origin_sheet": null,
+            "parameter_id": null,
+            "legend_kind": null,
+            "url": null,
+            "image": {},
+            "control_options": {}
+          },
+          "dependencies": {
+            "datasources": [
+              "federated.1pcnwoo1g4pvph10ksfk00hadk1e"
+            ],
+            "fields": [
+              "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]",
+              "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]",
+              "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F]"
+            ],
+            "parameters": [
+              "[Parameters].[Parameter 1]"
+            ],
+            "filters": [
+              "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:1",
+              "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:2",
+              "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:3",
+              "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:4",
+              "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:5",
+              "Aircraft:1",
+              "Aircraft:2"
+            ],
+            "action_sources": [
+              "[Action3_809D254237F0479284DABC1762A343DB]"
+            ],
+            "action_targets": [
+              "[Action1_D25CC4D590C54A01B6CDE1855BCAB3EB]",
+              "[Action2_60AF29553D0E48678329F444BEA25D5C]"
+            ],
+            "affects_components": []
+          },
+          "raw_attributes": {
+            "h": "42857",
+            "id": "11",
+            "name": "Aircraft",
+            "w": "80917",
+            "x": "18333",
+            "y": "56429"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[6]",
+            "line": 2716
+          }
+        },
+        "12": {
+          "component_id": "12",
+          "component_type": "spacer",
+          "tableau_kind": "empty",
+          "label": null,
+          "parent_id": null,
+          "children": [],
+          "depth": 0,
+          "sibling_index": 6,
+          "path": [],
+          "render_order": 12,
+          "positioning": {
+            "mode": "floating",
+            "evidence_level": "inferred",
+            "basis": "dashboard has no tiled root (layout-basic) container; top-level zone is positioned only by its own stored x/y/w/h"
+          },
+          "geometry": {
+            "raw": {
+              "x": 16667.0,
+              "y": 14286.0,
+              "w": 250.0,
+              "h": 85714.0
+            },
+            "fraction": {
+              "x": 0.16667,
+              "y": 0.14286,
+              "w": 0.0025,
+              "h": 0.85714
+            },
+            "pixels": {
+              "x": 200.004,
+              "y": 100.002,
+              "w": 3.0,
+              "h": 599.998
+            },
+            "pixels_snapped": {
+              "x": 200.0,
+              "y": 100.0,
+              "w": 3.0,
+              "h": 600.0
+            },
+            "parent_relative_fraction": null,
+            "parent_relative_pixels": null
+          },
+          "container": null,
+          "constraints": {
+            "is_fixed": null,
+            "fixed_size": null,
+            "hidden": null,
+            "hidden_by_user": null,
+            "layout_cache": {}
+          },
+          "box": {
+            "margin": {
+              "top": null,
+              "right": null,
+              "bottom": null,
+              "left": null
+            },
+            "padding": {
+              "top": null,
+              "right": null,
+              "bottom": null,
+              "left": null
+            },
+            "border": {
+              "width": {
+                "top": 0.0,
+                "right": 0.0,
+                "bottom": 0.0,
+                "left": 0.0
+              },
+              "style": {
+                "top": "none",
+                "right": "none",
+                "bottom": "none",
+                "left": "none"
+              },
+              "color": {
+                "top": "#000000",
+                "right": "#000000",
+                "bottom": "#000000",
+                "left": "#000000"
+              }
+            },
+            "background_color": "#013220",
+            "background_transparency": null,
+            "halign": null,
+            "valign": null,
+            "raw_formats": {
+              "border-color": "#000000",
+              "border-style": "none",
+              "border-width": "0",
+              "background-color": "#013220"
+            },
+            "unmapped_formats": {},
+            "sources": [
+              {
+                "xpath": "/workbook/dashboards/dashboard/zones/zone[7]/zone-style/format[1]",
+                "line": 2719
+              },
+              {
+                "xpath": "/workbook/dashboards/dashboard/zones/zone[7]/zone-style/format[2]",
+                "line": 2720
+              },
+              {
+                "xpath": "/workbook/dashboards/dashboard/zones/zone[7]/zone-style/format[3]",
+                "line": 2721
+              },
+              {
+                "xpath": "/workbook/dashboards/dashboard/zones/zone[7]/zone-style/format[4]",
+                "line": 2722
+              }
+            ]
+          },
+          "content": {
+            "worksheet": null,
+            "show_title": null,
+            "text": null,
+            "control_field": null,
+            "control_mode": null,
+            "filter_id": null,
+            "filter_scope": null,
+            "card_origin_sheet": null,
+            "parameter_id": null,
+            "legend_kind": null,
+            "url": null,
+            "image": {},
+            "control_options": {}
+          },
+          "dependencies": {
+            "datasources": [],
+            "fields": [],
+            "parameters": [],
+            "filters": [],
+            "action_sources": [],
+            "action_targets": [],
+            "affects_components": []
+          },
+          "raw_attributes": {
+            "h": "85714",
+            "id": "12",
+            "type-v2": "empty",
+            "w": "250",
+            "x": "16667",
+            "y": "14286"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[7]",
+            "line": 2717
+          }
+        }
+      },
+      "device_layouts": [],
+      "source": {
+        "xpath": "/workbook/dashboards/dashboard",
+        "line": 2472
+      }
+    }
+  ]
+}

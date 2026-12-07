@@ -1,0 +1,803 @@
+{
+  "schema_version": "0.5.0",
+  "generator": "twb-migrator/vizspec 0.5.0",
+  "source": {
+    "file": "SYNTHETIC_sales_semantics.twb",
+    "sha256": "31023591b03bb871afc99ed457051f1b416078e8d71f50fa1bb0c4bdd2151f5d",
+    "bytes": 17802,
+    "tableau_version": "18.1",
+    "original_version": null,
+    "source_build": "synthetic",
+    "source_platform": "test"
+  },
+  "specs": [
+    {
+      "spec_version": "0.5.0",
+      "worksheet_id": "11111111-0000-0000-0000-000000000001",
+      "worksheet_name": "ByRegion",
+      "query_id": "q_11111111-0000-0000-0000-000000000001",
+      "kind": "bar",
+      "layout": "single",
+      "orientation": "horizontal",
+      "inference": {
+        "resolution": "inferred",
+        "confidence": "high",
+        "rule": "automatic_dimension_vs_measure",
+        "evidence": [
+          "Mark class per pane: ['Automatic']",
+          "Rows: dimension Region",
+          "Columns: measure SUM(Sales)",
+          "One discrete dimension against a measure axis; Tableau's Automatic mark draws bars for this structure."
+        ],
+        "caveats": []
+      },
+      "marks": [
+        {
+          "pane_id": null,
+          "tableau_mark_class": "Automatic",
+          "axis_column": null
+        }
+      ],
+      "title": {
+        "segments": [
+          {
+            "text": "ByRegion",
+            "column": null,
+            "field_instance": null,
+            "parameter_id": null,
+            "runtime_parameter": null,
+            "default": null
+          }
+        ],
+        "style": {
+          "bold": null,
+          "italic": null,
+          "align": null,
+          "font_size_pt": null,
+          "color": null,
+          "font_family": null
+        },
+        "dynamic": false,
+        "source": "default: worksheet name"
+      },
+      "category": {
+        "column": "none_region",
+        "caption": "Region",
+        "field_instance": "[federated.syn5].[none:region:nk]",
+        "temporal": false,
+        "continuous": false,
+        "semantic_role": null,
+        "axis_title": {
+          "visible": true,
+          "segments": [
+            {
+              "text": "Region",
+              "column": null,
+              "field_instance": null,
+              "parameter_id": null,
+              "runtime_parameter": null,
+              "default": null
+            }
+          ],
+          "source": "default: field caption (Tableau's default axis title)"
+        }
+      },
+      "measures": [
+        {
+          "column": "sum_sales",
+          "caption": "SUM(Sales)",
+          "field_instance": "[federated.syn5].[sum:sales:qk]",
+          "aggregation": "SUM",
+          "role": "value",
+          "format": null,
+          "color": {
+            "mode": "default",
+            "colors": [],
+            "column": null,
+            "source": "none stored"
+          },
+          "labels": false,
+          "axis_title": {
+            "visible": true,
+            "segments": [
+              {
+                "text": "SUM(Sales)",
+                "column": null,
+                "field_instance": null,
+                "parameter_id": null,
+                "runtime_parameter": null,
+                "default": null
+              }
+            ],
+            "source": "default: field caption (Tableau's default axis title)"
+          }
+        }
+      ],
+      "table_columns": [],
+      "geo": null,
+      "tooltip": null,
+      "appearance": {
+        "background_color": null,
+        "text_color": null,
+        "mark_color": null,
+        "gridlines": null,
+        "zero_line": null,
+        "axis_line": null,
+        "header_visible": null,
+        "value_font_size_pt": null,
+        "value_bold": null
+      },
+      "fallbacks": [
+        "Font family: the TWB uses Tableau's own fonts, which are not available in the browser; the renderer uses the system sans-serif font.",
+        "No custom title stored: the sheet name is shown, as Tableau does by default, in the renderer's default style.",
+        "No number format stored for SUM(Sales): renderer default formatting.",
+        "No colour stored for SUM(Sales): renderer default palette."
+      ],
+      "diagnostics": [],
+      "source_refs": {
+        "worksheet": {
+          "xpath": "/workbook/worksheets/worksheet[1]",
+          "line": 168
+        },
+        "pane:0": {
+          "xpath": "/workbook/worksheets/worksheet[1]/table/panes/pane",
+          "line": 176
+        }
+      }
+    },
+    {
+      "spec_version": "0.5.0",
+      "worksheet_id": "11111111-0000-0000-0000-000000000002",
+      "worksheet_name": "ByMonth",
+      "query_id": "q_11111111-0000-0000-0000-000000000002",
+      "kind": "line",
+      "layout": "single",
+      "orientation": "vertical",
+      "inference": {
+        "resolution": "inferred",
+        "confidence": "high",
+        "rule": "automatic_continuous_date",
+        "evidence": [
+          "Mark class per pane: ['Automatic']",
+          "Rows: measure AVG(Picked)",
+          "Columns: dimension continuous MONTH(Order Date)",
+          "A continuous date is on one shelf and a measure on the other; Tableau's Automatic mark draws a line for this structure."
+        ],
+        "caveats": []
+      },
+      "marks": [
+        {
+          "pane_id": null,
+          "tableau_mark_class": "Automatic",
+          "axis_column": null
+        }
+      ],
+      "title": {
+        "segments": [
+          {
+            "text": "ByMonth",
+            "column": null,
+            "field_instance": null,
+            "parameter_id": null,
+            "runtime_parameter": null,
+            "default": null
+          }
+        ],
+        "style": {
+          "bold": null,
+          "italic": null,
+          "align": null,
+          "font_size_pt": null,
+          "color": null,
+          "font_family": null
+        },
+        "dynamic": false,
+        "source": "default: worksheet name"
+      },
+      "category": {
+        "column": "tmn_order_date",
+        "caption": "MONTH(Order Date)",
+        "field_instance": "[federated.syn5].[tmn:order_date:qk]",
+        "temporal": true,
+        "continuous": true,
+        "semantic_role": null,
+        "axis_title": {
+          "visible": true,
+          "segments": [
+            {
+              "text": "MONTH(Order Date)",
+              "column": null,
+              "field_instance": null,
+              "parameter_id": null,
+              "runtime_parameter": null,
+              "default": null
+            }
+          ],
+          "source": "default: field caption (Tableau's default axis title)"
+        }
+      },
+      "measures": [
+        {
+          "column": "avg_calculation_picked",
+          "caption": "AVG(Picked)",
+          "field_instance": "[federated.syn5].[avg:Calculation_picked:qk]",
+          "aggregation": "AVG",
+          "role": "value",
+          "format": null,
+          "color": {
+            "mode": "default",
+            "colors": [],
+            "column": null,
+            "source": "none stored"
+          },
+          "labels": false,
+          "axis_title": {
+            "visible": true,
+            "segments": [
+              {
+                "text": "AVG(Picked)",
+                "column": null,
+                "field_instance": null,
+                "parameter_id": null,
+                "runtime_parameter": null,
+                "default": null
+              }
+            ],
+            "source": "default: field caption (Tableau's default axis title)"
+          }
+        }
+      ],
+      "table_columns": [],
+      "geo": null,
+      "tooltip": null,
+      "appearance": {
+        "background_color": null,
+        "text_color": null,
+        "mark_color": null,
+        "gridlines": null,
+        "zero_line": null,
+        "axis_line": null,
+        "header_visible": null,
+        "value_font_size_pt": null,
+        "value_bold": null
+      },
+      "fallbacks": [
+        "Font family: the TWB uses Tableau's own fonts, which are not available in the browser; the renderer uses the system sans-serif font.",
+        "No custom title stored: the sheet name is shown, as Tableau does by default, in the renderer's default style.",
+        "No number format stored for AVG(Picked): renderer default formatting.",
+        "No colour stored for AVG(Picked): renderer default palette."
+      ],
+      "diagnostics": [],
+      "source_refs": {
+        "worksheet": {
+          "xpath": "/workbook/worksheets/worksheet[2]",
+          "line": 182
+        },
+        "pane:0": {
+          "xpath": "/workbook/worksheets/worksheet[2]/table/panes/pane",
+          "line": 192
+        }
+      }
+    },
+    {
+      "spec_version": "0.5.0",
+      "worksheet_id": "11111111-0000-0000-0000-000000000003",
+      "worksheet_name": "Kpis",
+      "query_id": "q_11111111-0000-0000-0000-000000000003",
+      "kind": "kpi",
+      "layout": "kpi_row",
+      "orientation": null,
+      "inference": {
+        "resolution": "inferred",
+        "confidence": "high",
+        "rule": "automatic_measure_values_text",
+        "evidence": [
+          "Mark class per pane: ['Automatic']",
+          "Rows: (empty)",
+          "Columns: measure_names :Measure Names",
+          "Measure Names on a shelf, Measure Values on Text, no dimension: one text mark per measure."
+        ],
+        "caveats": []
+      },
+      "marks": [
+        {
+          "pane_id": null,
+          "tableau_mark_class": "Automatic",
+          "axis_column": null
+        }
+      ],
+      "title": {
+        "segments": [
+          {
+            "text": "Kpis",
+            "column": null,
+            "field_instance": null,
+            "parameter_id": null,
+            "runtime_parameter": null,
+            "default": null
+          }
+        ],
+        "style": {
+          "bold": null,
+          "italic": null,
+          "align": null,
+          "font_size_pt": null,
+          "color": null,
+          "font_family": null
+        },
+        "dynamic": false,
+        "source": "default: worksheet name"
+      },
+      "category": null,
+      "measures": [
+        {
+          "column": "sum_sales",
+          "caption": "SUM(Sales)",
+          "field_instance": "[federated.syn5].[sum:sales:qk]",
+          "aggregation": "SUM",
+          "role": "value",
+          "format": null,
+          "color": {
+            "mode": "default",
+            "colors": [],
+            "column": null,
+            "source": "none stored"
+          },
+          "labels": false,
+          "axis_title": {
+            "visible": true,
+            "segments": [
+              {
+                "text": "SUM(Sales)",
+                "column": null,
+                "field_instance": null,
+                "parameter_id": null,
+                "runtime_parameter": null,
+                "default": null
+              }
+            ],
+            "source": "default: field caption (Tableau's default axis title)"
+          }
+        },
+        {
+          "column": "cnt_orders_csv_aaa111",
+          "caption": "CNT(orders.csv)",
+          "field_instance": "[federated.syn5].[__tableau_internal_object_id__].[cnt:orders.csv_AAA111:qk]",
+          "aggregation": "COUNT_ROWS",
+          "role": "value",
+          "format": null,
+          "color": {
+            "mode": "default",
+            "colors": [],
+            "column": null,
+            "source": "none stored"
+          },
+          "labels": false,
+          "axis_title": {
+            "visible": true,
+            "segments": [
+              {
+                "text": "CNT(orders.csv)",
+                "column": null,
+                "field_instance": null,
+                "parameter_id": null,
+                "runtime_parameter": null,
+                "default": null
+              }
+            ],
+            "source": "default: field caption (Tableau's default axis title)"
+          }
+        },
+        {
+          "column": "avg_quantity",
+          "caption": "AVG(Quantity)",
+          "field_instance": "[federated.syn5].[avg:quantity:qk]",
+          "aggregation": "AVG",
+          "role": "value",
+          "format": null,
+          "color": {
+            "mode": "default",
+            "colors": [],
+            "column": null,
+            "source": "none stored"
+          },
+          "labels": false,
+          "axis_title": {
+            "visible": true,
+            "segments": [
+              {
+                "text": "AVG(Quantity)",
+                "column": null,
+                "field_instance": null,
+                "parameter_id": null,
+                "runtime_parameter": null,
+                "default": null
+              }
+            ],
+            "source": "default: field caption (Tableau's default axis title)"
+          }
+        }
+      ],
+      "table_columns": [],
+      "geo": null,
+      "tooltip": null,
+      "appearance": {
+        "background_color": null,
+        "text_color": null,
+        "mark_color": null,
+        "gridlines": null,
+        "zero_line": null,
+        "axis_line": null,
+        "header_visible": null,
+        "value_font_size_pt": null,
+        "value_bold": null
+      },
+      "fallbacks": [
+        "Font family: the TWB uses Tableau's own fonts, which are not available in the browser; the renderer uses the system sans-serif font.",
+        "No custom title stored: the sheet name is shown, as Tableau does by default, in the renderer's default style.",
+        "No number format stored for SUM(Sales): renderer default formatting.",
+        "No number format stored for CNT(orders.csv): renderer default formatting.",
+        "No number format stored for AVG(Quantity): renderer default formatting."
+      ],
+      "diagnostics": [],
+      "source_refs": {
+        "worksheet": {
+          "xpath": "/workbook/worksheets/worksheet[3]",
+          "line": 198
+        },
+        "pane:0": {
+          "xpath": "/workbook/worksheets/worksheet[3]/table/panes/pane",
+          "line": 222
+        }
+      }
+    },
+    {
+      "spec_version": "0.5.0",
+      "worksheet_id": "11111111-0000-0000-0000-000000000004",
+      "worksheet_name": "ByZone",
+      "query_id": "q_11111111-0000-0000-0000-000000000004",
+      "kind": "bar",
+      "layout": "single",
+      "orientation": "horizontal",
+      "inference": {
+        "resolution": "inferred",
+        "confidence": "high",
+        "rule": "automatic_dimension_vs_measure",
+        "evidence": [
+          "Mark class per pane: ['Automatic']",
+          "Rows: dimension Zone",
+          "Columns: measure SUM(Sales)",
+          "One discrete dimension against a measure axis; Tableau's Automatic mark draws bars for this structure."
+        ],
+        "caveats": []
+      },
+      "marks": [
+        {
+          "pane_id": null,
+          "tableau_mark_class": "Automatic",
+          "axis_column": null
+        }
+      ],
+      "title": {
+        "segments": [
+          {
+            "text": "ByZone",
+            "column": null,
+            "field_instance": null,
+            "parameter_id": null,
+            "runtime_parameter": null,
+            "default": null
+          }
+        ],
+        "style": {
+          "bold": null,
+          "italic": null,
+          "align": null,
+          "font_size_pt": null,
+          "color": null,
+          "font_family": null
+        },
+        "dynamic": false,
+        "source": "default: worksheet name"
+      },
+      "category": {
+        "column": "none_zone",
+        "caption": "Zone",
+        "field_instance": "[federated.syn5].[none:Zone:nk]",
+        "temporal": false,
+        "continuous": false,
+        "semantic_role": null,
+        "axis_title": {
+          "visible": true,
+          "segments": [
+            {
+              "text": "Zone",
+              "column": null,
+              "field_instance": null,
+              "parameter_id": null,
+              "runtime_parameter": null,
+              "default": null
+            }
+          ],
+          "source": "default: field caption (Tableau's default axis title)"
+        }
+      },
+      "measures": [
+        {
+          "column": "sum_sales",
+          "caption": "SUM(Sales)",
+          "field_instance": "[federated.syn5].[sum:sales:qk]",
+          "aggregation": "SUM",
+          "role": "value",
+          "format": null,
+          "color": {
+            "mode": "default",
+            "colors": [],
+            "column": null,
+            "source": "none stored"
+          },
+          "labels": false,
+          "axis_title": {
+            "visible": true,
+            "segments": [
+              {
+                "text": "SUM(Sales)",
+                "column": null,
+                "field_instance": null,
+                "parameter_id": null,
+                "runtime_parameter": null,
+                "default": null
+              }
+            ],
+            "source": "default: field caption (Tableau's default axis title)"
+          }
+        }
+      ],
+      "table_columns": [],
+      "geo": null,
+      "tooltip": null,
+      "appearance": {
+        "background_color": null,
+        "text_color": null,
+        "mark_color": null,
+        "gridlines": null,
+        "zero_line": null,
+        "axis_line": null,
+        "header_visible": null,
+        "value_font_size_pt": null,
+        "value_bold": null
+      },
+      "fallbacks": [
+        "Font family: the TWB uses Tableau's own fonts, which are not available in the browser; the renderer uses the system sans-serif font.",
+        "No custom title stored: the sheet name is shown, as Tableau does by default, in the renderer's default style.",
+        "No number format stored for SUM(Sales): renderer default formatting.",
+        "No colour stored for SUM(Sales): renderer default palette."
+      ],
+      "diagnostics": [],
+      "source_refs": {
+        "worksheet": {
+          "xpath": "/workbook/worksheets/worksheet[4]",
+          "line": 228
+        },
+        "pane:0": {
+          "xpath": "/workbook/worksheets/worksheet[4]/table/panes/pane",
+          "line": 235
+        }
+      }
+    },
+    {
+      "spec_version": "0.5.0",
+      "worksheet_id": "11111111-0000-0000-0000-000000000005",
+      "worksheet_name": "ByGroup",
+      "query_id": "q_11111111-0000-0000-0000-000000000005",
+      "kind": "bar",
+      "layout": "single",
+      "orientation": "horizontal",
+      "inference": {
+        "resolution": "inferred",
+        "confidence": "high",
+        "rule": "automatic_dimension_vs_measure",
+        "evidence": [
+          "Mark class per pane: ['Automatic']",
+          "Rows: dimension Product (group)",
+          "Columns: measure CNT(orders.csv)",
+          "One discrete dimension against a measure axis; Tableau's Automatic mark draws bars for this structure."
+        ],
+        "caveats": []
+      },
+      "marks": [
+        {
+          "pane_id": null,
+          "tableau_mark_class": "Automatic",
+          "axis_column": null
+        }
+      ],
+      "title": {
+        "segments": [
+          {
+            "text": "ByGroup",
+            "column": null,
+            "field_instance": null,
+            "parameter_id": null,
+            "runtime_parameter": null,
+            "default": null
+          }
+        ],
+        "style": {
+          "bold": null,
+          "italic": null,
+          "align": null,
+          "font_size_pt": null,
+          "color": null,
+          "font_family": null
+        },
+        "dynamic": false,
+        "source": "default: worksheet name"
+      },
+      "category": {
+        "column": "product_group",
+        "caption": "Product (group)",
+        "field_instance": "[federated.syn5].[Product (group)]",
+        "temporal": false,
+        "continuous": false,
+        "semantic_role": null,
+        "axis_title": {
+          "visible": true,
+          "segments": [
+            {
+              "text": "Product (group)",
+              "column": null,
+              "field_instance": null,
+              "parameter_id": null,
+              "runtime_parameter": null,
+              "default": null
+            }
+          ],
+          "source": "default: field caption (Tableau's default axis title)"
+        }
+      },
+      "measures": [
+        {
+          "column": "cnt_orders_csv_aaa111",
+          "caption": "CNT(orders.csv)",
+          "field_instance": "[federated.syn5].[__tableau_internal_object_id__].[cnt:orders.csv_AAA111:qk]",
+          "aggregation": "COUNT_ROWS",
+          "role": "value",
+          "format": null,
+          "color": {
+            "mode": "default",
+            "colors": [],
+            "column": null,
+            "source": "none stored"
+          },
+          "labels": false,
+          "axis_title": {
+            "visible": true,
+            "segments": [
+              {
+                "text": "CNT(orders.csv)",
+                "column": null,
+                "field_instance": null,
+                "parameter_id": null,
+                "runtime_parameter": null,
+                "default": null
+              }
+            ],
+            "source": "default: field caption (Tableau's default axis title)"
+          }
+        }
+      ],
+      "table_columns": [],
+      "geo": null,
+      "tooltip": null,
+      "appearance": {
+        "background_color": null,
+        "text_color": null,
+        "mark_color": null,
+        "gridlines": null,
+        "zero_line": null,
+        "axis_line": null,
+        "header_visible": null,
+        "value_font_size_pt": null,
+        "value_bold": null
+      },
+      "fallbacks": [
+        "Font family: the TWB uses Tableau's own fonts, which are not available in the browser; the renderer uses the system sans-serif font.",
+        "No custom title stored: the sheet name is shown, as Tableau does by default, in the renderer's default style.",
+        "No number format stored for CNT(orders.csv): renderer default formatting.",
+        "No colour stored for CNT(orders.csv): renderer default palette."
+      ],
+      "diagnostics": [],
+      "source_refs": {
+        "worksheet": {
+          "xpath": "/workbook/worksheets/worksheet[5]",
+          "line": 241
+        },
+        "pane:0": {
+          "xpath": "/workbook/worksheets/worksheet[5]/table/panes/pane",
+          "line": 251
+        }
+      }
+    },
+    {
+      "spec_version": "0.5.0",
+      "worksheet_id": "11111111-0000-0000-0000-000000000006",
+      "worksheet_name": "Ranked",
+      "query_id": "q_11111111-0000-0000-0000-000000000006",
+      "kind": "unresolved",
+      "layout": "none",
+      "orientation": null,
+      "inference": {
+        "resolution": "unresolved",
+        "confidence": "none",
+        "rule": "query_unsupported",
+        "evidence": [
+          "Phase 3: calculation 'Sales Rank' cannot be translated: table calculation RANK() depends on Tableau partitioning/addressing"
+        ],
+        "caveats": [
+          "Nothing is drawn: the data this worksheet needs cannot be reproduced."
+        ]
+      },
+      "marks": [
+        {
+          "pane_id": null,
+          "tableau_mark_class": "Automatic",
+          "axis_column": null
+        }
+      ],
+      "title": {
+        "segments": [
+          {
+            "text": "Ranked",
+            "column": null,
+            "field_instance": null,
+            "parameter_id": null,
+            "runtime_parameter": null,
+            "default": null
+          }
+        ],
+        "style": {
+          "bold": null,
+          "italic": null,
+          "align": null,
+          "font_size_pt": null,
+          "color": null,
+          "font_family": null
+        },
+        "dynamic": false,
+        "source": "default: worksheet name"
+      },
+      "category": null,
+      "measures": [],
+      "table_columns": [],
+      "geo": null,
+      "tooltip": null,
+      "appearance": {
+        "background_color": null,
+        "text_color": null,
+        "mark_color": null,
+        "gridlines": null,
+        "zero_line": null,
+        "axis_line": null,
+        "header_visible": null,
+        "value_font_size_pt": null,
+        "value_bold": null
+      },
+      "fallbacks": [
+        "Font family: the TWB uses Tableau's own fonts, which are not available in the browser; the renderer uses the system sans-serif font.",
+        "No custom title stored: the sheet name is shown, as Tableau does by default, in the renderer's default style."
+      ],
+      "diagnostics": [],
+      "source_refs": {
+        "worksheet": {
+          "xpath": "/workbook/worksheets/worksheet[6]",
+          "line": 257
+        },
+        "pane:0": {
+          "xpath": "/workbook/worksheets/worksheet[6]/table/panes/pane",
+          "line": 264
+        }
+      }
+    }
+  ]
+}

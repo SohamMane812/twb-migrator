@@ -1,0 +1,193 @@
+{
+  "schema_version": "0.1.0",
+  "generator": "twb-migrator/extractor 0.1.0",
+  "source": {
+    "file": "SYNTHETIC_sales_semantics.twb",
+    "sha256": "31023591b03bb871afc99ed457051f1b416078e8d71f50fa1bb0c4bdd2151f5d",
+    "bytes": 17802,
+    "tableau_version": "18.1",
+    "original_version": null,
+    "source_build": "synthetic",
+    "source_platform": "test"
+  },
+  "counts": {
+    "dashboards": 1,
+    "worksheets": 6,
+    "dashboard_zones": 13,
+    "actions": 1,
+    "datasources": 2,
+    "physical_tables": 2,
+    "parameters": 1,
+    "calculations": 3,
+    "shared_filters": 4,
+    "worksheet_filters": 4,
+    "dynamic_bindings": 0,
+    "zones_role_container": 4,
+    "zones_role_filter_control": 3,
+    "zones_role_parameter_control": 1,
+    "zones_role_visualization": 5
+  },
+  "flags": [
+    {
+      "code": "DATA_NOT_EMBEDDED",
+      "severity": "blocker",
+      "subject": "table:orders.csv",
+      "message": "Row data for 'orders.csv' is not in the .twb (declared at C:/synthetic/orders.csv). Queries cannot run until the file is supplied.",
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[1]",
+        "line": 22
+      }
+    },
+    {
+      "code": "TEXT_FILE_LOCALE",
+      "severity": "warning",
+      "subject": "table:orders.csv",
+      "message": "Tableau reads this text file with locale 'en_US' (separator ',', charset 'UTF-8'); date/number parsing in the migration must use the same locale.",
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[1]",
+        "line": 22
+      }
+    },
+    {
+      "code": "DATA_NOT_EMBEDDED",
+      "severity": "blocker",
+      "subject": "table:regions.csv",
+      "message": "Row data for 'regions.csv' is not in the .twb (declared at C:/synthetic/regions.csv). Queries cannot run until the file is supplied.",
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[2]",
+        "line": 33
+      }
+    },
+    {
+      "code": "TEXT_FILE_LOCALE",
+      "severity": "warning",
+      "subject": "table:regions.csv",
+      "message": "Tableau reads this text file with locale 'en_US' (separator ',', charset 'UTF-8'); date/number parsing in the migration must use the same locale.",
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[2]",
+        "line": 33
+      }
+    },
+    {
+      "code": "LOCAL_PATH",
+      "severity": "info",
+      "subject": "connection:textscan.syn5",
+      "message": "Connection points to an author-machine path: C:/synthetic",
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/connection/named-connections/named-connection/connection",
+        "line": 18
+      }
+    },
+    {
+      "code": "RELATIONSHIP_NEEDS_VALIDATION",
+      "severity": "warning",
+      "subject": "relationship:[region]=[Region]",
+      "message": "Logical relationship; cardinality/null behaviour must be validated against data before choosing equivalent SQL.",
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/object-graph/relationships/relationship",
+        "line": 133
+      }
+    },
+    {
+      "code": "CALCULATION_NOT_PARSED",
+      "severity": "info",
+      "subject": "calc:[Product (group)]",
+      "message": "categorical-bin calculation kept raw; expression compilation is Phase 3.",
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/column[1]",
+        "line": 97
+      }
+    },
+    {
+      "code": "UNUSUAL_WHITESPACE",
+      "severity": "info",
+      "subject": "bin:[Product (group)]:Widgets",
+      "message": "Member 'Widget\\xa0B' contains NO-BREAK SPACE; match exactly.",
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/column[1]",
+        "line": 97
+      }
+    },
+    {
+      "code": "CALCULATION_NOT_PARSED",
+      "severity": "info",
+      "subject": "calc:Picked",
+      "message": "tableau calculation kept raw; expression compilation is Phase 3.",
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/column[2]",
+        "line": 108
+      }
+    },
+    {
+      "code": "CALCULATION_NOT_PARSED",
+      "severity": "info",
+      "subject": "calc:Sales Rank",
+      "message": "tableau calculation kept raw; expression compilation is Phase 3.",
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/column[3]",
+        "line": 111
+      }
+    },
+    {
+      "code": "MARK_TYPE_UNRESOLVED",
+      "severity": "warning",
+      "subject": "worksheet:ByRegion:pane:default",
+      "message": "Mark class 'Automatic': Tableau picks the mark at render time; chart type must be confirmed against a Tableau rendering.",
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[1]/table/panes/pane",
+        "line": 176
+      }
+    },
+    {
+      "code": "MARK_TYPE_UNRESOLVED",
+      "severity": "warning",
+      "subject": "worksheet:ByMonth:pane:default",
+      "message": "Mark class 'Automatic': Tableau picks the mark at render time; chart type must be confirmed against a Tableau rendering.",
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[2]/table/panes/pane",
+        "line": 192
+      }
+    },
+    {
+      "code": "MARK_TYPE_UNRESOLVED",
+      "severity": "warning",
+      "subject": "worksheet:Kpis:pane:default",
+      "message": "Mark class 'Automatic': Tableau picks the mark at render time; chart type must be confirmed against a Tableau rendering.",
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[3]/table/panes/pane",
+        "line": 222
+      }
+    },
+    {
+      "code": "MARK_TYPE_UNRESOLVED",
+      "severity": "warning",
+      "subject": "worksheet:ByZone:pane:default",
+      "message": "Mark class 'Automatic': Tableau picks the mark at render time; chart type must be confirmed against a Tableau rendering.",
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[4]/table/panes/pane",
+        "line": 235
+      }
+    },
+    {
+      "code": "MARK_TYPE_UNRESOLVED",
+      "severity": "warning",
+      "subject": "worksheet:ByGroup:pane:default",
+      "message": "Mark class 'Automatic': Tableau picks the mark at render time; chart type must be confirmed against a Tableau rendering.",
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[5]/table/panes/pane",
+        "line": 251
+      }
+    },
+    {
+      "code": "MARK_TYPE_UNRESOLVED",
+      "severity": "warning",
+      "subject": "worksheet:Ranked:pane:default",
+      "message": "Mark class 'Automatic': Tableau picks the mark at render time; chart type must be confirmed against a Tableau rendering.",
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[6]/table/panes/pane",
+        "line": 264
+      }
+    }
+  ],
+  "unsupported": []
+}

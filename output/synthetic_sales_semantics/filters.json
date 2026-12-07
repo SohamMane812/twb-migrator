@@ -1,0 +1,394 @@
+{
+  "schema_version": "0.1.0",
+  "generator": "twb-migrator/extractor 0.1.0",
+  "source": {
+    "file": "SYNTHETIC_sales_semantics.twb",
+    "sha256": "31023591b03bb871afc99ed457051f1b416078e8d71f50fa1bb0c4bdd2151f5d",
+    "bytes": 17802,
+    "tableau_version": "18.1",
+    "original_version": null,
+    "source_build": "synthetic",
+    "source_platform": "test"
+  },
+  "shared_filters": [
+    {
+      "filter_id": "shared:federated.syn5:1",
+      "scope": "datasource",
+      "owner": "federated.syn5",
+      "field": {
+        "raw": "[federated.syn5].[none:segment:nk]",
+        "datasource": "federated.syn5",
+        "instance": "none:segment:nk",
+        "field": "segment",
+        "derivation_code": "none",
+        "derivation": "None",
+        "type_code": "nk",
+        "role_type": "nominal",
+        "is_table_object": false,
+        "special": null
+      },
+      "filter_class": "categorical",
+      "kind": "categorical",
+      "action_name": null,
+      "enumeration": "all",
+      "members": [],
+      "range": null,
+      "groupfilter": {
+        "function": "level-members",
+        "level": "[none:segment:nk]",
+        "member": null,
+        "attributes": {
+          "function": "level-members",
+          "level": "[none:segment:nk]",
+          "user:ui-enumeration": "all",
+          "user:ui-marker": "enumerate"
+        },
+        "children": []
+      },
+      "attributes": {
+        "class": "categorical",
+        "column": "[federated.syn5].[none:segment:nk]"
+      },
+      "source": {
+        "xpath": "/workbook/shared-views/shared-view/filter[1]",
+        "line": 145
+      }
+    },
+    {
+      "filter_id": "shared:federated.syn5:2",
+      "scope": "datasource",
+      "owner": "federated.syn5",
+      "field": {
+        "raw": "[federated.syn5].[tmn:order_date:qk]",
+        "datasource": "federated.syn5",
+        "instance": "tmn:order_date:qk",
+        "field": "order_date",
+        "derivation_code": "tmn",
+        "derivation": "Month-Trunc",
+        "type_code": "qk",
+        "role_type": "quantitative",
+        "is_table_object": false,
+        "special": null
+      },
+      "filter_class": "quantitative",
+      "kind": "quantitative",
+      "action_name": null,
+      "enumeration": null,
+      "members": [],
+      "range": {
+        "min": "#2024-01-01 00:00:00#",
+        "max": "#2024-03-01 00:00:00#",
+        "included_values": "in-range"
+      },
+      "groupfilter": null,
+      "attributes": {
+        "class": "quantitative",
+        "column": "[federated.syn5].[tmn:order_date:qk]",
+        "included-values": "in-range"
+      },
+      "source": {
+        "xpath": "/workbook/shared-views/shared-view/filter[2]",
+        "line": 148
+      }
+    },
+    {
+      "filter_id": "shared:federated.syn5:3",
+      "scope": "datasource",
+      "owner": "federated.syn5",
+      "field": {
+        "raw": "[federated.syn5].[none:Zone:nk]",
+        "datasource": "federated.syn5",
+        "instance": "none:Zone:nk",
+        "field": "Zone",
+        "derivation_code": "none",
+        "derivation": "None",
+        "type_code": "nk",
+        "role_type": "nominal",
+        "is_table_object": false,
+        "special": null
+      },
+      "filter_class": "categorical",
+      "kind": "categorical",
+      "action_name": null,
+      "enumeration": "all",
+      "members": [],
+      "range": null,
+      "groupfilter": {
+        "function": "level-members",
+        "level": "[none:Zone:nk]",
+        "member": null,
+        "attributes": {
+          "function": "level-members",
+          "level": "[none:Zone:nk]",
+          "user:ui-enumeration": "all",
+          "user:ui-marker": "enumerate"
+        },
+        "children": []
+      },
+      "attributes": {
+        "class": "categorical",
+        "column": "[federated.syn5].[none:Zone:nk]"
+      },
+      "source": {
+        "xpath": "/workbook/shared-views/shared-view/filter[3]",
+        "line": 152
+      }
+    },
+    {
+      "filter_id": "shared:federated.syn5:4",
+      "scope": "datasource",
+      "owner": "federated.syn5",
+      "field": {
+        "raw": "[federated.syn5].[Product (group)]",
+        "datasource": "federated.syn5",
+        "instance": "Product (group)",
+        "field": "Product (group)",
+        "derivation_code": null,
+        "derivation": null,
+        "type_code": null,
+        "role_type": null,
+        "is_table_object": false,
+        "special": null
+      },
+      "filter_class": "categorical",
+      "kind": "categorical",
+      "action_name": null,
+      "enumeration": "all",
+      "members": [],
+      "range": null,
+      "groupfilter": {
+        "function": "level-members",
+        "level": "[Product (group)]",
+        "member": null,
+        "attributes": {
+          "function": "level-members",
+          "level": "[Product (group)]",
+          "user:ui-enumeration": "all",
+          "user:ui-marker": "enumerate"
+        },
+        "children": []
+      },
+      "attributes": {
+        "class": "categorical",
+        "column": "[federated.syn5].[Product (group)]"
+      },
+      "source": {
+        "xpath": "/workbook/shared-views/shared-view/filter[4]",
+        "line": 155
+      }
+    }
+  ],
+  "worksheet_filters": [
+    {
+      "filter_id": "ByMonth:1",
+      "scope": "worksheet",
+      "owner": "ByMonth",
+      "field": {
+        "raw": "[federated.syn5].[Action (Region)]",
+        "datasource": "federated.syn5",
+        "instance": "Action (Region)",
+        "field": "Action (Region)",
+        "derivation_code": null,
+        "derivation": null,
+        "type_code": null,
+        "role_type": null,
+        "is_table_object": false,
+        "special": "action_group"
+      },
+      "filter_class": "categorical",
+      "kind": "action",
+      "action_name": "[ActionRegion_1]",
+      "enumeration": "all",
+      "members": [],
+      "range": null,
+      "groupfilter": {
+        "function": "level-members",
+        "level": "[region]",
+        "member": null,
+        "attributes": {
+          "function": "level-members",
+          "level": "[region]",
+          "user:ui-action-filter": "[ActionRegion_1]",
+          "user:ui-enumeration": "all",
+          "user:ui-marker": "enumerate"
+        },
+        "children": []
+      },
+      "attributes": {
+        "class": "categorical",
+        "column": "[federated.syn5].[Action (Region)]"
+      },
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[2]/table/view/filter",
+        "line": 186
+      }
+    },
+    {
+      "filter_id": "Kpis:1",
+      "scope": "worksheet",
+      "owner": "Kpis",
+      "field": {
+        "raw": "[federated.syn5].[Action (Region)]",
+        "datasource": "federated.syn5",
+        "instance": "Action (Region)",
+        "field": "Action (Region)",
+        "derivation_code": null,
+        "derivation": null,
+        "type_code": null,
+        "role_type": null,
+        "is_table_object": false,
+        "special": "action_group"
+      },
+      "filter_class": "categorical",
+      "kind": "action",
+      "action_name": "[ActionRegion_1]",
+      "enumeration": "all",
+      "members": [],
+      "range": null,
+      "groupfilter": {
+        "function": "level-members",
+        "level": "[region]",
+        "member": null,
+        "attributes": {
+          "function": "level-members",
+          "level": "[region]",
+          "user:ui-action-filter": "[ActionRegion_1]",
+          "user:ui-enumeration": "all",
+          "user:ui-marker": "enumerate"
+        },
+        "children": []
+      },
+      "attributes": {
+        "class": "categorical",
+        "column": "[federated.syn5].[Action (Region)]"
+      },
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[3]/table/view/filter[1]",
+        "line": 202
+      }
+    },
+    {
+      "filter_id": "Kpis:2",
+      "scope": "worksheet",
+      "owner": "Kpis",
+      "field": {
+        "raw": "[federated.syn5].[:Measure Names]",
+        "datasource": "federated.syn5",
+        "instance": ":Measure Names",
+        "field": ":Measure Names",
+        "derivation_code": null,
+        "derivation": null,
+        "type_code": null,
+        "role_type": null,
+        "is_table_object": false,
+        "special": "measure_names"
+      },
+      "filter_class": "categorical",
+      "kind": "measure_names",
+      "action_name": null,
+      "enumeration": null,
+      "members": [
+        "\"[federated.syn5].[avg:quantity:qk]\"",
+        "\"[federated.syn5].[sum:sales:qk]\"",
+        "\"[federated.syn5].[__tableau_internal_object_id__].[cnt:orders.csv_AAA111:qk]\""
+      ],
+      "range": null,
+      "groupfilter": {
+        "function": "union",
+        "level": null,
+        "member": null,
+        "attributes": {
+          "function": "union",
+          "user:op": "manual"
+        },
+        "children": [
+          {
+            "function": "member",
+            "level": "[:Measure Names]",
+            "member": "\"[federated.syn5].[avg:quantity:qk]\"",
+            "attributes": {
+              "function": "member",
+              "level": "[:Measure Names]",
+              "member": "\"[federated.syn5].[avg:quantity:qk]\""
+            },
+            "children": []
+          },
+          {
+            "function": "member",
+            "level": "[:Measure Names]",
+            "member": "\"[federated.syn5].[sum:sales:qk]\"",
+            "attributes": {
+              "function": "member",
+              "level": "[:Measure Names]",
+              "member": "\"[federated.syn5].[sum:sales:qk]\""
+            },
+            "children": []
+          },
+          {
+            "function": "member",
+            "level": "[:Measure Names]",
+            "member": "\"[federated.syn5].[__tableau_internal_object_id__].[cnt:orders.csv_AAA111:qk]\"",
+            "attributes": {
+              "function": "member",
+              "level": "[:Measure Names]",
+              "member": "\"[federated.syn5].[__tableau_internal_object_id__].[cnt:orders.csv_AAA111:qk]\""
+            },
+            "children": []
+          }
+        ]
+      },
+      "attributes": {
+        "class": "categorical",
+        "column": "[federated.syn5].[:Measure Names]"
+      },
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[3]/table/view/filter[2]",
+        "line": 205
+      }
+    },
+    {
+      "filter_id": "ByGroup:1",
+      "scope": "worksheet",
+      "owner": "ByGroup",
+      "field": {
+        "raw": "[federated.syn5].[Action (Region)]",
+        "datasource": "federated.syn5",
+        "instance": "Action (Region)",
+        "field": "Action (Region)",
+        "derivation_code": null,
+        "derivation": null,
+        "type_code": null,
+        "role_type": null,
+        "is_table_object": false,
+        "special": "action_group"
+      },
+      "filter_class": "categorical",
+      "kind": "action",
+      "action_name": "[ActionRegion_1]",
+      "enumeration": "all",
+      "members": [],
+      "range": null,
+      "groupfilter": {
+        "function": "level-members",
+        "level": "[region]",
+        "member": null,
+        "attributes": {
+          "function": "level-members",
+          "level": "[region]",
+          "user:ui-action-filter": "[ActionRegion_1]",
+          "user:ui-enumeration": "all",
+          "user:ui-marker": "enumerate"
+        },
+        "children": []
+      },
+      "attributes": {
+        "class": "categorical",
+        "column": "[federated.syn5].[Action (Region)]"
+      },
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[5]/table/view/filter",
+        "line": 245
+      }
+    }
+  ]
+}

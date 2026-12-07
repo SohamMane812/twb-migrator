@@ -1,0 +1,849 @@
+{
+  "summary": {
+    "match": 82,
+    "gap": 27,
+    "note": 11
+  },
+  "findings": [
+    {
+      "status": "match",
+      "area": "traceability",
+      "subject": "inventory source_xpath values",
+      "detail": "all resolve to exactly one XML element",
+      "evidence": null
+    },
+    {
+      "status": "match",
+      "area": "workbook",
+      "subject": "version",
+      "detail": "'18.1'",
+      "evidence": null
+    },
+    {
+      "status": "match",
+      "area": "workbook",
+      "subject": "source_build",
+      "detail": "'2024.3.0 (20243.24.1010.1014)'",
+      "evidence": null
+    },
+    {
+      "status": "match",
+      "area": "counts",
+      "subject": "dashboards",
+      "detail": "1",
+      "evidence": null
+    },
+    {
+      "status": "match",
+      "area": "counts",
+      "subject": "worksheets",
+      "detail": "4",
+      "evidence": null
+    },
+    {
+      "status": "match",
+      "area": "counts",
+      "subject": "dashboard_zones",
+      "detail": "13",
+      "evidence": null
+    },
+    {
+      "status": "match",
+      "area": "counts",
+      "subject": "actions",
+      "detail": "3",
+      "evidence": null
+    },
+    {
+      "status": "match",
+      "area": "dashboard",
+      "subject": "Dashboard 1 size",
+      "detail": "(1200, 700)",
+      "evidence": "/workbook/dashboards/dashboard"
+    },
+    {
+      "status": "match",
+      "area": "dashboard",
+      "subject": "Dashboard 1 zone ids",
+      "detail": "['1', '10', '11', '12', '13', '2', '3', '4', '5', '6', '7', '8', '9']",
+      "evidence": "/workbook/dashboards/dashboard"
+    },
+    {
+      "status": "match",
+      "area": "zone",
+      "subject": "zone 1 kind",
+      "detail": "'text'",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[1]"
+    },
+    {
+      "status": "match",
+      "area": "zone",
+      "subject": "zone 1 xpath",
+      "detail": "'/workbook/dashboards/dashboard/zones/zone[1]'",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[1]"
+    },
+    {
+      "status": "match",
+      "area": "zone",
+      "subject": "zone 1 raw geometry",
+      "detail": "{'x': 0.0, 'y': 0.0, 'w': 16667.0, 'h': 14286.0}",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[1]"
+    },
+    {
+      "status": "gap",
+      "area": "zone",
+      "subject": "zone 1 style",
+      "detail": "inventory style=[] but XML <zone-style> has {'border-color': '#000000', 'border-style': 'none', 'border-width': '0', 'background-color': '#013220'}",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[1]"
+    },
+    {
+      "status": "match",
+      "area": "zone",
+      "subject": "zone 1 text",
+      "detail": "'British Airways Reviews'",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[1]/formatted-text"
+    },
+    {
+      "status": "gap",
+      "area": "zone",
+      "subject": "zone 1 text formatting",
+      "detail": "run formatting not in inventory: [{'bold': 'true', 'fontalignment': '1', 'fontcolor': '#ffffff', 'fontsize': '18'}]",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[1]/formatted-text"
+    },
+    {
+      "status": "note",
+      "area": "zone",
+      "subject": "zone 1 role",
+      "detail": "inventory kind 'text' is not a visualization card; IR role=text, category=decoration",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[1]"
+    },
+    {
+      "status": "match",
+      "area": "zone",
+      "subject": "zone 2 kind",
+      "detail": "'worksheet'",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[2]"
+    },
+    {
+      "status": "match",
+      "area": "zone",
+      "subject": "zone 2 xpath",
+      "detail": "'/workbook/dashboards/dashboard/zones/zone[2]'",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[2]"
+    },
+    {
+      "status": "match",
+      "area": "zone",
+      "subject": "zone 2 raw geometry",
+      "detail": "{'x': 16667.0, 'y': 0.0, 'w': 83250.0, 'h': 14286.0}",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[2]"
+    },
+    {
+      "status": "match",
+      "area": "zone",
+      "subject": "zone 3 kind",
+      "detail": "'worksheet'",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[3]"
+    },
+    {
+      "status": "match",
+      "area": "zone",
+      "subject": "zone 3 xpath",
+      "detail": "'/workbook/dashboards/dashboard/zones/zone[3]'",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[3]"
+    },
+    {
+      "status": "match",
+      "area": "zone",
+      "subject": "zone 3 raw geometry",
+      "detail": "{'x': 18333.0, 'y': 15714.0, 'w': 37000.0, 'h': 40000.0}",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[3]"
+    },
+    {
+      "status": "match",
+      "area": "zone",
+      "subject": "zone 4 kind",
+      "detail": "'worksheet'",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[4]"
+    },
+    {
+      "status": "match",
+      "area": "zone",
+      "subject": "zone 4 xpath",
+      "detail": "'/workbook/dashboards/dashboard/zones/zone[4]'",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[4]"
+    },
+    {
+      "status": "match",
+      "area": "zone",
+      "subject": "zone 4 raw geometry",
+      "detail": "{'x': 56250.0, 'y': 15714.0, 'w': 43083.0, 'h': 40000.0}",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[4]"
+    },
+    {
+      "status": "match",
+      "area": "zone",
+      "subject": "zone 10 kind",
+      "detail": "'layout-flow'",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[5]"
+    },
+    {
+      "status": "match",
+      "area": "zone",
+      "subject": "zone 10 xpath",
+      "detail": "'/workbook/dashboards/dashboard/zones/zone[5]'",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[5]"
+    },
+    {
+      "status": "match",
+      "area": "zone",
+      "subject": "zone 10 raw geometry",
+      "detail": "{'x': 0.0, 'y': 14571.0, 'w': 16667.0, 'h': 85000.0}",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[5]"
+    },
+    {
+      "status": "note",
+      "area": "zone",
+      "subject": "zone 10 role",
+      "detail": "inventory kind 'layout-flow' is not a visualization card; IR role=container, category=layout",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[5]"
+    },
+    {
+      "status": "match",
+      "area": "zone",
+      "subject": "zone 9 kind",
+      "detail": "'paramctrl'",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[5]/zone[1]"
+    },
+    {
+      "status": "match",
+      "area": "zone",
+      "subject": "zone 9 xpath",
+      "detail": "'/workbook/dashboards/dashboard/zones/zone[5]/zone[1]'",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[5]/zone[1]"
+    },
+    {
+      "status": "match",
+      "area": "zone",
+      "subject": "zone 9 raw geometry",
+      "detail": "{'x': 0.0, 'y': 14571.0, 'w': 16667.0, 'h': 19047.0}",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[5]/zone[1]"
+    },
+    {
+      "status": "gap",
+      "area": "zone",
+      "subject": "zone 9 style",
+      "detail": "inventory style=[] but XML <zone-style> has {'border-color': '#000000', 'border-style': 'none', 'border-width': '0', 'margin': '4'}",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[5]/zone[1]"
+    },
+    {
+      "status": "note",
+      "area": "zone",
+      "subject": "zone 9 role",
+      "detail": "inventory kind 'paramctrl' is not a visualization card; IR role=parameter_control, category=control",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[5]/zone[1]"
+    },
+    {
+      "status": "match",
+      "area": "zone",
+      "subject": "zone 5 kind",
+      "detail": "'filter'",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[5]/zone[2]"
+    },
+    {
+      "status": "match",
+      "area": "zone",
+      "subject": "zone 5 xpath",
+      "detail": "'/workbook/dashboards/dashboard/zones/zone[5]/zone[2]'",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[5]/zone[2]"
+    },
+    {
+      "status": "match",
+      "area": "zone",
+      "subject": "zone 5 raw geometry",
+      "detail": "{'x': 0.0, 'y': 33618.0, 'w': 16667.0, 'h': 10429.0}",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[5]/zone[2]"
+    },
+    {
+      "status": "gap",
+      "area": "zone",
+      "subject": "zone 5 style",
+      "detail": "inventory style=[] but XML <zone-style> has {'border-color': '#000000', 'border-style': 'none', 'border-width': '0', 'margin': '4'}",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[5]/zone[2]"
+    },
+    {
+      "status": "note",
+      "area": "zone",
+      "subject": "zone 5 role",
+      "detail": "inventory kind 'filter' is not a visualization card; IR role=filter_control, category=control",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[5]/zone[2]"
+    },
+    {
+      "status": "gap",
+      "area": "zone",
+      "subject": "zone 5 filter definition",
+      "detail": "control bound to shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:5 (shared-view filter) - inventory has no link",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[5]/zone[2]"
+    },
+    {
+      "status": "match",
+      "area": "zone",
+      "subject": "zone 7 kind",
+      "detail": "'filter'",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[5]/zone[3]"
+    },
+    {
+      "status": "match",
+      "area": "zone",
+      "subject": "zone 7 xpath",
+      "detail": "'/workbook/dashboards/dashboard/zones/zone[5]/zone[3]'",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[5]/zone[3]"
+    },
+    {
+      "status": "match",
+      "area": "zone",
+      "subject": "zone 7 raw geometry",
+      "detail": "{'x': 0.0, 'y': 44047.0, 'w': 16667.0, 'h': 19047.0}",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[5]/zone[3]"
+    },
+    {
+      "status": "gap",
+      "area": "zone",
+      "subject": "zone 7 style",
+      "detail": "inventory style=[] but XML <zone-style> has {'border-color': '#000000', 'border-style': 'none', 'border-width': '0', 'margin': '4'}",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[5]/zone[3]"
+    },
+    {
+      "status": "note",
+      "area": "zone",
+      "subject": "zone 7 role",
+      "detail": "inventory kind 'filter' is not a visualization card; IR role=filter_control, category=control",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[5]/zone[3]"
+    },
+    {
+      "status": "gap",
+      "area": "zone",
+      "subject": "zone 7 filter definition",
+      "detail": "control bound to shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:3 (shared-view filter) - inventory has no link",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[5]/zone[3]"
+    },
+    {
+      "status": "match",
+      "area": "zone",
+      "subject": "zone 6 kind",
+      "detail": "'filter'",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[5]/zone[4]"
+    },
+    {
+      "status": "match",
+      "area": "zone",
+      "subject": "zone 6 xpath",
+      "detail": "'/workbook/dashboards/dashboard/zones/zone[5]/zone[4]'",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[5]/zone[4]"
+    },
+    {
+      "status": "match",
+      "area": "zone",
+      "subject": "zone 6 raw geometry",
+      "detail": "{'x': 0.0, 'y': 63094.0, 'w': 16667.0, 'h': 19047.0}",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[5]/zone[4]"
+    },
+    {
+      "status": "gap",
+      "area": "zone",
+      "subject": "zone 6 style",
+      "detail": "inventory style=[] but XML <zone-style> has {'border-color': '#000000', 'border-style': 'none', 'border-width': '0', 'margin': '4'}",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[5]/zone[4]"
+    },
+    {
+      "status": "note",
+      "area": "zone",
+      "subject": "zone 6 role",
+      "detail": "inventory kind 'filter' is not a visualization card; IR role=filter_control, category=control",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[5]/zone[4]"
+    },
+    {
+      "status": "gap",
+      "area": "zone",
+      "subject": "zone 6 filter definition",
+      "detail": "control bound to shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:4 (shared-view filter) - inventory has no link",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[5]/zone[4]"
+    },
+    {
+      "status": "match",
+      "area": "zone",
+      "subject": "zone 8 kind",
+      "detail": "'filter'",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[5]/zone[5]"
+    },
+    {
+      "status": "match",
+      "area": "zone",
+      "subject": "zone 8 xpath",
+      "detail": "'/workbook/dashboards/dashboard/zones/zone[5]/zone[5]'",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[5]/zone[5]"
+    },
+    {
+      "status": "match",
+      "area": "zone",
+      "subject": "zone 8 raw geometry",
+      "detail": "{'x': 0.0, 'y': 82141.0, 'w': 16667.0, 'h': 8714.0}",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[5]/zone[5]"
+    },
+    {
+      "status": "gap",
+      "area": "zone",
+      "subject": "zone 8 style",
+      "detail": "inventory style=[] but XML <zone-style> has {'border-color': '#000000', 'border-style': 'none', 'border-width': '0', 'margin': '4'}",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[5]/zone[5]"
+    },
+    {
+      "status": "note",
+      "area": "zone",
+      "subject": "zone 8 role",
+      "detail": "inventory kind 'filter' is not a visualization card; IR role=filter_control, category=control",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[5]/zone[5]"
+    },
+    {
+      "status": "gap",
+      "area": "zone",
+      "subject": "zone 8 filter definition",
+      "detail": "control bound to shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:1 (shared-view filter) - inventory has no link",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[5]/zone[5]"
+    },
+    {
+      "status": "match",
+      "area": "zone",
+      "subject": "zone 13 kind",
+      "detail": "'filter'",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[5]/zone[6]"
+    },
+    {
+      "status": "match",
+      "area": "zone",
+      "subject": "zone 13 xpath",
+      "detail": "'/workbook/dashboards/dashboard/zones/zone[5]/zone[6]'",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[5]/zone[6]"
+    },
+    {
+      "status": "match",
+      "area": "zone",
+      "subject": "zone 13 raw geometry",
+      "detail": "{'x': 0.0, 'y': 90855.0, 'w': 16667.0, 'h': 8716.0}",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[5]/zone[6]"
+    },
+    {
+      "status": "gap",
+      "area": "zone",
+      "subject": "zone 13 style",
+      "detail": "inventory style=[] but XML <zone-style> has {'border-color': '#000000', 'border-style': 'none', 'border-width': '0', 'margin': '4'}",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[5]/zone[6]"
+    },
+    {
+      "status": "note",
+      "area": "zone",
+      "subject": "zone 13 role",
+      "detail": "inventory kind 'filter' is not a visualization card; IR role=filter_control, category=control",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[5]/zone[6]"
+    },
+    {
+      "status": "gap",
+      "area": "zone",
+      "subject": "zone 13 filter definition",
+      "detail": "control bound to shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:2 (shared-view filter) - inventory has no link",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[5]/zone[6]"
+    },
+    {
+      "status": "match",
+      "area": "zone",
+      "subject": "zone 11 kind",
+      "detail": "'worksheet'",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[6]"
+    },
+    {
+      "status": "match",
+      "area": "zone",
+      "subject": "zone 11 xpath",
+      "detail": "'/workbook/dashboards/dashboard/zones/zone[6]'",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[6]"
+    },
+    {
+      "status": "match",
+      "area": "zone",
+      "subject": "zone 11 raw geometry",
+      "detail": "{'x': 18333.0, 'y': 56429.0, 'w': 80917.0, 'h': 42857.0}",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[6]"
+    },
+    {
+      "status": "match",
+      "area": "zone",
+      "subject": "zone 12 kind",
+      "detail": "'empty'",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[7]"
+    },
+    {
+      "status": "match",
+      "area": "zone",
+      "subject": "zone 12 xpath",
+      "detail": "'/workbook/dashboards/dashboard/zones/zone[7]'",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[7]"
+    },
+    {
+      "status": "match",
+      "area": "zone",
+      "subject": "zone 12 raw geometry",
+      "detail": "{'x': 16667.0, 'y': 14286.0, 'w': 250.0, 'h': 85714.0}",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[7]"
+    },
+    {
+      "status": "gap",
+      "area": "zone",
+      "subject": "zone 12 style",
+      "detail": "inventory style=[] but XML <zone-style> has {'border-color': '#000000', 'border-style': 'none', 'border-width': '0', 'background-color': '#013220'}",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[7]"
+    },
+    {
+      "status": "note",
+      "area": "zone",
+      "subject": "zone 12 role",
+      "detail": "inventory kind 'empty' is not a visualization card; IR role=spacer, category=layout",
+      "evidence": "/workbook/dashboards/dashboard/zones/zone[7]"
+    },
+    {
+      "status": "match",
+      "area": "worksheet",
+      "subject": "Aircraft rows",
+      "detail": "'[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]'",
+      "evidence": "/workbook/worksheets/worksheet[1]"
+    },
+    {
+      "status": "match",
+      "area": "worksheet",
+      "subject": "Aircraft cols",
+      "detail": "'([federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:Calculation_467529988195790848:qk] + [federated.1pcnwoo1g4pvph10ksfk00hadk1e].[__tableau_internal_object_id__].[cnt:ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F:qk])'",
+      "evidence": "/workbook/worksheets/worksheet[1]"
+    },
+    {
+      "status": "match",
+      "area": "worksheet",
+      "subject": "Aircraft pane marks",
+      "detail": "['Automatic', 'Automatic', 'Automatic']",
+      "evidence": "/workbook/worksheets/worksheet[1]"
+    },
+    {
+      "status": "match",
+      "area": "worksheet",
+      "subject": "Aircraft encodings",
+      "detail": "[[], [('color', '[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:Calculation_467529988195790848:qk]')], [('color', '[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[__tableau_internal_object_id__].[cnt:ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F:qk]')]]",
+      "evidence": "/workbook/worksheets/worksheet[1]"
+    },
+    {
+      "status": "match",
+      "area": "worksheet",
+      "subject": "Aircraft filter columns",
+      "detail": "['[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (MONTH(Date))]', '[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (Place)]']",
+      "evidence": "/workbook/worksheets/worksheet[1]"
+    },
+    {
+      "status": "gap",
+      "area": "worksheet",
+      "subject": "Aircraft",
+      "detail": "not in inventory: title 'Average <[Parameters].[Parameter 1]> By Aircraft'; 1 sort(s); 7 slice fields; 17 worksheet style formats + 2 style encodings (palettes/map extents); pane-to-axis binding (x-axis-name)",
+      "evidence": "/workbook/worksheets/worksheet[1]"
+    },
+    {
+      "status": "match",
+      "area": "worksheet",
+      "subject": "Map rows",
+      "detail": "'[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Latitude (generated)]'",
+      "evidence": "/workbook/worksheets/worksheet[2]"
+    },
+    {
+      "status": "match",
+      "area": "worksheet",
+      "subject": "Map cols",
+      "detail": "'[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Longitude (generated)]'",
+      "evidence": "/workbook/worksheets/worksheet[2]"
+    },
+    {
+      "status": "match",
+      "area": "worksheet",
+      "subject": "Map pane marks",
+      "detail": "['Automatic']",
+      "evidence": "/workbook/worksheets/worksheet[2]"
+    },
+    {
+      "status": "match",
+      "area": "worksheet",
+      "subject": "Map encodings",
+      "detail": "[[('color', '[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:Calculation_467529988195790848:qk]'), ('lod', '[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:place:nk]'), ('tooltip', '[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[__tableau_internal_object_id__].[cnt:ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F:qk]'), ('geometry', '[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Geometry (generated)]')]]",
+      "evidence": "/workbook/worksheets/worksheet[2]"
+    },
+    {
+      "status": "match",
+      "area": "worksheet",
+      "subject": "Map filter columns",
+      "detail": "['[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (Aircraft (group))]', '[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (MONTH(Date))]']",
+      "evidence": "/workbook/worksheets/worksheet[2]"
+    },
+    {
+      "status": "gap",
+      "area": "worksheet",
+      "subject": "Map",
+      "detail": "not in inventory: title 'Average <[Parameters].[Parameter 1]> By Country'; customized tooltip; 7 slice fields; 56 worksheet style formats + 3 style encodings (palettes/map extents)",
+      "evidence": "/workbook/worksheets/worksheet[2]"
+    },
+    {
+      "status": "match",
+      "area": "worksheet",
+      "subject": "Month rows",
+      "detail": "'[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:Calculation_467529988195790848:qk]'",
+      "evidence": "/workbook/worksheets/worksheet[3]"
+    },
+    {
+      "status": "match",
+      "area": "worksheet",
+      "subject": "Month cols",
+      "detail": "'[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[tmn:date:qk]'",
+      "evidence": "/workbook/worksheets/worksheet[3]"
+    },
+    {
+      "status": "match",
+      "area": "worksheet",
+      "subject": "Month pane marks",
+      "detail": "['Automatic']",
+      "evidence": "/workbook/worksheets/worksheet[3]"
+    },
+    {
+      "status": "match",
+      "area": "worksheet",
+      "subject": "Month encodings",
+      "detail": "[[]]",
+      "evidence": "/workbook/worksheets/worksheet[3]"
+    },
+    {
+      "status": "match",
+      "area": "worksheet",
+      "subject": "Month filter columns",
+      "detail": "['[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (Aircraft (group))]', '[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (Place)]']",
+      "evidence": "/workbook/worksheets/worksheet[3]"
+    },
+    {
+      "status": "gap",
+      "area": "worksheet",
+      "subject": "Month",
+      "detail": "not in inventory: title 'Average <[Parameters].[Parameter 1]> By Month'; 7 slice fields; 14 worksheet style formats + 0 style encodings (palettes/map extents)",
+      "evidence": "/workbook/worksheets/worksheet[3]"
+    },
+    {
+      "status": "match",
+      "area": "worksheet",
+      "subject": "summary rows",
+      "detail": "''",
+      "evidence": "/workbook/worksheets/worksheet[4]"
+    },
+    {
+      "status": "match",
+      "area": "worksheet",
+      "subject": "summary cols",
+      "detail": "'[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[:Measure Names]'",
+      "evidence": "/workbook/worksheets/worksheet[4]"
+    },
+    {
+      "status": "match",
+      "area": "worksheet",
+      "subject": "summary pane marks",
+      "detail": "['Automatic']",
+      "evidence": "/workbook/worksheets/worksheet[4]"
+    },
+    {
+      "status": "match",
+      "area": "worksheet",
+      "subject": "summary encodings",
+      "detail": "[[('text', '[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Multiple Values]'), ('text', '[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[:Measure Names]')]]",
+      "evidence": "/workbook/worksheets/worksheet[4]"
+    },
+    {
+      "status": "match",
+      "area": "worksheet",
+      "subject": "summary filter columns",
+      "detail": "['[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[:Measure Names]', '[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (Aircraft (group))]', '[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (MONTH(Date))]', '[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (Place)]']",
+      "evidence": "/workbook/worksheets/worksheet[4]"
+    },
+    {
+      "status": "gap",
+      "area": "worksheet",
+      "subject": "summary",
+      "detail": "not in inventory: customized label; 1 sort(s); 9 slice fields; 9 worksheet style formats + 0 style encodings (palettes/map extents)",
+      "evidence": "/workbook/worksheets/worksheet[4]"
+    },
+    {
+      "status": "match",
+      "area": "datasource",
+      "subject": "Parameters tables",
+      "detail": "[]",
+      "evidence": null
+    },
+    {
+      "status": "note",
+      "area": "parameter",
+      "subject": "Pick a metric",
+      "detail": "inventory lists the parameter as a calculated field too; IR models it once as a Parameter",
+      "evidence": "/workbook/datasources/datasource[1]/column"
+    },
+    {
+      "status": "match",
+      "area": "datasource",
+      "subject": "federated.1pcnwoo1g4pvph10ksfk00hadk1e tables",
+      "detail": "['Countries.csv', 'ba_reviews.csv']",
+      "evidence": null
+    },
+    {
+      "status": "match",
+      "area": "table",
+      "subject": "ba_reviews.csv columns",
+      "detail": "[('header', 'string', 0), ('author', 'string', 1), ('date', 'date', 2), ('place', 'string', 3), ('content', 'string', 4), ('aircraft', 'string', 5), ('traveller_type', 'string', 6), ('seat_type', 'string', 7), ('route', 'string', 8), ('date_flown', 'date', 9), ('recommended', 'string', 10), ('trip_verified', 'string', 11), ('rating', 'integer', 12), ('seat_comfort', 'integer', 13), ('cabin_staff_service', 'integer', 14), ('food_beverages', 'integer', 15), ('ground_service', 'integer', 16), ('value_for_money', 'integer', 17), ('entertainment', 'integer', 18)]",
+      "evidence": "/workbook/datasources/datasource[2]/connection/relation/relation[1]"
+    },
+    {
+      "status": "match",
+      "area": "table",
+      "subject": "Countries.csv columns",
+      "detail": "[('Country', 'string', 0), ('Code', 'string', 1), ('Continent', 'string', 2), ('Region', 'string', 3)]",
+      "evidence": "/workbook/datasources/datasource[2]/connection/relation/relation[2]"
+    },
+    {
+      "status": "note",
+      "area": "datasource",
+      "subject": "Countries.csv location",
+      "detail": "inventory connections list only ['ba_reviews.csv']; Countries.csv shares the same named connection, so its declared location is D:/Projects/British Airways Review Dashboard/Countries.csv",
+      "evidence": "/workbook/datasources/datasource[2]/connection/relation/relation[2]"
+    },
+    {
+      "status": "match",
+      "area": "calculation",
+      "subject": "[Aircraft (group)] formula",
+      "detail": "None",
+      "evidence": "/workbook/datasources/datasource[2]/column[1]"
+    },
+    {
+      "status": "match",
+      "area": "calculation",
+      "subject": "[Aircraft (group)] bin 'Various' members (exact code points, n=140)",
+      "detail": "['777', '777-300 and A320', '787', 'A19', 'A219', 'A230', 'A318', 'A319 / A380 / Boeing 737', 'A319 / Boeing 747', 'A319 / Boeing 747-400', 'A319 / Boeing 777', 'A319 / Boeing 787-8', 'A319 / Boeing 787-9', 'A319 / Boeing 789', 'A319 / Boeing777', 'A319/320', 'A319/A320', 'A320 / Boeing 747-400', 'A320 / Boeing 767', 'A320 / Boeing 777', 'A320 / Boeing 777-200', 'A320 / Boeing 787', 'A320 / Boeing 787-9', 'A320 A350', 'A320 Finnair', 'A320 neo', 'A320 Neo', 'A320-200', 'A320-233', 'A320, A380', 'A320, Boeing 787', 'A320/319', 'A320/A319', 'A320/B788', 'A320neo', 'A320Neo', 'A320NEO', 'A321 / Boeing 747-400', 'A321 / Boeing 777', 'A321 / Boeing 777-300', 'A321 / Boeing 787-9', 'A321 neo', 'A321 Neo', 'A321-200', 'A321-neo', 'A321neo', 'A321Neo', 'A321NEO', 'A322', 'A330', 'A340-300', 'A340-300, A320', 'A350', 'A350-1000', 'A380 / A319', 'A380 / A320', 'A380 / Boeing 747-400', 'A380 / Boeing 777', 'A380 and 747', 'A380 and Boeing 747', 'A380 and Boeing 767', 'A380 and Boeing 777', 'A380-800', 'A380/A320', 'Airbus A32', 'Airbus A320', 'B737-400 / A380 / A319', 'B747-400', 'B747-400 in retro', 'B777', 'B777-200', 'B777-300ER / A320 / A380', 'Boeing 737', 'Boeing 737 800', 'Boeing 737-800', 'Boeing 744', 'Boeing 747 / 777', 'Boeing 747 / A320', 'Boeing 747 / A380', 'Boeing 747 & A319', 'Boeing 747 400', 'Boeing 747 and Boeing 777', 'Boeing 747-400 / 777', 'Boeing 747-400 / 777-200', 'Boeing 747-400 / A319', 'Boeing 747-400 / A320', 'Boeing 747-400 / A380', 'Boeing 747-400 /A380', 'Boeing 747-400 & A320/321', 'Boeing 757', 'Boeing 767', 'Boeing 767-300', 'Boeing 767, A319', 'Boeing\\xa0777', 'Boeing 777 - 200', 'Boeing 777 -200', 'Boeing 777 / 747', 'Boeing 777 / A320', 'Boeing 777 / A380', 'Boeing 777 200', 'Boeing 777 200/300', 'Boeing 777 and Boeing 787', 'Boeing 777-200 / 747-400', 'Boeing 777-200 / 787-9 / A319/ 320', 'Boeing 777-200 and A319', 'Boeing 777-200 ER', 'Boeing 777-200/300', 'Boeing 777-200ER', 'Boeing 777-236 ER', 'Boeing 777-300', 'Boeing 777-300 / A380', 'Boeing 777-300ER', 'Boeing 777-300ER / A320', 'Boeing 787 / A320', 'Boeing 787 Dreamliner', 'Boeing 787-10', 'Boeing 787-8', 'Boeing 787-8 / 787-9', 'Boeing 787-800', 'Boeing 787-9', 'Boeing 787-9 / 777', 'Boeing 787-9 / A319', 'Boeing 787-9 / A380-800', 'Boeing 787-9, A320-200', 'Boeing 787-9, A380', 'Boeing 787-900', 'Boeing 787(9)', 'Boieng 777-200', 'Dreamliner', 'E-190', 'E170 / A319', 'E190', 'EMB190', 'Embraer', 'Embraer 170', 'Embraer 190', 'Embraer 195', 'Embraer-190', 'SAAB 2000', 'Various']",
+      "evidence": "/workbook/datasources/datasource[2]/column[1]"
+    },
+    {
+      "status": "match",
+      "area": "calculation",
+      "subject": "Selected Metric formula",
+      "detail": "\"CASE [Parameters].[Parameter 1]\\nwhen 'Overall Rating' then [rating]\\nwhen 'Cabin Staff Service' then [cabin_staff_service]\\nwhen 'Entertainment' then [entertainment]\\nwhen 'Food' then [food_beverages]\\nwhen 'Ground Service' then [ground_service]\\nwhen 'Seat Comfort' then [seat_comfort]\\nwhen 'Value' then [value_for_money]\\nEND\"",
+      "evidence": "/workbook/datasources/datasource[2]/column[2]"
+    },
+    {
+      "status": "match",
+      "area": "relationship",
+      "subject": "[place]=[Country]",
+      "detail": "'[place]'",
+      "evidence": "/workbook/datasources/datasource[2]/object-graph/relationships/relationship"
+    },
+    {
+      "status": "gap",
+      "area": "datasource",
+      "subject": "federated.1pcnwoo1g4pvph10ksfk00hadk1e field metadata",
+      "detail": "captions/roles/semantic roles for 24 fields not in inventory",
+      "evidence": "/workbook/datasources/datasource[2]"
+    },
+    {
+      "status": "gap",
+      "area": "datasource",
+      "subject": "federated.1pcnwoo1g4pvph10ksfk00hadk1e extract",
+      "detail": "extract enabled=True (Data/TableauTemp/#TableauTemp_1obrqgr0ofssh219cacss034t82p.hyper) not in inventory",
+      "evidence": "/workbook/datasources/datasource[2]/extract"
+    },
+    {
+      "status": "gap",
+      "area": "datasource",
+      "subject": "federated.1pcnwoo1g4pvph10ksfk00hadk1e action groups",
+      "detail": "['[Action (Aircraft (group))]', '[Action (MONTH(Date))]', '[Action (Place)]'] (hidden fields that carry action filters) not in inventory",
+      "evidence": "/workbook/datasources/datasource[2]"
+    },
+    {
+      "status": "match",
+      "area": "parameter",
+      "subject": "Pick a metric values",
+      "detail": "['Overall Rating', 'Cabin Staff Service', 'Entertainment', 'Food', 'Ground Service', 'Seat Comfort', 'Value']",
+      "evidence": "/workbook/datasources/datasource[1]/column"
+    },
+    {
+      "status": "match",
+      "area": "parameter",
+      "subject": "Pick a metric default",
+      "detail": "'Overall Rating'",
+      "evidence": "/workbook/datasources/datasource[1]/column"
+    },
+    {
+      "status": "gap",
+      "area": "filters",
+      "subject": "shared-view filters",
+      "detail": "5 datasource-scoped filters behind the sidebar controls are not in the inventory: ['Aircraft (group)', 'none:Continent:nk', 'none:seat_type:nk', 'none:traveller_type:nk', 'tmn:date:qk']",
+      "evidence": "/workbook/shared-views/shared-view/filter[1]"
+    },
+    {
+      "status": "gap",
+      "area": "filters",
+      "subject": "tmn:date:qk saved range",
+      "detail": "{'min': '#2016-03-01 00:00:00#', 'max': '#2023-10-01 00:00:00#', 'included_values': 'in-range'}",
+      "evidence": "/workbook/shared-views/shared-view/filter[5]"
+    },
+    {
+      "status": "match",
+      "area": "action",
+      "subject": "Filter 1 (generated) source/trigger",
+      "detail": "('Month', 'on-select', 'true')",
+      "evidence": "/workbook/actions/action[1]"
+    },
+    {
+      "status": "gap",
+      "area": "action",
+      "subject": "Filter 1 (generated) targets",
+      "detail": "command=tsc:tsl-filter, target=Dashboard 1, field_mapping=all; effective targets [('Aircraft', '[tmn:date:ok]'), ('Map', '[tmn:date:ok]'), ('summary', '[tmn:date:ok]')] not in inventory",
+      "evidence": "/workbook/actions/action[1]"
+    },
+    {
+      "status": "match",
+      "area": "action",
+      "subject": "Filter 2 (generated) source/trigger",
+      "detail": "('Map', 'on-select', 'true')",
+      "evidence": "/workbook/actions/action[2]"
+    },
+    {
+      "status": "gap",
+      "area": "action",
+      "subject": "Filter 2 (generated) targets",
+      "detail": "command=tsc:tsl-filter, target=Dashboard 1, field_mapping=all; effective targets [('Aircraft', '[place]'), ('Month', '[place]'), ('summary', '[place]')] not in inventory",
+      "evidence": "/workbook/actions/action[2]"
+    },
+    {
+      "status": "match",
+      "area": "action",
+      "subject": "Filter 3 (generated) source/trigger",
+      "detail": "('Aircraft', 'on-select', 'true')",
+      "evidence": "/workbook/actions/action[3]"
+    },
+    {
+      "status": "gap",
+      "area": "action",
+      "subject": "Filter 3 (generated) targets",
+      "detail": "command=tsc:tsl-filter, target=Dashboard 1, field_mapping=all; effective targets [('Map', '[Aircraft (group)]'), ('Month', '[Aircraft (group)]'), ('summary', '[Aircraft (group)]')] not in inventory",
+      "evidence": "/workbook/actions/action[3]"
+    },
+    {
+      "status": "gap",
+      "area": "datagraph",
+      "subject": "Aircraft axis_title",
+      "detail": "avg:Calculation_467529988195790848:qk is bound to [Parameters].[Parameter 1] (not in inventory)",
+      "evidence": "/workbook/datagraph/graph/nodes/_.fcp.DatagraphNodeAxisTitle.true...axis-title-node"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<!-- SYNTHETIC TEST FIXTURE (hand-written, NOT a Tableau export, contains no data).
+     Purpose: a different coordinate system and sizing mode. <zones is-pixels='true'>
+     (attribute defined in Tableau's TWB XSD) means x/y/w/h are pixels; sizing-mode
+     'automatic' means there is no reference canvas, so fractions cannot be
+     derived unless the caller supplies one. -->
+<workbook version='18.1' source-build='synthetic' source-platform='test' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <datasources>
+    <datasource caption='d' inline='true' name='federated.syn4'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='db' name='postgres.syn4'>
+            <connection class='postgres' dbname='synthetic' server='example.invalid'/>
+          </named-connection>
+        </named-connections>
+        <relation connection='postgres.syn4' name='t' table='[public].[t]' type='table'/>
+      </connection>
+      <column caption='A' datatype='string' name='[a]' role='dimension' type='nominal'/>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='P1'>
+      <table>
+        <view><datasources><datasource caption='d' name='federated.syn4'/></datasources></view>
+        <panes><pane><mark class='Text'/></pane></panes>
+        <rows>[federated.syn4].[none:a:nk]</rows><cols/>
+      </table>
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard name='Pixels'>
+      <size sizing-mode='automatic'/>
+      <zones is-pixels='true'>
+        <zone h='600' id='1' type-v2='layout-basic' w='800' x='0' y='0'>
+          <zone h='600' id='2' param='horz' type-v2='layout-flow' w='800' x='0' y='0'>
+            <zone h='600' id='3' name='P1' w='500' x='0' y='0'/>
+            <zone h='600' id='4' type-v2='empty' w='300' x='500' y='0'/>
+          </zone>
+        </zone>
+      </zones>
+    </dashboard>
+  </dashboards>
+</workbook>

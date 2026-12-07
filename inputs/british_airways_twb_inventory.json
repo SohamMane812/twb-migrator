@@ -1,0 +1,1518 @@
+{
+  "source_file": "British Airways Reviews.twb",
+  "workbook_metadata": {
+    "version": "18.1",
+    "source_build": "2024.3.0 (20243.24.1010.1014)",
+    "source_platform": "win"
+  },
+  "counts": {
+    "dashboards": 1,
+    "worksheets": 4,
+    "dashboard_zones": 13,
+    "actions": 3
+  },
+  "dashboards": [
+    {
+      "name": "Dashboard 1",
+      "size": {
+        "maxheight": "700",
+        "maxwidth": "1200",
+        "minheight": "700",
+        "minwidth": "1200",
+        "sizing-mode": "fixed"
+      },
+      "width_px": 1200,
+      "height_px": 700,
+      "zones": [
+        {
+          "zone_id": "1",
+          "kind": "text",
+          "worksheet": null,
+          "type_v2": "text",
+          "attributes": {
+            "forceUpdate": "true",
+            "h": "14286",
+            "id": "1",
+            "type-v2": "text",
+            "w": "16667",
+            "x": "0",
+            "y": "0"
+          },
+          "layout_raw": {
+            "x": 0,
+            "y": 0,
+            "w": 16667,
+            "h": 14286
+          },
+          "layout_fraction": {
+            "x": 0.0,
+            "y": 0.0,
+            "w": 0.16667,
+            "h": 0.14286
+          },
+          "text": "British Airways Reviews",
+          "style": [],
+          "children": [],
+          "source_xpath": "/workbook/dashboards/dashboard/zones/zone[1]",
+          "layout_pixels": {
+            "x": 0.0,
+            "y": 0.0,
+            "w": 200.0,
+            "h": 100.0
+          }
+        },
+        {
+          "zone_id": "2",
+          "kind": "worksheet",
+          "worksheet": "summary",
+          "type_v2": null,
+          "attributes": {
+            "h": "14286",
+            "id": "2",
+            "name": "summary",
+            "show-title": "false",
+            "w": "83250",
+            "x": "16667",
+            "y": "0"
+          },
+          "layout_raw": {
+            "x": 16667,
+            "y": 0,
+            "w": 83250,
+            "h": 14286
+          },
+          "layout_fraction": {
+            "x": 0.16667,
+            "y": 0.0,
+            "w": 0.8325,
+            "h": 0.14286
+          },
+          "text": null,
+          "style": [],
+          "children": [],
+          "source_xpath": "/workbook/dashboards/dashboard/zones/zone[2]",
+          "layout_pixels": {
+            "x": 200.0,
+            "y": 0.0,
+            "w": 999.0,
+            "h": 100.0
+          }
+        },
+        {
+          "zone_id": "3",
+          "kind": "worksheet",
+          "worksheet": "Month",
+          "type_v2": null,
+          "attributes": {
+            "h": "40000",
+            "id": "3",
+            "name": "Month",
+            "w": "37000",
+            "x": "18333",
+            "y": "15714"
+          },
+          "layout_raw": {
+            "x": 18333,
+            "y": 15714,
+            "w": 37000,
+            "h": 40000
+          },
+          "layout_fraction": {
+            "x": 0.18333,
+            "y": 0.15714,
+            "w": 0.37,
+            "h": 0.4
+          },
+          "text": null,
+          "style": [],
+          "children": [],
+          "source_xpath": "/workbook/dashboards/dashboard/zones/zone[3]",
+          "layout_pixels": {
+            "x": 220.0,
+            "y": 110.0,
+            "w": 444.0,
+            "h": 280.0
+          }
+        },
+        {
+          "zone_id": "4",
+          "kind": "worksheet",
+          "worksheet": "Map",
+          "type_v2": null,
+          "attributes": {
+            "h": "40000",
+            "id": "4",
+            "name": "Map",
+            "w": "43083",
+            "x": "56250",
+            "y": "15714"
+          },
+          "layout_raw": {
+            "x": 56250,
+            "y": 15714,
+            "w": 43083,
+            "h": 40000
+          },
+          "layout_fraction": {
+            "x": 0.5625,
+            "y": 0.15714,
+            "w": 0.43083,
+            "h": 0.4
+          },
+          "text": null,
+          "style": [],
+          "children": [],
+          "source_xpath": "/workbook/dashboards/dashboard/zones/zone[4]",
+          "layout_pixels": {
+            "x": 675.0,
+            "y": 110.0,
+            "w": 517.0,
+            "h": 280.0
+          }
+        },
+        {
+          "zone_id": "10",
+          "kind": "layout-flow",
+          "worksheet": null,
+          "type_v2": "layout-flow",
+          "attributes": {
+            "h": "85000",
+            "id": "10",
+            "param": "vert",
+            "type-v2": "layout-flow",
+            "w": "16667",
+            "x": "0",
+            "y": "14571"
+          },
+          "layout_raw": {
+            "x": 0,
+            "y": 14571,
+            "w": 16667,
+            "h": 85000
+          },
+          "layout_fraction": {
+            "x": 0.0,
+            "y": 0.14571,
+            "w": 0.16667,
+            "h": 0.85
+          },
+          "text": null,
+          "style": [],
+          "children": [
+            {
+              "zone_id": "9",
+              "kind": "paramctrl",
+              "worksheet": null,
+              "type_v2": "paramctrl",
+              "attributes": {
+                "h": "19047",
+                "id": "9",
+                "mode": "list",
+                "param": "[Parameters].[Parameter 1]",
+                "type-v2": "paramctrl",
+                "w": "16667",
+                "x": "0",
+                "y": "14571"
+              },
+              "layout_raw": {
+                "x": 0,
+                "y": 14571,
+                "w": 16667,
+                "h": 19047
+              },
+              "layout_fraction": {
+                "x": 0.0,
+                "y": 0.14571,
+                "w": 0.16667,
+                "h": 0.19047
+              },
+              "text": null,
+              "style": [],
+              "children": [],
+              "source_xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[1]",
+              "layout_pixels": {
+                "x": 0.0,
+                "y": 102.0,
+                "w": 200.0,
+                "h": 133.33
+              }
+            },
+            {
+              "zone_id": "5",
+              "kind": "filter",
+              "worksheet": null,
+              "type_v2": "filter",
+              "attributes": {
+                "h": "10429",
+                "id": "5",
+                "name": "Map",
+                "param": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[tmn:date:qk]",
+                "show-domain": "false",
+                "show-null-ctrls": "false",
+                "type-v2": "filter",
+                "w": "16667",
+                "x": "0",
+                "y": "33618"
+              },
+              "layout_raw": {
+                "x": 0,
+                "y": 33618,
+                "w": 16667,
+                "h": 10429
+              },
+              "layout_fraction": {
+                "x": 0.0,
+                "y": 0.33618,
+                "w": 0.16667,
+                "h": 0.10429
+              },
+              "text": null,
+              "style": [],
+              "children": [],
+              "source_xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[2]",
+              "layout_pixels": {
+                "x": 0.0,
+                "y": 235.33,
+                "w": 200.0,
+                "h": 73.0
+              }
+            },
+            {
+              "zone_id": "7",
+              "kind": "filter",
+              "worksheet": null,
+              "type_v2": "filter",
+              "attributes": {
+                "h": "19047",
+                "id": "7",
+                "mode": "radiolist",
+                "name": "Map",
+                "param": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:seat_type:nk]",
+                "type-v2": "filter",
+                "w": "16667",
+                "x": "0",
+                "y": "44047"
+              },
+              "layout_raw": {
+                "x": 0,
+                "y": 44047,
+                "w": 16667,
+                "h": 19047
+              },
+              "layout_fraction": {
+                "x": 0.0,
+                "y": 0.44047,
+                "w": 0.16667,
+                "h": 0.19047
+              },
+              "text": null,
+              "style": [],
+              "children": [],
+              "source_xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[3]",
+              "layout_pixels": {
+                "x": 0.0,
+                "y": 308.33,
+                "w": 200.0,
+                "h": 133.33
+              }
+            },
+            {
+              "zone_id": "6",
+              "kind": "filter",
+              "worksheet": null,
+              "type_v2": "filter",
+              "attributes": {
+                "h": "19047",
+                "id": "6",
+                "mode": "radiolist",
+                "name": "Map",
+                "param": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:traveller_type:nk]",
+                "type-v2": "filter",
+                "w": "16667",
+                "x": "0",
+                "y": "63094"
+              },
+              "layout_raw": {
+                "x": 0,
+                "y": 63094,
+                "w": 16667,
+                "h": 19047
+              },
+              "layout_fraction": {
+                "x": 0.0,
+                "y": 0.63094,
+                "w": 0.16667,
+                "h": 0.19047
+              },
+              "text": null,
+              "style": [],
+              "children": [],
+              "source_xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[4]",
+              "layout_pixels": {
+                "x": 0.0,
+                "y": 441.66,
+                "w": 200.0,
+                "h": 133.33
+              }
+            },
+            {
+              "zone_id": "8",
+              "kind": "filter",
+              "worksheet": null,
+              "type_v2": "filter",
+              "attributes": {
+                "h": "8714",
+                "id": "8",
+                "mode": "dropdown",
+                "name": "Map",
+                "param": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]",
+                "type-v2": "filter",
+                "w": "16667",
+                "x": "0",
+                "y": "82141"
+              },
+              "layout_raw": {
+                "x": 0,
+                "y": 82141,
+                "w": 16667,
+                "h": 8714
+              },
+              "layout_fraction": {
+                "x": 0.0,
+                "y": 0.82141,
+                "w": 0.16667,
+                "h": 0.08714
+              },
+              "text": null,
+              "style": [],
+              "children": [],
+              "source_xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[5]",
+              "layout_pixels": {
+                "x": 0.0,
+                "y": 574.99,
+                "w": 200.0,
+                "h": 61.0
+              }
+            },
+            {
+              "zone_id": "13",
+              "kind": "filter",
+              "worksheet": null,
+              "type_v2": "filter",
+              "attributes": {
+                "h": "8716",
+                "id": "13",
+                "mode": "dropdown",
+                "name": "Map",
+                "param": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:Continent:nk]",
+                "type-v2": "filter",
+                "values": "database",
+                "w": "16667",
+                "x": "0",
+                "y": "90855"
+              },
+              "layout_raw": {
+                "x": 0,
+                "y": 90855,
+                "w": 16667,
+                "h": 8716
+              },
+              "layout_fraction": {
+                "x": 0.0,
+                "y": 0.90855,
+                "w": 0.16667,
+                "h": 0.08716
+              },
+              "text": null,
+              "style": [],
+              "children": [],
+              "source_xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[6]",
+              "layout_pixels": {
+                "x": 0.0,
+                "y": 635.99,
+                "w": 200.0,
+                "h": 61.01
+              }
+            }
+          ],
+          "source_xpath": "/workbook/dashboards/dashboard/zones/zone[5]",
+          "layout_pixels": {
+            "x": 0.0,
+            "y": 102.0,
+            "w": 200.0,
+            "h": 595.0
+          }
+        },
+        {
+          "zone_id": "11",
+          "kind": "worksheet",
+          "worksheet": "Aircraft",
+          "type_v2": null,
+          "attributes": {
+            "h": "42857",
+            "id": "11",
+            "name": "Aircraft",
+            "w": "80917",
+            "x": "18333",
+            "y": "56429"
+          },
+          "layout_raw": {
+            "x": 18333,
+            "y": 56429,
+            "w": 80917,
+            "h": 42857
+          },
+          "layout_fraction": {
+            "x": 0.18333,
+            "y": 0.56429,
+            "w": 0.80917,
+            "h": 0.42857
+          },
+          "text": null,
+          "style": [],
+          "children": [],
+          "source_xpath": "/workbook/dashboards/dashboard/zones/zone[6]",
+          "layout_pixels": {
+            "x": 220.0,
+            "y": 395.0,
+            "w": 971.0,
+            "h": 300.0
+          }
+        },
+        {
+          "zone_id": "12",
+          "kind": "empty",
+          "worksheet": null,
+          "type_v2": "empty",
+          "attributes": {
+            "h": "85714",
+            "id": "12",
+            "type-v2": "empty",
+            "w": "250",
+            "x": "16667",
+            "y": "14286"
+          },
+          "layout_raw": {
+            "x": 16667,
+            "y": 14286,
+            "w": 250,
+            "h": 85714
+          },
+          "layout_fraction": {
+            "x": 0.16667,
+            "y": 0.14286,
+            "w": 0.0025,
+            "h": 0.85714
+          },
+          "text": null,
+          "style": [],
+          "children": [],
+          "source_xpath": "/workbook/dashboards/dashboard/zones/zone[7]",
+          "layout_pixels": {
+            "x": 200.0,
+            "y": 100.0,
+            "w": 3.0,
+            "h": 600.0
+          }
+        }
+      ],
+      "source_xpath": "/workbook/dashboards/dashboard"
+    }
+  ],
+  "worksheets": [
+    {
+      "name": "Aircraft",
+      "rows": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]",
+      "cols": "([federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:Calculation_467529988195790848:qk] + [federated.1pcnwoo1g4pvph10ksfk00hadk1e].[__tableau_internal_object_id__].[cnt:ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F:qk])",
+      "panes": [
+        {
+          "id": null,
+          "mark_class": "Automatic",
+          "encodings": [],
+          "style": [
+            {
+              "attr": "mark-labels-show",
+              "value": "true",
+              "element": "mark"
+            },
+            {
+              "attr": "mark-labels-cull",
+              "value": "true",
+              "element": "mark"
+            }
+          ],
+          "source_xpath": "/workbook/worksheets/worksheet[1]/table/panes/pane[1]"
+        },
+        {
+          "id": "1",
+          "mark_class": "Automatic",
+          "encodings": [
+            {
+              "channel": "color",
+              "column": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:Calculation_467529988195790848:qk]"
+            }
+          ],
+          "style": [
+            {
+              "attr": "mark-labels-show",
+              "value": "true",
+              "element": "mark"
+            },
+            {
+              "attr": "mark-labels-cull",
+              "value": "true",
+              "element": "mark"
+            }
+          ],
+          "source_xpath": "/workbook/worksheets/worksheet[1]/table/panes/pane[2]"
+        },
+        {
+          "id": "2",
+          "mark_class": "Automatic",
+          "encodings": [
+            {
+              "channel": "color",
+              "column": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[__tableau_internal_object_id__].[cnt:ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F:qk]"
+            }
+          ],
+          "style": [
+            {
+              "attr": "mark-labels-show",
+              "value": "true",
+              "element": "mark"
+            },
+            {
+              "attr": "mark-labels-cull",
+              "value": "true",
+              "element": "mark"
+            },
+            {
+              "attr": "stroke-size",
+              "value": "0",
+              "element": "trendline"
+            },
+            {
+              "attr": "line-visibility",
+              "value": "off",
+              "element": "trendline"
+            }
+          ],
+          "source_xpath": "/workbook/worksheets/worksheet[1]/table/panes/pane[3]"
+        }
+      ],
+      "filters": [
+        {
+          "column": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (MONTH(Date))]",
+          "class": "categorical",
+          "groupfilters": [
+            {
+              "function": "level-members",
+              "level": "[tmn:date:ok]",
+              "{http://www.tableausoftware.com/xml/user}ui-action-filter": "[Action1_D25CC4D590C54A01B6CDE1855BCAB3EB]",
+              "{http://www.tableausoftware.com/xml/user}ui-enumeration": "all",
+              "{http://www.tableausoftware.com/xml/user}ui-marker": "enumerate"
+            }
+          ],
+          "source_xpath": "/workbook/worksheets/worksheet[1]/table/view/filter[1]"
+        },
+        {
+          "column": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (Place)]",
+          "class": "categorical",
+          "groupfilters": [
+            {
+              "function": "level-members",
+              "level": "[place]",
+              "{http://www.tableausoftware.com/xml/user}ui-action-filter": "[Action2_60AF29553D0E48678329F444BEA25D5C]",
+              "{http://www.tableausoftware.com/xml/user}ui-enumeration": "all",
+              "{http://www.tableausoftware.com/xml/user}ui-marker": "enumerate"
+            }
+          ],
+          "source_xpath": "/workbook/worksheets/worksheet[1]/table/view/filter[2]"
+        }
+      ],
+      "column_instances": [
+        {
+          "column": "[__tableau_internal_object_id__].[ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F]",
+          "derivation": "Count",
+          "name": "[__tableau_internal_object_id__].[cnt:ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F:qk]",
+          "type": "quantitative"
+        },
+        {
+          "column": "[Calculation_467529988195790848]",
+          "derivation": "Avg",
+          "name": "[avg:Calculation_467529988195790848:qk]",
+          "type": "quantitative"
+        },
+        {
+          "column": "[Continent]",
+          "derivation": "None",
+          "name": "[none:Continent:nk]",
+          "type": "nominal"
+        },
+        {
+          "column": "[seat_type]",
+          "derivation": "None",
+          "name": "[none:seat_type:nk]",
+          "type": "nominal"
+        },
+        {
+          "column": "[traveller_type]",
+          "derivation": "None",
+          "name": "[none:traveller_type:nk]",
+          "type": "nominal"
+        },
+        {
+          "column": "[date]",
+          "derivation": "Month-Trunc",
+          "name": "[tmn:date:ok]",
+          "type": "ordinal"
+        },
+        {
+          "column": "[date]",
+          "derivation": "Month-Trunc",
+          "name": "[tmn:date:qk]",
+          "type": "quantitative"
+        }
+      ],
+      "datasource_ids": [
+        "Parameters",
+        "federated.1pcnwoo1g4pvph10ksfk00hadk1e"
+      ],
+      "source_xpath": "/workbook/worksheets/worksheet[1]"
+    },
+    {
+      "name": "Map",
+      "rows": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Latitude (generated)]",
+      "cols": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Longitude (generated)]",
+      "panes": [
+        {
+          "id": null,
+          "mark_class": "Automatic",
+          "encodings": [
+            {
+              "channel": "color",
+              "column": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:Calculation_467529988195790848:qk]"
+            },
+            {
+              "channel": "lod",
+              "column": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:place:nk]"
+            },
+            {
+              "channel": "tooltip",
+              "column": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[__tableau_internal_object_id__].[cnt:ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F:qk]"
+            },
+            {
+              "channel": "geometry",
+              "column": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Geometry (generated)]"
+            }
+          ],
+          "style": [
+            {
+              "attr": "mark-transparency",
+              "value": "255",
+              "element": "mark"
+            }
+          ],
+          "source_xpath": "/workbook/worksheets/worksheet[2]/table/panes/pane"
+        }
+      ],
+      "filters": [
+        {
+          "column": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (Aircraft (group))]",
+          "class": "categorical",
+          "groupfilters": [
+            {
+              "function": "level-members",
+              "level": "[Aircraft (group)]",
+              "{http://www.tableausoftware.com/xml/user}ui-action-filter": "[Action3_809D254237F0479284DABC1762A343DB]",
+              "{http://www.tableausoftware.com/xml/user}ui-enumeration": "all",
+              "{http://www.tableausoftware.com/xml/user}ui-marker": "enumerate"
+            }
+          ],
+          "source_xpath": "/workbook/worksheets/worksheet[2]/table/view/filter[1]"
+        },
+        {
+          "column": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (MONTH(Date))]",
+          "class": "categorical",
+          "groupfilters": [
+            {
+              "function": "level-members",
+              "level": "[tmn:date:ok]",
+              "{http://www.tableausoftware.com/xml/user}ui-action-filter": "[Action1_D25CC4D590C54A01B6CDE1855BCAB3EB]",
+              "{http://www.tableausoftware.com/xml/user}ui-enumeration": "all",
+              "{http://www.tableausoftware.com/xml/user}ui-marker": "enumerate"
+            }
+          ],
+          "source_xpath": "/workbook/worksheets/worksheet[2]/table/view/filter[2]"
+        }
+      ],
+      "column_instances": [
+        {
+          "column": "[__tableau_internal_object_id__].[ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F]",
+          "derivation": "Count",
+          "name": "[__tableau_internal_object_id__].[cnt:ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F:qk]",
+          "type": "quantitative"
+        },
+        {
+          "column": "[Calculation_467529988195790848]",
+          "derivation": "Avg",
+          "name": "[avg:Calculation_467529988195790848:qk]",
+          "type": "quantitative"
+        },
+        {
+          "column": "[Continent]",
+          "derivation": "None",
+          "name": "[none:Continent:nk]",
+          "type": "nominal"
+        },
+        {
+          "column": "[place]",
+          "derivation": "None",
+          "name": "[none:place:nk]",
+          "type": "nominal"
+        },
+        {
+          "column": "[seat_type]",
+          "derivation": "None",
+          "name": "[none:seat_type:nk]",
+          "type": "nominal"
+        },
+        {
+          "column": "[traveller_type]",
+          "derivation": "None",
+          "name": "[none:traveller_type:nk]",
+          "type": "nominal"
+        },
+        {
+          "column": "[date]",
+          "derivation": "Month-Trunc",
+          "name": "[tmn:date:ok]",
+          "type": "ordinal"
+        },
+        {
+          "column": "[date]",
+          "derivation": "Month-Trunc",
+          "name": "[tmn:date:qk]",
+          "type": "quantitative"
+        }
+      ],
+      "datasource_ids": [
+        "Parameters",
+        "federated.1pcnwoo1g4pvph10ksfk00hadk1e"
+      ],
+      "source_xpath": "/workbook/worksheets/worksheet[2]"
+    },
+    {
+      "name": "Month",
+      "rows": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:Calculation_467529988195790848:qk]",
+      "cols": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[tmn:date:qk]",
+      "panes": [
+        {
+          "id": null,
+          "mark_class": "Automatic",
+          "encodings": [],
+          "style": [
+            {
+              "attr": "mark-color",
+              "value": "#013220",
+              "element": "mark"
+            },
+            {
+              "attr": "stroke-size",
+              "value": "0",
+              "element": "trendline"
+            },
+            {
+              "attr": "line-visibility",
+              "value": "off",
+              "element": "trendline"
+            }
+          ],
+          "source_xpath": "/workbook/worksheets/worksheet[3]/table/panes/pane"
+        }
+      ],
+      "filters": [
+        {
+          "column": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (Aircraft (group))]",
+          "class": "categorical",
+          "groupfilters": [
+            {
+              "function": "level-members",
+              "level": "[Aircraft (group)]",
+              "{http://www.tableausoftware.com/xml/user}ui-action-filter": "[Action3_809D254237F0479284DABC1762A343DB]",
+              "{http://www.tableausoftware.com/xml/user}ui-enumeration": "all",
+              "{http://www.tableausoftware.com/xml/user}ui-marker": "enumerate"
+            }
+          ],
+          "source_xpath": "/workbook/worksheets/worksheet[3]/table/view/filter[1]"
+        },
+        {
+          "column": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (Place)]",
+          "class": "categorical",
+          "groupfilters": [
+            {
+              "function": "level-members",
+              "level": "[place]",
+              "{http://www.tableausoftware.com/xml/user}ui-action-filter": "[Action2_60AF29553D0E48678329F444BEA25D5C]",
+              "{http://www.tableausoftware.com/xml/user}ui-enumeration": "all",
+              "{http://www.tableausoftware.com/xml/user}ui-marker": "enumerate"
+            }
+          ],
+          "source_xpath": "/workbook/worksheets/worksheet[3]/table/view/filter[2]"
+        }
+      ],
+      "column_instances": [
+        {
+          "column": "[Calculation_467529988195790848]",
+          "derivation": "Avg",
+          "name": "[avg:Calculation_467529988195790848:qk]",
+          "type": "quantitative"
+        },
+        {
+          "column": "[Continent]",
+          "derivation": "None",
+          "name": "[none:Continent:nk]",
+          "type": "nominal"
+        },
+        {
+          "column": "[seat_type]",
+          "derivation": "None",
+          "name": "[none:seat_type:nk]",
+          "type": "nominal"
+        },
+        {
+          "column": "[traveller_type]",
+          "derivation": "None",
+          "name": "[none:traveller_type:nk]",
+          "type": "nominal"
+        },
+        {
+          "column": "[date]",
+          "derivation": "Month-Trunc",
+          "name": "[tmn:date:qk]",
+          "type": "quantitative"
+        }
+      ],
+      "datasource_ids": [
+        "Parameters",
+        "federated.1pcnwoo1g4pvph10ksfk00hadk1e"
+      ],
+      "source_xpath": "/workbook/worksheets/worksheet[3]"
+    },
+    {
+      "name": "summary",
+      "rows": "",
+      "cols": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[:Measure Names]",
+      "panes": [
+        {
+          "id": null,
+          "mark_class": "Automatic",
+          "encodings": [
+            {
+              "channel": "text",
+              "column": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Multiple Values]"
+            },
+            {
+              "channel": "text",
+              "column": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[:Measure Names]"
+            }
+          ],
+          "style": [
+            {
+              "attr": "text-align",
+              "value": "center",
+              "element": "cell"
+            },
+            {
+              "attr": "vertical-align",
+              "value": "center",
+              "element": "cell"
+            },
+            {
+              "attr": "mark-labels-show",
+              "value": "true",
+              "element": "mark"
+            },
+            {
+              "attr": "mark-labels-cull",
+              "value": "true",
+              "element": "mark"
+            },
+            {
+              "attr": "minwidth",
+              "value": "-1",
+              "element": "pane"
+            },
+            {
+              "attr": "maxwidth",
+              "value": "-1",
+              "element": "pane"
+            }
+          ],
+          "source_xpath": "/workbook/worksheets/worksheet[4]/table/panes/pane"
+        }
+      ],
+      "filters": [
+        {
+          "column": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[:Measure Names]",
+          "class": "categorical",
+          "groupfilters": [
+            {
+              "function": "union",
+              "{http://www.tableausoftware.com/xml/user}op": "manual"
+            },
+            {
+              "function": "member",
+              "level": "[:Measure Names]",
+              "member": "\"[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:cabin_staff_service:qk]\""
+            },
+            {
+              "function": "member",
+              "level": "[:Measure Names]",
+              "member": "\"[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:rating:qk]\""
+            },
+            {
+              "function": "member",
+              "level": "[:Measure Names]",
+              "member": "\"[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:entertainment:qk]\""
+            },
+            {
+              "function": "member",
+              "level": "[:Measure Names]",
+              "member": "\"[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:food_beverages:qk]\""
+            },
+            {
+              "function": "member",
+              "level": "[:Measure Names]",
+              "member": "\"[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:ground_service:qk]\""
+            },
+            {
+              "function": "member",
+              "level": "[:Measure Names]",
+              "member": "\"[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:seat_comfort:qk]\""
+            },
+            {
+              "function": "member",
+              "level": "[:Measure Names]",
+              "member": "\"[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:value_for_money:qk]\""
+            }
+          ],
+          "source_xpath": "/workbook/worksheets/worksheet[4]/table/view/filter[1]"
+        },
+        {
+          "column": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (Aircraft (group))]",
+          "class": "categorical",
+          "groupfilters": [
+            {
+              "function": "level-members",
+              "level": "[Aircraft (group)]",
+              "{http://www.tableausoftware.com/xml/user}ui-action-filter": "[Action3_809D254237F0479284DABC1762A343DB]",
+              "{http://www.tableausoftware.com/xml/user}ui-enumeration": "all",
+              "{http://www.tableausoftware.com/xml/user}ui-marker": "enumerate"
+            }
+          ],
+          "source_xpath": "/workbook/worksheets/worksheet[4]/table/view/filter[2]"
+        },
+        {
+          "column": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (MONTH(Date))]",
+          "class": "categorical",
+          "groupfilters": [
+            {
+              "function": "level-members",
+              "level": "[tmn:date:ok]",
+              "{http://www.tableausoftware.com/xml/user}ui-action-filter": "[Action1_D25CC4D590C54A01B6CDE1855BCAB3EB]",
+              "{http://www.tableausoftware.com/xml/user}ui-enumeration": "all",
+              "{http://www.tableausoftware.com/xml/user}ui-marker": "enumerate"
+            }
+          ],
+          "source_xpath": "/workbook/worksheets/worksheet[4]/table/view/filter[3]"
+        },
+        {
+          "column": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (Place)]",
+          "class": "categorical",
+          "groupfilters": [
+            {
+              "function": "level-members",
+              "level": "[place]",
+              "{http://www.tableausoftware.com/xml/user}ui-action-filter": "[Action2_60AF29553D0E48678329F444BEA25D5C]",
+              "{http://www.tableausoftware.com/xml/user}ui-enumeration": "all",
+              "{http://www.tableausoftware.com/xml/user}ui-marker": "enumerate"
+            }
+          ],
+          "source_xpath": "/workbook/worksheets/worksheet[4]/table/view/filter[4]"
+        }
+      ],
+      "column_instances": [
+        {
+          "column": "[cabin_staff_service]",
+          "derivation": "Avg",
+          "name": "[avg:cabin_staff_service:qk]",
+          "type": "quantitative"
+        },
+        {
+          "column": "[entertainment]",
+          "derivation": "Avg",
+          "name": "[avg:entertainment:qk]",
+          "type": "quantitative"
+        },
+        {
+          "column": "[food_beverages]",
+          "derivation": "Avg",
+          "name": "[avg:food_beverages:qk]",
+          "type": "quantitative"
+        },
+        {
+          "column": "[ground_service]",
+          "derivation": "Avg",
+          "name": "[avg:ground_service:qk]",
+          "type": "quantitative"
+        },
+        {
+          "column": "[rating]",
+          "derivation": "Avg",
+          "name": "[avg:rating:qk]",
+          "type": "quantitative"
+        },
+        {
+          "column": "[seat_comfort]",
+          "derivation": "Avg",
+          "name": "[avg:seat_comfort:qk]",
+          "type": "quantitative"
+        },
+        {
+          "column": "[value_for_money]",
+          "derivation": "Avg",
+          "name": "[avg:value_for_money:qk]",
+          "type": "quantitative"
+        },
+        {
+          "column": "[Continent]",
+          "derivation": "None",
+          "name": "[none:Continent:nk]",
+          "type": "nominal"
+        },
+        {
+          "column": "[seat_type]",
+          "derivation": "None",
+          "name": "[none:seat_type:nk]",
+          "type": "nominal"
+        },
+        {
+          "column": "[traveller_type]",
+          "derivation": "None",
+          "name": "[none:traveller_type:nk]",
+          "type": "nominal"
+        },
+        {
+          "column": "[date]",
+          "derivation": "Month-Trunc",
+          "name": "[tmn:date:ok]",
+          "type": "ordinal"
+        },
+        {
+          "column": "[date]",
+          "derivation": "Month-Trunc",
+          "name": "[tmn:date:qk]",
+          "type": "quantitative"
+        }
+      ],
+      "datasource_ids": [
+        "federated.1pcnwoo1g4pvph10ksfk00hadk1e"
+      ],
+      "source_xpath": "/workbook/worksheets/worksheet[4]"
+    }
+  ],
+  "data_sources": [
+    {
+      "id": "Parameters",
+      "name": "Parameters",
+      "connections": [],
+      "tables": [],
+      "calculated_fields": [
+        {
+          "name": "[Parameter 1]",
+          "caption": "Pick a metric",
+          "calculation_class": "tableau",
+          "formula": "\"Overall Rating\"",
+          "column": null,
+          "bins": [],
+          "source_xpath": "/workbook/datasources/datasource[1]/column"
+        }
+      ],
+      "relationships": [],
+      "source_xpath": "/workbook/datasources/datasource[1]"
+    },
+    {
+      "id": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+      "name": "ba_reviews+",
+      "connections": [
+        {
+          "class": "textscan",
+          "directory": "D:/Projects/British Airways Review Dashboard",
+          "filename": "ba_reviews.csv",
+          "source_xpath": "/workbook/datasources/datasource[2]/connection/named-connections/named-connection/connection"
+        }
+      ],
+      "tables": [
+        {
+          "name": "ba_reviews.csv",
+          "table_identifier": "[ba_reviews#csv]",
+          "columns": [
+            {
+              "name": "header",
+              "datatype": "string",
+              "ordinal": "0"
+            },
+            {
+              "name": "author",
+              "datatype": "string",
+              "ordinal": "1"
+            },
+            {
+              "name": "date",
+              "datatype": "date",
+              "ordinal": "2"
+            },
+            {
+              "name": "place",
+              "datatype": "string",
+              "ordinal": "3"
+            },
+            {
+              "name": "content",
+              "datatype": "string",
+              "ordinal": "4"
+            },
+            {
+              "name": "aircraft",
+              "datatype": "string",
+              "ordinal": "5"
+            },
+            {
+              "name": "traveller_type",
+              "datatype": "string",
+              "ordinal": "6"
+            },
+            {
+              "name": "seat_type",
+              "datatype": "string",
+              "ordinal": "7"
+            },
+            {
+              "name": "route",
+              "datatype": "string",
+              "ordinal": "8"
+            },
+            {
+              "name": "date_flown",
+              "datatype": "date",
+              "ordinal": "9"
+            },
+            {
+              "name": "recommended",
+              "datatype": "string",
+              "ordinal": "10"
+            },
+            {
+              "name": "trip_verified",
+              "datatype": "string",
+              "ordinal": "11"
+            },
+            {
+              "name": "rating",
+              "datatype": "integer",
+              "ordinal": "12"
+            },
+            {
+              "name": "seat_comfort",
+              "datatype": "integer",
+              "ordinal": "13"
+            },
+            {
+              "name": "cabin_staff_service",
+              "datatype": "integer",
+              "ordinal": "14"
+            },
+            {
+              "name": "food_beverages",
+              "datatype": "integer",
+              "ordinal": "15"
+            },
+            {
+              "name": "ground_service",
+              "datatype": "integer",
+              "ordinal": "16"
+            },
+            {
+              "name": "value_for_money",
+              "datatype": "integer",
+              "ordinal": "17"
+            },
+            {
+              "name": "entertainment",
+              "datatype": "integer",
+              "ordinal": "18"
+            }
+          ],
+          "source_xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[1]"
+        },
+        {
+          "name": "Countries.csv",
+          "table_identifier": "[Countries#csv]",
+          "columns": [
+            {
+              "name": "Country",
+              "datatype": "string",
+              "ordinal": "0"
+            },
+            {
+              "name": "Code",
+              "datatype": "string",
+              "ordinal": "1"
+            },
+            {
+              "name": "Continent",
+              "datatype": "string",
+              "ordinal": "2"
+            },
+            {
+              "name": "Region",
+              "datatype": "string",
+              "ordinal": "3"
+            }
+          ],
+          "source_xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[2]"
+        }
+      ],
+      "calculated_fields": [
+        {
+          "name": "[Aircraft (group)]",
+          "caption": null,
+          "calculation_class": "categorical-bin",
+          "formula": null,
+          "column": "[aircraft]",
+          "bins": [
+            {
+              "value": "\"Various\"",
+              "members": [
+                "\"777\"",
+                "\"777-300 and A320\"",
+                "\"787\"",
+                "\"A19\"",
+                "\"A219\"",
+                "\"A230\"",
+                "\"A318\"",
+                "\"A319 / A380 / Boeing 737\"",
+                "\"A319 / Boeing 747\"",
+                "\"A319 / Boeing 747-400\"",
+                "\"A319 / Boeing 777\"",
+                "\"A319 / Boeing 787-8\"",
+                "\"A319 / Boeing 787-9\"",
+                "\"A319 / Boeing 789\"",
+                "\"A319 / Boeing777\"",
+                "\"A319/320\"",
+                "\"A319/A320\"",
+                "\"A320 / Boeing 747-400\"",
+                "\"A320 / Boeing 767\"",
+                "\"A320 / Boeing 777\"",
+                "\"A320 / Boeing 777-200\"",
+                "\"A320 / Boeing 787\"",
+                "\"A320 / Boeing 787-9\"",
+                "\"A320 A350\"",
+                "\"A320 Finnair\"",
+                "\"A320 neo\"",
+                "\"A320 Neo\"",
+                "\"A320-200\"",
+                "\"A320-233\"",
+                "\"A320, A380\"",
+                "\"A320, Boeing 787\"",
+                "\"A320/319\"",
+                "\"A320/A319\"",
+                "\"A320/B788\"",
+                "\"A320neo\"",
+                "\"A320Neo\"",
+                "\"A320NEO\"",
+                "\"A321 / Boeing 747-400\"",
+                "\"A321 / Boeing 777\"",
+                "\"A321 / Boeing 777-300\"",
+                "\"A321 / Boeing 787-9\"",
+                "\"A321 neo\"",
+                "\"A321 Neo\"",
+                "\"A321-200\"",
+                "\"A321-neo\"",
+                "\"A321neo\"",
+                "\"A321Neo\"",
+                "\"A321NEO\"",
+                "\"A322\"",
+                "\"A330\"",
+                "\"A340-300\"",
+                "\"A340-300, A320\"",
+                "\"A350\"",
+                "\"A350-1000\"",
+                "\"A380 / A319\"",
+                "\"A380 / A320\"",
+                "\"A380 / Boeing 747-400\"",
+                "\"A380 / Boeing 777\"",
+                "\"A380 and 747\"",
+                "\"A380 and Boeing 747\"",
+                "\"A380 and Boeing 767\"",
+                "\"A380 and Boeing 777\"",
+                "\"A380-800\"",
+                "\"A380/A320\"",
+                "\"Airbus A32\"",
+                "\"Airbus A320\"",
+                "\"B737-400 / A380 / A319\"",
+                "\"B747-400\"",
+                "\"B747-400 in retro\"",
+                "\"B777\"",
+                "\"B777-200\"",
+                "\"B777-300ER / A320 / A380\"",
+                "\"Boeing 737\"",
+                "\"Boeing 737 800\"",
+                "\"Boeing 737-800\"",
+                "\"Boeing 744\"",
+                "\"Boeing 747 / 777\"",
+                "\"Boeing 747 / A320\"",
+                "\"Boeing 747 / A380\"",
+                "\"Boeing 747 & A319\"",
+                "\"Boeing 747 400\"",
+                "\"Boeing 747 and Boeing 777\"",
+                "\"Boeing 747-400 / 777\"",
+                "\"Boeing 747-400 / 777-200\"",
+                "\"Boeing 747-400 / A319\"",
+                "\"Boeing 747-400 / A320\"",
+                "\"Boeing 747-400 / A380\"",
+                "\"Boeing 747-400 /A380\"",
+                "\"Boeing 747-400 & A320/321\"",
+                "\"Boeing 757\"",
+                "\"Boeing 767\"",
+                "\"Boeing 767-300\"",
+                "\"Boeing 767, A319\"",
+                "\"Boeing 777\"",
+                "\"Boeing 777 - 200\"",
+                "\"Boeing 777 -200\"",
+                "\"Boeing 777 / 747\"",
+                "\"Boeing 777 / A320\"",
+                "\"Boeing 777 / A380\"",
+                "\"Boeing 777 200\"",
+                "\"Boeing 777 200/300\"",
+                "\"Boeing 777 and Boeing 787\"",
+                "\"Boeing 777-200 / 747-400\"",
+                "\"Boeing 777-200 / 787-9 / A319/ 320\"",
+                "\"Boeing 777-200 and A319\"",
+                "\"Boeing 777-200 ER\"",
+                "\"Boeing 777-200/300\"",
+                "\"Boeing 777-200ER\"",
+                "\"Boeing 777-236 ER\"",
+                "\"Boeing 777-300\"",
+                "\"Boeing 777-300 / A380\"",
+                "\"Boeing 777-300ER\"",
+                "\"Boeing 777-300ER / A320\"",
+                "\"Boeing 787 / A320\"",
+                "\"Boeing 787 Dreamliner\"",
+                "\"Boeing 787-10\"",
+                "\"Boeing 787-8\"",
+                "\"Boeing 787-8 / 787-9\"",
+                "\"Boeing 787-800\"",
+                "\"Boeing 787-9\"",
+                "\"Boeing 787-9 / 777\"",
+                "\"Boeing 787-9 / A319\"",
+                "\"Boeing 787-9 / A380-800\"",
+                "\"Boeing 787-9, A320-200\"",
+                "\"Boeing 787-9, A380\"",
+                "\"Boeing 787-900\"",
+                "\"Boeing 787(9)\"",
+                "\"Boieng 777-200\"",
+                "\"Dreamliner\"",
+                "\"E-190\"",
+                "\"E170 / A319\"",
+                "\"E190\"",
+                "\"EMB190\"",
+                "\"Embraer\"",
+                "\"Embraer 170\"",
+                "\"Embraer 190\"",
+                "\"Embraer 195\"",
+                "\"Embraer-190\"",
+                "\"SAAB 2000\"",
+                "\"Various\""
+              ]
+            }
+          ],
+          "source_xpath": "/workbook/datasources/datasource[2]/column[1]"
+        },
+        {
+          "name": "[Calculation_467529988195790848]",
+          "caption": "Selected Metric",
+          "calculation_class": "tableau",
+          "formula": "CASE [Parameters].[Parameter 1]\nwhen 'Overall Rating' then [rating]\nwhen 'Cabin Staff Service' then [cabin_staff_service]\nwhen 'Entertainment' then [entertainment]\nwhen 'Food' then [food_beverages]\nwhen 'Ground Service' then [ground_service]\nwhen 'Seat Comfort' then [seat_comfort]\nwhen 'Value' then [value_for_money]\nEND",
+          "column": null,
+          "bins": [],
+          "source_xpath": "/workbook/datasources/datasource[2]/column[2]"
+        }
+      ],
+      "relationships": [
+        {
+          "operator": "=",
+          "left_field": "[place]",
+          "right_field": "[Country]",
+          "left_object": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "right_object": "Countries.csv_5F7C41CB62144335847D455AD476E874",
+          "source_xpath": "/workbook/datasources/datasource[2]/object-graph/relationships/relationship"
+        }
+      ],
+      "source_xpath": "/workbook/datasources/datasource[2]"
+    }
+  ],
+  "parameters": [
+    {
+      "name": "Pick a metric",
+      "field": "[Parameter 1]",
+      "default": "\"Overall Rating\"",
+      "values": [
+        "\"Overall Rating\"",
+        "\"Cabin Staff Service\"",
+        "\"Entertainment\"",
+        "\"Food\"",
+        "\"Ground Service\"",
+        "\"Seat Comfort\"",
+        "\"Value\""
+      ],
+      "source_xpath": "/workbook/datasources/datasource[1]/column"
+    }
+  ],
+  "actions": [
+    {
+      "name": "[Action1_D25CC4D590C54A01B6CDE1855BCAB3EB]",
+      "caption": "Filter 1 (generated)",
+      "source_worksheet": "Month",
+      "source_dashboard": "Dashboard 1",
+      "trigger": "on-select",
+      "auto_clear": "true",
+      "source_xpath": "/workbook/actions/action[1]"
+    },
+    {
+      "name": "[Action2_60AF29553D0E48678329F444BEA25D5C]",
+      "caption": "Filter 2 (generated)",
+      "source_worksheet": "Map",
+      "source_dashboard": "Dashboard 1",
+      "trigger": "on-select",
+      "auto_clear": "true",
+      "source_xpath": "/workbook/actions/action[2]"
+    },
+    {
+      "name": "[Action3_809D254237F0479284DABC1762A343DB]",
+      "caption": "Filter 3 (generated)",
+      "source_worksheet": "Aircraft",
+      "source_dashboard": "Dashboard 1",
+      "trigger": "on-select",
+      "auto_clear": "true",
+      "source_xpath": "/workbook/actions/action[3]"
+    }
+  ],
+  "notes": [
+    "This file is a workbook definition, not the referenced CSV content.",
+    "Automatic marks do not prove a specific chart type. Review Tableau pane/layout configuration.",
+    "Tableau-generated geography and relationship semantics need explicit migration validation.",
+    "No explicit custom SQL relation found; runtime SQL must be reconstructed from metadata."
+  ]
+}

@@ -1,0 +1,285 @@
+{
+  "schema_version": "0.1.0",
+  "generator": "twb-migrator/extractor 0.1.0",
+  "source": {
+    "file": "British Airways Reviews.twb",
+    "sha256": "c42dc5e0e6eedeb3c6c83a49df18c6e17020e0cc49c7e8a5e519c5c288dd577d",
+    "bytes": 173236,
+    "tableau_version": "18.1",
+    "original_version": "18.1",
+    "source_build": "2024.3.0 (20243.24.1010.1014)",
+    "source_platform": "win"
+  },
+  "counts": {
+    "dashboards": 1,
+    "worksheets": 4,
+    "dashboard_zones": 13,
+    "actions": 3,
+    "datasources": 2,
+    "physical_tables": 2,
+    "parameters": 1,
+    "calculations": 2,
+    "shared_filters": 5,
+    "worksheet_filters": 10,
+    "dynamic_bindings": 1,
+    "zones_role_container": 1,
+    "zones_role_filter_control": 5,
+    "zones_role_parameter_control": 1,
+    "zones_role_spacer": 1,
+    "zones_role_text": 1,
+    "zones_role_visualization": 4
+  },
+  "flags": [
+    {
+      "code": "DATA_NOT_EMBEDDED",
+      "severity": "blocker",
+      "subject": "table:ba_reviews.csv",
+      "message": "Row data for 'ba_reviews.csv' is not in the .twb (declared at D:/Projects/British Airways Review Dashboard/ba_reviews.csv). Queries cannot run until the file is supplied.",
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[1]",
+        "line": 56
+      }
+    },
+    {
+      "code": "TEXT_FILE_LOCALE",
+      "severity": "warning",
+      "subject": "table:ba_reviews.csv",
+      "message": "Tableau reads this text file with locale 'en_GB' (separator ',', charset 'UTF-8'); date/number parsing in the migration must use the same locale.",
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[1]",
+        "line": 56
+      }
+    },
+    {
+      "code": "DATA_NOT_EMBEDDED",
+      "severity": "blocker",
+      "subject": "table:Countries.csv",
+      "message": "Row data for 'Countries.csv' is not in the .twb (declared at D:/Projects/British Airways Review Dashboard/Countries.csv). Queries cannot run until the file is supplied.",
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[2]",
+        "line": 79
+      }
+    },
+    {
+      "code": "TEXT_FILE_LOCALE",
+      "severity": "warning",
+      "subject": "table:Countries.csv",
+      "message": "Tableau reads this text file with locale 'en_GB' (separator ',', charset 'UTF-8'); date/number parsing in the migration must use the same locale.",
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[2]",
+        "line": 79
+      }
+    },
+    {
+      "code": "LOCAL_PATH",
+      "severity": "info",
+      "subject": "connection:textscan.0jnr4zf092tud41b8mh4j0tt7eia",
+      "message": "Connection points to an author-machine path: D:/Projects/British Airways Review Dashboard",
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/connection/named-connections/named-connection/connection",
+        "line": 52
+      }
+    },
+    {
+      "code": "EXTRACT_NOT_AVAILABLE",
+      "severity": "warning",
+      "subject": "datasource:federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+      "message": "Workbook renders from a Tableau extract (Data/TableauTemp/#TableauTemp_1obrqgr0ofssh219cacss034t82p.hyper); the extract file is not inside a .twb.",
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/extract",
+        "line": 631
+      }
+    },
+    {
+      "code": "PROFILING_HINTS_ONLY",
+      "severity": "info",
+      "subject": "datasource:federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+      "message": "approx_distinct_count values come from extract metadata; they are hints, not validated data.",
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]",
+        "line": 48
+      }
+    },
+    {
+      "code": "RELATIONSHIP_NEEDS_VALIDATION",
+      "severity": "warning",
+      "subject": "relationship:[place]=[Country]",
+      "message": "Logical relationship; cardinality/null behaviour must be validated against data before choosing equivalent SQL.",
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/object-graph/relationships/relationship",
+        "line": 1036
+      }
+    },
+    {
+      "code": "SEMANTIC_ROLE_MISMATCH",
+      "severity": "warning",
+      "subject": "relationship:[place]=[Country]",
+      "message": "Join keys carry different geographic roles ([Country].[Name] vs [Country].[ISO3166_2]).",
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/object-graph/relationships/relationship",
+        "line": 1036
+      }
+    },
+    {
+      "code": "CALCULATION_NOT_PARSED",
+      "severity": "info",
+      "subject": "calc:[Aircraft (group)]",
+      "message": "categorical-bin calculation kept raw; expression compilation is Phase 3.",
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/column[1]",
+        "line": 444
+      }
+    },
+    {
+      "code": "UNUSUAL_WHITESPACE",
+      "severity": "info",
+      "subject": "bin:[Aircraft (group)]:Various",
+      "message": "Member 'Boeing\\xa0777' contains NO-BREAK SPACE; match exactly.",
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/column[1]",
+        "line": 444
+      }
+    },
+    {
+      "code": "BIN_CASE_VARIANTS",
+      "severity": "info",
+      "subject": "bin:[Aircraft (group)]:Various",
+      "message": "140 members but 134 case-insensitively distinct; Tableau lists each spelling separately, so matching must be case-sensitive. Variants: [['A320 neo', 'A320 Neo'], ['A320neo', 'A320Neo', 'A320NEO'], ['A321 neo', 'A321 Neo'], ['A321neo', 'A321Neo', 'A321NEO']]",
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/column[1]",
+        "line": 444
+      }
+    },
+    {
+      "code": "BIN_COVERAGE_UNCERTAIN",
+      "severity": "warning",
+      "subject": "calc:[Aircraft (group)]",
+      "message": "Extract metadata estimates ~140 distinct [aircraft] values and the bins list 140. Read literally, nearly every value falls in ['Various']; approx counts are estimates, so how many values stay ungrouped can only be settled with the data.",
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/column[1]",
+        "line": 444
+      }
+    },
+    {
+      "code": "CALCULATION_NOT_PARSED",
+      "severity": "info",
+      "subject": "calc:Selected Metric",
+      "message": "tableau calculation kept raw; expression compilation is Phase 3.",
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/column[2]",
+        "line": 590
+      }
+    },
+    {
+      "code": "MARK_TYPE_UNRESOLVED",
+      "severity": "warning",
+      "subject": "worksheet:Aircraft:pane:default",
+      "message": "Mark class 'Automatic': Tableau picks the mark at render time; chart type must be confirmed against a Tableau rendering.",
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[1]/table/panes/pane[1]",
+        "line": 1540
+      }
+    },
+    {
+      "code": "MARK_TYPE_UNRESOLVED",
+      "severity": "warning",
+      "subject": "worksheet:Aircraft:pane:1",
+      "message": "Mark class 'Automatic': Tableau picks the mark at render time; chart type must be confirmed against a Tableau rendering.",
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[1]/table/panes/pane[2]",
+        "line": 1552
+      }
+    },
+    {
+      "code": "MARK_TYPE_UNRESOLVED",
+      "severity": "warning",
+      "subject": "worksheet:Aircraft:pane:2",
+      "message": "Mark class 'Automatic': Tableau picks the mark at render time; chart type must be confirmed against a Tableau rendering.",
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[1]/table/panes/pane[3]",
+        "line": 1567
+      }
+    },
+    {
+      "code": "DYNAMIC_TITLE",
+      "severity": "info",
+      "subject": "worksheet:Aircraft",
+      "message": "Title text depends on [Parameters].[Parameter 1].",
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[1]/layout-options/title/formatted-text",
+        "line": 1261
+      }
+    },
+    {
+      "code": "DYNAMIC_AXIS_TITLE",
+      "severity": "info",
+      "subject": "worksheet:Aircraft",
+      "message": "Axis title for avg:Calculation_467529988195790848:qk is bound by the datagraph to [Parameters].[Parameter 1]; the stored text 'Overall Rating' is a fallback, not the rendered title.",
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[1]/table/style/style-rule[1]/format[1]",
+        "line": 1474
+      }
+    },
+    {
+      "code": "MARK_TYPE_UNRESOLVED",
+      "severity": "warning",
+      "subject": "worksheet:Map:pane:default",
+      "message": "Mark class 'Automatic': Tableau picks the mark at render time; chart type must be confirmed against a Tableau rendering.",
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[2]/table/panes/pane",
+        "line": 1895
+      }
+    },
+    {
+      "code": "GENERATED_GEOGRAPHY",
+      "severity": "warning",
+      "subject": "worksheet:Map",
+      "message": "Uses Tableau-generated geography (Geometry (generated), Latitude (generated), Longitude (generated)); no coordinates or polygons exist in the workbook. A GeoJSON source is required.",
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[2]",
+        "line": 1592
+      }
+    },
+    {
+      "code": "DYNAMIC_TITLE",
+      "severity": "info",
+      "subject": "worksheet:Map",
+      "message": "Title text depends on [Parameters].[Parameter 1].",
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[2]/layout-options/title/formatted-text",
+        "line": 1595
+      }
+    },
+    {
+      "code": "MARK_TYPE_UNRESOLVED",
+      "severity": "warning",
+      "subject": "worksheet:Month:pane:default",
+      "message": "Mark class 'Automatic': Tableau picks the mark at render time; chart type must be confirmed against a Tableau rendering.",
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[3]/table/panes/pane",
+        "line": 2164
+      }
+    },
+    {
+      "code": "DYNAMIC_TITLE",
+      "severity": "info",
+      "subject": "worksheet:Month",
+      "message": "Title text depends on [Parameters].[Parameter 1].",
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[3]/layout-options/title/formatted-text",
+        "line": 1930
+      }
+    },
+    {
+      "code": "MARK_TYPE_UNRESOLVED",
+      "severity": "warning",
+      "subject": "worksheet:summary:pane:default",
+      "message": "Mark class 'Automatic': Tableau picks the mark at render time; chart type must be confirmed against a Tableau rendering.",
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[4]/table/panes/pane",
+        "line": 2433
+      }
+    }
+  ],
+  "unsupported": []
+}

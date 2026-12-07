@@ -1,0 +1,23 @@
+{
+  "schema_version": "0.1.0",
+  "generator": "twb-migrator/extractor 0.1.0",
+  "source": {
+    "file": "British Airways Reviews.twb",
+    "sha256": "c42dc5e0e6eedeb3c6c83a49df18c6e17020e0cc49c7e8a5e519c5c288dd577d",
+    "bytes": 173236,
+    "tableau_version": "18.1",
+    "original_version": "18.1",
+    "source_build": "2024.3.0 (20243.24.1010.1014)",
+    "source_platform": "win"
+  },
+  "files": {
+    "workbook.json": "8c75232b936bdd6eb8fb317cb50869f971c82e7d85bab00074d335fe0da11b44",
+    "dashboard.json": "5d89b535bd7c3afc0235e67d55128f5990112eae15dda383c5035ce82268f040",
+    "worksheets.json": "36fddbc360395dd6ccd25ee11cafd075fc705ce46d8374ed30d3f9f5040d79a0",
+    "data_sources.json": "a7027bb866d15dcb6836d67eb159f94e7aed30eae637f0a0c01c6c56c48b9999",
+    "calculations.json": "4d6d49d82da64a33437228b3d5a2b727f74784c0bcccc5792af0bfe7b0fb53b5",
+    "filters.json": "1d90cfa5561cec2ab310891427acaef96cd95d3f2c713f716124341b45cff820",
+    "actions.json": "1b97d3d5e663b488d30e2805d649a0a128f004ce581932ab39396fd678feaad1",
+    "diagnostics.json": "e3ddd3170db50a33eaea1d91a43e1d2691769a7b69022e56ed68d56dfc366a52"
+  }
+}

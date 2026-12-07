@@ -1,0 +1,988 @@
+{
+  "schema_version": "0.5.0",
+  "generator": "twb-migrator/vizspec 0.5.0",
+  "source": {
+    "file": "British Airways Reviews.twb",
+    "sha256": "c42dc5e0e6eedeb3c6c83a49df18c6e17020e0cc49c7e8a5e519c5c288dd577d",
+    "bytes": 173236,
+    "tableau_version": "18.1",
+    "original_version": "18.1",
+    "source_build": "2024.3.0 (20243.24.1010.1014)",
+    "source_platform": "win"
+  },
+  "specs": [
+    {
+      "spec_version": "0.5.0",
+      "worksheet_id": "4d2a6ba2-e834-45a0-8080-f4c1278774db",
+      "worksheet_name": "Aircraft",
+      "query_id": "q_4d2a6ba2-e834-45a0-8080-f4c1278774db",
+      "kind": "bar",
+      "layout": "facet_columns",
+      "orientation": "horizontal",
+      "inference": {
+        "resolution": "inferred",
+        "confidence": "high",
+        "rule": "automatic_dimension_vs_measure",
+        "evidence": [
+          "Mark class per pane: ['Automatic', 'Automatic', 'Automatic']",
+          "Rows: dimension Aircraft (group)",
+          "Columns: measure AVG(Selected Metric), measure CNT(ba_reviews.csv)",
+          "One discrete dimension against a measure axis; Tableau's Automatic mark draws bars for this structure."
+        ],
+        "caveats": [
+          "2 measures share the shelf ('+'): Tableau draws one pane per measure, rendered here as side-by-side panels sharing the category axis."
+        ]
+      },
+      "marks": [
+        {
+          "pane_id": null,
+          "tableau_mark_class": "Automatic",
+          "axis_column": null
+        },
+        {
+          "pane_id": "1",
+          "tableau_mark_class": "Automatic",
+          "axis_column": "avg_calculation_467529988195790848"
+        },
+        {
+          "pane_id": "2",
+          "tableau_mark_class": "Automatic",
+          "axis_column": "cnt_ba_reviews_csv_693b5ad7c0cc43c9ab5e245d8fb67e5f"
+        }
+      ],
+      "title": {
+        "segments": [
+          {
+            "text": "Average ",
+            "column": null,
+            "field_instance": null,
+            "parameter_id": null,
+            "runtime_parameter": null,
+            "default": null
+          },
+          {
+            "text": null,
+            "column": null,
+            "field_instance": "[Parameters].[Parameter 1]",
+            "parameter_id": "[Parameters].[Parameter 1]",
+            "runtime_parameter": "p_parameter_1",
+            "default": "Overall Rating"
+          },
+          {
+            "text": " By Aircraft",
+            "column": null,
+            "field_instance": null,
+            "parameter_id": null,
+            "runtime_parameter": null,
+            "default": null
+          }
+        ],
+        "style": {
+          "bold": true,
+          "italic": null,
+          "align": "center",
+          "font_size_pt": null,
+          "color": null,
+          "font_family": null
+        },
+        "dynamic": true,
+        "source": "worksheet title (formatted text)"
+      },
+      "category": {
+        "column": "aircraft_group",
+        "caption": "Aircraft (group)",
+        "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]",
+        "temporal": false,
+        "continuous": false,
+        "semantic_role": null,
+        "axis_title": {
+          "visible": true,
+          "segments": [
+            {
+              "text": "Aircraft (group)",
+              "column": null,
+              "field_instance": null,
+              "parameter_id": null,
+              "runtime_parameter": null,
+              "default": null
+            }
+          ],
+          "source": "default: field caption (Tableau's default axis title)"
+        }
+      },
+      "measures": [
+        {
+          "column": "avg_calculation_467529988195790848",
+          "caption": "AVG(Selected Metric)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:Calculation_467529988195790848:qk]",
+          "aggregation": "AVG",
+          "role": "value",
+          "format": {
+            "raw": "n#,##0.0;-#,##0.0",
+            "decimals": 1,
+            "thousands": true,
+            "percent": false,
+            "prefix": "",
+            "suffix": "",
+            "source": "worksheet style: cell text-format"
+          },
+          "color": {
+            "mode": "sequential",
+            "colors": [
+              "#f1f1f1",
+              "#c8ddd5",
+              "#a3cabc",
+              "#81b7a3",
+              "#64a48c",
+              "#4a9177",
+              "#347e63",
+              "#216b50",
+              "#13583e",
+              "#08452e",
+              "#013220"
+            ],
+            "column": "avg_calculation_467529988195790848",
+            "source": "worksheet style: custom palette"
+          },
+          "labels": true,
+          "axis_title": {
+            "visible": true,
+            "segments": [
+              {
+                "text": null,
+                "column": null,
+                "field_instance": "[Parameters].[Parameter 1]",
+                "parameter_id": "[Parameters].[Parameter 1]",
+                "runtime_parameter": "p_parameter_1",
+                "default": "Overall Rating"
+              }
+            ],
+            "source": "datagraph: axis title bound to a parameter"
+          }
+        },
+        {
+          "column": "cnt_ba_reviews_csv_693b5ad7c0cc43c9ab5e245d8fb67e5f",
+          "caption": "CNT(ba_reviews.csv)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[__tableau_internal_object_id__].[cnt:ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F:qk]",
+          "aggregation": "COUNT_ROWS",
+          "role": "value",
+          "format": null,
+          "color": {
+            "mode": "sequential",
+            "colors": [
+              "#f1f1f1",
+              "#f0e0e5",
+              "#efd0d9",
+              "#eec0ce",
+              "#edb0c2",
+              "#eca0b7",
+              "#eb91ac",
+              "#ea81a0",
+              "#e97295",
+              "#e8638a",
+              "#e75480"
+            ],
+            "column": "cnt_ba_reviews_csv_693b5ad7c0cc43c9ab5e245d8fb67e5f",
+            "source": "worksheet style: custom palette"
+          },
+          "labels": true,
+          "axis_title": {
+            "visible": true,
+            "segments": [
+              {
+                "text": "Number of Reviews",
+                "column": null,
+                "field_instance": null,
+                "parameter_id": null,
+                "runtime_parameter": null,
+                "default": null
+              }
+            ],
+            "source": "worksheet style: axis title"
+          }
+        }
+      ],
+      "table_columns": [],
+      "geo": null,
+      "tooltip": null,
+      "appearance": {
+        "background_color": null,
+        "text_color": null,
+        "mark_color": null,
+        "gridlines": false,
+        "zero_line": false,
+        "axis_line": null,
+        "header_visible": null,
+        "value_font_size_pt": null,
+        "value_bold": null
+      },
+      "fallbacks": [
+        "Font family: the TWB uses Tableau's own fonts, which are not available in the browser; the renderer uses the system sans-serif font.",
+        "Title font size is not stored in the TWB: renderer default size.",
+        "No number format stored for CNT(ba_reviews.csv): renderer default formatting."
+      ],
+      "diagnostics": [],
+      "source_refs": {
+        "worksheet": {
+          "xpath": "/workbook/worksheets/worksheet[1]",
+          "line": 1258
+        },
+        "pane:0": {
+          "xpath": "/workbook/worksheets/worksheet[1]/table/panes/pane[1]",
+          "line": 1540
+        },
+        "pane:1": {
+          "xpath": "/workbook/worksheets/worksheet[1]/table/panes/pane[2]",
+          "line": 1552
+        },
+        "pane:2": {
+          "xpath": "/workbook/worksheets/worksheet[1]/table/panes/pane[3]",
+          "line": 1567
+        },
+        "title": {
+          "xpath": "/workbook/worksheets/worksheet[1]/layout-options/title/formatted-text",
+          "line": 1261
+        }
+      }
+    },
+    {
+      "spec_version": "0.5.0",
+      "worksheet_id": "976f03f5-0fda-49a7-a543-650ff12c96dd",
+      "worksheet_name": "Map",
+      "query_id": "q_976f03f5-0fda-49a7-a543-650ff12c96dd",
+      "kind": "filled_map",
+      "layout": "single",
+      "orientation": null,
+      "inference": {
+        "resolution": "inferred",
+        "confidence": "medium",
+        "rule": "automatic_generated_geometry",
+        "evidence": [
+          "Mark class per pane: ['Automatic']",
+          "Rows: generated_geo Latitude (generated)",
+          "Columns: generated_geo Longitude (generated)",
+          "Tableau-generated geography on the shelves: ['Latitude (generated)', 'Longitude (generated)']",
+          "The marks card carries a Geometry (generated) encoding."
+        ],
+        "caveats": [
+          "Tableau could draw this as a filled map or a symbol map; the choice is inferred and must be confirmed against a Tableau rendering."
+        ]
+      },
+      "marks": [
+        {
+          "pane_id": null,
+          "tableau_mark_class": "Automatic",
+          "axis_column": null
+        }
+      ],
+      "title": {
+        "segments": [
+          {
+            "text": "Average ",
+            "column": null,
+            "field_instance": null,
+            "parameter_id": null,
+            "runtime_parameter": null,
+            "default": null
+          },
+          {
+            "text": null,
+            "column": null,
+            "field_instance": "[Parameters].[Parameter 1]",
+            "parameter_id": "[Parameters].[Parameter 1]",
+            "runtime_parameter": "p_parameter_1",
+            "default": "Overall Rating"
+          },
+          {
+            "text": " By Country",
+            "column": null,
+            "field_instance": null,
+            "parameter_id": null,
+            "runtime_parameter": null,
+            "default": null
+          }
+        ],
+        "style": {
+          "bold": true,
+          "italic": null,
+          "align": "center",
+          "font_size_pt": null,
+          "color": null,
+          "font_family": null
+        },
+        "dynamic": true,
+        "source": "worksheet title (formatted text)"
+      },
+      "category": {
+        "column": "none_place",
+        "caption": "Place",
+        "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:place:nk]",
+        "temporal": false,
+        "continuous": false,
+        "semantic_role": "[Country].[Name]",
+        "axis_title": null
+      },
+      "measures": [
+        {
+          "column": "avg_calculation_467529988195790848",
+          "caption": "AVG(Selected Metric)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:Calculation_467529988195790848:qk]",
+          "aggregation": "AVG",
+          "role": "color",
+          "format": {
+            "raw": "n#,##0.0;-#,##0.0",
+            "decimals": 1,
+            "thousands": true,
+            "percent": false,
+            "prefix": "",
+            "suffix": "",
+            "source": "worksheet style: cell text-format"
+          },
+          "color": {
+            "mode": "sequential",
+            "colors": [
+              "#f1f1f1",
+              "#c8ddd5",
+              "#a3cabc",
+              "#81b7a3",
+              "#64a48c",
+              "#4a9177",
+              "#347e63",
+              "#216b50",
+              "#13583e",
+              "#08452e",
+              "#013220"
+            ],
+            "column": "avg_calculation_467529988195790848",
+            "source": "worksheet style: custom palette"
+          },
+          "labels": false,
+          "axis_title": {
+            "visible": true,
+            "segments": [
+              {
+                "text": "AVG(Selected Metric)",
+                "column": null,
+                "field_instance": null,
+                "parameter_id": null,
+                "runtime_parameter": null,
+                "default": null
+              }
+            ],
+            "source": "default: field caption (Tableau's default axis title)"
+          }
+        },
+        {
+          "column": "cnt_ba_reviews_csv_693b5ad7c0cc43c9ab5e245d8fb67e5f",
+          "caption": "CNT(ba_reviews.csv)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[__tableau_internal_object_id__].[cnt:ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F:qk]",
+          "aggregation": "COUNT_ROWS",
+          "role": "tooltip",
+          "format": null,
+          "color": {
+            "mode": "default",
+            "colors": [],
+            "column": null,
+            "source": "none stored"
+          },
+          "labels": false,
+          "axis_title": {
+            "visible": true,
+            "segments": [
+              {
+                "text": "CNT(ba_reviews.csv)",
+                "column": null,
+                "field_instance": null,
+                "parameter_id": null,
+                "runtime_parameter": null,
+                "default": null
+              }
+            ],
+            "source": "default: field caption (Tableau's default axis title)"
+          }
+        }
+      ],
+      "table_columns": [],
+      "geo": {
+        "column": "none_place",
+        "semantic_role": "[Country].[Name]",
+        "geometry": "Tableau-generated (not stored in the TWB); the renderer must supply shapes",
+        "matching": "exact match of the column's values to the shape names; unmatched names are reported"
+      },
+      "tooltip": [
+        {
+          "text": null,
+          "column": "none_place",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:place:nk]",
+          "parameter_id": null,
+          "runtime_parameter": null,
+          "default": null
+        },
+        {
+          "text": "\nAverage ",
+          "column": null,
+          "field_instance": null,
+          "parameter_id": null,
+          "runtime_parameter": null,
+          "default": null
+        },
+        {
+          "text": null,
+          "column": null,
+          "field_instance": "[Parameters].[Parameter 1]",
+          "parameter_id": "[Parameters].[Parameter 1]",
+          "runtime_parameter": "p_parameter_1",
+          "default": "Overall Rating"
+        },
+        {
+          "text": ":\t",
+          "column": null,
+          "field_instance": null,
+          "parameter_id": null,
+          "runtime_parameter": null,
+          "default": null
+        },
+        {
+          "text": null,
+          "column": "avg_calculation_467529988195790848",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:Calculation_467529988195790848:qk]",
+          "parameter_id": null,
+          "runtime_parameter": null,
+          "default": null
+        },
+        {
+          "text": "\nNumber of Reviews: ",
+          "column": null,
+          "field_instance": null,
+          "parameter_id": null,
+          "runtime_parameter": null,
+          "default": null
+        },
+        {
+          "text": null,
+          "column": "cnt_ba_reviews_csv_693b5ad7c0cc43c9ab5e245d8fb67e5f",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[__tableau_internal_object_id__].[cnt:ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F:qk]",
+          "parameter_id": null,
+          "runtime_parameter": null,
+          "default": null
+        }
+      ],
+      "appearance": {
+        "background_color": null,
+        "text_color": null,
+        "mark_color": null,
+        "gridlines": null,
+        "zero_line": null,
+        "axis_line": null,
+        "header_visible": null,
+        "value_font_size_pt": null,
+        "value_bold": null
+      },
+      "fallbacks": [
+        "Font family: the TWB uses Tableau's own fonts, which are not available in the browser; the renderer uses the system sans-serif font.",
+        "Title font size is not stored in the TWB: renderer default size.",
+        "No number format stored for CNT(ba_reviews.csv): renderer default formatting.",
+        "No colour stored for CNT(ba_reviews.csv): renderer default palette."
+      ],
+      "diagnostics": [
+        {
+          "code": "MAP_GEOMETRY_CLIENT_SIDE",
+          "severity": "warning",
+          "message": "Shapes are not part of the workbook; names must be matched to a geography source by the renderer."
+        }
+      ],
+      "source_refs": {
+        "worksheet": {
+          "xpath": "/workbook/worksheets/worksheet[2]",
+          "line": 1592
+        },
+        "pane:0": {
+          "xpath": "/workbook/worksheets/worksheet[2]/table/panes/pane",
+          "line": 1895
+        },
+        "title": {
+          "xpath": "/workbook/worksheets/worksheet[2]/layout-options/title/formatted-text",
+          "line": 1595
+        }
+      }
+    },
+    {
+      "spec_version": "0.5.0",
+      "worksheet_id": "3163908f-5561-470f-bb06-17ca21e3adb6",
+      "worksheet_name": "Month",
+      "query_id": "q_3163908f-5561-470f-bb06-17ca21e3adb6",
+      "kind": "line",
+      "layout": "single",
+      "orientation": "vertical",
+      "inference": {
+        "resolution": "inferred",
+        "confidence": "high",
+        "rule": "automatic_continuous_date",
+        "evidence": [
+          "Mark class per pane: ['Automatic']",
+          "Rows: measure AVG(Selected Metric)",
+          "Columns: dimension continuous MONTH(Date)",
+          "A continuous date is on one shelf and a measure on the other; Tableau's Automatic mark draws a line for this structure."
+        ],
+        "caveats": []
+      },
+      "marks": [
+        {
+          "pane_id": null,
+          "tableau_mark_class": "Automatic",
+          "axis_column": null
+        }
+      ],
+      "title": {
+        "segments": [
+          {
+            "text": "Average ",
+            "column": null,
+            "field_instance": null,
+            "parameter_id": null,
+            "runtime_parameter": null,
+            "default": null
+          },
+          {
+            "text": null,
+            "column": null,
+            "field_instance": "[Parameters].[Parameter 1]",
+            "parameter_id": "[Parameters].[Parameter 1]",
+            "runtime_parameter": "p_parameter_1",
+            "default": "Overall Rating"
+          },
+          {
+            "text": " By Month",
+            "column": null,
+            "field_instance": null,
+            "parameter_id": null,
+            "runtime_parameter": null,
+            "default": null
+          }
+        ],
+        "style": {
+          "bold": true,
+          "italic": null,
+          "align": "center",
+          "font_size_pt": null,
+          "color": null,
+          "font_family": null
+        },
+        "dynamic": true,
+        "source": "worksheet title (formatted text)"
+      },
+      "category": {
+        "column": "tmn_date",
+        "caption": "MONTH(Date)",
+        "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[tmn:date:qk]",
+        "temporal": true,
+        "continuous": true,
+        "semantic_role": null,
+        "axis_title": {
+          "visible": false,
+          "segments": [],
+          "source": "worksheet style: axis title set to empty"
+        }
+      },
+      "measures": [
+        {
+          "column": "avg_calculation_467529988195790848",
+          "caption": "AVG(Selected Metric)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:Calculation_467529988195790848:qk]",
+          "aggregation": "AVG",
+          "role": "value",
+          "format": null,
+          "color": {
+            "mode": "fixed",
+            "colors": [
+              "#013220"
+            ],
+            "column": null,
+            "source": "pane style: mark-color"
+          },
+          "labels": false,
+          "axis_title": {
+            "visible": false,
+            "segments": [],
+            "source": "worksheet style: axis title set to empty"
+          }
+        }
+      ],
+      "table_columns": [],
+      "geo": null,
+      "tooltip": null,
+      "appearance": {
+        "background_color": null,
+        "text_color": null,
+        "mark_color": "#013220",
+        "gridlines": false,
+        "zero_line": false,
+        "axis_line": false,
+        "header_visible": null,
+        "value_font_size_pt": null,
+        "value_bold": null
+      },
+      "fallbacks": [
+        "Font family: the TWB uses Tableau's own fonts, which are not available in the browser; the renderer uses the system sans-serif font.",
+        "Title font size is not stored in the TWB: renderer default size.",
+        "No number format stored for AVG(Selected Metric): renderer default formatting."
+      ],
+      "diagnostics": [],
+      "source_refs": {
+        "worksheet": {
+          "xpath": "/workbook/worksheets/worksheet[3]",
+          "line": 1927
+        },
+        "pane:0": {
+          "xpath": "/workbook/worksheets/worksheet[3]/table/panes/pane",
+          "line": 2164
+        },
+        "title": {
+          "xpath": "/workbook/worksheets/worksheet[3]/layout-options/title/formatted-text",
+          "line": 1930
+        }
+      }
+    },
+    {
+      "spec_version": "0.5.0",
+      "worksheet_id": "f6f09e71-320d-4b2a-9b38-55aa50da48bb",
+      "worksheet_name": "summary",
+      "query_id": "q_f6f09e71-320d-4b2a-9b38-55aa50da48bb",
+      "kind": "kpi",
+      "layout": "kpi_row",
+      "orientation": null,
+      "inference": {
+        "resolution": "inferred",
+        "confidence": "high",
+        "rule": "automatic_measure_values_text",
+        "evidence": [
+          "Mark class per pane: ['Automatic']",
+          "Rows: (empty)",
+          "Columns: measure_names :Measure Names",
+          "Measure Names on a shelf, Measure Values on Text, no dimension: one text mark per measure."
+        ],
+        "caveats": []
+      },
+      "marks": [
+        {
+          "pane_id": null,
+          "tableau_mark_class": "Automatic",
+          "axis_column": null
+        }
+      ],
+      "title": {
+        "segments": [
+          {
+            "text": "summary",
+            "column": null,
+            "field_instance": null,
+            "parameter_id": null,
+            "runtime_parameter": null,
+            "default": null
+          }
+        ],
+        "style": {
+          "bold": null,
+          "italic": null,
+          "align": null,
+          "font_size_pt": null,
+          "color": null,
+          "font_family": null
+        },
+        "dynamic": false,
+        "source": "default: worksheet name"
+      },
+      "category": null,
+      "measures": [
+        {
+          "column": "avg_rating",
+          "caption": "AVG(Rating)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:rating:qk]",
+          "aggregation": "AVG",
+          "role": "value",
+          "format": {
+            "raw": "n#,##0.0;-#,##0.0",
+            "decimals": 1,
+            "thousands": true,
+            "percent": false,
+            "prefix": "",
+            "suffix": "",
+            "source": "worksheet style: cell text-format"
+          },
+          "color": {
+            "mode": "default",
+            "colors": [],
+            "column": null,
+            "source": "none stored"
+          },
+          "labels": true,
+          "axis_title": {
+            "visible": true,
+            "segments": [
+              {
+                "text": "AVG(Rating)",
+                "column": null,
+                "field_instance": null,
+                "parameter_id": null,
+                "runtime_parameter": null,
+                "default": null
+              }
+            ],
+            "source": "default: field caption (Tableau's default axis title)"
+          }
+        },
+        {
+          "column": "avg_cabin_staff_service",
+          "caption": "AVG(Cabin Staff Service)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:cabin_staff_service:qk]",
+          "aggregation": "AVG",
+          "role": "value",
+          "format": {
+            "raw": "n#,##0.0;-#,##0.0",
+            "decimals": 1,
+            "thousands": true,
+            "percent": false,
+            "prefix": "",
+            "suffix": "",
+            "source": "worksheet style: cell text-format"
+          },
+          "color": {
+            "mode": "default",
+            "colors": [],
+            "column": null,
+            "source": "none stored"
+          },
+          "labels": true,
+          "axis_title": {
+            "visible": true,
+            "segments": [
+              {
+                "text": "AVG(Cabin Staff Service)",
+                "column": null,
+                "field_instance": null,
+                "parameter_id": null,
+                "runtime_parameter": null,
+                "default": null
+              }
+            ],
+            "source": "default: field caption (Tableau's default axis title)"
+          }
+        },
+        {
+          "column": "avg_entertainment",
+          "caption": "AVG(Entertainment)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:entertainment:qk]",
+          "aggregation": "AVG",
+          "role": "value",
+          "format": {
+            "raw": "n#,##0.0;-#,##0.0",
+            "decimals": 1,
+            "thousands": true,
+            "percent": false,
+            "prefix": "",
+            "suffix": "",
+            "source": "worksheet style: cell text-format"
+          },
+          "color": {
+            "mode": "default",
+            "colors": [],
+            "column": null,
+            "source": "none stored"
+          },
+          "labels": true,
+          "axis_title": {
+            "visible": true,
+            "segments": [
+              {
+                "text": "AVG(Entertainment)",
+                "column": null,
+                "field_instance": null,
+                "parameter_id": null,
+                "runtime_parameter": null,
+                "default": null
+              }
+            ],
+            "source": "default: field caption (Tableau's default axis title)"
+          }
+        },
+        {
+          "column": "avg_food_beverages",
+          "caption": "AVG(Food Beverages)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:food_beverages:qk]",
+          "aggregation": "AVG",
+          "role": "value",
+          "format": {
+            "raw": "n#,##0.0;-#,##0.0",
+            "decimals": 1,
+            "thousands": true,
+            "percent": false,
+            "prefix": "",
+            "suffix": "",
+            "source": "worksheet style: cell text-format"
+          },
+          "color": {
+            "mode": "default",
+            "colors": [],
+            "column": null,
+            "source": "none stored"
+          },
+          "labels": true,
+          "axis_title": {
+            "visible": true,
+            "segments": [
+              {
+                "text": "AVG(Food Beverages)",
+                "column": null,
+                "field_instance": null,
+                "parameter_id": null,
+                "runtime_parameter": null,
+                "default": null
+              }
+            ],
+            "source": "default: field caption (Tableau's default axis title)"
+          }
+        },
+        {
+          "column": "avg_ground_service",
+          "caption": "AVG(Ground Service)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:ground_service:qk]",
+          "aggregation": "AVG",
+          "role": "value",
+          "format": {
+            "raw": "n#,##0.0;-#,##0.0",
+            "decimals": 1,
+            "thousands": true,
+            "percent": false,
+            "prefix": "",
+            "suffix": "",
+            "source": "worksheet style: cell text-format"
+          },
+          "color": {
+            "mode": "default",
+            "colors": [],
+            "column": null,
+            "source": "none stored"
+          },
+          "labels": true,
+          "axis_title": {
+            "visible": true,
+            "segments": [
+              {
+                "text": "AVG(Ground Service)",
+                "column": null,
+                "field_instance": null,
+                "parameter_id": null,
+                "runtime_parameter": null,
+                "default": null
+              }
+            ],
+            "source": "default: field caption (Tableau's default axis title)"
+          }
+        },
+        {
+          "column": "avg_seat_comfort",
+          "caption": "AVG(Seat Comfort)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:seat_comfort:qk]",
+          "aggregation": "AVG",
+          "role": "value",
+          "format": {
+            "raw": "n#,##0.0;-#,##0.0",
+            "decimals": 1,
+            "thousands": true,
+            "percent": false,
+            "prefix": "",
+            "suffix": "",
+            "source": "worksheet style: cell text-format"
+          },
+          "color": {
+            "mode": "default",
+            "colors": [],
+            "column": null,
+            "source": "none stored"
+          },
+          "labels": true,
+          "axis_title": {
+            "visible": true,
+            "segments": [
+              {
+                "text": "AVG(Seat Comfort)",
+                "column": null,
+                "field_instance": null,
+                "parameter_id": null,
+                "runtime_parameter": null,
+                "default": null
+              }
+            ],
+            "source": "default: field caption (Tableau's default axis title)"
+          }
+        },
+        {
+          "column": "avg_value_for_money",
+          "caption": "AVG(Value For Money)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:value_for_money:qk]",
+          "aggregation": "AVG",
+          "role": "value",
+          "format": {
+            "raw": "n#,##0.0;-#,##0.0",
+            "decimals": 1,
+            "thousands": true,
+            "percent": false,
+            "prefix": "",
+            "suffix": "",
+            "source": "worksheet style: cell text-format"
+          },
+          "color": {
+            "mode": "default",
+            "colors": [],
+            "column": null,
+            "source": "none stored"
+          },
+          "labels": true,
+          "axis_title": {
+            "visible": true,
+            "segments": [
+              {
+                "text": "AVG(Value For Money)",
+                "column": null,
+                "field_instance": null,
+                "parameter_id": null,
+                "runtime_parameter": null,
+                "default": null
+              }
+            ],
+            "source": "default: field caption (Tableau's default axis title)"
+          }
+        }
+      ],
+      "table_columns": [],
+      "geo": null,
+      "tooltip": null,
+      "appearance": {
+        "background_color": "#013220",
+        "text_color": "#ffffff",
+        "mark_color": null,
+        "gridlines": null,
+        "zero_line": null,
+        "axis_line": null,
+        "header_visible": false,
+        "value_font_size_pt": 20.0,
+        "value_bold": true
+      },
+      "fallbacks": [
+        "Font family: the TWB uses Tableau's own fonts, which are not available in the browser; the renderer uses the system sans-serif font.",
+        "No custom title stored: the sheet name is shown, as Tableau does by default, in the renderer's default style."
+      ],
+      "diagnostics": [],
+      "source_refs": {
+        "worksheet": {
+          "xpath": "/workbook/worksheets/worksheet[4]",
+          "line": 2185
+        },
+        "pane:0": {
+          "xpath": "/workbook/worksheets/worksheet[4]/table/panes/pane",
+          "line": 2433
+        }
+      }
+    }
+  ]
+}

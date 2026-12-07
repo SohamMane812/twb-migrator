@@ -1,0 +1,14 @@
+Sales  [1000x600px]  snapped pixels
+├─ #1   container          tiled                              x=0     y=0     w=1000  h=600  
+│  └─ #2   container          tiled                              x=0     y=0     w=1000  h=600  
+│     ├─ #3   container          tiled                              x=0     y=0     w=200   h=600  
+│     │  ├─ #20  parameter_control  tiled     Measure pick             x=0     y=0     w=200   h=150  
+│     │  ├─ #21  filter_control     tiled     Segment                  x=0     y=150   w=200   h=150  
+│     │  ├─ #22  filter_control     tiled     Month-Trunc(Order Date)  x=0     y=300   w=200   h=150  
+│     │  └─ #23  filter_control     tiled     Zone                     x=0     y=450   w=200   h=150  
+│     └─ #4   container          tiled                              x=200   y=0     w=800   h=600  
+│        ├─ #10  visualization      tiled     Kpis                     x=200   y=0     w=800   h=120  
+│        ├─ #11  visualization      tiled     ByRegion                 x=200   y=120   w=800   h=240  
+│        └─ #12  visualization      tiled     ByMonth                  x=200   y=360   w=800   h=240  
+├─ #13  visualization      floating  ByGroup                  x=700   y=480   w=300   h=120  
+└─ #14  visualization      floating  Ranked                   x=0     y=510   w=200   h=90   

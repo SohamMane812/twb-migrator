@@ -1,0 +1,617 @@
+{
+  "dashboard_id": "40195db4-6c77-4599-a9a3-3b8978f0c9dd",
+  "workbook_id": "british_airways_reviews",
+  "cards": [
+    {
+      "card_id": "40195db4-6c77-4599-a9a3-3b8978f0c9dd/2",
+      "component_id": "2",
+      "component_type": "visualization",
+      "label": "summary",
+      "worksheet": "summary",
+      "worksheet_id": "f6f09e71-320d-4b2a-9b38-55aa50da48bb",
+      "query_id": "q_f6f09e71-320d-4b2a-9b38-55aa50da48bb",
+      "pixels_snapped": {
+        "x": 200.0,
+        "y": 0.0,
+        "w": 999.0,
+        "h": 100.0
+      },
+      "layout_ref": "dashboard_layout.json#/dashboards/0/components/2",
+      "metadata_status": "blocked_missing_data",
+      "highest_level": "sql_schema_bound",
+      "execution_ready": false,
+      "blocked_by": [
+        "missing: ba_reviews.csv",
+        "missing: Countries.csv"
+      ],
+      "output_schema": [
+        {
+          "name": "avg_rating",
+          "role": "measure",
+          "sql_type": "DOUBLE",
+          "caption": "AVG(Rating)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:rating:qk]",
+          "hidden": false,
+          "semantic_role": null
+        },
+        {
+          "name": "avg_cabin_staff_service",
+          "role": "measure",
+          "sql_type": "DOUBLE",
+          "caption": "AVG(Cabin Staff Service)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:cabin_staff_service:qk]",
+          "hidden": false,
+          "semantic_role": null
+        },
+        {
+          "name": "avg_entertainment",
+          "role": "measure",
+          "sql_type": "DOUBLE",
+          "caption": "AVG(Entertainment)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:entertainment:qk]",
+          "hidden": false,
+          "semantic_role": null
+        },
+        {
+          "name": "avg_food_beverages",
+          "role": "measure",
+          "sql_type": "DOUBLE",
+          "caption": "AVG(Food Beverages)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:food_beverages:qk]",
+          "hidden": false,
+          "semantic_role": null
+        },
+        {
+          "name": "avg_ground_service",
+          "role": "measure",
+          "sql_type": "DOUBLE",
+          "caption": "AVG(Ground Service)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:ground_service:qk]",
+          "hidden": false,
+          "semantic_role": null
+        },
+        {
+          "name": "avg_seat_comfort",
+          "role": "measure",
+          "sql_type": "DOUBLE",
+          "caption": "AVG(Seat Comfort)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:seat_comfort:qk]",
+          "hidden": false,
+          "semantic_role": null
+        },
+        {
+          "name": "avg_value_for_money",
+          "role": "measure",
+          "sql_type": "DOUBLE",
+          "caption": "AVG(Value For Money)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:value_for_money:qk]",
+          "hidden": false,
+          "semantic_role": null
+        }
+      ]
+    },
+    {
+      "card_id": "40195db4-6c77-4599-a9a3-3b8978f0c9dd/3",
+      "component_id": "3",
+      "component_type": "visualization",
+      "label": "Month",
+      "worksheet": "Month",
+      "worksheet_id": "3163908f-5561-470f-bb06-17ca21e3adb6",
+      "query_id": "q_3163908f-5561-470f-bb06-17ca21e3adb6",
+      "pixels_snapped": {
+        "x": 220.0,
+        "y": 110.0,
+        "w": 444.0,
+        "h": 280.0
+      },
+      "layout_ref": "dashboard_layout.json#/dashboards/0/components/3",
+      "metadata_status": "blocked_missing_data",
+      "highest_level": "sql_schema_bound",
+      "execution_ready": false,
+      "blocked_by": [
+        "missing: ba_reviews.csv",
+        "missing: Countries.csv"
+      ],
+      "output_schema": [
+        {
+          "name": "tmn_date",
+          "role": "dimension",
+          "sql_type": "DATE",
+          "caption": "MONTH(Date)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[tmn:date:qk]",
+          "hidden": false,
+          "semantic_role": null
+        },
+        {
+          "name": "avg_calculation_467529988195790848",
+          "role": "measure",
+          "sql_type": "DOUBLE",
+          "caption": "AVG(Selected Metric)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:Calculation_467529988195790848:qk]",
+          "hidden": false,
+          "semantic_role": null
+        }
+      ]
+    },
+    {
+      "card_id": "40195db4-6c77-4599-a9a3-3b8978f0c9dd/4",
+      "component_id": "4",
+      "component_type": "visualization",
+      "label": "Map",
+      "worksheet": "Map",
+      "worksheet_id": "976f03f5-0fda-49a7-a543-650ff12c96dd",
+      "query_id": "q_976f03f5-0fda-49a7-a543-650ff12c96dd",
+      "pixels_snapped": {
+        "x": 675.0,
+        "y": 110.0,
+        "w": 517.0,
+        "h": 280.0
+      },
+      "layout_ref": "dashboard_layout.json#/dashboards/0/components/4",
+      "metadata_status": "blocked_missing_data",
+      "highest_level": "sql_schema_bound",
+      "execution_ready": false,
+      "blocked_by": [
+        "missing: ba_reviews.csv",
+        "missing: Countries.csv"
+      ],
+      "output_schema": [
+        {
+          "name": "none_place",
+          "role": "dimension",
+          "sql_type": "VARCHAR",
+          "caption": "Place",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:place:nk]",
+          "hidden": false,
+          "semantic_role": "[Country].[Name]"
+        },
+        {
+          "name": "avg_calculation_467529988195790848",
+          "role": "measure",
+          "sql_type": "DOUBLE",
+          "caption": "AVG(Selected Metric)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:Calculation_467529988195790848:qk]",
+          "hidden": false,
+          "semantic_role": null
+        },
+        {
+          "name": "cnt_ba_reviews_csv_693b5ad7c0cc43c9ab5e245d8fb67e5f",
+          "role": "measure",
+          "sql_type": "BIGINT",
+          "caption": "CNT(ba_reviews.csv)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[__tableau_internal_object_id__].[cnt:ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F:qk]",
+          "hidden": false,
+          "semantic_role": null
+        }
+      ]
+    },
+    {
+      "card_id": "40195db4-6c77-4599-a9a3-3b8978f0c9dd/11",
+      "component_id": "11",
+      "component_type": "visualization",
+      "label": "Aircraft",
+      "worksheet": "Aircraft",
+      "worksheet_id": "4d2a6ba2-e834-45a0-8080-f4c1278774db",
+      "query_id": "q_4d2a6ba2-e834-45a0-8080-f4c1278774db",
+      "pixels_snapped": {
+        "x": 220.0,
+        "y": 395.0,
+        "w": 971.0,
+        "h": 300.0
+      },
+      "layout_ref": "dashboard_layout.json#/dashboards/0/components/11",
+      "metadata_status": "blocked_missing_data",
+      "highest_level": "sql_schema_bound",
+      "execution_ready": false,
+      "blocked_by": [
+        "missing: ba_reviews.csv",
+        "missing: Countries.csv"
+      ],
+      "output_schema": [
+        {
+          "name": "aircraft_group",
+          "role": "dimension",
+          "sql_type": "VARCHAR",
+          "caption": "Aircraft (group)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]",
+          "hidden": false,
+          "semantic_role": null
+        },
+        {
+          "name": "avg_calculation_467529988195790848",
+          "role": "measure",
+          "sql_type": "DOUBLE",
+          "caption": "AVG(Selected Metric)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:Calculation_467529988195790848:qk]",
+          "hidden": false,
+          "semantic_role": null
+        },
+        {
+          "name": "cnt_ba_reviews_csv_693b5ad7c0cc43c9ab5e245d8fb67e5f",
+          "role": "measure",
+          "sql_type": "BIGINT",
+          "caption": "CNT(ba_reviews.csv)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[__tableau_internal_object_id__].[cnt:ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F:qk]",
+          "hidden": false,
+          "semantic_role": null
+        }
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "component_id": "9",
+      "component_type": "parameter_control",
+      "label": "Pick a metric",
+      "filter_id": null,
+      "parameter_id": "[Parameters].[Parameter 1]",
+      "runtime_parameters": [
+        {
+          "name": "p_parameter_1",
+          "kind": "tableau_parameter",
+          "sql_type": "VARCHAR",
+          "default": "Overall Rating",
+          "allowed_values": [
+            "Overall Rating",
+            "Cabin Staff Service",
+            "Entertainment",
+            "Food",
+            "Ground Service",
+            "Seat Comfort",
+            "Value"
+          ],
+          "nullable": false,
+          "owner": "[Parameters].[Parameter 1]",
+          "description": "Tableau parameter 'Pick a metric' (list)"
+        }
+      ],
+      "affects_card_ids": [
+        "40195db4-6c77-4599-a9a3-3b8978f0c9dd/11",
+        "40195db4-6c77-4599-a9a3-3b8978f0c9dd/3",
+        "40195db4-6c77-4599-a9a3-3b8978f0c9dd/4"
+      ],
+      "affects_query_ids": [
+        "q_4d2a6ba2-e834-45a0-8080-f4c1278774db",
+        "q_976f03f5-0fda-49a7-a543-650ff12c96dd",
+        "q_3163908f-5561-470f-bb06-17ca21e3adb6"
+      ]
+    },
+    {
+      "component_id": "5",
+      "component_type": "filter_control",
+      "label": "Month-Trunc(Date)",
+      "filter_id": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:5",
+      "parameter_id": null,
+      "runtime_parameters": [
+        {
+          "name": "f_tmn_date_qk_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": false,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:5",
+          "description": "true = no restriction on MONTH(Date)"
+        },
+        {
+          "name": "f_tmn_date_qk_max",
+          "kind": "range_max",
+          "sql_type": "DATE",
+          "default": "2023-10-01",
+          "allowed_values": null,
+          "nullable": true,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:5",
+          "description": "upper bound for MONTH(Date) (inclusive; null = open)"
+        },
+        {
+          "name": "f_tmn_date_qk_min",
+          "kind": "range_min",
+          "sql_type": "DATE",
+          "default": "2016-03-01",
+          "allowed_values": null,
+          "nullable": true,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:5",
+          "description": "lower bound for MONTH(Date) (inclusive; null = open)"
+        }
+      ],
+      "affects_card_ids": [
+        "40195db4-6c77-4599-a9a3-3b8978f0c9dd/11",
+        "40195db4-6c77-4599-a9a3-3b8978f0c9dd/2",
+        "40195db4-6c77-4599-a9a3-3b8978f0c9dd/3",
+        "40195db4-6c77-4599-a9a3-3b8978f0c9dd/4"
+      ],
+      "affects_query_ids": [
+        "q_4d2a6ba2-e834-45a0-8080-f4c1278774db",
+        "q_976f03f5-0fda-49a7-a543-650ff12c96dd",
+        "q_3163908f-5561-470f-bb06-17ca21e3adb6",
+        "q_f6f09e71-320d-4b2a-9b38-55aa50da48bb"
+      ]
+    },
+    {
+      "component_id": "7",
+      "component_type": "filter_control",
+      "label": "Seat Type",
+      "filter_id": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:3",
+      "parameter_id": null,
+      "runtime_parameters": [
+        {
+          "name": "f_none_seat_type_nk_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": true,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:3",
+          "description": "true = no restriction on Seat Type"
+        },
+        {
+          "name": "f_none_seat_type_nk_values",
+          "kind": "filter_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:3",
+          "description": "selected Seat Type values (exact match)"
+        }
+      ],
+      "affects_card_ids": [
+        "40195db4-6c77-4599-a9a3-3b8978f0c9dd/11",
+        "40195db4-6c77-4599-a9a3-3b8978f0c9dd/2",
+        "40195db4-6c77-4599-a9a3-3b8978f0c9dd/3",
+        "40195db4-6c77-4599-a9a3-3b8978f0c9dd/4"
+      ],
+      "affects_query_ids": [
+        "q_4d2a6ba2-e834-45a0-8080-f4c1278774db",
+        "q_976f03f5-0fda-49a7-a543-650ff12c96dd",
+        "q_3163908f-5561-470f-bb06-17ca21e3adb6",
+        "q_f6f09e71-320d-4b2a-9b38-55aa50da48bb"
+      ]
+    },
+    {
+      "component_id": "6",
+      "component_type": "filter_control",
+      "label": "Traveller Type",
+      "filter_id": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:4",
+      "parameter_id": null,
+      "runtime_parameters": [
+        {
+          "name": "f_none_traveller_type_nk_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": true,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:4",
+          "description": "true = no restriction on Traveller Type"
+        },
+        {
+          "name": "f_none_traveller_type_nk_values",
+          "kind": "filter_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:4",
+          "description": "selected Traveller Type values (exact match)"
+        }
+      ],
+      "affects_card_ids": [
+        "40195db4-6c77-4599-a9a3-3b8978f0c9dd/11",
+        "40195db4-6c77-4599-a9a3-3b8978f0c9dd/2",
+        "40195db4-6c77-4599-a9a3-3b8978f0c9dd/3",
+        "40195db4-6c77-4599-a9a3-3b8978f0c9dd/4"
+      ],
+      "affects_query_ids": [
+        "q_4d2a6ba2-e834-45a0-8080-f4c1278774db",
+        "q_976f03f5-0fda-49a7-a543-650ff12c96dd",
+        "q_3163908f-5561-470f-bb06-17ca21e3adb6",
+        "q_f6f09e71-320d-4b2a-9b38-55aa50da48bb"
+      ]
+    },
+    {
+      "component_id": "8",
+      "component_type": "filter_control",
+      "label": "Aircraft (group)",
+      "filter_id": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:1",
+      "parameter_id": null,
+      "runtime_parameters": [
+        {
+          "name": "f_aircraft_group_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": true,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:1",
+          "description": "true = no restriction on Aircraft (group)"
+        },
+        {
+          "name": "f_aircraft_group_values",
+          "kind": "filter_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:1",
+          "description": "selected Aircraft (group) values (exact match)"
+        }
+      ],
+      "affects_card_ids": [
+        "40195db4-6c77-4599-a9a3-3b8978f0c9dd/11",
+        "40195db4-6c77-4599-a9a3-3b8978f0c9dd/2",
+        "40195db4-6c77-4599-a9a3-3b8978f0c9dd/3",
+        "40195db4-6c77-4599-a9a3-3b8978f0c9dd/4"
+      ],
+      "affects_query_ids": [
+        "q_4d2a6ba2-e834-45a0-8080-f4c1278774db",
+        "q_976f03f5-0fda-49a7-a543-650ff12c96dd",
+        "q_3163908f-5561-470f-bb06-17ca21e3adb6",
+        "q_f6f09e71-320d-4b2a-9b38-55aa50da48bb"
+      ]
+    },
+    {
+      "component_id": "13",
+      "component_type": "filter_control",
+      "label": "Continent",
+      "filter_id": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:2",
+      "parameter_id": null,
+      "runtime_parameters": [
+        {
+          "name": "f_none_continent_nk_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": true,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:2",
+          "description": "true = no restriction on Continent"
+        },
+        {
+          "name": "f_none_continent_nk_values",
+          "kind": "filter_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:2",
+          "description": "selected Continent values (exact match)"
+        }
+      ],
+      "affects_card_ids": [
+        "40195db4-6c77-4599-a9a3-3b8978f0c9dd/11",
+        "40195db4-6c77-4599-a9a3-3b8978f0c9dd/2",
+        "40195db4-6c77-4599-a9a3-3b8978f0c9dd/3",
+        "40195db4-6c77-4599-a9a3-3b8978f0c9dd/4"
+      ],
+      "affects_query_ids": [
+        "q_4d2a6ba2-e834-45a0-8080-f4c1278774db",
+        "q_976f03f5-0fda-49a7-a543-650ff12c96dd",
+        "q_3163908f-5561-470f-bb06-17ca21e3adb6",
+        "q_f6f09e71-320d-4b2a-9b38-55aa50da48bb"
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "action": "[Action1_D25CC4D590C54A01B6CDE1855BCAB3EB]",
+      "caption": "Filter 1 (generated)",
+      "source_card_ids": [
+        "40195db4-6c77-4599-a9a3-3b8978f0c9dd/3"
+      ],
+      "runtime_parameters": [
+        {
+          "name": "a_action1_d25cc4d590c54a01b6cde1855bcab3eb_active",
+          "kind": "action_active",
+          "sql_type": "BOOLEAN",
+          "default": false,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "[Action1_D25CC4D590C54A01B6CDE1855BCAB3EB]",
+          "description": "true while marks are selected on 'Month'"
+        },
+        {
+          "name": "a_action1_d25cc4d590c54a01b6cde1855bcab3eb_values",
+          "kind": "action_values",
+          "sql_type": "DATE[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "[Action1_D25CC4D590C54A01B6CDE1855BCAB3EB]",
+          "description": "selected MONTH(Date) values from 'Month'"
+        }
+      ],
+      "target_card_ids": [
+        "40195db4-6c77-4599-a9a3-3b8978f0c9dd/11",
+        "40195db4-6c77-4599-a9a3-3b8978f0c9dd/2",
+        "40195db4-6c77-4599-a9a3-3b8978f0c9dd/4"
+      ],
+      "target_query_ids": [
+        "q_4d2a6ba2-e834-45a0-8080-f4c1278774db",
+        "q_976f03f5-0fda-49a7-a543-650ff12c96dd",
+        "q_f6f09e71-320d-4b2a-9b38-55aa50da48bb"
+      ],
+      "auto_clear": true
+    },
+    {
+      "action": "[Action2_60AF29553D0E48678329F444BEA25D5C]",
+      "caption": "Filter 2 (generated)",
+      "source_card_ids": [
+        "40195db4-6c77-4599-a9a3-3b8978f0c9dd/4"
+      ],
+      "runtime_parameters": [
+        {
+          "name": "a_action2_60af29553d0e48678329f444bea25d5c_active",
+          "kind": "action_active",
+          "sql_type": "BOOLEAN",
+          "default": false,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "[Action2_60AF29553D0E48678329F444BEA25D5C]",
+          "description": "true while marks are selected on 'Map'"
+        },
+        {
+          "name": "a_action2_60af29553d0e48678329f444bea25d5c_values",
+          "kind": "action_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "[Action2_60AF29553D0E48678329F444BEA25D5C]",
+          "description": "selected Place values from 'Map'"
+        }
+      ],
+      "target_card_ids": [
+        "40195db4-6c77-4599-a9a3-3b8978f0c9dd/11",
+        "40195db4-6c77-4599-a9a3-3b8978f0c9dd/2",
+        "40195db4-6c77-4599-a9a3-3b8978f0c9dd/3"
+      ],
+      "target_query_ids": [
+        "q_4d2a6ba2-e834-45a0-8080-f4c1278774db",
+        "q_3163908f-5561-470f-bb06-17ca21e3adb6",
+        "q_f6f09e71-320d-4b2a-9b38-55aa50da48bb"
+      ],
+      "auto_clear": true
+    },
+    {
+      "action": "[Action3_809D254237F0479284DABC1762A343DB]",
+      "caption": "Filter 3 (generated)",
+      "source_card_ids": [
+        "40195db4-6c77-4599-a9a3-3b8978f0c9dd/11"
+      ],
+      "runtime_parameters": [
+        {
+          "name": "a_action3_809d254237f0479284dabc1762a343db_active",
+          "kind": "action_active",
+          "sql_type": "BOOLEAN",
+          "default": false,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "[Action3_809D254237F0479284DABC1762A343DB]",
+          "description": "true while marks are selected on 'Aircraft'"
+        },
+        {
+          "name": "a_action3_809d254237f0479284dabc1762a343db_values",
+          "kind": "action_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "[Action3_809D254237F0479284DABC1762A343DB]",
+          "description": "selected Aircraft (group) values from 'Aircraft'"
+        }
+      ],
+      "target_card_ids": [
+        "40195db4-6c77-4599-a9a3-3b8978f0c9dd/2",
+        "40195db4-6c77-4599-a9a3-3b8978f0c9dd/3",
+        "40195db4-6c77-4599-a9a3-3b8978f0c9dd/4"
+      ],
+      "target_query_ids": [
+        "q_976f03f5-0fda-49a7-a543-650ff12c96dd",
+        "q_3163908f-5561-470f-bb06-17ca21e3adb6",
+        "q_f6f09e71-320d-4b2a-9b38-55aa50da48bb"
+      ],
+      "auto_clear": true
+    }
+  ]
+}

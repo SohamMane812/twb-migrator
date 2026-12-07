@@ -1,0 +1,200 @@
+{
+  "query_id": "q_11111111-0000-0000-0000-000000000002",
+  "card_id": "22222222-0000-0000-0000-000000000001/12",
+  "workbook_id": "synthetic_sales_semantics",
+  "worksheet": {
+    "id": "11111111-0000-0000-0000-000000000002",
+    "name": "ByMonth"
+  },
+  "status": "ok",
+  "columns": [
+    {
+      "name": "tmn_order_date",
+      "sql_type": "DATE",
+      "json_type": "date",
+      "role": "dimension",
+      "caption": "MONTH(Order Date)",
+      "field_instance": "[federated.syn5].[tmn:order_date:qk]",
+      "hidden": false
+    },
+    {
+      "name": "avg_calculation_picked",
+      "sql_type": "DOUBLE",
+      "json_type": "number",
+      "role": "measure",
+      "caption": "AVG(Picked)",
+      "field_instance": "[federated.syn5].[avg:Calculation_picked:qk]",
+      "hidden": false
+    }
+  ],
+  "rows": [
+    [
+      "2024-01-01",
+      1.5
+    ],
+    [
+      "2024-02-01",
+      4.0
+    ],
+    [
+      "2024-03-01",
+      2.5
+    ]
+  ],
+  "row_count": 3,
+  "offset": 0,
+  "limit": 1000,
+  "has_more": false,
+  "next_offset": null,
+  "parameters": {
+    "effective": {
+      "p_parameter_1": "Quantity",
+      "f_none_segment_nk_all": true,
+      "f_none_segment_nk_values": [],
+      "f_tmn_order_date_qk_all": false,
+      "f_tmn_order_date_qk_min": "2024-01-01",
+      "f_tmn_order_date_qk_max": "2024-03-01",
+      "f_none_zone_nk_all": true,
+      "f_none_zone_nk_values": [],
+      "f_product_group_all": true,
+      "f_product_group_values": [],
+      "a_actionregion_1_active": false,
+      "a_actionregion_1_values": []
+    },
+    "supplied": [
+      "p_parameter_1"
+    ],
+    "defaulted": [
+      "a_actionregion_1_active",
+      "a_actionregion_1_values",
+      "f_none_segment_nk_all",
+      "f_none_segment_nk_values",
+      "f_none_zone_nk_all",
+      "f_none_zone_nk_values",
+      "f_product_group_all",
+      "f_product_group_values",
+      "f_tmn_order_date_qk_all",
+      "f_tmn_order_date_qk_max",
+      "f_tmn_order_date_qk_min"
+    ]
+  },
+  "filters": [
+    {
+      "filter_id": "shared:federated.syn5:1",
+      "kind": "categorical",
+      "scope": "datasource",
+      "field": "Segment",
+      "active": false,
+      "runtime_parameters": [
+        "f_none_segment_nk_all",
+        "f_none_segment_nk_values"
+      ],
+      "values": {
+        "f_none_segment_nk_all": true,
+        "f_none_segment_nk_values": []
+      }
+    },
+    {
+      "filter_id": "shared:federated.syn5:2",
+      "kind": "date_range",
+      "scope": "datasource",
+      "field": "MONTH(Order Date)",
+      "active": true,
+      "runtime_parameters": [
+        "f_tmn_order_date_qk_all",
+        "f_tmn_order_date_qk_min",
+        "f_tmn_order_date_qk_max"
+      ],
+      "values": {
+        "f_tmn_order_date_qk_all": false,
+        "f_tmn_order_date_qk_min": "2024-01-01",
+        "f_tmn_order_date_qk_max": "2024-03-01"
+      }
+    },
+    {
+      "filter_id": "shared:federated.syn5:3",
+      "kind": "categorical",
+      "scope": "datasource",
+      "field": "Zone",
+      "active": false,
+      "runtime_parameters": [
+        "f_none_zone_nk_all",
+        "f_none_zone_nk_values"
+      ],
+      "values": {
+        "f_none_zone_nk_all": true,
+        "f_none_zone_nk_values": []
+      }
+    },
+    {
+      "filter_id": "shared:federated.syn5:4",
+      "kind": "categorical",
+      "scope": "datasource",
+      "field": "Product (group)",
+      "active": false,
+      "runtime_parameters": [
+        "f_product_group_all",
+        "f_product_group_values"
+      ],
+      "values": {
+        "f_product_group_all": true,
+        "f_product_group_values": []
+      }
+    },
+    {
+      "filter_id": "[ActionRegion_1]",
+      "kind": "action",
+      "scope": "action",
+      "field": "Region",
+      "active": false,
+      "runtime_parameters": [
+        "a_actionregion_1_active",
+        "a_actionregion_1_values"
+      ],
+      "values": {
+        "a_actionregion_1_active": false,
+        "a_actionregion_1_values": []
+      }
+    }
+  ],
+  "measure_names": [],
+  "client_side": [],
+  "data_provenance": {
+    "label": "synthetic-fixture",
+    "synthetic": true,
+    "statement": "SYNTHETIC test data: hand-written rows for engine testing; not data from any real workbook.",
+    "sources": [
+      {
+        "table": "orders.csv",
+        "rows": 7,
+        "sha256": "9707fa902acc6a567da1424d08add828fc64d548d3458be73deec1641d7a3739",
+        "date_formats": {
+          "order_date": "%Y-%m-%d"
+        }
+      },
+      {
+        "table": "regions.csv",
+        "rows": 4,
+        "sha256": "757cd19adb88de8f9a98e0f948558857a93f198df43fac895e2ac3dba0c8ef58",
+        "date_formats": {}
+      }
+    ],
+    "tableau_snapshot": {
+      "extract_update_time": null,
+      "results_validated_against_snapshot": false,
+      "note": "No Tableau extract snapshot is recorded; results have not been compared with Tableau."
+    }
+  },
+  "diagnostics": [
+    {
+      "code": "RELATIONSHIP_FILTER_UNVERIFIED",
+      "severity": "warning",
+      "message": "Filter on regions_csv reaches orders_csv through relationship [region]=[Region] (semi-join). Key matching is exact; base rows without a match are excluded only while the filter is restricted."
+    },
+    {
+      "code": "DEFAULT_SORT_ASSUMED",
+      "severity": "info",
+      "message": "Dimensions ['tmn_order_date'] are ordered ascending with NULLs last; Tableau's exact default order (and NULL placement) is not verified."
+    }
+  ]
+}

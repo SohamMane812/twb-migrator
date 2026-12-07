@@ -1,0 +1,14 @@
+Sales  [fixed 1000x600px]  geometry in raw Tableau units (0..100000)
+├─ #1   container                                     x=0      y=0      w=100000 h=100000  /workbook/dashboards/dashboard/zones/zone[1]
+│  └─ #2   container          horizontal                 x=0      y=0      w=100000 h=100000  /workbook/dashboards/dashboard/zones/zone[1]/zone
+│     ├─ #3   container          vertical                   x=0      y=0      w=20000  h=100000  /workbook/dashboards/dashboard/zones/zone[1]/zone/zone[1]
+│     │  ├─ #20  parameter_control  Parameter 1                x=0      y=0      w=20000  h=25000   /workbook/dashboards/dashboard/zones/zone[1]/zone/zone[1]/zone[1]
+│     │  ├─ #21  filter_control     none:segment:nk            x=0      y=25000  w=20000  h=25000   /workbook/dashboards/dashboard/zones/zone[1]/zone/zone[1]/zone[2]
+│     │  ├─ #22  filter_control     tmn:order_date:qk          x=0      y=50000  w=20000  h=25000   /workbook/dashboards/dashboard/zones/zone[1]/zone/zone[1]/zone[3]
+│     │  └─ #23  filter_control     none:Zone:nk               x=0      y=75000  w=20000  h=25000   /workbook/dashboards/dashboard/zones/zone[1]/zone/zone[1]/zone[4]
+│     └─ #4   container          vertical                   x=20000  y=0      w=80000  h=100000  /workbook/dashboards/dashboard/zones/zone[1]/zone/zone[2]
+│        ├─ #10  visualization      Kpis                       x=20000  y=0      w=80000  h=20000   /workbook/dashboards/dashboard/zones/zone[1]/zone/zone[2]/zone[1]
+│        ├─ #11  visualization      ByRegion                   x=20000  y=20000  w=80000  h=40000   /workbook/dashboards/dashboard/zones/zone[1]/zone/zone[2]/zone[2]
+│        └─ #12  visualization      ByMonth                    x=20000  y=60000  w=80000  h=40000   /workbook/dashboards/dashboard/zones/zone[1]/zone/zone[2]/zone[3]
+├─ #13  visualization      ByGroup                    x=70000  y=80000  w=30000  h=20000   /workbook/dashboards/dashboard/zones/zone[2]
+└─ #14  visualization      Ranked                     x=0      y=85000  w=20000  h=15000   /workbook/dashboards/dashboard/zones/zone[3]

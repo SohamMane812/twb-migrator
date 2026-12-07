@@ -1,0 +1,912 @@
+{
+  "schema_version": "0.1.0",
+  "generator": "twb-migrator/extractor 0.1.0",
+  "source": {
+    "file": "British Airways Reviews.twb",
+    "sha256": "c42dc5e0e6eedeb3c6c83a49df18c6e17020e0cc49c7e8a5e519c5c288dd577d",
+    "bytes": 173236,
+    "tableau_version": "18.1",
+    "original_version": "18.1",
+    "source_build": "2024.3.0 (20243.24.1010.1014)",
+    "source_platform": "win"
+  },
+  "dashboards": [
+    {
+      "name": "Dashboard 1",
+      "size": {
+        "sizing_mode": "fixed",
+        "width_px": 1200,
+        "height_px": 700,
+        "attributes": {
+          "maxheight": "700",
+          "maxwidth": "1200",
+          "minheight": "700",
+          "minwidth": "1200",
+          "sizing-mode": "fixed"
+        }
+      },
+      "root_zone_ids": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "10",
+        "11",
+        "12"
+      ],
+      "zones": {
+        "1": {
+          "zone_id": "1",
+          "kind": "text",
+          "role": "text",
+          "category": "decoration",
+          "parent_id": null,
+          "children": [],
+          "depth": 0,
+          "order": 0,
+          "worksheet": null,
+          "show_title": null,
+          "control_field": null,
+          "control_mode": null,
+          "control_sheet": null,
+          "linked_filter_id": null,
+          "linked_filter_scope": null,
+          "linked_parameter_id": null,
+          "container_orientation": null,
+          "layout": {
+            "raw": {
+              "x": 0.0,
+              "y": 0.0,
+              "w": 16667.0,
+              "h": 14286.0
+            },
+            "coordinate_scale": 100000
+          },
+          "style": {
+            "border-color": "#000000",
+            "border-style": "none",
+            "border-width": "0",
+            "background-color": "#013220"
+          },
+          "style_sources": [
+            {
+              "xpath": "/workbook/dashboards/dashboard/zones/zone[1]/zone-style/format[1]",
+              "line": 2657
+            },
+            {
+              "xpath": "/workbook/dashboards/dashboard/zones/zone[1]/zone-style/format[2]",
+              "line": 2658
+            },
+            {
+              "xpath": "/workbook/dashboards/dashboard/zones/zone[1]/zone-style/format[3]",
+              "line": 2659
+            },
+            {
+              "xpath": "/workbook/dashboards/dashboard/zones/zone[1]/zone-style/format[4]",
+              "line": 2660
+            }
+          ],
+          "text": {
+            "text": "British Airways Reviews",
+            "runs": [
+              {
+                "text": "British Airways Reviews",
+                "attributes": {
+                  "bold": "true",
+                  "fontalignment": "1",
+                  "fontcolor": "#ffffff",
+                  "fontsize": "18"
+                }
+              }
+            ],
+            "field_refs": [],
+            "source": {
+              "xpath": "/workbook/dashboards/dashboard/zones/zone[1]/formatted-text",
+              "line": 2653
+            }
+          },
+          "attributes": {
+            "forceUpdate": "true",
+            "h": "14286",
+            "id": "1",
+            "type-v2": "text",
+            "w": "16667",
+            "x": "0",
+            "y": "0"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[1]",
+            "line": 2652
+          }
+        },
+        "2": {
+          "zone_id": "2",
+          "kind": "worksheet",
+          "role": "visualization",
+          "category": "card",
+          "parent_id": null,
+          "children": [],
+          "depth": 0,
+          "order": 1,
+          "worksheet": "summary",
+          "show_title": false,
+          "control_field": null,
+          "control_mode": null,
+          "control_sheet": null,
+          "linked_filter_id": null,
+          "linked_filter_scope": null,
+          "linked_parameter_id": null,
+          "container_orientation": null,
+          "layout": {
+            "raw": {
+              "x": 16667.0,
+              "y": 0.0,
+              "w": 83250.0,
+              "h": 14286.0
+            },
+            "coordinate_scale": 100000
+          },
+          "style": {},
+          "style_sources": [],
+          "text": null,
+          "attributes": {
+            "h": "14286",
+            "id": "2",
+            "name": "summary",
+            "show-title": "false",
+            "w": "83250",
+            "x": "16667",
+            "y": "0"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[2]",
+            "line": 2663
+          }
+        },
+        "3": {
+          "zone_id": "3",
+          "kind": "worksheet",
+          "role": "visualization",
+          "category": "card",
+          "parent_id": null,
+          "children": [],
+          "depth": 0,
+          "order": 2,
+          "worksheet": "Month",
+          "show_title": null,
+          "control_field": null,
+          "control_mode": null,
+          "control_sheet": null,
+          "linked_filter_id": null,
+          "linked_filter_scope": null,
+          "linked_parameter_id": null,
+          "container_orientation": null,
+          "layout": {
+            "raw": {
+              "x": 18333.0,
+              "y": 15714.0,
+              "w": 37000.0,
+              "h": 40000.0
+            },
+            "coordinate_scale": 100000
+          },
+          "style": {},
+          "style_sources": [],
+          "text": null,
+          "attributes": {
+            "h": "40000",
+            "id": "3",
+            "name": "Month",
+            "w": "37000",
+            "x": "18333",
+            "y": "15714"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[3]",
+            "line": 2664
+          }
+        },
+        "4": {
+          "zone_id": "4",
+          "kind": "worksheet",
+          "role": "visualization",
+          "category": "card",
+          "parent_id": null,
+          "children": [],
+          "depth": 0,
+          "order": 3,
+          "worksheet": "Map",
+          "show_title": null,
+          "control_field": null,
+          "control_mode": null,
+          "control_sheet": null,
+          "linked_filter_id": null,
+          "linked_filter_scope": null,
+          "linked_parameter_id": null,
+          "container_orientation": null,
+          "layout": {
+            "raw": {
+              "x": 56250.0,
+              "y": 15714.0,
+              "w": 43083.0,
+              "h": 40000.0
+            },
+            "coordinate_scale": 100000
+          },
+          "style": {},
+          "style_sources": [],
+          "text": null,
+          "attributes": {
+            "h": "40000",
+            "id": "4",
+            "name": "Map",
+            "w": "43083",
+            "x": "56250",
+            "y": "15714"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[4]",
+            "line": 2665
+          }
+        },
+        "10": {
+          "zone_id": "10",
+          "kind": "layout-flow",
+          "role": "container",
+          "category": "layout",
+          "parent_id": null,
+          "children": [
+            "9",
+            "5",
+            "7",
+            "6",
+            "8",
+            "13"
+          ],
+          "depth": 0,
+          "order": 4,
+          "worksheet": null,
+          "show_title": null,
+          "control_field": null,
+          "control_mode": null,
+          "control_sheet": null,
+          "linked_filter_id": null,
+          "linked_filter_scope": null,
+          "linked_parameter_id": null,
+          "container_orientation": "vertical",
+          "layout": {
+            "raw": {
+              "x": 0.0,
+              "y": 14571.0,
+              "w": 16667.0,
+              "h": 85000.0
+            },
+            "coordinate_scale": 100000
+          },
+          "style": {},
+          "style_sources": [],
+          "text": null,
+          "attributes": {
+            "h": "85000",
+            "id": "10",
+            "param": "vert",
+            "type-v2": "layout-flow",
+            "w": "16667",
+            "x": "0",
+            "y": "14571"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[5]",
+            "line": 2666
+          }
+        },
+        "9": {
+          "zone_id": "9",
+          "kind": "paramctrl",
+          "role": "parameter_control",
+          "category": "control",
+          "parent_id": "10",
+          "children": [],
+          "depth": 1,
+          "order": 0,
+          "worksheet": null,
+          "show_title": null,
+          "control_field": {
+            "raw": "[Parameters].[Parameter 1]",
+            "datasource": "Parameters",
+            "instance": "Parameter 1",
+            "field": "Parameter 1",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": null
+          },
+          "control_mode": "list",
+          "control_sheet": null,
+          "linked_filter_id": null,
+          "linked_filter_scope": null,
+          "linked_parameter_id": "[Parameters].[Parameter 1]",
+          "container_orientation": null,
+          "layout": {
+            "raw": {
+              "x": 0.0,
+              "y": 14571.0,
+              "w": 16667.0,
+              "h": 19047.0
+            },
+            "coordinate_scale": 100000
+          },
+          "style": {
+            "border-color": "#000000",
+            "border-style": "none",
+            "border-width": "0",
+            "margin": "4"
+          },
+          "style_sources": [
+            {
+              "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[1]/zone-style/format[1]",
+              "line": 2669
+            },
+            {
+              "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[1]/zone-style/format[2]",
+              "line": 2670
+            },
+            {
+              "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[1]/zone-style/format[3]",
+              "line": 2671
+            },
+            {
+              "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[1]/zone-style/format[4]",
+              "line": 2672
+            }
+          ],
+          "text": null,
+          "attributes": {
+            "h": "19047",
+            "id": "9",
+            "mode": "list",
+            "param": "[Parameters].[Parameter 1]",
+            "type-v2": "paramctrl",
+            "w": "16667",
+            "x": "0",
+            "y": "14571"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[1]",
+            "line": 2667
+          }
+        },
+        "5": {
+          "zone_id": "5",
+          "kind": "filter",
+          "role": "filter_control",
+          "category": "control",
+          "parent_id": "10",
+          "children": [],
+          "depth": 1,
+          "order": 1,
+          "worksheet": null,
+          "show_title": null,
+          "control_field": {
+            "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[tmn:date:qk]",
+            "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+            "instance": "tmn:date:qk",
+            "field": "date",
+            "derivation_code": "tmn",
+            "derivation": "Month-Trunc",
+            "type_code": "qk",
+            "role_type": "quantitative",
+            "is_table_object": false,
+            "special": null
+          },
+          "control_mode": null,
+          "control_sheet": "Map",
+          "linked_filter_id": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:5",
+          "linked_filter_scope": "datasource",
+          "linked_parameter_id": null,
+          "container_orientation": null,
+          "layout": {
+            "raw": {
+              "x": 0.0,
+              "y": 33618.0,
+              "w": 16667.0,
+              "h": 10429.0
+            },
+            "coordinate_scale": 100000
+          },
+          "style": {
+            "border-color": "#000000",
+            "border-style": "none",
+            "border-width": "0",
+            "margin": "4"
+          },
+          "style_sources": [
+            {
+              "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[2]/zone-style/format[1]",
+              "line": 2677
+            },
+            {
+              "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[2]/zone-style/format[2]",
+              "line": 2678
+            },
+            {
+              "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[2]/zone-style/format[3]",
+              "line": 2679
+            },
+            {
+              "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[2]/zone-style/format[4]",
+              "line": 2680
+            }
+          ],
+          "text": null,
+          "attributes": {
+            "h": "10429",
+            "id": "5",
+            "name": "Map",
+            "param": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[tmn:date:qk]",
+            "show-domain": "false",
+            "show-null-ctrls": "false",
+            "type-v2": "filter",
+            "w": "16667",
+            "x": "0",
+            "y": "33618"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[2]",
+            "line": 2675
+          }
+        },
+        "7": {
+          "zone_id": "7",
+          "kind": "filter",
+          "role": "filter_control",
+          "category": "control",
+          "parent_id": "10",
+          "children": [],
+          "depth": 1,
+          "order": 2,
+          "worksheet": null,
+          "show_title": null,
+          "control_field": {
+            "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:seat_type:nk]",
+            "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+            "instance": "none:seat_type:nk",
+            "field": "seat_type",
+            "derivation_code": "none",
+            "derivation": "None",
+            "type_code": "nk",
+            "role_type": "nominal",
+            "is_table_object": false,
+            "special": null
+          },
+          "control_mode": "radiolist",
+          "control_sheet": "Map",
+          "linked_filter_id": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:3",
+          "linked_filter_scope": "datasource",
+          "linked_parameter_id": null,
+          "container_orientation": null,
+          "layout": {
+            "raw": {
+              "x": 0.0,
+              "y": 44047.0,
+              "w": 16667.0,
+              "h": 19047.0
+            },
+            "coordinate_scale": 100000
+          },
+          "style": {
+            "border-color": "#000000",
+            "border-style": "none",
+            "border-width": "0",
+            "margin": "4"
+          },
+          "style_sources": [
+            {
+              "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[3]/zone-style/format[1]",
+              "line": 2685
+            },
+            {
+              "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[3]/zone-style/format[2]",
+              "line": 2686
+            },
+            {
+              "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[3]/zone-style/format[3]",
+              "line": 2687
+            },
+            {
+              "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[3]/zone-style/format[4]",
+              "line": 2688
+            }
+          ],
+          "text": null,
+          "attributes": {
+            "h": "19047",
+            "id": "7",
+            "mode": "radiolist",
+            "name": "Map",
+            "param": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:seat_type:nk]",
+            "type-v2": "filter",
+            "w": "16667",
+            "x": "0",
+            "y": "44047"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[3]",
+            "line": 2683
+          }
+        },
+        "6": {
+          "zone_id": "6",
+          "kind": "filter",
+          "role": "filter_control",
+          "category": "control",
+          "parent_id": "10",
+          "children": [],
+          "depth": 1,
+          "order": 3,
+          "worksheet": null,
+          "show_title": null,
+          "control_field": {
+            "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:traveller_type:nk]",
+            "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+            "instance": "none:traveller_type:nk",
+            "field": "traveller_type",
+            "derivation_code": "none",
+            "derivation": "None",
+            "type_code": "nk",
+            "role_type": "nominal",
+            "is_table_object": false,
+            "special": null
+          },
+          "control_mode": "radiolist",
+          "control_sheet": "Map",
+          "linked_filter_id": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:4",
+          "linked_filter_scope": "datasource",
+          "linked_parameter_id": null,
+          "container_orientation": null,
+          "layout": {
+            "raw": {
+              "x": 0.0,
+              "y": 63094.0,
+              "w": 16667.0,
+              "h": 19047.0
+            },
+            "coordinate_scale": 100000
+          },
+          "style": {
+            "border-color": "#000000",
+            "border-style": "none",
+            "border-width": "0",
+            "margin": "4"
+          },
+          "style_sources": [
+            {
+              "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[4]/zone-style/format[1]",
+              "line": 2693
+            },
+            {
+              "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[4]/zone-style/format[2]",
+              "line": 2694
+            },
+            {
+              "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[4]/zone-style/format[3]",
+              "line": 2695
+            },
+            {
+              "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[4]/zone-style/format[4]",
+              "line": 2696
+            }
+          ],
+          "text": null,
+          "attributes": {
+            "h": "19047",
+            "id": "6",
+            "mode": "radiolist",
+            "name": "Map",
+            "param": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:traveller_type:nk]",
+            "type-v2": "filter",
+            "w": "16667",
+            "x": "0",
+            "y": "63094"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[4]",
+            "line": 2691
+          }
+        },
+        "8": {
+          "zone_id": "8",
+          "kind": "filter",
+          "role": "filter_control",
+          "category": "control",
+          "parent_id": "10",
+          "children": [],
+          "depth": 1,
+          "order": 4,
+          "worksheet": null,
+          "show_title": null,
+          "control_field": {
+            "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]",
+            "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+            "instance": "Aircraft (group)",
+            "field": "Aircraft (group)",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": null
+          },
+          "control_mode": "dropdown",
+          "control_sheet": "Map",
+          "linked_filter_id": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:1",
+          "linked_filter_scope": "datasource",
+          "linked_parameter_id": null,
+          "container_orientation": null,
+          "layout": {
+            "raw": {
+              "x": 0.0,
+              "y": 82141.0,
+              "w": 16667.0,
+              "h": 8714.0
+            },
+            "coordinate_scale": 100000
+          },
+          "style": {
+            "border-color": "#000000",
+            "border-style": "none",
+            "border-width": "0",
+            "margin": "4"
+          },
+          "style_sources": [
+            {
+              "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[5]/zone-style/format[1]",
+              "line": 2701
+            },
+            {
+              "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[5]/zone-style/format[2]",
+              "line": 2702
+            },
+            {
+              "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[5]/zone-style/format[3]",
+              "line": 2703
+            },
+            {
+              "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[5]/zone-style/format[4]",
+              "line": 2704
+            }
+          ],
+          "text": null,
+          "attributes": {
+            "h": "8714",
+            "id": "8",
+            "mode": "dropdown",
+            "name": "Map",
+            "param": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]",
+            "type-v2": "filter",
+            "w": "16667",
+            "x": "0",
+            "y": "82141"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[5]",
+            "line": 2699
+          }
+        },
+        "13": {
+          "zone_id": "13",
+          "kind": "filter",
+          "role": "filter_control",
+          "category": "control",
+          "parent_id": "10",
+          "children": [],
+          "depth": 1,
+          "order": 5,
+          "worksheet": null,
+          "show_title": null,
+          "control_field": {
+            "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:Continent:nk]",
+            "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+            "instance": "none:Continent:nk",
+            "field": "Continent",
+            "derivation_code": "none",
+            "derivation": "None",
+            "type_code": "nk",
+            "role_type": "nominal",
+            "is_table_object": false,
+            "special": null
+          },
+          "control_mode": "dropdown",
+          "control_sheet": "Map",
+          "linked_filter_id": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:2",
+          "linked_filter_scope": "datasource",
+          "linked_parameter_id": null,
+          "container_orientation": null,
+          "layout": {
+            "raw": {
+              "x": 0.0,
+              "y": 90855.0,
+              "w": 16667.0,
+              "h": 8716.0
+            },
+            "coordinate_scale": 100000
+          },
+          "style": {
+            "border-color": "#000000",
+            "border-style": "none",
+            "border-width": "0",
+            "margin": "4"
+          },
+          "style_sources": [
+            {
+              "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[6]/zone-style/format[1]",
+              "line": 2709
+            },
+            {
+              "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[6]/zone-style/format[2]",
+              "line": 2710
+            },
+            {
+              "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[6]/zone-style/format[3]",
+              "line": 2711
+            },
+            {
+              "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[6]/zone-style/format[4]",
+              "line": 2712
+            }
+          ],
+          "text": null,
+          "attributes": {
+            "h": "8716",
+            "id": "13",
+            "mode": "dropdown",
+            "name": "Map",
+            "param": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:Continent:nk]",
+            "type-v2": "filter",
+            "values": "database",
+            "w": "16667",
+            "x": "0",
+            "y": "90855"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[6]",
+            "line": 2707
+          }
+        },
+        "11": {
+          "zone_id": "11",
+          "kind": "worksheet",
+          "role": "visualization",
+          "category": "card",
+          "parent_id": null,
+          "children": [],
+          "depth": 0,
+          "order": 5,
+          "worksheet": "Aircraft",
+          "show_title": null,
+          "control_field": null,
+          "control_mode": null,
+          "control_sheet": null,
+          "linked_filter_id": null,
+          "linked_filter_scope": null,
+          "linked_parameter_id": null,
+          "container_orientation": null,
+          "layout": {
+            "raw": {
+              "x": 18333.0,
+              "y": 56429.0,
+              "w": 80917.0,
+              "h": 42857.0
+            },
+            "coordinate_scale": 100000
+          },
+          "style": {},
+          "style_sources": [],
+          "text": null,
+          "attributes": {
+            "h": "42857",
+            "id": "11",
+            "name": "Aircraft",
+            "w": "80917",
+            "x": "18333",
+            "y": "56429"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[6]",
+            "line": 2716
+          }
+        },
+        "12": {
+          "zone_id": "12",
+          "kind": "empty",
+          "role": "spacer",
+          "category": "layout",
+          "parent_id": null,
+          "children": [],
+          "depth": 0,
+          "order": 6,
+          "worksheet": null,
+          "show_title": null,
+          "control_field": null,
+          "control_mode": null,
+          "control_sheet": null,
+          "linked_filter_id": null,
+          "linked_filter_scope": null,
+          "linked_parameter_id": null,
+          "container_orientation": null,
+          "layout": {
+            "raw": {
+              "x": 16667.0,
+              "y": 14286.0,
+              "w": 250.0,
+              "h": 85714.0
+            },
+            "coordinate_scale": 100000
+          },
+          "style": {
+            "border-color": "#000000",
+            "border-style": "none",
+            "border-width": "0",
+            "background-color": "#013220"
+          },
+          "style_sources": [
+            {
+              "xpath": "/workbook/dashboards/dashboard/zones/zone[7]/zone-style/format[1]",
+              "line": 2719
+            },
+            {
+              "xpath": "/workbook/dashboards/dashboard/zones/zone[7]/zone-style/format[2]",
+              "line": 2720
+            },
+            {
+              "xpath": "/workbook/dashboards/dashboard/zones/zone[7]/zone-style/format[3]",
+              "line": 2721
+            },
+            {
+              "xpath": "/workbook/dashboards/dashboard/zones/zone[7]/zone-style/format[4]",
+              "line": 2722
+            }
+          ],
+          "text": null,
+          "attributes": {
+            "h": "85714",
+            "id": "12",
+            "type-v2": "empty",
+            "w": "250",
+            "x": "16667",
+            "y": "14286"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[7]",
+            "line": 2717
+          }
+        }
+      },
+      "datasources": [
+        "Parameters",
+        "federated.1pcnwoo1g4pvph10ksfk00hadk1e"
+      ],
+      "viewpoints": {
+        "Aircraft": {
+          "zoom": "entire-view"
+        },
+        "Map": {
+          "zoom": "entire-view"
+        },
+        "Month": {
+          "zoom": "entire-view"
+        },
+        "summary": {
+          "zoom": "entire-view"
+        }
+      },
+      "uuid": "40195db4-6c77-4599-a9a3-3b8978f0c9dd",
+      "source": {
+        "xpath": "/workbook/dashboards/dashboard",
+        "line": 2472
+      }
+    }
+  ]
+}

@@ -1,0 +1,992 @@
+{
+  "schema_version": "0.3.0",
+  "source": {
+    "file": "British Airways Reviews.twb",
+    "sha256": "c42dc5e0e6eedeb3c6c83a49df18c6e17020e0cc49c7e8a5e519c5c288dd577d",
+    "bytes": 173236,
+    "tableau_version": "18.1",
+    "original_version": "18.1",
+    "source_build": "2024.3.0 (20243.24.1010.1014)",
+    "source_platform": "win"
+  },
+  "dialect": "duckdb",
+  "parameters": [
+    {
+      "name": "a_action1_d25cc4d590c54a01b6cde1855bcab3eb_active",
+      "kind": "action_active",
+      "sql_type": "BOOLEAN",
+      "default": false,
+      "allowed_values": null,
+      "nullable": false,
+      "owner": "[Action1_D25CC4D590C54A01B6CDE1855BCAB3EB]",
+      "description": "true while marks are selected on 'Month'"
+    },
+    {
+      "name": "a_action1_d25cc4d590c54a01b6cde1855bcab3eb_values",
+      "kind": "action_values",
+      "sql_type": "DATE[]",
+      "default": [],
+      "allowed_values": null,
+      "nullable": false,
+      "owner": "[Action1_D25CC4D590C54A01B6CDE1855BCAB3EB]",
+      "description": "selected MONTH(Date) values from 'Month'"
+    },
+    {
+      "name": "a_action2_60af29553d0e48678329f444bea25d5c_active",
+      "kind": "action_active",
+      "sql_type": "BOOLEAN",
+      "default": false,
+      "allowed_values": null,
+      "nullable": false,
+      "owner": "[Action2_60AF29553D0E48678329F444BEA25D5C]",
+      "description": "true while marks are selected on 'Map'"
+    },
+    {
+      "name": "a_action2_60af29553d0e48678329f444bea25d5c_values",
+      "kind": "action_values",
+      "sql_type": "VARCHAR[]",
+      "default": [],
+      "allowed_values": null,
+      "nullable": false,
+      "owner": "[Action2_60AF29553D0E48678329F444BEA25D5C]",
+      "description": "selected Place values from 'Map'"
+    },
+    {
+      "name": "a_action3_809d254237f0479284dabc1762a343db_active",
+      "kind": "action_active",
+      "sql_type": "BOOLEAN",
+      "default": false,
+      "allowed_values": null,
+      "nullable": false,
+      "owner": "[Action3_809D254237F0479284DABC1762A343DB]",
+      "description": "true while marks are selected on 'Aircraft'"
+    },
+    {
+      "name": "a_action3_809d254237f0479284dabc1762a343db_values",
+      "kind": "action_values",
+      "sql_type": "VARCHAR[]",
+      "default": [],
+      "allowed_values": null,
+      "nullable": false,
+      "owner": "[Action3_809D254237F0479284DABC1762A343DB]",
+      "description": "selected Aircraft (group) values from 'Aircraft'"
+    },
+    {
+      "name": "f_aircraft_group_all",
+      "kind": "filter_all",
+      "sql_type": "BOOLEAN",
+      "default": true,
+      "allowed_values": null,
+      "nullable": false,
+      "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:1",
+      "description": "true = no restriction on Aircraft (group)"
+    },
+    {
+      "name": "f_aircraft_group_values",
+      "kind": "filter_values",
+      "sql_type": "VARCHAR[]",
+      "default": [],
+      "allowed_values": null,
+      "nullable": false,
+      "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:1",
+      "description": "selected Aircraft (group) values (exact match)"
+    },
+    {
+      "name": "f_none_continent_nk_all",
+      "kind": "filter_all",
+      "sql_type": "BOOLEAN",
+      "default": true,
+      "allowed_values": null,
+      "nullable": false,
+      "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:2",
+      "description": "true = no restriction on Continent"
+    },
+    {
+      "name": "f_none_continent_nk_values",
+      "kind": "filter_values",
+      "sql_type": "VARCHAR[]",
+      "default": [],
+      "allowed_values": null,
+      "nullable": false,
+      "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:2",
+      "description": "selected Continent values (exact match)"
+    },
+    {
+      "name": "f_none_seat_type_nk_all",
+      "kind": "filter_all",
+      "sql_type": "BOOLEAN",
+      "default": true,
+      "allowed_values": null,
+      "nullable": false,
+      "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:3",
+      "description": "true = no restriction on Seat Type"
+    },
+    {
+      "name": "f_none_seat_type_nk_values",
+      "kind": "filter_values",
+      "sql_type": "VARCHAR[]",
+      "default": [],
+      "allowed_values": null,
+      "nullable": false,
+      "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:3",
+      "description": "selected Seat Type values (exact match)"
+    },
+    {
+      "name": "f_none_traveller_type_nk_all",
+      "kind": "filter_all",
+      "sql_type": "BOOLEAN",
+      "default": true,
+      "allowed_values": null,
+      "nullable": false,
+      "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:4",
+      "description": "true = no restriction on Traveller Type"
+    },
+    {
+      "name": "f_none_traveller_type_nk_values",
+      "kind": "filter_values",
+      "sql_type": "VARCHAR[]",
+      "default": [],
+      "allowed_values": null,
+      "nullable": false,
+      "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:4",
+      "description": "selected Traveller Type values (exact match)"
+    },
+    {
+      "name": "f_tmn_date_qk_all",
+      "kind": "filter_all",
+      "sql_type": "BOOLEAN",
+      "default": false,
+      "allowed_values": null,
+      "nullable": false,
+      "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:5",
+      "description": "true = no restriction on MONTH(Date)"
+    },
+    {
+      "name": "f_tmn_date_qk_max",
+      "kind": "range_max",
+      "sql_type": "DATE",
+      "default": "2023-10-01",
+      "allowed_values": null,
+      "nullable": true,
+      "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:5",
+      "description": "upper bound for MONTH(Date) (inclusive; null = open)"
+    },
+    {
+      "name": "f_tmn_date_qk_min",
+      "kind": "range_min",
+      "sql_type": "DATE",
+      "default": "2016-03-01",
+      "allowed_values": null,
+      "nullable": true,
+      "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:5",
+      "description": "lower bound for MONTH(Date) (inclusive; null = open)"
+    },
+    {
+      "name": "p_parameter_1",
+      "kind": "tableau_parameter",
+      "sql_type": "VARCHAR",
+      "default": "Overall Rating",
+      "allowed_values": [
+        "Overall Rating",
+        "Cabin Staff Service",
+        "Entertainment",
+        "Food",
+        "Ground Service",
+        "Seat Comfort",
+        "Value"
+      ],
+      "nullable": false,
+      "owner": "[Parameters].[Parameter 1]",
+      "description": "Tableau parameter 'Pick a metric' (list)"
+    }
+  ],
+  "queries": [
+    {
+      "sql_id": "sql_4d2a6ba2-e834-45a0-8080-f4c1278774db",
+      "query_id": "q_4d2a6ba2-e834-45a0-8080-f4c1278774db",
+      "dialect": "duckdb",
+      "sql": "SELECT\n  (\n    CASE\n      WHEN \"ba_reviews_csv\".\"aircraft\" IN (\n        '777',\n        '777-300 and A320',\n        '787',\n        'A19',\n        'A219',\n        'A230',\n        'A318',\n        'A319 / A380 / Boeing 737',\n        'A319 / Boeing 747',\n        'A319 / Boeing 747-400',\n        'A319 / Boeing 777',\n        'A319 / Boeing 787-8',\n        'A319 / Boeing 787-9',\n        'A319 / Boeing 789',\n        'A319 / Boeing777',\n        'A319/320',\n        'A319/A320',\n        'A320 / Boeing 747-400',\n        'A320 / Boeing 767',\n        'A320 / Boeing 777',\n        'A320 / Boeing 777-200',\n        'A320 / Boeing 787',\n        'A320 / Boeing 787-9',\n        'A320 A350',\n        'A320 Finnair',\n        'A320 neo',\n        'A320 Neo',\n        'A320-200',\n        'A320-233',\n        'A320, A380',\n        'A320, Boeing 787',\n        'A320/319',\n        'A320/A319',\n        'A320/B788',\n        'A320neo',\n        'A320Neo',\n        'A320NEO',\n        'A321 / Boeing 747-400',\n        'A321 / Boeing 777',\n        'A321 / Boeing 777-300',\n        'A321 / Boeing 787-9',\n        'A321 neo',\n        'A321 Neo',\n        'A321-200',\n        'A321-neo',\n        'A321neo',\n        'A321Neo',\n        'A321NEO',\n        'A322',\n        'A330',\n        'A340-300',\n        'A340-300, A320',\n        'A350',\n        'A350-1000',\n        'A380 / A319',\n        'A380 / A320',\n        'A380 / Boeing 747-400',\n        'A380 / Boeing 777',\n        'A380 and 747',\n        'A380 and Boeing 747',\n        'A380 and Boeing 767',\n        'A380 and Boeing 777',\n        'A380-800',\n        'A380/A320',\n        'Airbus A32',\n        'Airbus A320',\n        'B737-400 / A380 / A319',\n        'B747-400',\n        'B747-400 in retro',\n        'B777',\n        'B777-200',\n        'B777-300ER / A320 / A380',\n        'Boeing 737',\n        'Boeing 737 800',\n        'Boeing 737-800',\n        'Boeing 744',\n        'Boeing 747 / 777',\n        'Boeing 747 / A320',\n        'Boeing 747 / A380',\n        'Boeing 747 & A319',\n        'Boeing 747 400',\n        'Boeing 747 and Boeing 777',\n        'Boeing 747-400 / 777',\n        'Boeing 747-400 / 777-200',\n        'Boeing 747-400 / A319',\n        'Boeing 747-400 / A320',\n        'Boeing 747-400 / A380',\n        'Boeing 747-400 /A380',\n        'Boeing 747-400 & A320/321',\n        'Boeing 757',\n        'Boeing 767',\n        'Boeing 767-300',\n        'Boeing 767, A319',\n        'Boeing 777',\n        'Boeing 777 - 200',\n        'Boeing 777 -200',\n        'Boeing 777 / 747',\n        'Boeing 777 / A320',\n        'Boeing 777 / A380',\n        'Boeing 777 200',\n        'Boeing 777 200/300',\n        'Boeing 777 and Boeing 787',\n        'Boeing 777-200 / 747-400',\n        'Boeing 777-200 / 787-9 / A319/ 320',\n        'Boeing 777-200 and A319',\n        'Boeing 777-200 ER',\n        'Boeing 777-200/300',\n        'Boeing 777-200ER',\n        'Boeing 777-236 ER',\n        'Boeing 777-300',\n        'Boeing 777-300 / A380',\n        'Boeing 777-300ER',\n        'Boeing 777-300ER / A320',\n        'Boeing 787 / A320',\n        'Boeing 787 Dreamliner',\n        'Boeing 787-10',\n        'Boeing 787-8',\n        'Boeing 787-8 / 787-9',\n        'Boeing 787-800',\n        'Boeing 787-9',\n        'Boeing 787-9 / 777',\n        'Boeing 787-9 / A319',\n        'Boeing 787-9 / A380-800',\n        'Boeing 787-9, A320-200',\n        'Boeing 787-9, A380',\n        'Boeing 787-900',\n        'Boeing 787(9)',\n        'Boieng 777-200',\n        'Dreamliner',\n        'E-190',\n        'E170 / A319',\n        'E190',\n        'EMB190',\n        'Embraer',\n        'Embraer 170',\n        'Embraer 190',\n        'Embraer 195',\n        'Embraer-190',\n        'SAAB 2000',\n        'Various'\n      )\n      THEN 'Various'\n      ELSE \"ba_reviews_csv\".\"aircraft\"\n    END\n  ) AS \"aircraft_group\",\n  AVG(\n    (\n      CASE CAST($p_parameter_1 AS TEXT)\n        WHEN 'Overall Rating'\n        THEN \"ba_reviews_csv\".\"rating\"\n        WHEN 'Cabin Staff Service'\n        THEN \"ba_reviews_csv\".\"cabin_staff_service\"\n        WHEN 'Entertainment'\n        THEN \"ba_reviews_csv\".\"entertainment\"\n        WHEN 'Food'\n        THEN \"ba_reviews_csv\".\"food_beverages\"\n        WHEN 'Ground Service'\n        THEN \"ba_reviews_csv\".\"ground_service\"\n        WHEN 'Seat Comfort'\n        THEN \"ba_reviews_csv\".\"seat_comfort\"\n        WHEN 'Value'\n        THEN \"ba_reviews_csv\".\"value_for_money\"\n      END\n    )\n  ) AS \"avg_calculation_467529988195790848\",\n  COUNT(*) AS \"cnt_ba_reviews_csv_693b5ad7c0cc43c9ab5e245d8fb67e5f\"\nFROM \"ba_reviews_csv\"\nWHERE\n  (\n    CAST($f_aircraft_group_all AS BOOLEAN)\n    OR ARRAY_CONTAINS(\n      CAST($f_aircraft_group_values AS TEXT[]),\n      (\n        CASE\n          WHEN \"ba_reviews_csv\".\"aircraft\" IN (\n            '777',\n            '777-300 and A320',\n            '787',\n            'A19',\n            'A219',\n            'A230',\n            'A318',\n            'A319 / A380 / Boeing 737',\n            'A319 / Boeing 747',\n            'A319 / Boeing 747-400',\n            'A319 / Boeing 777',\n            'A319 / Boeing 787-8',\n            'A319 / Boeing 787-9',\n            'A319 / Boeing 789',\n            'A319 / Boeing777',\n            'A319/320',\n            'A319/A320',\n            'A320 / Boeing 747-400',\n            'A320 / Boeing 767',\n            'A320 / Boeing 777',\n            'A320 / Boeing 777-200',\n            'A320 / Boeing 787',\n            'A320 / Boeing 787-9',\n            'A320 A350',\n            'A320 Finnair',\n            'A320 neo',\n            'A320 Neo',\n            'A320-200',\n            'A320-233',\n            'A320, A380',\n            'A320, Boeing 787',\n            'A320/319',\n            'A320/A319',\n            'A320/B788',\n            'A320neo',\n            'A320Neo',\n            'A320NEO',\n            'A321 / Boeing 747-400',\n            'A321 / Boeing 777',\n            'A321 / Boeing 777-300',\n            'A321 / Boeing 787-9',\n            'A321 neo',\n            'A321 Neo',\n            'A321-200',\n            'A321-neo',\n            'A321neo',\n            'A321Neo',\n            'A321NEO',\n            'A322',\n            'A330',\n            'A340-300',\n            'A340-300, A320',\n            'A350',\n            'A350-1000',\n            'A380 / A319',\n            'A380 / A320',\n            'A380 / Boeing 747-400',\n            'A380 / Boeing 777',\n            'A380 and 747',\n            'A380 and Boeing 747',\n            'A380 and Boeing 767',\n            'A380 and Boeing 777',\n            'A380-800',\n            'A380/A320',\n            'Airbus A32',\n            'Airbus A320',\n            'B737-400 / A380 / A319',\n            'B747-400',\n            'B747-400 in retro',\n            'B777',\n            'B777-200',\n            'B777-300ER / A320 / A380',\n            'Boeing 737',\n            'Boeing 737 800',\n            'Boeing 737-800',\n            'Boeing 744',\n            'Boeing 747 / 777',\n            'Boeing 747 / A320',\n            'Boeing 747 / A380',\n            'Boeing 747 & A319',\n            'Boeing 747 400',\n            'Boeing 747 and Boeing 777',\n            'Boeing 747-400 / 777',\n            'Boeing 747-400 / 777-200',\n            'Boeing 747-400 / A319',\n            'Boeing 747-400 / A320',\n            'Boeing 747-400 / A380',\n            'Boeing 747-400 /A380',\n            'Boeing 747-400 & A320/321',\n            'Boeing 757',\n            'Boeing 767',\n            'Boeing 767-300',\n            'Boeing 767, A319',\n            'Boeing 777',\n            'Boeing 777 - 200',\n            'Boeing 777 -200',\n            'Boeing 777 / 747',\n            'Boeing 777 / A320',\n            'Boeing 777 / A380',\n            'Boeing 777 200',\n            'Boeing 777 200/300',\n            'Boeing 777 and Boeing 787',\n            'Boeing 777-200 / 747-400',\n            'Boeing 777-200 / 787-9 / A319/ 320',\n            'Boeing 777-200 and A319',\n            'Boeing 777-200 ER',\n            'Boeing 777-200/300',\n            'Boeing 777-200ER',\n            'Boeing 777-236 ER',\n            'Boeing 777-300',\n            'Boeing 777-300 / A380',\n            'Boeing 777-300ER',\n            'Boeing 777-300ER / A320',\n            'Boeing 787 / A320',\n            'Boeing 787 Dreamliner',\n            'Boeing 787-10',\n            'Boeing 787-8',\n            'Boeing 787-8 / 787-9',\n            'Boeing 787-800',\n            'Boeing 787-9',\n            'Boeing 787-9 / 777',\n            'Boeing 787-9 / A319',\n            'Boeing 787-9 / A380-800',\n            'Boeing 787-9, A320-200',\n            'Boeing 787-9, A380',\n            'Boeing 787-900',\n            'Boeing 787(9)',\n            'Boieng 777-200',\n            'Dreamliner',\n            'E-190',\n            'E170 / A319',\n            'E190',\n            'EMB190',\n            'Embraer',\n            'Embraer 170',\n            'Embraer 190',\n            'Embraer 195',\n            'Embraer-190',\n            'SAAB 2000',\n            'Various'\n          )\n          THEN 'Various'\n          ELSE \"ba_reviews_csv\".\"aircraft\"\n        END\n      )\n    )\n  )\n  AND (\n    CAST($f_none_continent_nk_all AS BOOLEAN)\n    OR \"ba_reviews_csv\".\"place\" IN (\n      SELECT\n        \"countries_csv\".\"Country\"\n      FROM \"countries_csv\"\n      WHERE\n        ARRAY_CONTAINS(CAST($f_none_continent_nk_values AS TEXT[]), \"countries_csv\".\"Continent\")\n    )\n  )\n  AND (\n    CAST($f_none_seat_type_nk_all AS BOOLEAN)\n    OR ARRAY_CONTAINS(CAST($f_none_seat_type_nk_values AS TEXT[]), \"ba_reviews_csv\".\"seat_type\")\n  )\n  AND (\n    CAST($f_none_traveller_type_nk_all AS BOOLEAN)\n    OR ARRAY_CONTAINS(\n      CAST($f_none_traveller_type_nk_values AS TEXT[]),\n      \"ba_reviews_csv\".\"traveller_type\"\n    )\n  )\n  AND (\n    CAST($f_tmn_date_qk_all AS BOOLEAN)\n    OR (\n      NOT CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE) IS NULL\n      AND (\n        (\n          CAST($f_tmn_date_qk_min AS DATE) IS NULL\n          OR CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE) >= CAST($f_tmn_date_qk_min AS DATE)\n        )\n        AND (\n          CAST($f_tmn_date_qk_max AS DATE) IS NULL\n          OR CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE) <= CAST($f_tmn_date_qk_max AS DATE)\n        )\n      )\n    )\n  )\n  AND (\n    NOT CAST($a_action1_d25cc4d590c54a01b6cde1855bcab3eb_active AS BOOLEAN)\n    OR ARRAY_CONTAINS(\n      CAST($a_action1_d25cc4d590c54a01b6cde1855bcab3eb_values AS DATE[]),\n      CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE)\n    )\n  )\n  AND (\n    NOT CAST($a_action2_60af29553d0e48678329f444bea25d5c_active AS BOOLEAN)\n    OR ARRAY_CONTAINS(\n      CAST($a_action2_60af29553d0e48678329f444bea25d5c_values AS TEXT[]),\n      \"ba_reviews_csv\".\"place\"\n    )\n  )\nGROUP BY\n  1\nORDER BY\n  \"avg_calculation_467529988195790848\" DESC,\n  \"aircraft_group\" ASC",
+      "sql_sha256": "6b48772cd6b9cf94c1f2768aaed4ae7b5b22faf1e11f1f2a98ea0ef26965c423",
+      "parameters": [
+        {
+          "name": "p_parameter_1",
+          "kind": "tableau_parameter",
+          "sql_type": "VARCHAR",
+          "default": "Overall Rating",
+          "allowed_values": [
+            "Overall Rating",
+            "Cabin Staff Service",
+            "Entertainment",
+            "Food",
+            "Ground Service",
+            "Seat Comfort",
+            "Value"
+          ],
+          "nullable": false,
+          "owner": "[Parameters].[Parameter 1]",
+          "description": "Tableau parameter 'Pick a metric' (list)"
+        },
+        {
+          "name": "f_aircraft_group_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": true,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:1",
+          "description": "true = no restriction on Aircraft (group)"
+        },
+        {
+          "name": "f_aircraft_group_values",
+          "kind": "filter_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:1",
+          "description": "selected Aircraft (group) values (exact match)"
+        },
+        {
+          "name": "f_none_continent_nk_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": true,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:2",
+          "description": "true = no restriction on Continent"
+        },
+        {
+          "name": "f_none_continent_nk_values",
+          "kind": "filter_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:2",
+          "description": "selected Continent values (exact match)"
+        },
+        {
+          "name": "f_none_seat_type_nk_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": true,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:3",
+          "description": "true = no restriction on Seat Type"
+        },
+        {
+          "name": "f_none_seat_type_nk_values",
+          "kind": "filter_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:3",
+          "description": "selected Seat Type values (exact match)"
+        },
+        {
+          "name": "f_none_traveller_type_nk_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": true,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:4",
+          "description": "true = no restriction on Traveller Type"
+        },
+        {
+          "name": "f_none_traveller_type_nk_values",
+          "kind": "filter_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:4",
+          "description": "selected Traveller Type values (exact match)"
+        },
+        {
+          "name": "f_tmn_date_qk_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": false,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:5",
+          "description": "true = no restriction on MONTH(Date)"
+        },
+        {
+          "name": "f_tmn_date_qk_min",
+          "kind": "range_min",
+          "sql_type": "DATE",
+          "default": "2016-03-01",
+          "allowed_values": null,
+          "nullable": true,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:5",
+          "description": "lower bound for MONTH(Date) (inclusive; null = open)"
+        },
+        {
+          "name": "f_tmn_date_qk_max",
+          "kind": "range_max",
+          "sql_type": "DATE",
+          "default": "2023-10-01",
+          "allowed_values": null,
+          "nullable": true,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:5",
+          "description": "upper bound for MONTH(Date) (inclusive; null = open)"
+        },
+        {
+          "name": "a_action1_d25cc4d590c54a01b6cde1855bcab3eb_active",
+          "kind": "action_active",
+          "sql_type": "BOOLEAN",
+          "default": false,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "[Action1_D25CC4D590C54A01B6CDE1855BCAB3EB]",
+          "description": "true while marks are selected on 'Month'"
+        },
+        {
+          "name": "a_action1_d25cc4d590c54a01b6cde1855bcab3eb_values",
+          "kind": "action_values",
+          "sql_type": "DATE[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "[Action1_D25CC4D590C54A01B6CDE1855BCAB3EB]",
+          "description": "selected MONTH(Date) values from 'Month'"
+        },
+        {
+          "name": "a_action2_60af29553d0e48678329f444bea25d5c_active",
+          "kind": "action_active",
+          "sql_type": "BOOLEAN",
+          "default": false,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "[Action2_60AF29553D0E48678329F444BEA25D5C]",
+          "description": "true while marks are selected on 'Map'"
+        },
+        {
+          "name": "a_action2_60af29553d0e48678329f444bea25d5c_values",
+          "kind": "action_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "[Action2_60AF29553D0E48678329F444BEA25D5C]",
+          "description": "selected Place values from 'Map'"
+        }
+      ],
+      "default_bindings": {
+        "p_parameter_1": "Overall Rating",
+        "f_aircraft_group_all": true,
+        "f_aircraft_group_values": [],
+        "f_none_continent_nk_all": true,
+        "f_none_continent_nk_values": [],
+        "f_none_seat_type_nk_all": true,
+        "f_none_seat_type_nk_values": [],
+        "f_none_traveller_type_nk_all": true,
+        "f_none_traveller_type_nk_values": [],
+        "f_tmn_date_qk_all": false,
+        "f_tmn_date_qk_min": "2016-03-01",
+        "f_tmn_date_qk_max": "2023-10-01",
+        "a_action1_d25cc4d590c54a01b6cde1855bcab3eb_active": false,
+        "a_action1_d25cc4d590c54a01b6cde1855bcab3eb_values": [],
+        "a_action2_60af29553d0e48678329f444bea25d5c_active": false,
+        "a_action2_60af29553d0e48678329f444bea25d5c_values": []
+      },
+      "display_sql_with_defaults": "SELECT\n  (\n    CASE\n      WHEN \"ba_reviews_csv\".\"aircraft\" IN (\n        '777',\n        '777-300 and A320',\n        '787',\n        'A19',\n        'A219',\n        'A230',\n        'A318',\n        'A319 / A380 / Boeing 737',\n        'A319 / Boeing 747',\n        'A319 / Boeing 747-400',\n        'A319 / Boeing 777',\n        'A319 / Boeing 787-8',\n        'A319 / Boeing 787-9',\n        'A319 / Boeing 789',\n        'A319 / Boeing777',\n        'A319/320',\n        'A319/A320',\n        'A320 / Boeing 747-400',\n        'A320 / Boeing 767',\n        'A320 / Boeing 777',\n        'A320 / Boeing 777-200',\n        'A320 / Boeing 787',\n        'A320 / Boeing 787-9',\n        'A320 A350',\n        'A320 Finnair',\n        'A320 neo',\n        'A320 Neo',\n        'A320-200',\n        'A320-233',\n        'A320, A380',\n        'A320, Boeing 787',\n        'A320/319',\n        'A320/A319',\n        'A320/B788',\n        'A320neo',\n        'A320Neo',\n        'A320NEO',\n        'A321 / Boeing 747-400',\n        'A321 / Boeing 777',\n        'A321 / Boeing 777-300',\n        'A321 / Boeing 787-9',\n        'A321 neo',\n        'A321 Neo',\n        'A321-200',\n        'A321-neo',\n        'A321neo',\n        'A321Neo',\n        'A321NEO',\n        'A322',\n        'A330',\n        'A340-300',\n        'A340-300, A320',\n        'A350',\n        'A350-1000',\n        'A380 / A319',\n        'A380 / A320',\n        'A380 / Boeing 747-400',\n        'A380 / Boeing 777',\n        'A380 and 747',\n        'A380 and Boeing 747',\n        'A380 and Boeing 767',\n        'A380 and Boeing 777',\n        'A380-800',\n        'A380/A320',\n        'Airbus A32',\n        'Airbus A320',\n        'B737-400 / A380 / A319',\n        'B747-400',\n        'B747-400 in retro',\n        'B777',\n        'B777-200',\n        'B777-300ER / A320 / A380',\n        'Boeing 737',\n        'Boeing 737 800',\n        'Boeing 737-800',\n        'Boeing 744',\n        'Boeing 747 / 777',\n        'Boeing 747 / A320',\n        'Boeing 747 / A380',\n        'Boeing 747 & A319',\n        'Boeing 747 400',\n        'Boeing 747 and Boeing 777',\n        'Boeing 747-400 / 777',\n        'Boeing 747-400 / 777-200',\n        'Boeing 747-400 / A319',\n        'Boeing 747-400 / A320',\n        'Boeing 747-400 / A380',\n        'Boeing 747-400 /A380',\n        'Boeing 747-400 & A320/321',\n        'Boeing 757',\n        'Boeing 767',\n        'Boeing 767-300',\n        'Boeing 767, A319',\n        'Boeing 777',\n        'Boeing 777 - 200',\n        'Boeing 777 -200',\n        'Boeing 777 / 747',\n        'Boeing 777 / A320',\n        'Boeing 777 / A380',\n        'Boeing 777 200',\n        'Boeing 777 200/300',\n        'Boeing 777 and Boeing 787',\n        'Boeing 777-200 / 747-400',\n        'Boeing 777-200 / 787-9 / A319/ 320',\n        'Boeing 777-200 and A319',\n        'Boeing 777-200 ER',\n        'Boeing 777-200/300',\n        'Boeing 777-200ER',\n        'Boeing 777-236 ER',\n        'Boeing 777-300',\n        'Boeing 777-300 / A380',\n        'Boeing 777-300ER',\n        'Boeing 777-300ER / A320',\n        'Boeing 787 / A320',\n        'Boeing 787 Dreamliner',\n        'Boeing 787-10',\n        'Boeing 787-8',\n        'Boeing 787-8 / 787-9',\n        'Boeing 787-800',\n        'Boeing 787-9',\n        'Boeing 787-9 / 777',\n        'Boeing 787-9 / A319',\n        'Boeing 787-9 / A380-800',\n        'Boeing 787-9, A320-200',\n        'Boeing 787-9, A380',\n        'Boeing 787-900',\n        'Boeing 787(9)',\n        'Boieng 777-200',\n        'Dreamliner',\n        'E-190',\n        'E170 / A319',\n        'E190',\n        'EMB190',\n        'Embraer',\n        'Embraer 170',\n        'Embraer 190',\n        'Embraer 195',\n        'Embraer-190',\n        'SAAB 2000',\n        'Various'\n      )\n      THEN 'Various'\n      ELSE \"ba_reviews_csv\".\"aircraft\"\n    END\n  ) AS \"aircraft_group\",\n  AVG(\n    (\n      CASE CAST('Overall Rating' AS TEXT)\n        WHEN 'Overall Rating'\n        THEN \"ba_reviews_csv\".\"rating\"\n        WHEN 'Cabin Staff Service'\n        THEN \"ba_reviews_csv\".\"cabin_staff_service\"\n        WHEN 'Entertainment'\n        THEN \"ba_reviews_csv\".\"entertainment\"\n        WHEN 'Food'\n        THEN \"ba_reviews_csv\".\"food_beverages\"\n        WHEN 'Ground Service'\n        THEN \"ba_reviews_csv\".\"ground_service\"\n        WHEN 'Seat Comfort'\n        THEN \"ba_reviews_csv\".\"seat_comfort\"\n        WHEN 'Value'\n        THEN \"ba_reviews_csv\".\"value_for_money\"\n      END\n    )\n  ) AS \"avg_calculation_467529988195790848\",\n  COUNT(*) AS \"cnt_ba_reviews_csv_693b5ad7c0cc43c9ab5e245d8fb67e5f\"\nFROM \"ba_reviews_csv\"\nWHERE\n  (\n    CAST(TRUE AS BOOLEAN)\n    OR ARRAY_CONTAINS(\n      CAST([] AS TEXT[]),\n      (\n        CASE\n          WHEN \"ba_reviews_csv\".\"aircraft\" IN (\n            '777',\n            '777-300 and A320',\n            '787',\n            'A19',\n            'A219',\n            'A230',\n            'A318',\n            'A319 / A380 / Boeing 737',\n            'A319 / Boeing 747',\n            'A319 / Boeing 747-400',\n            'A319 / Boeing 777',\n            'A319 / Boeing 787-8',\n            'A319 / Boeing 787-9',\n            'A319 / Boeing 789',\n            'A319 / Boeing777',\n            'A319/320',\n            'A319/A320',\n            'A320 / Boeing 747-400',\n            'A320 / Boeing 767',\n            'A320 / Boeing 777',\n            'A320 / Boeing 777-200',\n            'A320 / Boeing 787',\n            'A320 / Boeing 787-9',\n            'A320 A350',\n            'A320 Finnair',\n            'A320 neo',\n            'A320 Neo',\n            'A320-200',\n            'A320-233',\n            'A320, A380',\n            'A320, Boeing 787',\n            'A320/319',\n            'A320/A319',\n            'A320/B788',\n            'A320neo',\n            'A320Neo',\n            'A320NEO',\n            'A321 / Boeing 747-400',\n            'A321 / Boeing 777',\n            'A321 / Boeing 777-300',\n            'A321 / Boeing 787-9',\n            'A321 neo',\n            'A321 Neo',\n            'A321-200',\n            'A321-neo',\n            'A321neo',\n            'A321Neo',\n            'A321NEO',\n            'A322',\n            'A330',\n            'A340-300',\n            'A340-300, A320',\n            'A350',\n            'A350-1000',\n            'A380 / A319',\n            'A380 / A320',\n            'A380 / Boeing 747-400',\n            'A380 / Boeing 777',\n            'A380 and 747',\n            'A380 and Boeing 747',\n            'A380 and Boeing 767',\n            'A380 and Boeing 777',\n            'A380-800',\n            'A380/A320',\n            'Airbus A32',\n            'Airbus A320',\n            'B737-400 / A380 / A319',\n            'B747-400',\n            'B747-400 in retro',\n            'B777',\n            'B777-200',\n            'B777-300ER / A320 / A380',\n            'Boeing 737',\n            'Boeing 737 800',\n            'Boeing 737-800',\n            'Boeing 744',\n            'Boeing 747 / 777',\n            'Boeing 747 / A320',\n            'Boeing 747 / A380',\n            'Boeing 747 & A319',\n            'Boeing 747 400',\n            'Boeing 747 and Boeing 777',\n            'Boeing 747-400 / 777',\n            'Boeing 747-400 / 777-200',\n            'Boeing 747-400 / A319',\n            'Boeing 747-400 / A320',\n            'Boeing 747-400 / A380',\n            'Boeing 747-400 /A380',\n            'Boeing 747-400 & A320/321',\n            'Boeing 757',\n            'Boeing 767',\n            'Boeing 767-300',\n            'Boeing 767, A319',\n            'Boeing 777',\n            'Boeing 777 - 200',\n            'Boeing 777 -200',\n            'Boeing 777 / 747',\n            'Boeing 777 / A320',\n            'Boeing 777 / A380',\n            'Boeing 777 200',\n            'Boeing 777 200/300',\n            'Boeing 777 and Boeing 787',\n            'Boeing 777-200 / 747-400',\n            'Boeing 777-200 / 787-9 / A319/ 320',\n            'Boeing 777-200 and A319',\n            'Boeing 777-200 ER',\n            'Boeing 777-200/300',\n            'Boeing 777-200ER',\n            'Boeing 777-236 ER',\n            'Boeing 777-300',\n            'Boeing 777-300 / A380',\n            'Boeing 777-300ER',\n            'Boeing 777-300ER / A320',\n            'Boeing 787 / A320',\n            'Boeing 787 Dreamliner',\n            'Boeing 787-10',\n            'Boeing 787-8',\n            'Boeing 787-8 / 787-9',\n            'Boeing 787-800',\n            'Boeing 787-9',\n            'Boeing 787-9 / 777',\n            'Boeing 787-9 / A319',\n            'Boeing 787-9 / A380-800',\n            'Boeing 787-9, A320-200',\n            'Boeing 787-9, A380',\n            'Boeing 787-900',\n            'Boeing 787(9)',\n            'Boieng 777-200',\n            'Dreamliner',\n            'E-190',\n            'E170 / A319',\n            'E190',\n            'EMB190',\n            'Embraer',\n            'Embraer 170',\n            'Embraer 190',\n            'Embraer 195',\n            'Embraer-190',\n            'SAAB 2000',\n            'Various'\n          )\n          THEN 'Various'\n          ELSE \"ba_reviews_csv\".\"aircraft\"\n        END\n      )\n    )\n  )\n  AND (\n    CAST(TRUE AS BOOLEAN)\n    OR \"ba_reviews_csv\".\"place\" IN (\n      SELECT\n        \"countries_csv\".\"Country\"\n      FROM \"countries_csv\"\n      WHERE\n        ARRAY_CONTAINS(CAST([] AS TEXT[]), \"countries_csv\".\"Continent\")\n    )\n  )\n  AND (\n    CAST(TRUE AS BOOLEAN)\n    OR ARRAY_CONTAINS(CAST([] AS TEXT[]), \"ba_reviews_csv\".\"seat_type\")\n  )\n  AND (\n    CAST(TRUE AS BOOLEAN)\n    OR ARRAY_CONTAINS(CAST([] AS TEXT[]), \"ba_reviews_csv\".\"traveller_type\")\n  )\n  AND (\n    CAST(FALSE AS BOOLEAN)\n    OR (\n      NOT CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE) IS NULL\n      AND (\n        (\n          CAST('2016-03-01' AS DATE) IS NULL\n          OR CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE) >= CAST('2016-03-01' AS DATE)\n        )\n        AND (\n          CAST('2023-10-01' AS DATE) IS NULL\n          OR CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE) <= CAST('2023-10-01' AS DATE)\n        )\n      )\n    )\n  )\n  AND (\n    NOT CAST(FALSE AS BOOLEAN)\n    OR ARRAY_CONTAINS(CAST([] AS DATE[]), CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE))\n  )\n  AND (\n    NOT CAST(FALSE AS BOOLEAN)\n    OR ARRAY_CONTAINS(CAST([] AS TEXT[]), \"ba_reviews_csv\".\"place\")\n  )\nGROUP BY\n  1\nORDER BY\n  \"avg_calculation_467529988195790848\" DESC,\n  \"aircraft_group\" ASC"
+    },
+    {
+      "sql_id": "sql_976f03f5-0fda-49a7-a543-650ff12c96dd",
+      "query_id": "q_976f03f5-0fda-49a7-a543-650ff12c96dd",
+      "dialect": "duckdb",
+      "sql": "SELECT\n  \"ba_reviews_csv\".\"place\" AS \"none_place\",\n  AVG(\n    (\n      CASE CAST($p_parameter_1 AS TEXT)\n        WHEN 'Overall Rating'\n        THEN \"ba_reviews_csv\".\"rating\"\n        WHEN 'Cabin Staff Service'\n        THEN \"ba_reviews_csv\".\"cabin_staff_service\"\n        WHEN 'Entertainment'\n        THEN \"ba_reviews_csv\".\"entertainment\"\n        WHEN 'Food'\n        THEN \"ba_reviews_csv\".\"food_beverages\"\n        WHEN 'Ground Service'\n        THEN \"ba_reviews_csv\".\"ground_service\"\n        WHEN 'Seat Comfort'\n        THEN \"ba_reviews_csv\".\"seat_comfort\"\n        WHEN 'Value'\n        THEN \"ba_reviews_csv\".\"value_for_money\"\n      END\n    )\n  ) AS \"avg_calculation_467529988195790848\",\n  COUNT(*) AS \"cnt_ba_reviews_csv_693b5ad7c0cc43c9ab5e245d8fb67e5f\"\nFROM \"ba_reviews_csv\"\nWHERE\n  (\n    CAST($f_aircraft_group_all AS BOOLEAN)\n    OR ARRAY_CONTAINS(\n      CAST($f_aircraft_group_values AS TEXT[]),\n      (\n        CASE\n          WHEN \"ba_reviews_csv\".\"aircraft\" IN (\n            '777',\n            '777-300 and A320',\n            '787',\n            'A19',\n            'A219',\n            'A230',\n            'A318',\n            'A319 / A380 / Boeing 737',\n            'A319 / Boeing 747',\n            'A319 / Boeing 747-400',\n            'A319 / Boeing 777',\n            'A319 / Boeing 787-8',\n            'A319 / Boeing 787-9',\n            'A319 / Boeing 789',\n            'A319 / Boeing777',\n            'A319/320',\n            'A319/A320',\n            'A320 / Boeing 747-400',\n            'A320 / Boeing 767',\n            'A320 / Boeing 777',\n            'A320 / Boeing 777-200',\n            'A320 / Boeing 787',\n            'A320 / Boeing 787-9',\n            'A320 A350',\n            'A320 Finnair',\n            'A320 neo',\n            'A320 Neo',\n            'A320-200',\n            'A320-233',\n            'A320, A380',\n            'A320, Boeing 787',\n            'A320/319',\n            'A320/A319',\n            'A320/B788',\n            'A320neo',\n            'A320Neo',\n            'A320NEO',\n            'A321 / Boeing 747-400',\n            'A321 / Boeing 777',\n            'A321 / Boeing 777-300',\n            'A321 / Boeing 787-9',\n            'A321 neo',\n            'A321 Neo',\n            'A321-200',\n            'A321-neo',\n            'A321neo',\n            'A321Neo',\n            'A321NEO',\n            'A322',\n            'A330',\n            'A340-300',\n            'A340-300, A320',\n            'A350',\n            'A350-1000',\n            'A380 / A319',\n            'A380 / A320',\n            'A380 / Boeing 747-400',\n            'A380 / Boeing 777',\n            'A380 and 747',\n            'A380 and Boeing 747',\n            'A380 and Boeing 767',\n            'A380 and Boeing 777',\n            'A380-800',\n            'A380/A320',\n            'Airbus A32',\n            'Airbus A320',\n            'B737-400 / A380 / A319',\n            'B747-400',\n            'B747-400 in retro',\n            'B777',\n            'B777-200',\n            'B777-300ER / A320 / A380',\n            'Boeing 737',\n            'Boeing 737 800',\n            'Boeing 737-800',\n            'Boeing 744',\n            'Boeing 747 / 777',\n            'Boeing 747 / A320',\n            'Boeing 747 / A380',\n            'Boeing 747 & A319',\n            'Boeing 747 400',\n            'Boeing 747 and Boeing 777',\n            'Boeing 747-400 / 777',\n            'Boeing 747-400 / 777-200',\n            'Boeing 747-400 / A319',\n            'Boeing 747-400 / A320',\n            'Boeing 747-400 / A380',\n            'Boeing 747-400 /A380',\n            'Boeing 747-400 & A320/321',\n            'Boeing 757',\n            'Boeing 767',\n            'Boeing 767-300',\n            'Boeing 767, A319',\n            'Boeing 777',\n            'Boeing 777 - 200',\n            'Boeing 777 -200',\n            'Boeing 777 / 747',\n            'Boeing 777 / A320',\n            'Boeing 777 / A380',\n            'Boeing 777 200',\n            'Boeing 777 200/300',\n            'Boeing 777 and Boeing 787',\n            'Boeing 777-200 / 747-400',\n            'Boeing 777-200 / 787-9 / A319/ 320',\n            'Boeing 777-200 and A319',\n            'Boeing 777-200 ER',\n            'Boeing 777-200/300',\n            'Boeing 777-200ER',\n            'Boeing 777-236 ER',\n            'Boeing 777-300',\n            'Boeing 777-300 / A380',\n            'Boeing 777-300ER',\n            'Boeing 777-300ER / A320',\n            'Boeing 787 / A320',\n            'Boeing 787 Dreamliner',\n            'Boeing 787-10',\n            'Boeing 787-8',\n            'Boeing 787-8 / 787-9',\n            'Boeing 787-800',\n            'Boeing 787-9',\n            'Boeing 787-9 / 777',\n            'Boeing 787-9 / A319',\n            'Boeing 787-9 / A380-800',\n            'Boeing 787-9, A320-200',\n            'Boeing 787-9, A380',\n            'Boeing 787-900',\n            'Boeing 787(9)',\n            'Boieng 777-200',\n            'Dreamliner',\n            'E-190',\n            'E170 / A319',\n            'E190',\n            'EMB190',\n            'Embraer',\n            'Embraer 170',\n            'Embraer 190',\n            'Embraer 195',\n            'Embraer-190',\n            'SAAB 2000',\n            'Various'\n          )\n          THEN 'Various'\n          ELSE \"ba_reviews_csv\".\"aircraft\"\n        END\n      )\n    )\n  )\n  AND (\n    CAST($f_none_continent_nk_all AS BOOLEAN)\n    OR \"ba_reviews_csv\".\"place\" IN (\n      SELECT\n        \"countries_csv\".\"Country\"\n      FROM \"countries_csv\"\n      WHERE\n        ARRAY_CONTAINS(CAST($f_none_continent_nk_values AS TEXT[]), \"countries_csv\".\"Continent\")\n    )\n  )\n  AND (\n    CAST($f_none_seat_type_nk_all AS BOOLEAN)\n    OR ARRAY_CONTAINS(CAST($f_none_seat_type_nk_values AS TEXT[]), \"ba_reviews_csv\".\"seat_type\")\n  )\n  AND (\n    CAST($f_none_traveller_type_nk_all AS BOOLEAN)\n    OR ARRAY_CONTAINS(\n      CAST($f_none_traveller_type_nk_values AS TEXT[]),\n      \"ba_reviews_csv\".\"traveller_type\"\n    )\n  )\n  AND (\n    CAST($f_tmn_date_qk_all AS BOOLEAN)\n    OR (\n      NOT CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE) IS NULL\n      AND (\n        (\n          CAST($f_tmn_date_qk_min AS DATE) IS NULL\n          OR CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE) >= CAST($f_tmn_date_qk_min AS DATE)\n        )\n        AND (\n          CAST($f_tmn_date_qk_max AS DATE) IS NULL\n          OR CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE) <= CAST($f_tmn_date_qk_max AS DATE)\n        )\n      )\n    )\n  )\n  AND (\n    NOT CAST($a_action3_809d254237f0479284dabc1762a343db_active AS BOOLEAN)\n    OR ARRAY_CONTAINS(\n      CAST($a_action3_809d254237f0479284dabc1762a343db_values AS TEXT[]),\n      (\n        CASE\n          WHEN \"ba_reviews_csv\".\"aircraft\" IN (\n            '777',\n            '777-300 and A320',\n            '787',\n            'A19',\n            'A219',\n            'A230',\n            'A318',\n            'A319 / A380 / Boeing 737',\n            'A319 / Boeing 747',\n            'A319 / Boeing 747-400',\n            'A319 / Boeing 777',\n            'A319 / Boeing 787-8',\n            'A319 / Boeing 787-9',\n            'A319 / Boeing 789',\n            'A319 / Boeing777',\n            'A319/320',\n            'A319/A320',\n            'A320 / Boeing 747-400',\n            'A320 / Boeing 767',\n            'A320 / Boeing 777',\n            'A320 / Boeing 777-200',\n            'A320 / Boeing 787',\n            'A320 / Boeing 787-9',\n            'A320 A350',\n            'A320 Finnair',\n            'A320 neo',\n            'A320 Neo',\n            'A320-200',\n            'A320-233',\n            'A320, A380',\n            'A320, Boeing 787',\n            'A320/319',\n            'A320/A319',\n            'A320/B788',\n            'A320neo',\n            'A320Neo',\n            'A320NEO',\n            'A321 / Boeing 747-400',\n            'A321 / Boeing 777',\n            'A321 / Boeing 777-300',\n            'A321 / Boeing 787-9',\n            'A321 neo',\n            'A321 Neo',\n            'A321-200',\n            'A321-neo',\n            'A321neo',\n            'A321Neo',\n            'A321NEO',\n            'A322',\n            'A330',\n            'A340-300',\n            'A340-300, A320',\n            'A350',\n            'A350-1000',\n            'A380 / A319',\n            'A380 / A320',\n            'A380 / Boeing 747-400',\n            'A380 / Boeing 777',\n            'A380 and 747',\n            'A380 and Boeing 747',\n            'A380 and Boeing 767',\n            'A380 and Boeing 777',\n            'A380-800',\n            'A380/A320',\n            'Airbus A32',\n            'Airbus A320',\n            'B737-400 / A380 / A319',\n            'B747-400',\n            'B747-400 in retro',\n            'B777',\n            'B777-200',\n            'B777-300ER / A320 / A380',\n            'Boeing 737',\n            'Boeing 737 800',\n            'Boeing 737-800',\n            'Boeing 744',\n            'Boeing 747 / 777',\n            'Boeing 747 / A320',\n            'Boeing 747 / A380',\n            'Boeing 747 & A319',\n            'Boeing 747 400',\n            'Boeing 747 and Boeing 777',\n            'Boeing 747-400 / 777',\n            'Boeing 747-400 / 777-200',\n            'Boeing 747-400 / A319',\n            'Boeing 747-400 / A320',\n            'Boeing 747-400 / A380',\n            'Boeing 747-400 /A380',\n            'Boeing 747-400 & A320/321',\n            'Boeing 757',\n            'Boeing 767',\n            'Boeing 767-300',\n            'Boeing 767, A319',\n            'Boeing 777',\n            'Boeing 777 - 200',\n            'Boeing 777 -200',\n            'Boeing 777 / 747',\n            'Boeing 777 / A320',\n            'Boeing 777 / A380',\n            'Boeing 777 200',\n            'Boeing 777 200/300',\n            'Boeing 777 and Boeing 787',\n            'Boeing 777-200 / 747-400',\n            'Boeing 777-200 / 787-9 / A319/ 320',\n            'Boeing 777-200 and A319',\n            'Boeing 777-200 ER',\n            'Boeing 777-200/300',\n            'Boeing 777-200ER',\n            'Boeing 777-236 ER',\n            'Boeing 777-300',\n            'Boeing 777-300 / A380',\n            'Boeing 777-300ER',\n            'Boeing 777-300ER / A320',\n            'Boeing 787 / A320',\n            'Boeing 787 Dreamliner',\n            'Boeing 787-10',\n            'Boeing 787-8',\n            'Boeing 787-8 / 787-9',\n            'Boeing 787-800',\n            'Boeing 787-9',\n            'Boeing 787-9 / 777',\n            'Boeing 787-9 / A319',\n            'Boeing 787-9 / A380-800',\n            'Boeing 787-9, A320-200',\n            'Boeing 787-9, A380',\n            'Boeing 787-900',\n            'Boeing 787(9)',\n            'Boieng 777-200',\n            'Dreamliner',\n            'E-190',\n            'E170 / A319',\n            'E190',\n            'EMB190',\n            'Embraer',\n            'Embraer 170',\n            'Embraer 190',\n            'Embraer 195',\n            'Embraer-190',\n            'SAAB 2000',\n            'Various'\n          )\n          THEN 'Various'\n          ELSE \"ba_reviews_csv\".\"aircraft\"\n        END\n      )\n    )\n  )\n  AND (\n    NOT CAST($a_action1_d25cc4d590c54a01b6cde1855bcab3eb_active AS BOOLEAN)\n    OR ARRAY_CONTAINS(\n      CAST($a_action1_d25cc4d590c54a01b6cde1855bcab3eb_values AS DATE[]),\n      CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE)\n    )\n  )\nGROUP BY\n  1\nORDER BY\n  \"none_place\" ASC",
+      "sql_sha256": "f30b798fe081887f7dffa82dbec2d961c290d3248869696d734fb9a37cfbd950",
+      "parameters": [
+        {
+          "name": "p_parameter_1",
+          "kind": "tableau_parameter",
+          "sql_type": "VARCHAR",
+          "default": "Overall Rating",
+          "allowed_values": [
+            "Overall Rating",
+            "Cabin Staff Service",
+            "Entertainment",
+            "Food",
+            "Ground Service",
+            "Seat Comfort",
+            "Value"
+          ],
+          "nullable": false,
+          "owner": "[Parameters].[Parameter 1]",
+          "description": "Tableau parameter 'Pick a metric' (list)"
+        },
+        {
+          "name": "f_aircraft_group_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": true,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:1",
+          "description": "true = no restriction on Aircraft (group)"
+        },
+        {
+          "name": "f_aircraft_group_values",
+          "kind": "filter_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:1",
+          "description": "selected Aircraft (group) values (exact match)"
+        },
+        {
+          "name": "f_none_continent_nk_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": true,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:2",
+          "description": "true = no restriction on Continent"
+        },
+        {
+          "name": "f_none_continent_nk_values",
+          "kind": "filter_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:2",
+          "description": "selected Continent values (exact match)"
+        },
+        {
+          "name": "f_none_seat_type_nk_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": true,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:3",
+          "description": "true = no restriction on Seat Type"
+        },
+        {
+          "name": "f_none_seat_type_nk_values",
+          "kind": "filter_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:3",
+          "description": "selected Seat Type values (exact match)"
+        },
+        {
+          "name": "f_none_traveller_type_nk_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": true,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:4",
+          "description": "true = no restriction on Traveller Type"
+        },
+        {
+          "name": "f_none_traveller_type_nk_values",
+          "kind": "filter_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:4",
+          "description": "selected Traveller Type values (exact match)"
+        },
+        {
+          "name": "f_tmn_date_qk_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": false,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:5",
+          "description": "true = no restriction on MONTH(Date)"
+        },
+        {
+          "name": "f_tmn_date_qk_min",
+          "kind": "range_min",
+          "sql_type": "DATE",
+          "default": "2016-03-01",
+          "allowed_values": null,
+          "nullable": true,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:5",
+          "description": "lower bound for MONTH(Date) (inclusive; null = open)"
+        },
+        {
+          "name": "f_tmn_date_qk_max",
+          "kind": "range_max",
+          "sql_type": "DATE",
+          "default": "2023-10-01",
+          "allowed_values": null,
+          "nullable": true,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:5",
+          "description": "upper bound for MONTH(Date) (inclusive; null = open)"
+        },
+        {
+          "name": "a_action3_809d254237f0479284dabc1762a343db_active",
+          "kind": "action_active",
+          "sql_type": "BOOLEAN",
+          "default": false,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "[Action3_809D254237F0479284DABC1762A343DB]",
+          "description": "true while marks are selected on 'Aircraft'"
+        },
+        {
+          "name": "a_action3_809d254237f0479284dabc1762a343db_values",
+          "kind": "action_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "[Action3_809D254237F0479284DABC1762A343DB]",
+          "description": "selected Aircraft (group) values from 'Aircraft'"
+        },
+        {
+          "name": "a_action1_d25cc4d590c54a01b6cde1855bcab3eb_active",
+          "kind": "action_active",
+          "sql_type": "BOOLEAN",
+          "default": false,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "[Action1_D25CC4D590C54A01B6CDE1855BCAB3EB]",
+          "description": "true while marks are selected on 'Month'"
+        },
+        {
+          "name": "a_action1_d25cc4d590c54a01b6cde1855bcab3eb_values",
+          "kind": "action_values",
+          "sql_type": "DATE[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "[Action1_D25CC4D590C54A01B6CDE1855BCAB3EB]",
+          "description": "selected MONTH(Date) values from 'Month'"
+        }
+      ],
+      "default_bindings": {
+        "p_parameter_1": "Overall Rating",
+        "f_aircraft_group_all": true,
+        "f_aircraft_group_values": [],
+        "f_none_continent_nk_all": true,
+        "f_none_continent_nk_values": [],
+        "f_none_seat_type_nk_all": true,
+        "f_none_seat_type_nk_values": [],
+        "f_none_traveller_type_nk_all": true,
+        "f_none_traveller_type_nk_values": [],
+        "f_tmn_date_qk_all": false,
+        "f_tmn_date_qk_min": "2016-03-01",
+        "f_tmn_date_qk_max": "2023-10-01",
+        "a_action3_809d254237f0479284dabc1762a343db_active": false,
+        "a_action3_809d254237f0479284dabc1762a343db_values": [],
+        "a_action1_d25cc4d590c54a01b6cde1855bcab3eb_active": false,
+        "a_action1_d25cc4d590c54a01b6cde1855bcab3eb_values": []
+      },
+      "display_sql_with_defaults": "SELECT\n  \"ba_reviews_csv\".\"place\" AS \"none_place\",\n  AVG(\n    (\n      CASE CAST('Overall Rating' AS TEXT)\n        WHEN 'Overall Rating'\n        THEN \"ba_reviews_csv\".\"rating\"\n        WHEN 'Cabin Staff Service'\n        THEN \"ba_reviews_csv\".\"cabin_staff_service\"\n        WHEN 'Entertainment'\n        THEN \"ba_reviews_csv\".\"entertainment\"\n        WHEN 'Food'\n        THEN \"ba_reviews_csv\".\"food_beverages\"\n        WHEN 'Ground Service'\n        THEN \"ba_reviews_csv\".\"ground_service\"\n        WHEN 'Seat Comfort'\n        THEN \"ba_reviews_csv\".\"seat_comfort\"\n        WHEN 'Value'\n        THEN \"ba_reviews_csv\".\"value_for_money\"\n      END\n    )\n  ) AS \"avg_calculation_467529988195790848\",\n  COUNT(*) AS \"cnt_ba_reviews_csv_693b5ad7c0cc43c9ab5e245d8fb67e5f\"\nFROM \"ba_reviews_csv\"\nWHERE\n  (\n    CAST(TRUE AS BOOLEAN)\n    OR ARRAY_CONTAINS(\n      CAST([] AS TEXT[]),\n      (\n        CASE\n          WHEN \"ba_reviews_csv\".\"aircraft\" IN (\n            '777',\n            '777-300 and A320',\n            '787',\n            'A19',\n            'A219',\n            'A230',\n            'A318',\n            'A319 / A380 / Boeing 737',\n            'A319 / Boeing 747',\n            'A319 / Boeing 747-400',\n            'A319 / Boeing 777',\n            'A319 / Boeing 787-8',\n            'A319 / Boeing 787-9',\n            'A319 / Boeing 789',\n            'A319 / Boeing777',\n            'A319/320',\n            'A319/A320',\n            'A320 / Boeing 747-400',\n            'A320 / Boeing 767',\n            'A320 / Boeing 777',\n            'A320 / Boeing 777-200',\n            'A320 / Boeing 787',\n            'A320 / Boeing 787-9',\n            'A320 A350',\n            'A320 Finnair',\n            'A320 neo',\n            'A320 Neo',\n            'A320-200',\n            'A320-233',\n            'A320, A380',\n            'A320, Boeing 787',\n            'A320/319',\n            'A320/A319',\n            'A320/B788',\n            'A320neo',\n            'A320Neo',\n            'A320NEO',\n            'A321 / Boeing 747-400',\n            'A321 / Boeing 777',\n            'A321 / Boeing 777-300',\n            'A321 / Boeing 787-9',\n            'A321 neo',\n            'A321 Neo',\n            'A321-200',\n            'A321-neo',\n            'A321neo',\n            'A321Neo',\n            'A321NEO',\n            'A322',\n            'A330',\n            'A340-300',\n            'A340-300, A320',\n            'A350',\n            'A350-1000',\n            'A380 / A319',\n            'A380 / A320',\n            'A380 / Boeing 747-400',\n            'A380 / Boeing 777',\n            'A380 and 747',\n            'A380 and Boeing 747',\n            'A380 and Boeing 767',\n            'A380 and Boeing 777',\n            'A380-800',\n            'A380/A320',\n            'Airbus A32',\n            'Airbus A320',\n            'B737-400 / A380 / A319',\n            'B747-400',\n            'B747-400 in retro',\n            'B777',\n            'B777-200',\n            'B777-300ER / A320 / A380',\n            'Boeing 737',\n            'Boeing 737 800',\n            'Boeing 737-800',\n            'Boeing 744',\n            'Boeing 747 / 777',\n            'Boeing 747 / A320',\n            'Boeing 747 / A380',\n            'Boeing 747 & A319',\n            'Boeing 747 400',\n            'Boeing 747 and Boeing 777',\n            'Boeing 747-400 / 777',\n            'Boeing 747-400 / 777-200',\n            'Boeing 747-400 / A319',\n            'Boeing 747-400 / A320',\n            'Boeing 747-400 / A380',\n            'Boeing 747-400 /A380',\n            'Boeing 747-400 & A320/321',\n            'Boeing 757',\n            'Boeing 767',\n            'Boeing 767-300',\n            'Boeing 767, A319',\n            'Boeing 777',\n            'Boeing 777 - 200',\n            'Boeing 777 -200',\n            'Boeing 777 / 747',\n            'Boeing 777 / A320',\n            'Boeing 777 / A380',\n            'Boeing 777 200',\n            'Boeing 777 200/300',\n            'Boeing 777 and Boeing 787',\n            'Boeing 777-200 / 747-400',\n            'Boeing 777-200 / 787-9 / A319/ 320',\n            'Boeing 777-200 and A319',\n            'Boeing 777-200 ER',\n            'Boeing 777-200/300',\n            'Boeing 777-200ER',\n            'Boeing 777-236 ER',\n            'Boeing 777-300',\n            'Boeing 777-300 / A380',\n            'Boeing 777-300ER',\n            'Boeing 777-300ER / A320',\n            'Boeing 787 / A320',\n            'Boeing 787 Dreamliner',\n            'Boeing 787-10',\n            'Boeing 787-8',\n            'Boeing 787-8 / 787-9',\n            'Boeing 787-800',\n            'Boeing 787-9',\n            'Boeing 787-9 / 777',\n            'Boeing 787-9 / A319',\n            'Boeing 787-9 / A380-800',\n            'Boeing 787-9, A320-200',\n            'Boeing 787-9, A380',\n            'Boeing 787-900',\n            'Boeing 787(9)',\n            'Boieng 777-200',\n            'Dreamliner',\n            'E-190',\n            'E170 / A319',\n            'E190',\n            'EMB190',\n            'Embraer',\n            'Embraer 170',\n            'Embraer 190',\n            'Embraer 195',\n            'Embraer-190',\n            'SAAB 2000',\n            'Various'\n          )\n          THEN 'Various'\n          ELSE \"ba_reviews_csv\".\"aircraft\"\n        END\n      )\n    )\n  )\n  AND (\n    CAST(TRUE AS BOOLEAN)\n    OR \"ba_reviews_csv\".\"place\" IN (\n      SELECT\n        \"countries_csv\".\"Country\"\n      FROM \"countries_csv\"\n      WHERE\n        ARRAY_CONTAINS(CAST([] AS TEXT[]), \"countries_csv\".\"Continent\")\n    )\n  )\n  AND (\n    CAST(TRUE AS BOOLEAN)\n    OR ARRAY_CONTAINS(CAST([] AS TEXT[]), \"ba_reviews_csv\".\"seat_type\")\n  )\n  AND (\n    CAST(TRUE AS BOOLEAN)\n    OR ARRAY_CONTAINS(CAST([] AS TEXT[]), \"ba_reviews_csv\".\"traveller_type\")\n  )\n  AND (\n    CAST(FALSE AS BOOLEAN)\n    OR (\n      NOT CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE) IS NULL\n      AND (\n        (\n          CAST('2016-03-01' AS DATE) IS NULL\n          OR CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE) >= CAST('2016-03-01' AS DATE)\n        )\n        AND (\n          CAST('2023-10-01' AS DATE) IS NULL\n          OR CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE) <= CAST('2023-10-01' AS DATE)\n        )\n      )\n    )\n  )\n  AND (\n    NOT CAST(FALSE AS BOOLEAN)\n    OR ARRAY_CONTAINS(\n      CAST([] AS TEXT[]),\n      (\n        CASE\n          WHEN \"ba_reviews_csv\".\"aircraft\" IN (\n            '777',\n            '777-300 and A320',\n            '787',\n            'A19',\n            'A219',\n            'A230',\n            'A318',\n            'A319 / A380 / Boeing 737',\n            'A319 / Boeing 747',\n            'A319 / Boeing 747-400',\n            'A319 / Boeing 777',\n            'A319 / Boeing 787-8',\n            'A319 / Boeing 787-9',\n            'A319 / Boeing 789',\n            'A319 / Boeing777',\n            'A319/320',\n            'A319/A320',\n            'A320 / Boeing 747-400',\n            'A320 / Boeing 767',\n            'A320 / Boeing 777',\n            'A320 / Boeing 777-200',\n            'A320 / Boeing 787',\n            'A320 / Boeing 787-9',\n            'A320 A350',\n            'A320 Finnair',\n            'A320 neo',\n            'A320 Neo',\n            'A320-200',\n            'A320-233',\n            'A320, A380',\n            'A320, Boeing 787',\n            'A320/319',\n            'A320/A319',\n            'A320/B788',\n            'A320neo',\n            'A320Neo',\n            'A320NEO',\n            'A321 / Boeing 747-400',\n            'A321 / Boeing 777',\n            'A321 / Boeing 777-300',\n            'A321 / Boeing 787-9',\n            'A321 neo',\n            'A321 Neo',\n            'A321-200',\n            'A321-neo',\n            'A321neo',\n            'A321Neo',\n            'A321NEO',\n            'A322',\n            'A330',\n            'A340-300',\n            'A340-300, A320',\n            'A350',\n            'A350-1000',\n            'A380 / A319',\n            'A380 / A320',\n            'A380 / Boeing 747-400',\n            'A380 / Boeing 777',\n            'A380 and 747',\n            'A380 and Boeing 747',\n            'A380 and Boeing 767',\n            'A380 and Boeing 777',\n            'A380-800',\n            'A380/A320',\n            'Airbus A32',\n            'Airbus A320',\n            'B737-400 / A380 / A319',\n            'B747-400',\n            'B747-400 in retro',\n            'B777',\n            'B777-200',\n            'B777-300ER / A320 / A380',\n            'Boeing 737',\n            'Boeing 737 800',\n            'Boeing 737-800',\n            'Boeing 744',\n            'Boeing 747 / 777',\n            'Boeing 747 / A320',\n            'Boeing 747 / A380',\n            'Boeing 747 & A319',\n            'Boeing 747 400',\n            'Boeing 747 and Boeing 777',\n            'Boeing 747-400 / 777',\n            'Boeing 747-400 / 777-200',\n            'Boeing 747-400 / A319',\n            'Boeing 747-400 / A320',\n            'Boeing 747-400 / A380',\n            'Boeing 747-400 /A380',\n            'Boeing 747-400 & A320/321',\n            'Boeing 757',\n            'Boeing 767',\n            'Boeing 767-300',\n            'Boeing 767, A319',\n            'Boeing 777',\n            'Boeing 777 - 200',\n            'Boeing 777 -200',\n            'Boeing 777 / 747',\n            'Boeing 777 / A320',\n            'Boeing 777 / A380',\n            'Boeing 777 200',\n            'Boeing 777 200/300',\n            'Boeing 777 and Boeing 787',\n            'Boeing 777-200 / 747-400',\n            'Boeing 777-200 / 787-9 / A319/ 320',\n            'Boeing 777-200 and A319',\n            'Boeing 777-200 ER',\n            'Boeing 777-200/300',\n            'Boeing 777-200ER',\n            'Boeing 777-236 ER',\n            'Boeing 777-300',\n            'Boeing 777-300 / A380',\n            'Boeing 777-300ER',\n            'Boeing 777-300ER / A320',\n            'Boeing 787 / A320',\n            'Boeing 787 Dreamliner',\n            'Boeing 787-10',\n            'Boeing 787-8',\n            'Boeing 787-8 / 787-9',\n            'Boeing 787-800',\n            'Boeing 787-9',\n            'Boeing 787-9 / 777',\n            'Boeing 787-9 / A319',\n            'Boeing 787-9 / A380-800',\n            'Boeing 787-9, A320-200',\n            'Boeing 787-9, A380',\n            'Boeing 787-900',\n            'Boeing 787(9)',\n            'Boieng 777-200',\n            'Dreamliner',\n            'E-190',\n            'E170 / A319',\n            'E190',\n            'EMB190',\n            'Embraer',\n            'Embraer 170',\n            'Embraer 190',\n            'Embraer 195',\n            'Embraer-190',\n            'SAAB 2000',\n            'Various'\n          )\n          THEN 'Various'\n          ELSE \"ba_reviews_csv\".\"aircraft\"\n        END\n      )\n    )\n  )\n  AND (\n    NOT CAST(FALSE AS BOOLEAN)\n    OR ARRAY_CONTAINS(CAST([] AS DATE[]), CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE))\n  )\nGROUP BY\n  1\nORDER BY\n  \"none_place\" ASC"
+    },
+    {
+      "sql_id": "sql_3163908f-5561-470f-bb06-17ca21e3adb6",
+      "query_id": "q_3163908f-5561-470f-bb06-17ca21e3adb6",
+      "dialect": "duckdb",
+      "sql": "SELECT\n  CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE) AS \"tmn_date\",\n  AVG(\n    (\n      CASE CAST($p_parameter_1 AS TEXT)\n        WHEN 'Overall Rating'\n        THEN \"ba_reviews_csv\".\"rating\"\n        WHEN 'Cabin Staff Service'\n        THEN \"ba_reviews_csv\".\"cabin_staff_service\"\n        WHEN 'Entertainment'\n        THEN \"ba_reviews_csv\".\"entertainment\"\n        WHEN 'Food'\n        THEN \"ba_reviews_csv\".\"food_beverages\"\n        WHEN 'Ground Service'\n        THEN \"ba_reviews_csv\".\"ground_service\"\n        WHEN 'Seat Comfort'\n        THEN \"ba_reviews_csv\".\"seat_comfort\"\n        WHEN 'Value'\n        THEN \"ba_reviews_csv\".\"value_for_money\"\n      END\n    )\n  ) AS \"avg_calculation_467529988195790848\"\nFROM \"ba_reviews_csv\"\nWHERE\n  (\n    CAST($f_aircraft_group_all AS BOOLEAN)\n    OR ARRAY_CONTAINS(\n      CAST($f_aircraft_group_values AS TEXT[]),\n      (\n        CASE\n          WHEN \"ba_reviews_csv\".\"aircraft\" IN (\n            '777',\n            '777-300 and A320',\n            '787',\n            'A19',\n            'A219',\n            'A230',\n            'A318',\n            'A319 / A380 / Boeing 737',\n            'A319 / Boeing 747',\n            'A319 / Boeing 747-400',\n            'A319 / Boeing 777',\n            'A319 / Boeing 787-8',\n            'A319 / Boeing 787-9',\n            'A319 / Boeing 789',\n            'A319 / Boeing777',\n            'A319/320',\n            'A319/A320',\n            'A320 / Boeing 747-400',\n            'A320 / Boeing 767',\n            'A320 / Boeing 777',\n            'A320 / Boeing 777-200',\n            'A320 / Boeing 787',\n            'A320 / Boeing 787-9',\n            'A320 A350',\n            'A320 Finnair',\n            'A320 neo',\n            'A320 Neo',\n            'A320-200',\n            'A320-233',\n            'A320, A380',\n            'A320, Boeing 787',\n            'A320/319',\n            'A320/A319',\n            'A320/B788',\n            'A320neo',\n            'A320Neo',\n            'A320NEO',\n            'A321 / Boeing 747-400',\n            'A321 / Boeing 777',\n            'A321 / Boeing 777-300',\n            'A321 / Boeing 787-9',\n            'A321 neo',\n            'A321 Neo',\n            'A321-200',\n            'A321-neo',\n            'A321neo',\n            'A321Neo',\n            'A321NEO',\n            'A322',\n            'A330',\n            'A340-300',\n            'A340-300, A320',\n            'A350',\n            'A350-1000',\n            'A380 / A319',\n            'A380 / A320',\n            'A380 / Boeing 747-400',\n            'A380 / Boeing 777',\n            'A380 and 747',\n            'A380 and Boeing 747',\n            'A380 and Boeing 767',\n            'A380 and Boeing 777',\n            'A380-800',\n            'A380/A320',\n            'Airbus A32',\n            'Airbus A320',\n            'B737-400 / A380 / A319',\n            'B747-400',\n            'B747-400 in retro',\n            'B777',\n            'B777-200',\n            'B777-300ER / A320 / A380',\n            'Boeing 737',\n            'Boeing 737 800',\n            'Boeing 737-800',\n            'Boeing 744',\n            'Boeing 747 / 777',\n            'Boeing 747 / A320',\n            'Boeing 747 / A380',\n            'Boeing 747 & A319',\n            'Boeing 747 400',\n            'Boeing 747 and Boeing 777',\n            'Boeing 747-400 / 777',\n            'Boeing 747-400 / 777-200',\n            'Boeing 747-400 / A319',\n            'Boeing 747-400 / A320',\n            'Boeing 747-400 / A380',\n            'Boeing 747-400 /A380',\n            'Boeing 747-400 & A320/321',\n            'Boeing 757',\n            'Boeing 767',\n            'Boeing 767-300',\n            'Boeing 767, A319',\n            'Boeing 777',\n            'Boeing 777 - 200',\n            'Boeing 777 -200',\n            'Boeing 777 / 747',\n            'Boeing 777 / A320',\n            'Boeing 777 / A380',\n            'Boeing 777 200',\n            'Boeing 777 200/300',\n            'Boeing 777 and Boeing 787',\n            'Boeing 777-200 / 747-400',\n            'Boeing 777-200 / 787-9 / A319/ 320',\n            'Boeing 777-200 and A319',\n            'Boeing 777-200 ER',\n            'Boeing 777-200/300',\n            'Boeing 777-200ER',\n            'Boeing 777-236 ER',\n            'Boeing 777-300',\n            'Boeing 777-300 / A380',\n            'Boeing 777-300ER',\n            'Boeing 777-300ER / A320',\n            'Boeing 787 / A320',\n            'Boeing 787 Dreamliner',\n            'Boeing 787-10',\n            'Boeing 787-8',\n            'Boeing 787-8 / 787-9',\n            'Boeing 787-800',\n            'Boeing 787-9',\n            'Boeing 787-9 / 777',\n            'Boeing 787-9 / A319',\n            'Boeing 787-9 / A380-800',\n            'Boeing 787-9, A320-200',\n            'Boeing 787-9, A380',\n            'Boeing 787-900',\n            'Boeing 787(9)',\n            'Boieng 777-200',\n            'Dreamliner',\n            'E-190',\n            'E170 / A319',\n            'E190',\n            'EMB190',\n            'Embraer',\n            'Embraer 170',\n            'Embraer 190',\n            'Embraer 195',\n            'Embraer-190',\n            'SAAB 2000',\n            'Various'\n          )\n          THEN 'Various'\n          ELSE \"ba_reviews_csv\".\"aircraft\"\n        END\n      )\n    )\n  )\n  AND (\n    CAST($f_none_continent_nk_all AS BOOLEAN)\n    OR \"ba_reviews_csv\".\"place\" IN (\n      SELECT\n        \"countries_csv\".\"Country\"\n      FROM \"countries_csv\"\n      WHERE\n        ARRAY_CONTAINS(CAST($f_none_continent_nk_values AS TEXT[]), \"countries_csv\".\"Continent\")\n    )\n  )\n  AND (\n    CAST($f_none_seat_type_nk_all AS BOOLEAN)\n    OR ARRAY_CONTAINS(CAST($f_none_seat_type_nk_values AS TEXT[]), \"ba_reviews_csv\".\"seat_type\")\n  )\n  AND (\n    CAST($f_none_traveller_type_nk_all AS BOOLEAN)\n    OR ARRAY_CONTAINS(\n      CAST($f_none_traveller_type_nk_values AS TEXT[]),\n      \"ba_reviews_csv\".\"traveller_type\"\n    )\n  )\n  AND (\n    CAST($f_tmn_date_qk_all AS BOOLEAN)\n    OR (\n      NOT CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE) IS NULL\n      AND (\n        (\n          CAST($f_tmn_date_qk_min AS DATE) IS NULL\n          OR CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE) >= CAST($f_tmn_date_qk_min AS DATE)\n        )\n        AND (\n          CAST($f_tmn_date_qk_max AS DATE) IS NULL\n          OR CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE) <= CAST($f_tmn_date_qk_max AS DATE)\n        )\n      )\n    )\n  )\n  AND (\n    NOT CAST($a_action3_809d254237f0479284dabc1762a343db_active AS BOOLEAN)\n    OR ARRAY_CONTAINS(\n      CAST($a_action3_809d254237f0479284dabc1762a343db_values AS TEXT[]),\n      (\n        CASE\n          WHEN \"ba_reviews_csv\".\"aircraft\" IN (\n            '777',\n            '777-300 and A320',\n            '787',\n            'A19',\n            'A219',\n            'A230',\n            'A318',\n            'A319 / A380 / Boeing 737',\n            'A319 / Boeing 747',\n            'A319 / Boeing 747-400',\n            'A319 / Boeing 777',\n            'A319 / Boeing 787-8',\n            'A319 / Boeing 787-9',\n            'A319 / Boeing 789',\n            'A319 / Boeing777',\n            'A319/320',\n            'A319/A320',\n            'A320 / Boeing 747-400',\n            'A320 / Boeing 767',\n            'A320 / Boeing 777',\n            'A320 / Boeing 777-200',\n            'A320 / Boeing 787',\n            'A320 / Boeing 787-9',\n            'A320 A350',\n            'A320 Finnair',\n            'A320 neo',\n            'A320 Neo',\n            'A320-200',\n            'A320-233',\n            'A320, A380',\n            'A320, Boeing 787',\n            'A320/319',\n            'A320/A319',\n            'A320/B788',\n            'A320neo',\n            'A320Neo',\n            'A320NEO',\n            'A321 / Boeing 747-400',\n            'A321 / Boeing 777',\n            'A321 / Boeing 777-300',\n            'A321 / Boeing 787-9',\n            'A321 neo',\n            'A321 Neo',\n            'A321-200',\n            'A321-neo',\n            'A321neo',\n            'A321Neo',\n            'A321NEO',\n            'A322',\n            'A330',\n            'A340-300',\n            'A340-300, A320',\n            'A350',\n            'A350-1000',\n            'A380 / A319',\n            'A380 / A320',\n            'A380 / Boeing 747-400',\n            'A380 / Boeing 777',\n            'A380 and 747',\n            'A380 and Boeing 747',\n            'A380 and Boeing 767',\n            'A380 and Boeing 777',\n            'A380-800',\n            'A380/A320',\n            'Airbus A32',\n            'Airbus A320',\n            'B737-400 / A380 / A319',\n            'B747-400',\n            'B747-400 in retro',\n            'B777',\n            'B777-200',\n            'B777-300ER / A320 / A380',\n            'Boeing 737',\n            'Boeing 737 800',\n            'Boeing 737-800',\n            'Boeing 744',\n            'Boeing 747 / 777',\n            'Boeing 747 / A320',\n            'Boeing 747 / A380',\n            'Boeing 747 & A319',\n            'Boeing 747 400',\n            'Boeing 747 and Boeing 777',\n            'Boeing 747-400 / 777',\n            'Boeing 747-400 / 777-200',\n            'Boeing 747-400 / A319',\n            'Boeing 747-400 / A320',\n            'Boeing 747-400 / A380',\n            'Boeing 747-400 /A380',\n            'Boeing 747-400 & A320/321',\n            'Boeing 757',\n            'Boeing 767',\n            'Boeing 767-300',\n            'Boeing 767, A319',\n            'Boeing 777',\n            'Boeing 777 - 200',\n            'Boeing 777 -200',\n            'Boeing 777 / 747',\n            'Boeing 777 / A320',\n            'Boeing 777 / A380',\n            'Boeing 777 200',\n            'Boeing 777 200/300',\n            'Boeing 777 and Boeing 787',\n            'Boeing 777-200 / 747-400',\n            'Boeing 777-200 / 787-9 / A319/ 320',\n            'Boeing 777-200 and A319',\n            'Boeing 777-200 ER',\n            'Boeing 777-200/300',\n            'Boeing 777-200ER',\n            'Boeing 777-236 ER',\n            'Boeing 777-300',\n            'Boeing 777-300 / A380',\n            'Boeing 777-300ER',\n            'Boeing 777-300ER / A320',\n            'Boeing 787 / A320',\n            'Boeing 787 Dreamliner',\n            'Boeing 787-10',\n            'Boeing 787-8',\n            'Boeing 787-8 / 787-9',\n            'Boeing 787-800',\n            'Boeing 787-9',\n            'Boeing 787-9 / 777',\n            'Boeing 787-9 / A319',\n            'Boeing 787-9 / A380-800',\n            'Boeing 787-9, A320-200',\n            'Boeing 787-9, A380',\n            'Boeing 787-900',\n            'Boeing 787(9)',\n            'Boieng 777-200',\n            'Dreamliner',\n            'E-190',\n            'E170 / A319',\n            'E190',\n            'EMB190',\n            'Embraer',\n            'Embraer 170',\n            'Embraer 190',\n            'Embraer 195',\n            'Embraer-190',\n            'SAAB 2000',\n            'Various'\n          )\n          THEN 'Various'\n          ELSE \"ba_reviews_csv\".\"aircraft\"\n        END\n      )\n    )\n  )\n  AND (\n    NOT CAST($a_action2_60af29553d0e48678329f444bea25d5c_active AS BOOLEAN)\n    OR ARRAY_CONTAINS(\n      CAST($a_action2_60af29553d0e48678329f444bea25d5c_values AS TEXT[]),\n      \"ba_reviews_csv\".\"place\"\n    )\n  )\nGROUP BY\n  1\nORDER BY\n  \"tmn_date\" ASC",
+      "sql_sha256": "22086203825cef954d9d73a8cb2a137688703e13fabf6c4b41a0be7d9fbb9464",
+      "parameters": [
+        {
+          "name": "p_parameter_1",
+          "kind": "tableau_parameter",
+          "sql_type": "VARCHAR",
+          "default": "Overall Rating",
+          "allowed_values": [
+            "Overall Rating",
+            "Cabin Staff Service",
+            "Entertainment",
+            "Food",
+            "Ground Service",
+            "Seat Comfort",
+            "Value"
+          ],
+          "nullable": false,
+          "owner": "[Parameters].[Parameter 1]",
+          "description": "Tableau parameter 'Pick a metric' (list)"
+        },
+        {
+          "name": "f_aircraft_group_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": true,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:1",
+          "description": "true = no restriction on Aircraft (group)"
+        },
+        {
+          "name": "f_aircraft_group_values",
+          "kind": "filter_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:1",
+          "description": "selected Aircraft (group) values (exact match)"
+        },
+        {
+          "name": "f_none_continent_nk_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": true,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:2",
+          "description": "true = no restriction on Continent"
+        },
+        {
+          "name": "f_none_continent_nk_values",
+          "kind": "filter_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:2",
+          "description": "selected Continent values (exact match)"
+        },
+        {
+          "name": "f_none_seat_type_nk_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": true,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:3",
+          "description": "true = no restriction on Seat Type"
+        },
+        {
+          "name": "f_none_seat_type_nk_values",
+          "kind": "filter_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:3",
+          "description": "selected Seat Type values (exact match)"
+        },
+        {
+          "name": "f_none_traveller_type_nk_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": true,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:4",
+          "description": "true = no restriction on Traveller Type"
+        },
+        {
+          "name": "f_none_traveller_type_nk_values",
+          "kind": "filter_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:4",
+          "description": "selected Traveller Type values (exact match)"
+        },
+        {
+          "name": "f_tmn_date_qk_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": false,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:5",
+          "description": "true = no restriction on MONTH(Date)"
+        },
+        {
+          "name": "f_tmn_date_qk_min",
+          "kind": "range_min",
+          "sql_type": "DATE",
+          "default": "2016-03-01",
+          "allowed_values": null,
+          "nullable": true,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:5",
+          "description": "lower bound for MONTH(Date) (inclusive; null = open)"
+        },
+        {
+          "name": "f_tmn_date_qk_max",
+          "kind": "range_max",
+          "sql_type": "DATE",
+          "default": "2023-10-01",
+          "allowed_values": null,
+          "nullable": true,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:5",
+          "description": "upper bound for MONTH(Date) (inclusive; null = open)"
+        },
+        {
+          "name": "a_action3_809d254237f0479284dabc1762a343db_active",
+          "kind": "action_active",
+          "sql_type": "BOOLEAN",
+          "default": false,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "[Action3_809D254237F0479284DABC1762A343DB]",
+          "description": "true while marks are selected on 'Aircraft'"
+        },
+        {
+          "name": "a_action3_809d254237f0479284dabc1762a343db_values",
+          "kind": "action_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "[Action3_809D254237F0479284DABC1762A343DB]",
+          "description": "selected Aircraft (group) values from 'Aircraft'"
+        },
+        {
+          "name": "a_action2_60af29553d0e48678329f444bea25d5c_active",
+          "kind": "action_active",
+          "sql_type": "BOOLEAN",
+          "default": false,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "[Action2_60AF29553D0E48678329F444BEA25D5C]",
+          "description": "true while marks are selected on 'Map'"
+        },
+        {
+          "name": "a_action2_60af29553d0e48678329f444bea25d5c_values",
+          "kind": "action_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "[Action2_60AF29553D0E48678329F444BEA25D5C]",
+          "description": "selected Place values from 'Map'"
+        }
+      ],
+      "default_bindings": {
+        "p_parameter_1": "Overall Rating",
+        "f_aircraft_group_all": true,
+        "f_aircraft_group_values": [],
+        "f_none_continent_nk_all": true,
+        "f_none_continent_nk_values": [],
+        "f_none_seat_type_nk_all": true,
+        "f_none_seat_type_nk_values": [],
+        "f_none_traveller_type_nk_all": true,
+        "f_none_traveller_type_nk_values": [],
+        "f_tmn_date_qk_all": false,
+        "f_tmn_date_qk_min": "2016-03-01",
+        "f_tmn_date_qk_max": "2023-10-01",
+        "a_action3_809d254237f0479284dabc1762a343db_active": false,
+        "a_action3_809d254237f0479284dabc1762a343db_values": [],
+        "a_action2_60af29553d0e48678329f444bea25d5c_active": false,
+        "a_action2_60af29553d0e48678329f444bea25d5c_values": []
+      },
+      "display_sql_with_defaults": "SELECT\n  CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE) AS \"tmn_date\",\n  AVG(\n    (\n      CASE CAST('Overall Rating' AS TEXT)\n        WHEN 'Overall Rating'\n        THEN \"ba_reviews_csv\".\"rating\"\n        WHEN 'Cabin Staff Service'\n        THEN \"ba_reviews_csv\".\"cabin_staff_service\"\n        WHEN 'Entertainment'\n        THEN \"ba_reviews_csv\".\"entertainment\"\n        WHEN 'Food'\n        THEN \"ba_reviews_csv\".\"food_beverages\"\n        WHEN 'Ground Service'\n        THEN \"ba_reviews_csv\".\"ground_service\"\n        WHEN 'Seat Comfort'\n        THEN \"ba_reviews_csv\".\"seat_comfort\"\n        WHEN 'Value'\n        THEN \"ba_reviews_csv\".\"value_for_money\"\n      END\n    )\n  ) AS \"avg_calculation_467529988195790848\"\nFROM \"ba_reviews_csv\"\nWHERE\n  (\n    CAST(TRUE AS BOOLEAN)\n    OR ARRAY_CONTAINS(\n      CAST([] AS TEXT[]),\n      (\n        CASE\n          WHEN \"ba_reviews_csv\".\"aircraft\" IN (\n            '777',\n            '777-300 and A320',\n            '787',\n            'A19',\n            'A219',\n            'A230',\n            'A318',\n            'A319 / A380 / Boeing 737',\n            'A319 / Boeing 747',\n            'A319 / Boeing 747-400',\n            'A319 / Boeing 777',\n            'A319 / Boeing 787-8',\n            'A319 / Boeing 787-9',\n            'A319 / Boeing 789',\n            'A319 / Boeing777',\n            'A319/320',\n            'A319/A320',\n            'A320 / Boeing 747-400',\n            'A320 / Boeing 767',\n            'A320 / Boeing 777',\n            'A320 / Boeing 777-200',\n            'A320 / Boeing 787',\n            'A320 / Boeing 787-9',\n            'A320 A350',\n            'A320 Finnair',\n            'A320 neo',\n            'A320 Neo',\n            'A320-200',\n            'A320-233',\n            'A320, A380',\n            'A320, Boeing 787',\n            'A320/319',\n            'A320/A319',\n            'A320/B788',\n            'A320neo',\n            'A320Neo',\n            'A320NEO',\n            'A321 / Boeing 747-400',\n            'A321 / Boeing 777',\n            'A321 / Boeing 777-300',\n            'A321 / Boeing 787-9',\n            'A321 neo',\n            'A321 Neo',\n            'A321-200',\n            'A321-neo',\n            'A321neo',\n            'A321Neo',\n            'A321NEO',\n            'A322',\n            'A330',\n            'A340-300',\n            'A340-300, A320',\n            'A350',\n            'A350-1000',\n            'A380 / A319',\n            'A380 / A320',\n            'A380 / Boeing 747-400',\n            'A380 / Boeing 777',\n            'A380 and 747',\n            'A380 and Boeing 747',\n            'A380 and Boeing 767',\n            'A380 and Boeing 777',\n            'A380-800',\n            'A380/A320',\n            'Airbus A32',\n            'Airbus A320',\n            'B737-400 / A380 / A319',\n            'B747-400',\n            'B747-400 in retro',\n            'B777',\n            'B777-200',\n            'B777-300ER / A320 / A380',\n            'Boeing 737',\n            'Boeing 737 800',\n            'Boeing 737-800',\n            'Boeing 744',\n            'Boeing 747 / 777',\n            'Boeing 747 / A320',\n            'Boeing 747 / A380',\n            'Boeing 747 & A319',\n            'Boeing 747 400',\n            'Boeing 747 and Boeing 777',\n            'Boeing 747-400 / 777',\n            'Boeing 747-400 / 777-200',\n            'Boeing 747-400 / A319',\n            'Boeing 747-400 / A320',\n            'Boeing 747-400 / A380',\n            'Boeing 747-400 /A380',\n            'Boeing 747-400 & A320/321',\n            'Boeing 757',\n            'Boeing 767',\n            'Boeing 767-300',\n            'Boeing 767, A319',\n            'Boeing 777',\n            'Boeing 777 - 200',\n            'Boeing 777 -200',\n            'Boeing 777 / 747',\n            'Boeing 777 / A320',\n            'Boeing 777 / A380',\n            'Boeing 777 200',\n            'Boeing 777 200/300',\n            'Boeing 777 and Boeing 787',\n            'Boeing 777-200 / 747-400',\n            'Boeing 777-200 / 787-9 / A319/ 320',\n            'Boeing 777-200 and A319',\n            'Boeing 777-200 ER',\n            'Boeing 777-200/300',\n            'Boeing 777-200ER',\n            'Boeing 777-236 ER',\n            'Boeing 777-300',\n            'Boeing 777-300 / A380',\n            'Boeing 777-300ER',\n            'Boeing 777-300ER / A320',\n            'Boeing 787 / A320',\n            'Boeing 787 Dreamliner',\n            'Boeing 787-10',\n            'Boeing 787-8',\n            'Boeing 787-8 / 787-9',\n            'Boeing 787-800',\n            'Boeing 787-9',\n            'Boeing 787-9 / 777',\n            'Boeing 787-9 / A319',\n            'Boeing 787-9 / A380-800',\n            'Boeing 787-9, A320-200',\n            'Boeing 787-9, A380',\n            'Boeing 787-900',\n            'Boeing 787(9)',\n            'Boieng 777-200',\n            'Dreamliner',\n            'E-190',\n            'E170 / A319',\n            'E190',\n            'EMB190',\n            'Embraer',\n            'Embraer 170',\n            'Embraer 190',\n            'Embraer 195',\n            'Embraer-190',\n            'SAAB 2000',\n            'Various'\n          )\n          THEN 'Various'\n          ELSE \"ba_reviews_csv\".\"aircraft\"\n        END\n      )\n    )\n  )\n  AND (\n    CAST(TRUE AS BOOLEAN)\n    OR \"ba_reviews_csv\".\"place\" IN (\n      SELECT\n        \"countries_csv\".\"Country\"\n      FROM \"countries_csv\"\n      WHERE\n        ARRAY_CONTAINS(CAST([] AS TEXT[]), \"countries_csv\".\"Continent\")\n    )\n  )\n  AND (\n    CAST(TRUE AS BOOLEAN)\n    OR ARRAY_CONTAINS(CAST([] AS TEXT[]), \"ba_reviews_csv\".\"seat_type\")\n  )\n  AND (\n    CAST(TRUE AS BOOLEAN)\n    OR ARRAY_CONTAINS(CAST([] AS TEXT[]), \"ba_reviews_csv\".\"traveller_type\")\n  )\n  AND (\n    CAST(FALSE AS BOOLEAN)\n    OR (\n      NOT CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE) IS NULL\n      AND (\n        (\n          CAST('2016-03-01' AS DATE) IS NULL\n          OR CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE) >= CAST('2016-03-01' AS DATE)\n        )\n        AND (\n          CAST('2023-10-01' AS DATE) IS NULL\n          OR CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE) <= CAST('2023-10-01' AS DATE)\n        )\n      )\n    )\n  )\n  AND (\n    NOT CAST(FALSE AS BOOLEAN)\n    OR ARRAY_CONTAINS(\n      CAST([] AS TEXT[]),\n      (\n        CASE\n          WHEN \"ba_reviews_csv\".\"aircraft\" IN (\n            '777',\n            '777-300 and A320',\n            '787',\n            'A19',\n            'A219',\n            'A230',\n            'A318',\n            'A319 / A380 / Boeing 737',\n            'A319 / Boeing 747',\n            'A319 / Boeing 747-400',\n            'A319 / Boeing 777',\n            'A319 / Boeing 787-8',\n            'A319 / Boeing 787-9',\n            'A319 / Boeing 789',\n            'A319 / Boeing777',\n            'A319/320',\n            'A319/A320',\n            'A320 / Boeing 747-400',\n            'A320 / Boeing 767',\n            'A320 / Boeing 777',\n            'A320 / Boeing 777-200',\n            'A320 / Boeing 787',\n            'A320 / Boeing 787-9',\n            'A320 A350',\n            'A320 Finnair',\n            'A320 neo',\n            'A320 Neo',\n            'A320-200',\n            'A320-233',\n            'A320, A380',\n            'A320, Boeing 787',\n            'A320/319',\n            'A320/A319',\n            'A320/B788',\n            'A320neo',\n            'A320Neo',\n            'A320NEO',\n            'A321 / Boeing 747-400',\n            'A321 / Boeing 777',\n            'A321 / Boeing 777-300',\n            'A321 / Boeing 787-9',\n            'A321 neo',\n            'A321 Neo',\n            'A321-200',\n            'A321-neo',\n            'A321neo',\n            'A321Neo',\n            'A321NEO',\n            'A322',\n            'A330',\n            'A340-300',\n            'A340-300, A320',\n            'A350',\n            'A350-1000',\n            'A380 / A319',\n            'A380 / A320',\n            'A380 / Boeing 747-400',\n            'A380 / Boeing 777',\n            'A380 and 747',\n            'A380 and Boeing 747',\n            'A380 and Boeing 767',\n            'A380 and Boeing 777',\n            'A380-800',\n            'A380/A320',\n            'Airbus A32',\n            'Airbus A320',\n            'B737-400 / A380 / A319',\n            'B747-400',\n            'B747-400 in retro',\n            'B777',\n            'B777-200',\n            'B777-300ER / A320 / A380',\n            'Boeing 737',\n            'Boeing 737 800',\n            'Boeing 737-800',\n            'Boeing 744',\n            'Boeing 747 / 777',\n            'Boeing 747 / A320',\n            'Boeing 747 / A380',\n            'Boeing 747 & A319',\n            'Boeing 747 400',\n            'Boeing 747 and Boeing 777',\n            'Boeing 747-400 / 777',\n            'Boeing 747-400 / 777-200',\n            'Boeing 747-400 / A319',\n            'Boeing 747-400 / A320',\n            'Boeing 747-400 / A380',\n            'Boeing 747-400 /A380',\n            'Boeing 747-400 & A320/321',\n            'Boeing 757',\n            'Boeing 767',\n            'Boeing 767-300',\n            'Boeing 767, A319',\n            'Boeing 777',\n            'Boeing 777 - 200',\n            'Boeing 777 -200',\n            'Boeing 777 / 747',\n            'Boeing 777 / A320',\n            'Boeing 777 / A380',\n            'Boeing 777 200',\n            'Boeing 777 200/300',\n            'Boeing 777 and Boeing 787',\n            'Boeing 777-200 / 747-400',\n            'Boeing 777-200 / 787-9 / A319/ 320',\n            'Boeing 777-200 and A319',\n            'Boeing 777-200 ER',\n            'Boeing 777-200/300',\n            'Boeing 777-200ER',\n            'Boeing 777-236 ER',\n            'Boeing 777-300',\n            'Boeing 777-300 / A380',\n            'Boeing 777-300ER',\n            'Boeing 777-300ER / A320',\n            'Boeing 787 / A320',\n            'Boeing 787 Dreamliner',\n            'Boeing 787-10',\n            'Boeing 787-8',\n            'Boeing 787-8 / 787-9',\n            'Boeing 787-800',\n            'Boeing 787-9',\n            'Boeing 787-9 / 777',\n            'Boeing 787-9 / A319',\n            'Boeing 787-9 / A380-800',\n            'Boeing 787-9, A320-200',\n            'Boeing 787-9, A380',\n            'Boeing 787-900',\n            'Boeing 787(9)',\n            'Boieng 777-200',\n            'Dreamliner',\n            'E-190',\n            'E170 / A319',\n            'E190',\n            'EMB190',\n            'Embraer',\n            'Embraer 170',\n            'Embraer 190',\n            'Embraer 195',\n            'Embraer-190',\n            'SAAB 2000',\n            'Various'\n          )\n          THEN 'Various'\n          ELSE \"ba_reviews_csv\".\"aircraft\"\n        END\n      )\n    )\n  )\n  AND (\n    NOT CAST(FALSE AS BOOLEAN)\n    OR ARRAY_CONTAINS(CAST([] AS TEXT[]), \"ba_reviews_csv\".\"place\")\n  )\nGROUP BY\n  1\nORDER BY\n  \"tmn_date\" ASC"
+    },
+    {
+      "sql_id": "sql_f6f09e71-320d-4b2a-9b38-55aa50da48bb",
+      "query_id": "q_f6f09e71-320d-4b2a-9b38-55aa50da48bb",
+      "dialect": "duckdb",
+      "sql": "SELECT\n  AVG(\"ba_reviews_csv\".\"rating\") AS \"avg_rating\",\n  AVG(\"ba_reviews_csv\".\"cabin_staff_service\") AS \"avg_cabin_staff_service\",\n  AVG(\"ba_reviews_csv\".\"entertainment\") AS \"avg_entertainment\",\n  AVG(\"ba_reviews_csv\".\"food_beverages\") AS \"avg_food_beverages\",\n  AVG(\"ba_reviews_csv\".\"ground_service\") AS \"avg_ground_service\",\n  AVG(\"ba_reviews_csv\".\"seat_comfort\") AS \"avg_seat_comfort\",\n  AVG(\"ba_reviews_csv\".\"value_for_money\") AS \"avg_value_for_money\"\nFROM \"ba_reviews_csv\"\nWHERE\n  (\n    CAST($f_aircraft_group_all AS BOOLEAN)\n    OR ARRAY_CONTAINS(\n      CAST($f_aircraft_group_values AS TEXT[]),\n      (\n        CASE\n          WHEN \"ba_reviews_csv\".\"aircraft\" IN (\n            '777',\n            '777-300 and A320',\n            '787',\n            'A19',\n            'A219',\n            'A230',\n            'A318',\n            'A319 / A380 / Boeing 737',\n            'A319 / Boeing 747',\n            'A319 / Boeing 747-400',\n            'A319 / Boeing 777',\n            'A319 / Boeing 787-8',\n            'A319 / Boeing 787-9',\n            'A319 / Boeing 789',\n            'A319 / Boeing777',\n            'A319/320',\n            'A319/A320',\n            'A320 / Boeing 747-400',\n            'A320 / Boeing 767',\n            'A320 / Boeing 777',\n            'A320 / Boeing 777-200',\n            'A320 / Boeing 787',\n            'A320 / Boeing 787-9',\n            'A320 A350',\n            'A320 Finnair',\n            'A320 neo',\n            'A320 Neo',\n            'A320-200',\n            'A320-233',\n            'A320, A380',\n            'A320, Boeing 787',\n            'A320/319',\n            'A320/A319',\n            'A320/B788',\n            'A320neo',\n            'A320Neo',\n            'A320NEO',\n            'A321 / Boeing 747-400',\n            'A321 / Boeing 777',\n            'A321 / Boeing 777-300',\n            'A321 / Boeing 787-9',\n            'A321 neo',\n            'A321 Neo',\n            'A321-200',\n            'A321-neo',\n            'A321neo',\n            'A321Neo',\n            'A321NEO',\n            'A322',\n            'A330',\n            'A340-300',\n            'A340-300, A320',\n            'A350',\n            'A350-1000',\n            'A380 / A319',\n            'A380 / A320',\n            'A380 / Boeing 747-400',\n            'A380 / Boeing 777',\n            'A380 and 747',\n            'A380 and Boeing 747',\n            'A380 and Boeing 767',\n            'A380 and Boeing 777',\n            'A380-800',\n            'A380/A320',\n            'Airbus A32',\n            'Airbus A320',\n            'B737-400 / A380 / A319',\n            'B747-400',\n            'B747-400 in retro',\n            'B777',\n            'B777-200',\n            'B777-300ER / A320 / A380',\n            'Boeing 737',\n            'Boeing 737 800',\n            'Boeing 737-800',\n            'Boeing 744',\n            'Boeing 747 / 777',\n            'Boeing 747 / A320',\n            'Boeing 747 / A380',\n            'Boeing 747 & A319',\n            'Boeing 747 400',\n            'Boeing 747 and Boeing 777',\n            'Boeing 747-400 / 777',\n            'Boeing 747-400 / 777-200',\n            'Boeing 747-400 / A319',\n            'Boeing 747-400 / A320',\n            'Boeing 747-400 / A380',\n            'Boeing 747-400 /A380',\n            'Boeing 747-400 & A320/321',\n            'Boeing 757',\n            'Boeing 767',\n            'Boeing 767-300',\n            'Boeing 767, A319',\n            'Boeing 777',\n            'Boeing 777 - 200',\n            'Boeing 777 -200',\n            'Boeing 777 / 747',\n            'Boeing 777 / A320',\n            'Boeing 777 / A380',\n            'Boeing 777 200',\n            'Boeing 777 200/300',\n            'Boeing 777 and Boeing 787',\n            'Boeing 777-200 / 747-400',\n            'Boeing 777-200 / 787-9 / A319/ 320',\n            'Boeing 777-200 and A319',\n            'Boeing 777-200 ER',\n            'Boeing 777-200/300',\n            'Boeing 777-200ER',\n            'Boeing 777-236 ER',\n            'Boeing 777-300',\n            'Boeing 777-300 / A380',\n            'Boeing 777-300ER',\n            'Boeing 777-300ER / A320',\n            'Boeing 787 / A320',\n            'Boeing 787 Dreamliner',\n            'Boeing 787-10',\n            'Boeing 787-8',\n            'Boeing 787-8 / 787-9',\n            'Boeing 787-800',\n            'Boeing 787-9',\n            'Boeing 787-9 / 777',\n            'Boeing 787-9 / A319',\n            'Boeing 787-9 / A380-800',\n            'Boeing 787-9, A320-200',\n            'Boeing 787-9, A380',\n            'Boeing 787-900',\n            'Boeing 787(9)',\n            'Boieng 777-200',\n            'Dreamliner',\n            'E-190',\n            'E170 / A319',\n            'E190',\n            'EMB190',\n            'Embraer',\n            'Embraer 170',\n            'Embraer 190',\n            'Embraer 195',\n            'Embraer-190',\n            'SAAB 2000',\n            'Various'\n          )\n          THEN 'Various'\n          ELSE \"ba_reviews_csv\".\"aircraft\"\n        END\n      )\n    )\n  )\n  AND (\n    CAST($f_none_continent_nk_all AS BOOLEAN)\n    OR \"ba_reviews_csv\".\"place\" IN (\n      SELECT\n        \"countries_csv\".\"Country\"\n      FROM \"countries_csv\"\n      WHERE\n        ARRAY_CONTAINS(CAST($f_none_continent_nk_values AS TEXT[]), \"countries_csv\".\"Continent\")\n    )\n  )\n  AND (\n    CAST($f_none_seat_type_nk_all AS BOOLEAN)\n    OR ARRAY_CONTAINS(CAST($f_none_seat_type_nk_values AS TEXT[]), \"ba_reviews_csv\".\"seat_type\")\n  )\n  AND (\n    CAST($f_none_traveller_type_nk_all AS BOOLEAN)\n    OR ARRAY_CONTAINS(\n      CAST($f_none_traveller_type_nk_values AS TEXT[]),\n      \"ba_reviews_csv\".\"traveller_type\"\n    )\n  )\n  AND (\n    CAST($f_tmn_date_qk_all AS BOOLEAN)\n    OR (\n      NOT CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE) IS NULL\n      AND (\n        (\n          CAST($f_tmn_date_qk_min AS DATE) IS NULL\n          OR CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE) >= CAST($f_tmn_date_qk_min AS DATE)\n        )\n        AND (\n          CAST($f_tmn_date_qk_max AS DATE) IS NULL\n          OR CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE) <= CAST($f_tmn_date_qk_max AS DATE)\n        )\n      )\n    )\n  )\n  AND (\n    NOT CAST($a_action3_809d254237f0479284dabc1762a343db_active AS BOOLEAN)\n    OR ARRAY_CONTAINS(\n      CAST($a_action3_809d254237f0479284dabc1762a343db_values AS TEXT[]),\n      (\n        CASE\n          WHEN \"ba_reviews_csv\".\"aircraft\" IN (\n            '777',\n            '777-300 and A320',\n            '787',\n            'A19',\n            'A219',\n            'A230',\n            'A318',\n            'A319 / A380 / Boeing 737',\n            'A319 / Boeing 747',\n            'A319 / Boeing 747-400',\n            'A319 / Boeing 777',\n            'A319 / Boeing 787-8',\n            'A319 / Boeing 787-9',\n            'A319 / Boeing 789',\n            'A319 / Boeing777',\n            'A319/320',\n            'A319/A320',\n            'A320 / Boeing 747-400',\n            'A320 / Boeing 767',\n            'A320 / Boeing 777',\n            'A320 / Boeing 777-200',\n            'A320 / Boeing 787',\n            'A320 / Boeing 787-9',\n            'A320 A350',\n            'A320 Finnair',\n            'A320 neo',\n            'A320 Neo',\n            'A320-200',\n            'A320-233',\n            'A320, A380',\n            'A320, Boeing 787',\n            'A320/319',\n            'A320/A319',\n            'A320/B788',\n            'A320neo',\n            'A320Neo',\n            'A320NEO',\n            'A321 / Boeing 747-400',\n            'A321 / Boeing 777',\n            'A321 / Boeing 777-300',\n            'A321 / Boeing 787-9',\n            'A321 neo',\n            'A321 Neo',\n            'A321-200',\n            'A321-neo',\n            'A321neo',\n            'A321Neo',\n            'A321NEO',\n            'A322',\n            'A330',\n            'A340-300',\n            'A340-300, A320',\n            'A350',\n            'A350-1000',\n            'A380 / A319',\n            'A380 / A320',\n            'A380 / Boeing 747-400',\n            'A380 / Boeing 777',\n            'A380 and 747',\n            'A380 and Boeing 747',\n            'A380 and Boeing 767',\n            'A380 and Boeing 777',\n            'A380-800',\n            'A380/A320',\n            'Airbus A32',\n            'Airbus A320',\n            'B737-400 / A380 / A319',\n            'B747-400',\n            'B747-400 in retro',\n            'B777',\n            'B777-200',\n            'B777-300ER / A320 / A380',\n            'Boeing 737',\n            'Boeing 737 800',\n            'Boeing 737-800',\n            'Boeing 744',\n            'Boeing 747 / 777',\n            'Boeing 747 / A320',\n            'Boeing 747 / A380',\n            'Boeing 747 & A319',\n            'Boeing 747 400',\n            'Boeing 747 and Boeing 777',\n            'Boeing 747-400 / 777',\n            'Boeing 747-400 / 777-200',\n            'Boeing 747-400 / A319',\n            'Boeing 747-400 / A320',\n            'Boeing 747-400 / A380',\n            'Boeing 747-400 /A380',\n            'Boeing 747-400 & A320/321',\n            'Boeing 757',\n            'Boeing 767',\n            'Boeing 767-300',\n            'Boeing 767, A319',\n            'Boeing 777',\n            'Boeing 777 - 200',\n            'Boeing 777 -200',\n            'Boeing 777 / 747',\n            'Boeing 777 / A320',\n            'Boeing 777 / A380',\n            'Boeing 777 200',\n            'Boeing 777 200/300',\n            'Boeing 777 and Boeing 787',\n            'Boeing 777-200 / 747-400',\n            'Boeing 777-200 / 787-9 / A319/ 320',\n            'Boeing 777-200 and A319',\n            'Boeing 777-200 ER',\n            'Boeing 777-200/300',\n            'Boeing 777-200ER',\n            'Boeing 777-236 ER',\n            'Boeing 777-300',\n            'Boeing 777-300 / A380',\n            'Boeing 777-300ER',\n            'Boeing 777-300ER / A320',\n            'Boeing 787 / A320',\n            'Boeing 787 Dreamliner',\n            'Boeing 787-10',\n            'Boeing 787-8',\n            'Boeing 787-8 / 787-9',\n            'Boeing 787-800',\n            'Boeing 787-9',\n            'Boeing 787-9 / 777',\n            'Boeing 787-9 / A319',\n            'Boeing 787-9 / A380-800',\n            'Boeing 787-9, A320-200',\n            'Boeing 787-9, A380',\n            'Boeing 787-900',\n            'Boeing 787(9)',\n            'Boieng 777-200',\n            'Dreamliner',\n            'E-190',\n            'E170 / A319',\n            'E190',\n            'EMB190',\n            'Embraer',\n            'Embraer 170',\n            'Embraer 190',\n            'Embraer 195',\n            'Embraer-190',\n            'SAAB 2000',\n            'Various'\n          )\n          THEN 'Various'\n          ELSE \"ba_reviews_csv\".\"aircraft\"\n        END\n      )\n    )\n  )\n  AND (\n    NOT CAST($a_action1_d25cc4d590c54a01b6cde1855bcab3eb_active AS BOOLEAN)\n    OR ARRAY_CONTAINS(\n      CAST($a_action1_d25cc4d590c54a01b6cde1855bcab3eb_values AS DATE[]),\n      CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE)\n    )\n  )\n  AND (\n    NOT CAST($a_action2_60af29553d0e48678329f444bea25d5c_active AS BOOLEAN)\n    OR ARRAY_CONTAINS(\n      CAST($a_action2_60af29553d0e48678329f444bea25d5c_values AS TEXT[]),\n      \"ba_reviews_csv\".\"place\"\n    )\n  )",
+      "sql_sha256": "182d9c9b94702fa8f42ff531e08765abe5dbc50329d76576dfadeff4035e83f8",
+      "parameters": [
+        {
+          "name": "f_aircraft_group_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": true,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:1",
+          "description": "true = no restriction on Aircraft (group)"
+        },
+        {
+          "name": "f_aircraft_group_values",
+          "kind": "filter_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:1",
+          "description": "selected Aircraft (group) values (exact match)"
+        },
+        {
+          "name": "f_none_continent_nk_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": true,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:2",
+          "description": "true = no restriction on Continent"
+        },
+        {
+          "name": "f_none_continent_nk_values",
+          "kind": "filter_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:2",
+          "description": "selected Continent values (exact match)"
+        },
+        {
+          "name": "f_none_seat_type_nk_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": true,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:3",
+          "description": "true = no restriction on Seat Type"
+        },
+        {
+          "name": "f_none_seat_type_nk_values",
+          "kind": "filter_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:3",
+          "description": "selected Seat Type values (exact match)"
+        },
+        {
+          "name": "f_none_traveller_type_nk_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": true,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:4",
+          "description": "true = no restriction on Traveller Type"
+        },
+        {
+          "name": "f_none_traveller_type_nk_values",
+          "kind": "filter_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:4",
+          "description": "selected Traveller Type values (exact match)"
+        },
+        {
+          "name": "f_tmn_date_qk_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": false,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:5",
+          "description": "true = no restriction on MONTH(Date)"
+        },
+        {
+          "name": "f_tmn_date_qk_min",
+          "kind": "range_min",
+          "sql_type": "DATE",
+          "default": "2016-03-01",
+          "allowed_values": null,
+          "nullable": true,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:5",
+          "description": "lower bound for MONTH(Date) (inclusive; null = open)"
+        },
+        {
+          "name": "f_tmn_date_qk_max",
+          "kind": "range_max",
+          "sql_type": "DATE",
+          "default": "2023-10-01",
+          "allowed_values": null,
+          "nullable": true,
+          "owner": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:5",
+          "description": "upper bound for MONTH(Date) (inclusive; null = open)"
+        },
+        {
+          "name": "a_action3_809d254237f0479284dabc1762a343db_active",
+          "kind": "action_active",
+          "sql_type": "BOOLEAN",
+          "default": false,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "[Action3_809D254237F0479284DABC1762A343DB]",
+          "description": "true while marks are selected on 'Aircraft'"
+        },
+        {
+          "name": "a_action3_809d254237f0479284dabc1762a343db_values",
+          "kind": "action_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "[Action3_809D254237F0479284DABC1762A343DB]",
+          "description": "selected Aircraft (group) values from 'Aircraft'"
+        },
+        {
+          "name": "a_action1_d25cc4d590c54a01b6cde1855bcab3eb_active",
+          "kind": "action_active",
+          "sql_type": "BOOLEAN",
+          "default": false,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "[Action1_D25CC4D590C54A01B6CDE1855BCAB3EB]",
+          "description": "true while marks are selected on 'Month'"
+        },
+        {
+          "name": "a_action1_d25cc4d590c54a01b6cde1855bcab3eb_values",
+          "kind": "action_values",
+          "sql_type": "DATE[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "[Action1_D25CC4D590C54A01B6CDE1855BCAB3EB]",
+          "description": "selected MONTH(Date) values from 'Month'"
+        },
+        {
+          "name": "a_action2_60af29553d0e48678329f444bea25d5c_active",
+          "kind": "action_active",
+          "sql_type": "BOOLEAN",
+          "default": false,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "[Action2_60AF29553D0E48678329F444BEA25D5C]",
+          "description": "true while marks are selected on 'Map'"
+        },
+        {
+          "name": "a_action2_60af29553d0e48678329f444bea25d5c_values",
+          "kind": "action_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "[Action2_60AF29553D0E48678329F444BEA25D5C]",
+          "description": "selected Place values from 'Map'"
+        }
+      ],
+      "default_bindings": {
+        "f_aircraft_group_all": true,
+        "f_aircraft_group_values": [],
+        "f_none_continent_nk_all": true,
+        "f_none_continent_nk_values": [],
+        "f_none_seat_type_nk_all": true,
+        "f_none_seat_type_nk_values": [],
+        "f_none_traveller_type_nk_all": true,
+        "f_none_traveller_type_nk_values": [],
+        "f_tmn_date_qk_all": false,
+        "f_tmn_date_qk_min": "2016-03-01",
+        "f_tmn_date_qk_max": "2023-10-01",
+        "a_action3_809d254237f0479284dabc1762a343db_active": false,
+        "a_action3_809d254237f0479284dabc1762a343db_values": [],
+        "a_action1_d25cc4d590c54a01b6cde1855bcab3eb_active": false,
+        "a_action1_d25cc4d590c54a01b6cde1855bcab3eb_values": [],
+        "a_action2_60af29553d0e48678329f444bea25d5c_active": false,
+        "a_action2_60af29553d0e48678329f444bea25d5c_values": []
+      },
+      "display_sql_with_defaults": "SELECT\n  AVG(\"ba_reviews_csv\".\"rating\") AS \"avg_rating\",\n  AVG(\"ba_reviews_csv\".\"cabin_staff_service\") AS \"avg_cabin_staff_service\",\n  AVG(\"ba_reviews_csv\".\"entertainment\") AS \"avg_entertainment\",\n  AVG(\"ba_reviews_csv\".\"food_beverages\") AS \"avg_food_beverages\",\n  AVG(\"ba_reviews_csv\".\"ground_service\") AS \"avg_ground_service\",\n  AVG(\"ba_reviews_csv\".\"seat_comfort\") AS \"avg_seat_comfort\",\n  AVG(\"ba_reviews_csv\".\"value_for_money\") AS \"avg_value_for_money\"\nFROM \"ba_reviews_csv\"\nWHERE\n  (\n    CAST(TRUE AS BOOLEAN)\n    OR ARRAY_CONTAINS(\n      CAST([] AS TEXT[]),\n      (\n        CASE\n          WHEN \"ba_reviews_csv\".\"aircraft\" IN (\n            '777',\n            '777-300 and A320',\n            '787',\n            'A19',\n            'A219',\n            'A230',\n            'A318',\n            'A319 / A380 / Boeing 737',\n            'A319 / Boeing 747',\n            'A319 / Boeing 747-400',\n            'A319 / Boeing 777',\n            'A319 / Boeing 787-8',\n            'A319 / Boeing 787-9',\n            'A319 / Boeing 789',\n            'A319 / Boeing777',\n            'A319/320',\n            'A319/A320',\n            'A320 / Boeing 747-400',\n            'A320 / Boeing 767',\n            'A320 / Boeing 777',\n            'A320 / Boeing 777-200',\n            'A320 / Boeing 787',\n            'A320 / Boeing 787-9',\n            'A320 A350',\n            'A320 Finnair',\n            'A320 neo',\n            'A320 Neo',\n            'A320-200',\n            'A320-233',\n            'A320, A380',\n            'A320, Boeing 787',\n            'A320/319',\n            'A320/A319',\n            'A320/B788',\n            'A320neo',\n            'A320Neo',\n            'A320NEO',\n            'A321 / Boeing 747-400',\n            'A321 / Boeing 777',\n            'A321 / Boeing 777-300',\n            'A321 / Boeing 787-9',\n            'A321 neo',\n            'A321 Neo',\n            'A321-200',\n            'A321-neo',\n            'A321neo',\n            'A321Neo',\n            'A321NEO',\n            'A322',\n            'A330',\n            'A340-300',\n            'A340-300, A320',\n            'A350',\n            'A350-1000',\n            'A380 / A319',\n            'A380 / A320',\n            'A380 / Boeing 747-400',\n            'A380 / Boeing 777',\n            'A380 and 747',\n            'A380 and Boeing 747',\n            'A380 and Boeing 767',\n            'A380 and Boeing 777',\n            'A380-800',\n            'A380/A320',\n            'Airbus A32',\n            'Airbus A320',\n            'B737-400 / A380 / A319',\n            'B747-400',\n            'B747-400 in retro',\n            'B777',\n            'B777-200',\n            'B777-300ER / A320 / A380',\n            'Boeing 737',\n            'Boeing 737 800',\n            'Boeing 737-800',\n            'Boeing 744',\n            'Boeing 747 / 777',\n            'Boeing 747 / A320',\n            'Boeing 747 / A380',\n            'Boeing 747 & A319',\n            'Boeing 747 400',\n            'Boeing 747 and Boeing 777',\n            'Boeing 747-400 / 777',\n            'Boeing 747-400 / 777-200',\n            'Boeing 747-400 / A319',\n            'Boeing 747-400 / A320',\n            'Boeing 747-400 / A380',\n            'Boeing 747-400 /A380',\n            'Boeing 747-400 & A320/321',\n            'Boeing 757',\n            'Boeing 767',\n            'Boeing 767-300',\n            'Boeing 767, A319',\n            'Boeing 777',\n            'Boeing 777 - 200',\n            'Boeing 777 -200',\n            'Boeing 777 / 747',\n            'Boeing 777 / A320',\n            'Boeing 777 / A380',\n            'Boeing 777 200',\n            'Boeing 777 200/300',\n            'Boeing 777 and Boeing 787',\n            'Boeing 777-200 / 747-400',\n            'Boeing 777-200 / 787-9 / A319/ 320',\n            'Boeing 777-200 and A319',\n            'Boeing 777-200 ER',\n            'Boeing 777-200/300',\n            'Boeing 777-200ER',\n            'Boeing 777-236 ER',\n            'Boeing 777-300',\n            'Boeing 777-300 / A380',\n            'Boeing 777-300ER',\n            'Boeing 777-300ER / A320',\n            'Boeing 787 / A320',\n            'Boeing 787 Dreamliner',\n            'Boeing 787-10',\n            'Boeing 787-8',\n            'Boeing 787-8 / 787-9',\n            'Boeing 787-800',\n            'Boeing 787-9',\n            'Boeing 787-9 / 777',\n            'Boeing 787-9 / A319',\n            'Boeing 787-9 / A380-800',\n            'Boeing 787-9, A320-200',\n            'Boeing 787-9, A380',\n            'Boeing 787-900',\n            'Boeing 787(9)',\n            'Boieng 777-200',\n            'Dreamliner',\n            'E-190',\n            'E170 / A319',\n            'E190',\n            'EMB190',\n            'Embraer',\n            'Embraer 170',\n            'Embraer 190',\n            'Embraer 195',\n            'Embraer-190',\n            'SAAB 2000',\n            'Various'\n          )\n          THEN 'Various'\n          ELSE \"ba_reviews_csv\".\"aircraft\"\n        END\n      )\n    )\n  )\n  AND (\n    CAST(TRUE AS BOOLEAN)\n    OR \"ba_reviews_csv\".\"place\" IN (\n      SELECT\n        \"countries_csv\".\"Country\"\n      FROM \"countries_csv\"\n      WHERE\n        ARRAY_CONTAINS(CAST([] AS TEXT[]), \"countries_csv\".\"Continent\")\n    )\n  )\n  AND (\n    CAST(TRUE AS BOOLEAN)\n    OR ARRAY_CONTAINS(CAST([] AS TEXT[]), \"ba_reviews_csv\".\"seat_type\")\n  )\n  AND (\n    CAST(TRUE AS BOOLEAN)\n    OR ARRAY_CONTAINS(CAST([] AS TEXT[]), \"ba_reviews_csv\".\"traveller_type\")\n  )\n  AND (\n    CAST(FALSE AS BOOLEAN)\n    OR (\n      NOT CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE) IS NULL\n      AND (\n        (\n          CAST('2016-03-01' AS DATE) IS NULL\n          OR CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE) >= CAST('2016-03-01' AS DATE)\n        )\n        AND (\n          CAST('2023-10-01' AS DATE) IS NULL\n          OR CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE) <= CAST('2023-10-01' AS DATE)\n        )\n      )\n    )\n  )\n  AND (\n    NOT CAST(FALSE AS BOOLEAN)\n    OR ARRAY_CONTAINS(\n      CAST([] AS TEXT[]),\n      (\n        CASE\n          WHEN \"ba_reviews_csv\".\"aircraft\" IN (\n            '777',\n            '777-300 and A320',\n            '787',\n            'A19',\n            'A219',\n            'A230',\n            'A318',\n            'A319 / A380 / Boeing 737',\n            'A319 / Boeing 747',\n            'A319 / Boeing 747-400',\n            'A319 / Boeing 777',\n            'A319 / Boeing 787-8',\n            'A319 / Boeing 787-9',\n            'A319 / Boeing 789',\n            'A319 / Boeing777',\n            'A319/320',\n            'A319/A320',\n            'A320 / Boeing 747-400',\n            'A320 / Boeing 767',\n            'A320 / Boeing 777',\n            'A320 / Boeing 777-200',\n            'A320 / Boeing 787',\n            'A320 / Boeing 787-9',\n            'A320 A350',\n            'A320 Finnair',\n            'A320 neo',\n            'A320 Neo',\n            'A320-200',\n            'A320-233',\n            'A320, A380',\n            'A320, Boeing 787',\n            'A320/319',\n            'A320/A319',\n            'A320/B788',\n            'A320neo',\n            'A320Neo',\n            'A320NEO',\n            'A321 / Boeing 747-400',\n            'A321 / Boeing 777',\n            'A321 / Boeing 777-300',\n            'A321 / Boeing 787-9',\n            'A321 neo',\n            'A321 Neo',\n            'A321-200',\n            'A321-neo',\n            'A321neo',\n            'A321Neo',\n            'A321NEO',\n            'A322',\n            'A330',\n            'A340-300',\n            'A340-300, A320',\n            'A350',\n            'A350-1000',\n            'A380 / A319',\n            'A380 / A320',\n            'A380 / Boeing 747-400',\n            'A380 / Boeing 777',\n            'A380 and 747',\n            'A380 and Boeing 747',\n            'A380 and Boeing 767',\n            'A380 and Boeing 777',\n            'A380-800',\n            'A380/A320',\n            'Airbus A32',\n            'Airbus A320',\n            'B737-400 / A380 / A319',\n            'B747-400',\n            'B747-400 in retro',\n            'B777',\n            'B777-200',\n            'B777-300ER / A320 / A380',\n            'Boeing 737',\n            'Boeing 737 800',\n            'Boeing 737-800',\n            'Boeing 744',\n            'Boeing 747 / 777',\n            'Boeing 747 / A320',\n            'Boeing 747 / A380',\n            'Boeing 747 & A319',\n            'Boeing 747 400',\n            'Boeing 747 and Boeing 777',\n            'Boeing 747-400 / 777',\n            'Boeing 747-400 / 777-200',\n            'Boeing 747-400 / A319',\n            'Boeing 747-400 / A320',\n            'Boeing 747-400 / A380',\n            'Boeing 747-400 /A380',\n            'Boeing 747-400 & A320/321',\n            'Boeing 757',\n            'Boeing 767',\n            'Boeing 767-300',\n            'Boeing 767, A319',\n            'Boeing 777',\n            'Boeing 777 - 200',\n            'Boeing 777 -200',\n            'Boeing 777 / 747',\n            'Boeing 777 / A320',\n            'Boeing 777 / A380',\n            'Boeing 777 200',\n            'Boeing 777 200/300',\n            'Boeing 777 and Boeing 787',\n            'Boeing 777-200 / 747-400',\n            'Boeing 777-200 / 787-9 / A319/ 320',\n            'Boeing 777-200 and A319',\n            'Boeing 777-200 ER',\n            'Boeing 777-200/300',\n            'Boeing 777-200ER',\n            'Boeing 777-236 ER',\n            'Boeing 777-300',\n            'Boeing 777-300 / A380',\n            'Boeing 777-300ER',\n            'Boeing 777-300ER / A320',\n            'Boeing 787 / A320',\n            'Boeing 787 Dreamliner',\n            'Boeing 787-10',\n            'Boeing 787-8',\n            'Boeing 787-8 / 787-9',\n            'Boeing 787-800',\n            'Boeing 787-9',\n            'Boeing 787-9 / 777',\n            'Boeing 787-9 / A319',\n            'Boeing 787-9 / A380-800',\n            'Boeing 787-9, A320-200',\n            'Boeing 787-9, A380',\n            'Boeing 787-900',\n            'Boeing 787(9)',\n            'Boieng 777-200',\n            'Dreamliner',\n            'E-190',\n            'E170 / A319',\n            'E190',\n            'EMB190',\n            'Embraer',\n            'Embraer 170',\n            'Embraer 190',\n            'Embraer 195',\n            'Embraer-190',\n            'SAAB 2000',\n            'Various'\n          )\n          THEN 'Various'\n          ELSE \"ba_reviews_csv\".\"aircraft\"\n        END\n      )\n    )\n  )\n  AND (\n    NOT CAST(FALSE AS BOOLEAN)\n    OR ARRAY_CONTAINS(CAST([] AS DATE[]), CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE))\n  )\n  AND (\n    NOT CAST(FALSE AS BOOLEAN)\n    OR ARRAY_CONTAINS(CAST([] AS TEXT[]), \"ba_reviews_csv\".\"place\")\n  )"
+    }
+  ]
+}

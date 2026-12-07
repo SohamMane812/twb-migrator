@@ -1,0 +1,1606 @@
+{
+  "schema_version": "0.1.0",
+  "generator": "twb-migrator/extractor 0.1.0",
+  "source": {
+    "file": "British Airways Reviews.twb",
+    "sha256": "c42dc5e0e6eedeb3c6c83a49df18c6e17020e0cc49c7e8a5e519c5c288dd577d",
+    "bytes": 173236,
+    "tableau_version": "18.1",
+    "original_version": "18.1",
+    "source_build": "2024.3.0 (20243.24.1010.1014)",
+    "source_platform": "win"
+  },
+  "datasources": [
+    {
+      "datasource_id": "Parameters",
+      "caption": null,
+      "is_parameters": true,
+      "connections": [],
+      "tables": [],
+      "fields": [],
+      "calculations": [],
+      "relationships": [],
+      "action_groups": [],
+      "extract": null,
+      "has_custom_sql": false,
+      "physical_joins": [],
+      "unions": [],
+      "start_of_week": null,
+      "attributes": {
+        "hasconnection": "false",
+        "inline": "true",
+        "name": "Parameters",
+        "version": "18.1"
+      },
+      "source": {
+        "xpath": "/workbook/datasources/datasource[1]",
+        "line": 33
+      }
+    },
+    {
+      "datasource_id": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+      "caption": "ba_reviews+",
+      "is_parameters": false,
+      "connections": [
+        {
+          "name": "textscan.0jnr4zf092tud41b8mh4j0tt7eia",
+          "caption": "ba_reviews",
+          "connection_class": "textscan",
+          "directory": "D:/Projects/British Airways Review Dashboard",
+          "filename": "ba_reviews.csv",
+          "attributes": {
+            "class": "textscan",
+            "directory": "D:/Projects/British Airways Review Dashboard",
+            "filename": "ba_reviews.csv",
+            "server": "",
+            "workgroup-auth-mode": "as-is"
+          },
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/connection/named-connections/named-connection/connection",
+            "line": 52
+          }
+        }
+      ],
+      "tables": [
+        {
+          "name": "ba_reviews.csv",
+          "table": "[ba_reviews#csv]",
+          "connection": "textscan.0jnr4zf092tud41b8mh4j0tt7eia",
+          "object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "columns": [
+            {
+              "name": "header",
+              "datatype": "string",
+              "ordinal": 0
+            },
+            {
+              "name": "author",
+              "datatype": "string",
+              "ordinal": 1
+            },
+            {
+              "name": "date",
+              "datatype": "date",
+              "ordinal": 2
+            },
+            {
+              "name": "place",
+              "datatype": "string",
+              "ordinal": 3
+            },
+            {
+              "name": "content",
+              "datatype": "string",
+              "ordinal": 4
+            },
+            {
+              "name": "aircraft",
+              "datatype": "string",
+              "ordinal": 5
+            },
+            {
+              "name": "traveller_type",
+              "datatype": "string",
+              "ordinal": 6
+            },
+            {
+              "name": "seat_type",
+              "datatype": "string",
+              "ordinal": 7
+            },
+            {
+              "name": "route",
+              "datatype": "string",
+              "ordinal": 8
+            },
+            {
+              "name": "date_flown",
+              "datatype": "date",
+              "ordinal": 9
+            },
+            {
+              "name": "recommended",
+              "datatype": "string",
+              "ordinal": 10
+            },
+            {
+              "name": "trip_verified",
+              "datatype": "string",
+              "ordinal": 11
+            },
+            {
+              "name": "rating",
+              "datatype": "integer",
+              "ordinal": 12
+            },
+            {
+              "name": "seat_comfort",
+              "datatype": "integer",
+              "ordinal": 13
+            },
+            {
+              "name": "cabin_staff_service",
+              "datatype": "integer",
+              "ordinal": 14
+            },
+            {
+              "name": "food_beverages",
+              "datatype": "integer",
+              "ordinal": 15
+            },
+            {
+              "name": "ground_service",
+              "datatype": "integer",
+              "ordinal": 16
+            },
+            {
+              "name": "value_for_money",
+              "datatype": "integer",
+              "ordinal": 17
+            },
+            {
+              "name": "entertainment",
+              "datatype": "integer",
+              "ordinal": 18
+            }
+          ],
+          "text_format": {
+            "character-set": "UTF-8",
+            "header": "yes",
+            "locale": "en_GB",
+            "separator": ","
+          },
+          "declared_location": "D:/Projects/British Airways Review Dashboard/ba_reviews.csv",
+          "data_availability": "not_embedded",
+          "relation_type": "table",
+          "custom_sql": null,
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[1]",
+            "line": 56
+          }
+        },
+        {
+          "name": "Countries.csv",
+          "table": "[Countries#csv]",
+          "connection": "textscan.0jnr4zf092tud41b8mh4j0tt7eia",
+          "object_id": "Countries.csv_5F7C41CB62144335847D455AD476E874",
+          "columns": [
+            {
+              "name": "Country",
+              "datatype": "string",
+              "ordinal": 0
+            },
+            {
+              "name": "Code",
+              "datatype": "string",
+              "ordinal": 1
+            },
+            {
+              "name": "Continent",
+              "datatype": "string",
+              "ordinal": 2
+            },
+            {
+              "name": "Region",
+              "datatype": "string",
+              "ordinal": 3
+            }
+          ],
+          "text_format": {
+            "character-set": "UTF-8",
+            "header": "yes",
+            "locale": "en_GB",
+            "separator": ","
+          },
+          "declared_location": "D:/Projects/British Airways Review Dashboard/Countries.csv",
+          "data_availability": "not_embedded",
+          "relation_type": "table",
+          "custom_sql": null,
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[2]",
+            "line": 79
+          }
+        }
+      ],
+      "fields": [
+        {
+          "name": "[header]",
+          "caption": "Header",
+          "datatype": "string",
+          "role": "dimension",
+          "type": "nominal",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "physical",
+          "table": "ba_reviews.csv",
+          "object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "remote_name": "header",
+          "default_aggregation": "Count",
+          "contains_null": true,
+          "collation": {
+            "flag": "0",
+            "name": "LEN_RGB"
+          },
+          "profiling_hints": {
+            "hint_source": "Tableau extract metadata-record (approximate; not validated data)",
+            "approx_distinct_count": 1207,
+            "extract_contains_null": true
+          },
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[3]",
+              "line": 123
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/extract/connection/metadata-records/metadata-record[1]",
+              "line": 638
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[15]",
+              "line": 605
+            }
+          ]
+        },
+        {
+          "name": "[author]",
+          "caption": "Author",
+          "datatype": "string",
+          "role": "dimension",
+          "type": "nominal",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "physical",
+          "table": "ba_reviews.csv",
+          "object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "remote_name": "author",
+          "default_aggregation": "Count",
+          "contains_null": true,
+          "collation": {
+            "flag": "0",
+            "name": "LEN_RGB"
+          },
+          "profiling_hints": {
+            "hint_source": "Tableau extract metadata-record (approximate; not validated data)",
+            "approx_distinct_count": 738,
+            "extract_contains_null": true
+          },
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[4]",
+              "line": 138
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/extract/connection/metadata-records/metadata-record[2]",
+              "line": 653
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[7]",
+              "line": 597
+            }
+          ]
+        },
+        {
+          "name": "[date]",
+          "caption": "Date",
+          "datatype": "date",
+          "role": "dimension",
+          "type": "ordinal",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "physical",
+          "table": "ba_reviews.csv",
+          "object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "remote_name": "date",
+          "default_aggregation": "Year",
+          "contains_null": true,
+          "collation": {},
+          "profiling_hints": {
+            "hint_source": "Tableau extract metadata-record (approximate; not validated data)",
+            "approx_distinct_count": 863,
+            "extract_contains_null": true
+          },
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[5]",
+              "line": 153
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/extract/connection/metadata-records/metadata-record[3]",
+              "line": 668
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[10]",
+              "line": 600
+            }
+          ]
+        },
+        {
+          "name": "[place]",
+          "caption": "Place",
+          "datatype": "string",
+          "role": "dimension",
+          "type": "nominal",
+          "semantic_role": "[Country].[Name]",
+          "hidden": null,
+          "origin": "physical",
+          "table": "ba_reviews.csv",
+          "object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "remote_name": "place",
+          "default_aggregation": "Count",
+          "contains_null": true,
+          "collation": {
+            "flag": "0",
+            "name": "LEN_RGB"
+          },
+          "profiling_hints": {
+            "hint_source": "Tableau extract metadata-record (approximate; not validated data)",
+            "approx_distinct_count": 50,
+            "extract_contains_null": true
+          },
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[6]",
+              "line": 165
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/extract/connection/metadata-records/metadata-record[4]",
+              "line": 682
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[16]",
+              "line": 606
+            }
+          ]
+        },
+        {
+          "name": "[content]",
+          "caption": "Content",
+          "datatype": "string",
+          "role": "dimension",
+          "type": "nominal",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "physical",
+          "table": "ba_reviews.csv",
+          "object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "remote_name": "content",
+          "default_aggregation": "Count",
+          "contains_null": true,
+          "collation": {
+            "flag": "0",
+            "name": "LEN_RGB"
+          },
+          "profiling_hints": {
+            "hint_source": "Tableau extract metadata-record (approximate; not validated data)",
+            "approx_distinct_count": 1324,
+            "extract_contains_null": true
+          },
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[7]",
+              "line": 180
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/extract/connection/metadata-records/metadata-record[5]",
+              "line": 697
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[9]",
+              "line": 599
+            }
+          ]
+        },
+        {
+          "name": "[aircraft]",
+          "caption": "Aircraft",
+          "datatype": "string",
+          "role": "dimension",
+          "type": "nominal",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "physical",
+          "table": "ba_reviews.csv",
+          "object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "remote_name": "aircraft",
+          "default_aggregation": "Count",
+          "contains_null": true,
+          "collation": {
+            "flag": "0",
+            "name": "LEN_RGB"
+          },
+          "profiling_hints": {
+            "hint_source": "Tableau extract metadata-record (approximate; not validated data)",
+            "approx_distinct_count": 140,
+            "extract_contains_null": true
+          },
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[8]",
+              "line": 195
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/extract/connection/metadata-records/metadata-record[6]",
+              "line": 712
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[6]",
+              "line": 596
+            }
+          ]
+        },
+        {
+          "name": "[traveller_type]",
+          "caption": "Traveller Type",
+          "datatype": "string",
+          "role": "dimension",
+          "type": "nominal",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "physical",
+          "table": "ba_reviews.csv",
+          "object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "remote_name": "traveller_type",
+          "default_aggregation": "Count",
+          "contains_null": true,
+          "collation": {
+            "flag": "0",
+            "name": "LEN_RGB"
+          },
+          "profiling_hints": {
+            "hint_source": "Tableau extract metadata-record (approximate; not validated data)",
+            "approx_distinct_count": 5,
+            "extract_contains_null": true
+          },
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[9]",
+              "line": 210
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/extract/connection/metadata-records/metadata-record[7]",
+              "line": 727
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[22]",
+              "line": 612
+            }
+          ]
+        },
+        {
+          "name": "[seat_type]",
+          "caption": "Seat Type",
+          "datatype": "string",
+          "role": "dimension",
+          "type": "nominal",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "physical",
+          "table": "ba_reviews.csv",
+          "object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "remote_name": "seat_type",
+          "default_aggregation": "Count",
+          "contains_null": true,
+          "collation": {
+            "flag": "0",
+            "name": "LEN_RGB"
+          },
+          "profiling_hints": {
+            "hint_source": "Tableau extract metadata-record (approximate; not validated data)",
+            "approx_distinct_count": 4,
+            "extract_contains_null": true
+          },
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[10]",
+              "line": 225
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/extract/connection/metadata-records/metadata-record[8]",
+              "line": 742
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[21]",
+              "line": 611
+            }
+          ]
+        },
+        {
+          "name": "[route]",
+          "caption": "Route",
+          "datatype": "string",
+          "role": "dimension",
+          "type": "nominal",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "physical",
+          "table": "ba_reviews.csv",
+          "object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "remote_name": "route",
+          "default_aggregation": "Count",
+          "contains_null": true,
+          "collation": {
+            "flag": "0",
+            "name": "LEN_RGB"
+          },
+          "profiling_hints": {
+            "hint_source": "Tableau extract metadata-record (approximate; not validated data)",
+            "approx_distinct_count": 733,
+            "extract_contains_null": true
+          },
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[11]",
+              "line": 240
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/extract/connection/metadata-records/metadata-record[9]",
+              "line": 757
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[19]",
+              "line": 609
+            }
+          ]
+        },
+        {
+          "name": "[date_flown]",
+          "caption": "Date Flown",
+          "datatype": "date",
+          "role": "dimension",
+          "type": "ordinal",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "physical",
+          "table": "ba_reviews.csv",
+          "object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "remote_name": "date_flown",
+          "default_aggregation": "Year",
+          "contains_null": true,
+          "collation": {},
+          "profiling_hints": {
+            "hint_source": "Tableau extract metadata-record (approximate; not validated data)",
+            "approx_distinct_count": 87,
+            "extract_contains_null": true
+          },
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[12]",
+              "line": 255
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/extract/connection/metadata-records/metadata-record[10]",
+              "line": 772
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[11]",
+              "line": 601
+            }
+          ]
+        },
+        {
+          "name": "[recommended]",
+          "caption": "Recommended",
+          "datatype": "string",
+          "role": "dimension",
+          "type": "nominal",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "physical",
+          "table": "ba_reviews.csv",
+          "object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "remote_name": "recommended",
+          "default_aggregation": "Count",
+          "contains_null": true,
+          "collation": {
+            "flag": "0",
+            "name": "LEN_RGB"
+          },
+          "profiling_hints": {
+            "hint_source": "Tableau extract metadata-record (approximate; not validated data)",
+            "approx_distinct_count": 2,
+            "extract_contains_null": true
+          },
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[13]",
+              "line": 267
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/extract/connection/metadata-records/metadata-record[11]",
+              "line": 786
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[18]",
+              "line": 608
+            }
+          ]
+        },
+        {
+          "name": "[trip_verified]",
+          "caption": "Trip Verified",
+          "datatype": "string",
+          "role": "dimension",
+          "type": "nominal",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "physical",
+          "table": "ba_reviews.csv",
+          "object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "remote_name": "trip_verified",
+          "default_aggregation": "Count",
+          "contains_null": true,
+          "collation": {
+            "flag": "0",
+            "name": "LEN_RGB"
+          },
+          "profiling_hints": {
+            "hint_source": "Tableau extract metadata-record (approximate; not validated data)",
+            "approx_distinct_count": 2,
+            "extract_contains_null": true
+          },
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[14]",
+              "line": 282
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/extract/connection/metadata-records/metadata-record[12]",
+              "line": 801
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[23]",
+              "line": 613
+            }
+          ]
+        },
+        {
+          "name": "[rating]",
+          "caption": "Rating",
+          "datatype": "integer",
+          "role": "measure",
+          "type": "quantitative",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "physical",
+          "table": "ba_reviews.csv",
+          "object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "remote_name": "rating",
+          "default_aggregation": "Sum",
+          "contains_null": true,
+          "collation": {},
+          "profiling_hints": {
+            "hint_source": "Tableau extract metadata-record (approximate; not validated data)",
+            "approx_distinct_count": 10,
+            "extract_contains_null": true
+          },
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[15]",
+              "line": 297
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/extract/connection/metadata-records/metadata-record[13]",
+              "line": 816
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[17]",
+              "line": 607
+            }
+          ]
+        },
+        {
+          "name": "[seat_comfort]",
+          "caption": "Seat Comfort",
+          "datatype": "integer",
+          "role": "measure",
+          "type": "quantitative",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "physical",
+          "table": "ba_reviews.csv",
+          "object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "remote_name": "seat_comfort",
+          "default_aggregation": "Sum",
+          "contains_null": true,
+          "collation": {},
+          "profiling_hints": {
+            "hint_source": "Tableau extract metadata-record (approximate; not validated data)",
+            "approx_distinct_count": 6,
+            "extract_contains_null": true
+          },
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[16]",
+              "line": 309
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/extract/connection/metadata-records/metadata-record[14]",
+              "line": 830
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[20]",
+              "line": 610
+            }
+          ]
+        },
+        {
+          "name": "[cabin_staff_service]",
+          "caption": "Cabin Staff Service",
+          "datatype": "integer",
+          "role": "measure",
+          "type": "quantitative",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "physical",
+          "table": "ba_reviews.csv",
+          "object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "remote_name": "cabin_staff_service",
+          "default_aggregation": "Sum",
+          "contains_null": true,
+          "collation": {},
+          "profiling_hints": {
+            "hint_source": "Tableau extract metadata-record (approximate; not validated data)",
+            "approx_distinct_count": 6,
+            "extract_contains_null": true
+          },
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[17]",
+              "line": 321
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/extract/connection/metadata-records/metadata-record[15]",
+              "line": 844
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[8]",
+              "line": 598
+            }
+          ]
+        },
+        {
+          "name": "[food_beverages]",
+          "caption": "Food Beverages",
+          "datatype": "integer",
+          "role": "measure",
+          "type": "quantitative",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "physical",
+          "table": "ba_reviews.csv",
+          "object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "remote_name": "food_beverages",
+          "default_aggregation": "Sum",
+          "contains_null": true,
+          "collation": {},
+          "profiling_hints": {
+            "hint_source": "Tableau extract metadata-record (approximate; not validated data)",
+            "approx_distinct_count": 6,
+            "extract_contains_null": true
+          },
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[18]",
+              "line": 333
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/extract/connection/metadata-records/metadata-record[16]",
+              "line": 858
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[13]",
+              "line": 603
+            }
+          ]
+        },
+        {
+          "name": "[ground_service]",
+          "caption": "Ground Service",
+          "datatype": "integer",
+          "role": "measure",
+          "type": "quantitative",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "physical",
+          "table": "ba_reviews.csv",
+          "object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "remote_name": "ground_service",
+          "default_aggregation": "Sum",
+          "contains_null": true,
+          "collation": {},
+          "profiling_hints": {
+            "hint_source": "Tableau extract metadata-record (approximate; not validated data)",
+            "approx_distinct_count": 6,
+            "extract_contains_null": true
+          },
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[19]",
+              "line": 345
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/extract/connection/metadata-records/metadata-record[17]",
+              "line": 872
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[14]",
+              "line": 604
+            }
+          ]
+        },
+        {
+          "name": "[value_for_money]",
+          "caption": "Value For Money",
+          "datatype": "integer",
+          "role": "measure",
+          "type": "quantitative",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "physical",
+          "table": "ba_reviews.csv",
+          "object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "remote_name": "value_for_money",
+          "default_aggregation": "Sum",
+          "contains_null": true,
+          "collation": {},
+          "profiling_hints": {
+            "hint_source": "Tableau extract metadata-record (approximate; not validated data)",
+            "approx_distinct_count": 5,
+            "extract_contains_null": true
+          },
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[20]",
+              "line": 357
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/extract/connection/metadata-records/metadata-record[18]",
+              "line": 886
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[24]",
+              "line": 614
+            }
+          ]
+        },
+        {
+          "name": "[entertainment]",
+          "caption": "Entertainment",
+          "datatype": "integer",
+          "role": "measure",
+          "type": "quantitative",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "physical",
+          "table": "ba_reviews.csv",
+          "object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "remote_name": "entertainment",
+          "default_aggregation": "Sum",
+          "contains_null": true,
+          "collation": {},
+          "profiling_hints": {
+            "hint_source": "Tableau extract metadata-record (approximate; not validated data)",
+            "approx_distinct_count": 6,
+            "extract_contains_null": true
+          },
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[21]",
+              "line": 369
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/extract/connection/metadata-records/metadata-record[19]",
+              "line": 900
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[12]",
+              "line": 602
+            }
+          ]
+        },
+        {
+          "name": "[Country]",
+          "caption": null,
+          "datatype": "string",
+          "role": "dimension",
+          "type": "nominal",
+          "semantic_role": "[Country].[ISO3166_2]",
+          "hidden": null,
+          "origin": "physical",
+          "table": "Countries.csv",
+          "object_id": "Countries.csv_5F7C41CB62144335847D455AD476E874",
+          "remote_name": "Country",
+          "default_aggregation": "Count",
+          "contains_null": true,
+          "collation": {
+            "flag": "0",
+            "name": "LEN_RGB"
+          },
+          "profiling_hints": {
+            "hint_source": "Tableau extract metadata-record (approximate; not validated data)",
+            "approx_distinct_count": 251,
+            "extract_contains_null": true
+          },
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[22]",
+              "line": 381
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/extract/connection/metadata-records/metadata-record[20]",
+              "line": 914
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[3]",
+              "line": 593
+            }
+          ]
+        },
+        {
+          "name": "[Code]",
+          "caption": null,
+          "datatype": "string",
+          "role": null,
+          "type": null,
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "physical",
+          "table": "Countries.csv",
+          "object_id": "Countries.csv_5F7C41CB62144335847D455AD476E874",
+          "remote_name": "Code",
+          "default_aggregation": "Count",
+          "contains_null": true,
+          "collation": {
+            "flag": "0",
+            "name": "LEN_RGB"
+          },
+          "profiling_hints": {
+            "hint_source": "Tableau extract metadata-record (approximate; not validated data)",
+            "approx_distinct_count": 250,
+            "extract_contains_null": true
+          },
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[23]",
+              "line": 396
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/extract/connection/metadata-records/metadata-record[21]",
+              "line": 929
+            }
+          ]
+        },
+        {
+          "name": "[Continent]",
+          "caption": null,
+          "datatype": "string",
+          "role": null,
+          "type": null,
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "physical",
+          "table": "Countries.csv",
+          "object_id": "Countries.csv_5F7C41CB62144335847D455AD476E874",
+          "remote_name": "Continent",
+          "default_aggregation": "Count",
+          "contains_null": true,
+          "collation": {
+            "flag": "0",
+            "name": "LEN_RGB"
+          },
+          "profiling_hints": {
+            "hint_source": "Tableau extract metadata-record (approximate; not validated data)",
+            "approx_distinct_count": 7,
+            "extract_contains_null": true
+          },
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[24]",
+              "line": 411
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/extract/connection/metadata-records/metadata-record[22]",
+              "line": 944
+            }
+          ]
+        },
+        {
+          "name": "[Region]",
+          "caption": null,
+          "datatype": "string",
+          "role": null,
+          "type": null,
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "physical",
+          "table": "Countries.csv",
+          "object_id": "Countries.csv_5F7C41CB62144335847D455AD476E874",
+          "remote_name": "Region",
+          "default_aggregation": "Count",
+          "contains_null": true,
+          "collation": {
+            "flag": "0",
+            "name": "LEN_RGB"
+          },
+          "profiling_hints": {
+            "hint_source": "Tableau extract metadata-record (approximate; not validated data)",
+            "approx_distinct_count": 23,
+            "extract_contains_null": true
+          },
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[25]",
+              "line": 426
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/extract/connection/metadata-records/metadata-record[23]",
+              "line": 959
+            }
+          ]
+        },
+        {
+          "name": "[Aircraft (group)]",
+          "caption": null,
+          "datatype": "string",
+          "role": "dimension",
+          "type": "nominal",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "group",
+          "table": null,
+          "object_id": null,
+          "remote_name": null,
+          "default_aggregation": null,
+          "contains_null": null,
+          "collation": {},
+          "profiling_hints": {},
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[1]",
+              "line": 444
+            }
+          ]
+        },
+        {
+          "name": "[Calculation_467529988195790848]",
+          "caption": "Selected Metric",
+          "datatype": "integer",
+          "role": "measure",
+          "type": "quantitative",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "calculated",
+          "table": null,
+          "object_id": null,
+          "remote_name": null,
+          "default_aggregation": null,
+          "contains_null": null,
+          "collation": {},
+          "profiling_hints": {},
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[2]",
+              "line": 590
+            }
+          ]
+        },
+        {
+          "name": "[__tableau_internal_object_id__].[Countries.csv_5F7C41CB62144335847D455AD476E874]",
+          "caption": "Countries.csv",
+          "datatype": "table",
+          "role": "measure",
+          "type": "quantitative",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "table_object",
+          "table": null,
+          "object_id": null,
+          "remote_name": null,
+          "default_aggregation": null,
+          "contains_null": null,
+          "collation": {},
+          "profiling_hints": {},
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[4]",
+              "line": 594
+            }
+          ]
+        },
+        {
+          "name": "[__tableau_internal_object_id__].[ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F]",
+          "caption": "ba_reviews.csv",
+          "datatype": "table",
+          "role": "measure",
+          "type": "quantitative",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "table_object",
+          "table": null,
+          "object_id": null,
+          "remote_name": null,
+          "default_aggregation": null,
+          "contains_null": null,
+          "collation": {},
+          "profiling_hints": {},
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[5]",
+              "line": 595
+            }
+          ]
+        }
+      ],
+      "calculations": [
+        {
+          "field": "[Aircraft (group)]",
+          "caption": null,
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "calc_class": "categorical-bin",
+          "datatype": "string",
+          "role": "dimension",
+          "type": "nominal",
+          "formula": null,
+          "base_column": "[aircraft]",
+          "bins": [
+            {
+              "value": "Various",
+              "value_raw": "\"Various\"",
+              "default_name": "false",
+              "members": [
+                "777",
+                "777-300 and A320",
+                "787",
+                "A19",
+                "A219",
+                "A230",
+                "A318",
+                "A319 / A380 / Boeing 737",
+                "A319 / Boeing 747",
+                "A319 / Boeing 747-400",
+                "A319 / Boeing 777",
+                "A319 / Boeing 787-8",
+                "A319 / Boeing 787-9",
+                "A319 / Boeing 789",
+                "A319 / Boeing777",
+                "A319/320",
+                "A319/A320",
+                "A320 / Boeing 747-400",
+                "A320 / Boeing 767",
+                "A320 / Boeing 777",
+                "A320 / Boeing 777-200",
+                "A320 / Boeing 787",
+                "A320 / Boeing 787-9",
+                "A320 A350",
+                "A320 Finnair",
+                "A320 neo",
+                "A320 Neo",
+                "A320-200",
+                "A320-233",
+                "A320, A380",
+                "A320, Boeing 787",
+                "A320/319",
+                "A320/A319",
+                "A320/B788",
+                "A320neo",
+                "A320Neo",
+                "A320NEO",
+                "A321 / Boeing 747-400",
+                "A321 / Boeing 777",
+                "A321 / Boeing 777-300",
+                "A321 / Boeing 787-9",
+                "A321 neo",
+                "A321 Neo",
+                "A321-200",
+                "A321-neo",
+                "A321neo",
+                "A321Neo",
+                "A321NEO",
+                "A322",
+                "A330",
+                "A340-300",
+                "A340-300, A320",
+                "A350",
+                "A350-1000",
+                "A380 / A319",
+                "A380 / A320",
+                "A380 / Boeing 747-400",
+                "A380 / Boeing 777",
+                "A380 and 747",
+                "A380 and Boeing 747",
+                "A380 and Boeing 767",
+                "A380 and Boeing 777",
+                "A380-800",
+                "A380/A320",
+                "Airbus A32",
+                "Airbus A320",
+                "B737-400 / A380 / A319",
+                "B747-400",
+                "B747-400 in retro",
+                "B777",
+                "B777-200",
+                "B777-300ER / A320 / A380",
+                "Boeing 737",
+                "Boeing 737 800",
+                "Boeing 737-800",
+                "Boeing 744",
+                "Boeing 747 / 777",
+                "Boeing 747 / A320",
+                "Boeing 747 / A380",
+                "Boeing 747 & A319",
+                "Boeing 747 400",
+                "Boeing 747 and Boeing 777",
+                "Boeing 747-400 / 777",
+                "Boeing 747-400 / 777-200",
+                "Boeing 747-400 / A319",
+                "Boeing 747-400 / A320",
+                "Boeing 747-400 / A380",
+                "Boeing 747-400 /A380",
+                "Boeing 747-400 & A320/321",
+                "Boeing 757",
+                "Boeing 767",
+                "Boeing 767-300",
+                "Boeing 767, A319",
+                "Boeing 777",
+                "Boeing 777 - 200",
+                "Boeing 777 -200",
+                "Boeing 777 / 747",
+                "Boeing 777 / A320",
+                "Boeing 777 / A380",
+                "Boeing 777 200",
+                "Boeing 777 200/300",
+                "Boeing 777 and Boeing 787",
+                "Boeing 777-200 / 747-400",
+                "Boeing 777-200 / 787-9 / A319/ 320",
+                "Boeing 777-200 and A319",
+                "Boeing 777-200 ER",
+                "Boeing 777-200/300",
+                "Boeing 777-200ER",
+                "Boeing 777-236 ER",
+                "Boeing 777-300",
+                "Boeing 777-300 / A380",
+                "Boeing 777-300ER",
+                "Boeing 777-300ER / A320",
+                "Boeing 787 / A320",
+                "Boeing 787 Dreamliner",
+                "Boeing 787-10",
+                "Boeing 787-8",
+                "Boeing 787-8 / 787-9",
+                "Boeing 787-800",
+                "Boeing 787-9",
+                "Boeing 787-9 / 777",
+                "Boeing 787-9 / A319",
+                "Boeing 787-9 / A380-800",
+                "Boeing 787-9, A320-200",
+                "Boeing 787-9, A380",
+                "Boeing 787-900",
+                "Boeing 787(9)",
+                "Boieng 777-200",
+                "Dreamliner",
+                "E-190",
+                "E170 / A319",
+                "E190",
+                "EMB190",
+                "Embraer",
+                "Embraer 170",
+                "Embraer 190",
+                "Embraer 195",
+                "Embraer-190",
+                "SAAB 2000",
+                "Various"
+              ],
+              "members_raw": [
+                "\"777\"",
+                "\"777-300 and A320\"",
+                "\"787\"",
+                "\"A19\"",
+                "\"A219\"",
+                "\"A230\"",
+                "\"A318\"",
+                "\"A319 / A380 / Boeing 737\"",
+                "\"A319 / Boeing 747\"",
+                "\"A319 / Boeing 747-400\"",
+                "\"A319 / Boeing 777\"",
+                "\"A319 / Boeing 787-8\"",
+                "\"A319 / Boeing 787-9\"",
+                "\"A319 / Boeing 789\"",
+                "\"A319 / Boeing777\"",
+                "\"A319/320\"",
+                "\"A319/A320\"",
+                "\"A320 / Boeing 747-400\"",
+                "\"A320 / Boeing 767\"",
+                "\"A320 / Boeing 777\"",
+                "\"A320 / Boeing 777-200\"",
+                "\"A320 / Boeing 787\"",
+                "\"A320 / Boeing 787-9\"",
+                "\"A320 A350\"",
+                "\"A320 Finnair\"",
+                "\"A320 neo\"",
+                "\"A320 Neo\"",
+                "\"A320-200\"",
+                "\"A320-233\"",
+                "\"A320, A380\"",
+                "\"A320, Boeing 787\"",
+                "\"A320/319\"",
+                "\"A320/A319\"",
+                "\"A320/B788\"",
+                "\"A320neo\"",
+                "\"A320Neo\"",
+                "\"A320NEO\"",
+                "\"A321 / Boeing 747-400\"",
+                "\"A321 / Boeing 777\"",
+                "\"A321 / Boeing 777-300\"",
+                "\"A321 / Boeing 787-9\"",
+                "\"A321 neo\"",
+                "\"A321 Neo\"",
+                "\"A321-200\"",
+                "\"A321-neo\"",
+                "\"A321neo\"",
+                "\"A321Neo\"",
+                "\"A321NEO\"",
+                "\"A322\"",
+                "\"A330\"",
+                "\"A340-300\"",
+                "\"A340-300, A320\"",
+                "\"A350\"",
+                "\"A350-1000\"",
+                "\"A380 / A319\"",
+                "\"A380 / A320\"",
+                "\"A380 / Boeing 747-400\"",
+                "\"A380 / Boeing 777\"",
+                "\"A380 and 747\"",
+                "\"A380 and Boeing 747\"",
+                "\"A380 and Boeing 767\"",
+                "\"A380 and Boeing 777\"",
+                "\"A380-800\"",
+                "\"A380/A320\"",
+                "\"Airbus A32\"",
+                "\"Airbus A320\"",
+                "\"B737-400 / A380 / A319\"",
+                "\"B747-400\"",
+                "\"B747-400 in retro\"",
+                "\"B777\"",
+                "\"B777-200\"",
+                "\"B777-300ER / A320 / A380\"",
+                "\"Boeing 737\"",
+                "\"Boeing 737 800\"",
+                "\"Boeing 737-800\"",
+                "\"Boeing 744\"",
+                "\"Boeing 747 / 777\"",
+                "\"Boeing 747 / A320\"",
+                "\"Boeing 747 / A380\"",
+                "\"Boeing 747 & A319\"",
+                "\"Boeing 747 400\"",
+                "\"Boeing 747 and Boeing 777\"",
+                "\"Boeing 747-400 / 777\"",
+                "\"Boeing 747-400 / 777-200\"",
+                "\"Boeing 747-400 / A319\"",
+                "\"Boeing 747-400 / A320\"",
+                "\"Boeing 747-400 / A380\"",
+                "\"Boeing 747-400 /A380\"",
+                "\"Boeing 747-400 & A320/321\"",
+                "\"Boeing 757\"",
+                "\"Boeing 767\"",
+                "\"Boeing 767-300\"",
+                "\"Boeing 767, A319\"",
+                "\"Boeing 777\"",
+                "\"Boeing 777 - 200\"",
+                "\"Boeing 777 -200\"",
+                "\"Boeing 777 / 747\"",
+                "\"Boeing 777 / A320\"",
+                "\"Boeing 777 / A380\"",
+                "\"Boeing 777 200\"",
+                "\"Boeing 777 200/300\"",
+                "\"Boeing 777 and Boeing 787\"",
+                "\"Boeing 777-200 / 747-400\"",
+                "\"Boeing 777-200 / 787-9 / A319/ 320\"",
+                "\"Boeing 777-200 and A319\"",
+                "\"Boeing 777-200 ER\"",
+                "\"Boeing 777-200/300\"",
+                "\"Boeing 777-200ER\"",
+                "\"Boeing 777-236 ER\"",
+                "\"Boeing 777-300\"",
+                "\"Boeing 777-300 / A380\"",
+                "\"Boeing 777-300ER\"",
+                "\"Boeing 777-300ER / A320\"",
+                "\"Boeing 787 / A320\"",
+                "\"Boeing 787 Dreamliner\"",
+                "\"Boeing 787-10\"",
+                "\"Boeing 787-8\"",
+                "\"Boeing 787-8 / 787-9\"",
+                "\"Boeing 787-800\"",
+                "\"Boeing 787-9\"",
+                "\"Boeing 787-9 / 777\"",
+                "\"Boeing 787-9 / A319\"",
+                "\"Boeing 787-9 / A380-800\"",
+                "\"Boeing 787-9, A320-200\"",
+                "\"Boeing 787-9, A380\"",
+                "\"Boeing 787-900\"",
+                "\"Boeing 787(9)\"",
+                "\"Boieng 777-200\"",
+                "\"Dreamliner\"",
+                "\"E-190\"",
+                "\"E170 / A319\"",
+                "\"E190\"",
+                "\"EMB190\"",
+                "\"Embraer\"",
+                "\"Embraer 170\"",
+                "\"Embraer 190\"",
+                "\"Embraer 195\"",
+                "\"Embraer-190\"",
+                "\"SAAB 2000\"",
+                "\"Various\""
+              ]
+            }
+          ],
+          "referenced_fields": [],
+          "references_parameters": [],
+          "parse_status": "not_parsed",
+          "notes": [
+            "Tableau group (categorical-bin). Members are matched exactly (case- and whitespace-sensitive). Tableau's documented default is that values not listed in any bin keep their own value as the label; no 'Other' bin is declared here. Coverage must be validated against the source data."
+          ],
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/column[1]",
+            "line": 444
+          }
+        },
+        {
+          "field": "[Calculation_467529988195790848]",
+          "caption": "Selected Metric",
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "calc_class": "tableau",
+          "datatype": "integer",
+          "role": "measure",
+          "type": "quantitative",
+          "formula": "CASE [Parameters].[Parameter 1]\nwhen 'Overall Rating' then [rating]\nwhen 'Cabin Staff Service' then [cabin_staff_service]\nwhen 'Entertainment' then [entertainment]\nwhen 'Food' then [food_beverages]\nwhen 'Ground Service' then [ground_service]\nwhen 'Seat Comfort' then [seat_comfort]\nwhen 'Value' then [value_for_money]\nEND",
+          "base_column": null,
+          "bins": [],
+          "referenced_fields": [
+            "[Parameters].[Parameter 1]",
+            "[rating]",
+            "[cabin_staff_service]",
+            "[entertainment]",
+            "[food_beverages]",
+            "[ground_service]",
+            "[seat_comfort]",
+            "[value_for_money]"
+          ],
+          "references_parameters": [
+            "[Parameters].[Parameter 1]"
+          ],
+          "parse_status": "not_parsed",
+          "notes": [],
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/column[2]",
+            "line": 590
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "logical",
+          "operator": "=",
+          "left_field": "[place]",
+          "right_field": "[Country]",
+          "left_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "right_object_id": "Countries.csv_5F7C41CB62144335847D455AD476E874",
+          "left_table": "ba_reviews.csv",
+          "right_table": "Countries.csv",
+          "left_endpoint": {
+            "object-id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F"
+          },
+          "right_endpoint": {
+            "object-id": "Countries.csv_5F7C41CB62144335847D455AD476E874"
+          },
+          "validation_status": "needs_data",
+          "notes": [
+            "Tableau logical relationship (join type and cardinality resolved per query at runtime); not equivalent to a fixed physical join - validate cardinality against data."
+          ],
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/object-graph/relationships/relationship",
+            "line": 1036
+          }
+        }
+      ],
+      "action_groups": [
+        {
+          "name": "[Action (Aircraft (group))]",
+          "caption": "Action (Aircraft (group))",
+          "level": "[Aircraft (group)]",
+          "attributes": {
+            "caption": "Action (Aircraft (group))",
+            "hidden": "true",
+            "name": "[Action (Aircraft (group))]",
+            "name-style": "unqualified",
+            "user:auto-column": "sheet_link"
+          },
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/group[1]",
+            "line": 616
+          }
+        },
+        {
+          "name": "[Action (MONTH(Date))]",
+          "caption": "Action (MONTH(Date))",
+          "level": "[tmn:date:ok]",
+          "attributes": {
+            "caption": "Action (MONTH(Date))",
+            "hidden": "true",
+            "name": "[Action (MONTH(Date))]",
+            "name-style": "unqualified",
+            "user:auto-column": "sheet_link"
+          },
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/group[2]",
+            "line": 621
+          }
+        },
+        {
+          "name": "[Action (Place)]",
+          "caption": "Action (Place)",
+          "level": "[place]",
+          "attributes": {
+            "caption": "Action (Place)",
+            "hidden": "true",
+            "name": "[Action (Place)]",
+            "name-style": "unqualified",
+            "user:auto-column": "sheet_link"
+          },
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/group[3]",
+            "line": 626
+          }
+        }
+      ],
+      "extract": {
+        "enabled": true,
+        "connection_class": "hyper",
+        "dbname": "Data/TableauTemp/#TableauTemp_1obrqgr0ofssh219cacss034t82p.hyper",
+        "update_time": "02/28/2025 07:16:55 PM",
+        "tables": [
+          "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "Countries.csv_5F7C41CB62144335847D455AD476E874"
+        ],
+        "available": false,
+        "source": {
+          "xpath": "/workbook/datasources/datasource[2]/extract",
+          "line": 631
+        }
+      },
+      "has_custom_sql": false,
+      "physical_joins": [],
+      "unions": [],
+      "start_of_week": "monday",
+      "attributes": {
+        "caption": "ba_reviews+",
+        "inline": "true",
+        "name": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+        "version": "18.1"
+      },
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]",
+        "line": 48
+      }
+    }
+  ]
+}

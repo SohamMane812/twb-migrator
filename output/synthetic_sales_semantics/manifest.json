@@ -1,0 +1,23 @@
+{
+  "schema_version": "0.1.0",
+  "generator": "twb-migrator/extractor 0.1.0",
+  "source": {
+    "file": "SYNTHETIC_sales_semantics.twb",
+    "sha256": "31023591b03bb871afc99ed457051f1b416078e8d71f50fa1bb0c4bdd2151f5d",
+    "bytes": 17802,
+    "tableau_version": "18.1",
+    "original_version": null,
+    "source_build": "synthetic",
+    "source_platform": "test"
+  },
+  "files": {
+    "workbook.json": "5c7aba0ca79a8d6a709769df7f590069650f46b1cc8ee79fd95b6c29af85dd4d",
+    "dashboard.json": "68c2e1bb4064c970d6775ed58a26cf65eaa61474a1435186c809cdd2749e7d06",
+    "worksheets.json": "0b6b05f2a27386c102ed5cb01ac05b3eef55ac40d5a2e181513421126f8d80f4",
+    "data_sources.json": "b93c86c3dcfd6b3442842d5ccc638fd818925d5163a5a09b46a80a7d1ae1b1f6",
+    "calculations.json": "bfbc0f58220988d5ec1e9eb3f918b6db48e8d7b831184fb98b40f3e549b57062",
+    "filters.json": "0f5dd1ddadd30688a0c8f9706a1da27936b0f59b8c87c580d7ec3bbd99e9ea04",
+    "actions.json": "925296860decc5ec0bbc2e00cf40e96411390e182b5c7ea72f976cb97290de08",
+    "diagnostics.json": "7537bb6a89db654d01059d9eebf0fc2a297c596b86b9066620c077d46b4f323f"
+  }
+}

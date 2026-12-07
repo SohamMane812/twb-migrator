@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.2.0",
+  "generator": "twb-migrator/layout 0.2.0",
+  "source": {
+    "file": "SYNTHETIC_sales_semantics.twb",
+    "sha256": "31023591b03bb871afc99ed457051f1b416078e8d71f50fa1bb0c4bdd2151f5d",
+    "bytes": 17802,
+    "tableau_version": "18.1",
+    "original_version": null,
+    "source_build": "synthetic",
+    "source_platform": "test"
+  },
+  "files": {
+    "dashboard_layout.json": "bd6c8104521975a8bec240e12b464efe7016e4a09a8493cc34004ba1f7e7caf4",
+    "layout_tree.json": "65dbc7b5ac86aabeaae213c3f73c5b2395120ced8d8997585bb6327a026ef299",
+    "layout_diagnostics.json": "530e3abc3102b985dd27715b422bca2a1f9c97ebf5ef5fb970627d2737c0279b"
+  }
+}

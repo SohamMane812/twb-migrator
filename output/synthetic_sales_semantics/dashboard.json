@@ -1,0 +1,672 @@
+{
+  "schema_version": "0.1.0",
+  "generator": "twb-migrator/extractor 0.1.0",
+  "source": {
+    "file": "SYNTHETIC_sales_semantics.twb",
+    "sha256": "31023591b03bb871afc99ed457051f1b416078e8d71f50fa1bb0c4bdd2151f5d",
+    "bytes": 17802,
+    "tableau_version": "18.1",
+    "original_version": null,
+    "source_build": "synthetic",
+    "source_platform": "test"
+  },
+  "dashboards": [
+    {
+      "name": "Sales",
+      "size": {
+        "sizing_mode": "fixed",
+        "width_px": 1000,
+        "height_px": 600,
+        "attributes": {
+          "maxheight": "600",
+          "maxwidth": "1000",
+          "minheight": "600",
+          "minwidth": "1000",
+          "sizing-mode": "fixed"
+        }
+      },
+      "root_zone_ids": [
+        "1",
+        "13",
+        "14"
+      ],
+      "zones": {
+        "1": {
+          "zone_id": "1",
+          "kind": "layout-basic",
+          "role": "container",
+          "category": "layout",
+          "parent_id": null,
+          "children": [
+            "2"
+          ],
+          "depth": 0,
+          "order": 0,
+          "worksheet": null,
+          "show_title": null,
+          "control_field": null,
+          "control_mode": null,
+          "control_sheet": null,
+          "linked_filter_id": null,
+          "linked_filter_scope": null,
+          "linked_parameter_id": null,
+          "container_orientation": null,
+          "layout": {
+            "raw": {
+              "x": 0.0,
+              "y": 0.0,
+              "w": 100000.0,
+              "h": 100000.0
+            },
+            "coordinate_scale": 100000
+          },
+          "style": {},
+          "style_sources": [],
+          "text": null,
+          "attributes": {
+            "h": "100000",
+            "id": "1",
+            "type-v2": "layout-basic",
+            "w": "100000",
+            "x": "0",
+            "y": "0"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[1]",
+            "line": 275
+          }
+        },
+        "2": {
+          "zone_id": "2",
+          "kind": "layout-flow",
+          "role": "container",
+          "category": "layout",
+          "parent_id": "1",
+          "children": [
+            "3",
+            "4"
+          ],
+          "depth": 1,
+          "order": 0,
+          "worksheet": null,
+          "show_title": null,
+          "control_field": null,
+          "control_mode": null,
+          "control_sheet": null,
+          "linked_filter_id": null,
+          "linked_filter_scope": null,
+          "linked_parameter_id": null,
+          "container_orientation": "horizontal",
+          "layout": {
+            "raw": {
+              "x": 0.0,
+              "y": 0.0,
+              "w": 100000.0,
+              "h": 100000.0
+            },
+            "coordinate_scale": 100000
+          },
+          "style": {},
+          "style_sources": [],
+          "text": null,
+          "attributes": {
+            "h": "100000",
+            "id": "2",
+            "param": "horz",
+            "type-v2": "layout-flow",
+            "w": "100000",
+            "x": "0",
+            "y": "0"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[1]/zone",
+            "line": 276
+          }
+        },
+        "3": {
+          "zone_id": "3",
+          "kind": "layout-flow",
+          "role": "container",
+          "category": "layout",
+          "parent_id": "2",
+          "children": [
+            "20",
+            "21",
+            "22",
+            "23"
+          ],
+          "depth": 2,
+          "order": 0,
+          "worksheet": null,
+          "show_title": null,
+          "control_field": null,
+          "control_mode": null,
+          "control_sheet": null,
+          "linked_filter_id": null,
+          "linked_filter_scope": null,
+          "linked_parameter_id": null,
+          "container_orientation": "vertical",
+          "layout": {
+            "raw": {
+              "x": 0.0,
+              "y": 0.0,
+              "w": 20000.0,
+              "h": 100000.0
+            },
+            "coordinate_scale": 100000
+          },
+          "style": {},
+          "style_sources": [],
+          "text": null,
+          "attributes": {
+            "h": "100000",
+            "id": "3",
+            "param": "vert",
+            "type-v2": "layout-flow",
+            "w": "20000",
+            "x": "0",
+            "y": "0"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[1]/zone/zone[1]",
+            "line": 277
+          }
+        },
+        "20": {
+          "zone_id": "20",
+          "kind": "paramctrl",
+          "role": "parameter_control",
+          "category": "control",
+          "parent_id": "3",
+          "children": [],
+          "depth": 3,
+          "order": 0,
+          "worksheet": null,
+          "show_title": null,
+          "control_field": {
+            "raw": "[Parameters].[Parameter 1]",
+            "datasource": "Parameters",
+            "instance": "Parameter 1",
+            "field": "Parameter 1",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": null
+          },
+          "control_mode": "list",
+          "control_sheet": null,
+          "linked_filter_id": null,
+          "linked_filter_scope": null,
+          "linked_parameter_id": "[Parameters].[Parameter 1]",
+          "container_orientation": null,
+          "layout": {
+            "raw": {
+              "x": 0.0,
+              "y": 0.0,
+              "w": 20000.0,
+              "h": 25000.0
+            },
+            "coordinate_scale": 100000
+          },
+          "style": {},
+          "style_sources": [],
+          "text": null,
+          "attributes": {
+            "h": "25000",
+            "id": "20",
+            "mode": "list",
+            "param": "[Parameters].[Parameter 1]",
+            "type-v2": "paramctrl",
+            "w": "20000",
+            "x": "0",
+            "y": "0"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[1]/zone/zone[1]/zone[1]",
+            "line": 278
+          }
+        },
+        "21": {
+          "zone_id": "21",
+          "kind": "filter",
+          "role": "filter_control",
+          "category": "control",
+          "parent_id": "3",
+          "children": [],
+          "depth": 3,
+          "order": 1,
+          "worksheet": null,
+          "show_title": null,
+          "control_field": {
+            "raw": "[federated.syn5].[none:segment:nk]",
+            "datasource": "federated.syn5",
+            "instance": "none:segment:nk",
+            "field": "segment",
+            "derivation_code": "none",
+            "derivation": "None",
+            "type_code": "nk",
+            "role_type": "nominal",
+            "is_table_object": false,
+            "special": null
+          },
+          "control_mode": null,
+          "control_sheet": "ByRegion",
+          "linked_filter_id": "shared:federated.syn5:1",
+          "linked_filter_scope": "datasource",
+          "linked_parameter_id": null,
+          "container_orientation": null,
+          "layout": {
+            "raw": {
+              "x": 0.0,
+              "y": 25000.0,
+              "w": 20000.0,
+              "h": 25000.0
+            },
+            "coordinate_scale": 100000
+          },
+          "style": {},
+          "style_sources": [],
+          "text": null,
+          "attributes": {
+            "h": "25000",
+            "id": "21",
+            "name": "ByRegion",
+            "param": "[federated.syn5].[none:segment:nk]",
+            "type-v2": "filter",
+            "w": "20000",
+            "x": "0",
+            "y": "25000"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[1]/zone/zone[1]/zone[2]",
+            "line": 279
+          }
+        },
+        "22": {
+          "zone_id": "22",
+          "kind": "filter",
+          "role": "filter_control",
+          "category": "control",
+          "parent_id": "3",
+          "children": [],
+          "depth": 3,
+          "order": 2,
+          "worksheet": null,
+          "show_title": null,
+          "control_field": {
+            "raw": "[federated.syn5].[tmn:order_date:qk]",
+            "datasource": "federated.syn5",
+            "instance": "tmn:order_date:qk",
+            "field": "order_date",
+            "derivation_code": "tmn",
+            "derivation": "Month-Trunc",
+            "type_code": "qk",
+            "role_type": "quantitative",
+            "is_table_object": false,
+            "special": null
+          },
+          "control_mode": null,
+          "control_sheet": "ByRegion",
+          "linked_filter_id": "shared:federated.syn5:2",
+          "linked_filter_scope": "datasource",
+          "linked_parameter_id": null,
+          "container_orientation": null,
+          "layout": {
+            "raw": {
+              "x": 0.0,
+              "y": 50000.0,
+              "w": 20000.0,
+              "h": 25000.0
+            },
+            "coordinate_scale": 100000
+          },
+          "style": {},
+          "style_sources": [],
+          "text": null,
+          "attributes": {
+            "h": "25000",
+            "id": "22",
+            "name": "ByRegion",
+            "param": "[federated.syn5].[tmn:order_date:qk]",
+            "type-v2": "filter",
+            "w": "20000",
+            "x": "0",
+            "y": "50000"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[1]/zone/zone[1]/zone[3]",
+            "line": 280
+          }
+        },
+        "23": {
+          "zone_id": "23",
+          "kind": "filter",
+          "role": "filter_control",
+          "category": "control",
+          "parent_id": "3",
+          "children": [],
+          "depth": 3,
+          "order": 3,
+          "worksheet": null,
+          "show_title": null,
+          "control_field": {
+            "raw": "[federated.syn5].[none:Zone:nk]",
+            "datasource": "federated.syn5",
+            "instance": "none:Zone:nk",
+            "field": "Zone",
+            "derivation_code": "none",
+            "derivation": "None",
+            "type_code": "nk",
+            "role_type": "nominal",
+            "is_table_object": false,
+            "special": null
+          },
+          "control_mode": null,
+          "control_sheet": "ByRegion",
+          "linked_filter_id": "shared:federated.syn5:3",
+          "linked_filter_scope": "datasource",
+          "linked_parameter_id": null,
+          "container_orientation": null,
+          "layout": {
+            "raw": {
+              "x": 0.0,
+              "y": 75000.0,
+              "w": 20000.0,
+              "h": 25000.0
+            },
+            "coordinate_scale": 100000
+          },
+          "style": {},
+          "style_sources": [],
+          "text": null,
+          "attributes": {
+            "h": "25000",
+            "id": "23",
+            "name": "ByRegion",
+            "param": "[federated.syn5].[none:Zone:nk]",
+            "type-v2": "filter",
+            "w": "20000",
+            "x": "0",
+            "y": "75000"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[1]/zone/zone[1]/zone[4]",
+            "line": 281
+          }
+        },
+        "4": {
+          "zone_id": "4",
+          "kind": "layout-flow",
+          "role": "container",
+          "category": "layout",
+          "parent_id": "2",
+          "children": [
+            "10",
+            "11",
+            "12"
+          ],
+          "depth": 2,
+          "order": 1,
+          "worksheet": null,
+          "show_title": null,
+          "control_field": null,
+          "control_mode": null,
+          "control_sheet": null,
+          "linked_filter_id": null,
+          "linked_filter_scope": null,
+          "linked_parameter_id": null,
+          "container_orientation": "vertical",
+          "layout": {
+            "raw": {
+              "x": 20000.0,
+              "y": 0.0,
+              "w": 80000.0,
+              "h": 100000.0
+            },
+            "coordinate_scale": 100000
+          },
+          "style": {},
+          "style_sources": [],
+          "text": null,
+          "attributes": {
+            "h": "100000",
+            "id": "4",
+            "param": "vert",
+            "type-v2": "layout-flow",
+            "w": "80000",
+            "x": "20000",
+            "y": "0"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[1]/zone/zone[2]",
+            "line": 283
+          }
+        },
+        "10": {
+          "zone_id": "10",
+          "kind": "worksheet",
+          "role": "visualization",
+          "category": "card",
+          "parent_id": "4",
+          "children": [],
+          "depth": 3,
+          "order": 0,
+          "worksheet": "Kpis",
+          "show_title": null,
+          "control_field": null,
+          "control_mode": null,
+          "control_sheet": null,
+          "linked_filter_id": null,
+          "linked_filter_scope": null,
+          "linked_parameter_id": null,
+          "container_orientation": null,
+          "layout": {
+            "raw": {
+              "x": 20000.0,
+              "y": 0.0,
+              "w": 80000.0,
+              "h": 20000.0
+            },
+            "coordinate_scale": 100000
+          },
+          "style": {},
+          "style_sources": [],
+          "text": null,
+          "attributes": {
+            "h": "20000",
+            "id": "10",
+            "name": "Kpis",
+            "w": "80000",
+            "x": "20000",
+            "y": "0"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[1]/zone/zone[2]/zone[1]",
+            "line": 284
+          }
+        },
+        "11": {
+          "zone_id": "11",
+          "kind": "worksheet",
+          "role": "visualization",
+          "category": "card",
+          "parent_id": "4",
+          "children": [],
+          "depth": 3,
+          "order": 1,
+          "worksheet": "ByRegion",
+          "show_title": null,
+          "control_field": null,
+          "control_mode": null,
+          "control_sheet": null,
+          "linked_filter_id": null,
+          "linked_filter_scope": null,
+          "linked_parameter_id": null,
+          "container_orientation": null,
+          "layout": {
+            "raw": {
+              "x": 20000.0,
+              "y": 20000.0,
+              "w": 80000.0,
+              "h": 40000.0
+            },
+            "coordinate_scale": 100000
+          },
+          "style": {},
+          "style_sources": [],
+          "text": null,
+          "attributes": {
+            "h": "40000",
+            "id": "11",
+            "name": "ByRegion",
+            "w": "80000",
+            "x": "20000",
+            "y": "20000"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[1]/zone/zone[2]/zone[2]",
+            "line": 285
+          }
+        },
+        "12": {
+          "zone_id": "12",
+          "kind": "worksheet",
+          "role": "visualization",
+          "category": "card",
+          "parent_id": "4",
+          "children": [],
+          "depth": 3,
+          "order": 2,
+          "worksheet": "ByMonth",
+          "show_title": null,
+          "control_field": null,
+          "control_mode": null,
+          "control_sheet": null,
+          "linked_filter_id": null,
+          "linked_filter_scope": null,
+          "linked_parameter_id": null,
+          "container_orientation": null,
+          "layout": {
+            "raw": {
+              "x": 20000.0,
+              "y": 60000.0,
+              "w": 80000.0,
+              "h": 40000.0
+            },
+            "coordinate_scale": 100000
+          },
+          "style": {},
+          "style_sources": [],
+          "text": null,
+          "attributes": {
+            "h": "40000",
+            "id": "12",
+            "name": "ByMonth",
+            "w": "80000",
+            "x": "20000",
+            "y": "60000"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[1]/zone/zone[2]/zone[3]",
+            "line": 286
+          }
+        },
+        "13": {
+          "zone_id": "13",
+          "kind": "worksheet",
+          "role": "visualization",
+          "category": "card",
+          "parent_id": null,
+          "children": [],
+          "depth": 0,
+          "order": 1,
+          "worksheet": "ByGroup",
+          "show_title": null,
+          "control_field": null,
+          "control_mode": null,
+          "control_sheet": null,
+          "linked_filter_id": null,
+          "linked_filter_scope": null,
+          "linked_parameter_id": null,
+          "container_orientation": null,
+          "layout": {
+            "raw": {
+              "x": 70000.0,
+              "y": 80000.0,
+              "w": 30000.0,
+              "h": 20000.0
+            },
+            "coordinate_scale": 100000
+          },
+          "style": {},
+          "style_sources": [],
+          "text": null,
+          "attributes": {
+            "h": "20000",
+            "id": "13",
+            "name": "ByGroup",
+            "w": "30000",
+            "x": "70000",
+            "y": "80000"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[2]",
+            "line": 290
+          }
+        },
+        "14": {
+          "zone_id": "14",
+          "kind": "worksheet",
+          "role": "visualization",
+          "category": "card",
+          "parent_id": null,
+          "children": [],
+          "depth": 0,
+          "order": 2,
+          "worksheet": "Ranked",
+          "show_title": null,
+          "control_field": null,
+          "control_mode": null,
+          "control_sheet": null,
+          "linked_filter_id": null,
+          "linked_filter_scope": null,
+          "linked_parameter_id": null,
+          "container_orientation": null,
+          "layout": {
+            "raw": {
+              "x": 0.0,
+              "y": 85000.0,
+              "w": 20000.0,
+              "h": 15000.0
+            },
+            "coordinate_scale": 100000
+          },
+          "style": {},
+          "style_sources": [],
+          "text": null,
+          "attributes": {
+            "h": "15000",
+            "id": "14",
+            "name": "Ranked",
+            "w": "20000",
+            "x": "0",
+            "y": "85000"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[3]",
+            "line": 291
+          }
+        }
+      },
+      "datasources": [],
+      "viewpoints": {},
+      "uuid": "22222222-0000-0000-0000-000000000001",
+      "source": {
+        "xpath": "/workbook/dashboards/dashboard",
+        "line": 272
+      }
+    }
+  ]
+}

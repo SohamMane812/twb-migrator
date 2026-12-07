@@ -1,0 +1,8 @@
+order_id,order_date,region,segment,product,sales,quantity
+1,2024-01-05,East,Consumer,Widget A,100.0,2
+2,2024-01-20,West,Corporate,Widget B,50.0,1
+3,2024-02-03,East,Corporate,widget a,30.0,3
+4,2024-02-14,North,Consumer,Gadget,70.0,5
+5,2024-03-01,West,Consumer,Widget B,20.0,4
+6,2024-03-15,Atlantis,Consumer,Gadget,10.0,1
+7,,East,Consumer,Widget A,5.0,1

@@ -1,0 +1,99 @@
+{
+  "schema_version": "0.1.0",
+  "generator": "twb-migrator/extractor 0.1.0",
+  "source": {
+    "file": "SYNTHETIC_sales_semantics.twb",
+    "sha256": "31023591b03bb871afc99ed457051f1b416078e8d71f50fa1bb0c4bdd2151f5d",
+    "bytes": 17802,
+    "tableau_version": "18.1",
+    "original_version": null,
+    "source_build": "synthetic",
+    "source_platform": "test"
+  },
+  "actions": [
+    {
+      "name": "[ActionRegion_1]",
+      "caption": "Filter by region",
+      "activation": "on-select",
+      "auto_clear": true,
+      "source_dashboard": "Sales",
+      "source_worksheet": "ByRegion",
+      "source_type": "sheet",
+      "command": "tsc:tsl-filter",
+      "behavior": "filter",
+      "params": {
+        "special-fields": "all",
+        "target": "Sales"
+      },
+      "target_dashboard": "Sales",
+      "excluded_sheets": [],
+      "field_mapping": "all",
+      "effective_targets": [
+        {
+          "worksheet": "ByMonth",
+          "filter_field": {
+            "raw": "[federated.syn5].[Action (Region)]",
+            "datasource": "federated.syn5",
+            "instance": "Action (Region)",
+            "field": "Action (Region)",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": "action_group"
+          },
+          "level": "[region]",
+          "evidence": {
+            "xpath": "/workbook/worksheets/worksheet[2]/table/view/filter",
+            "line": 186
+          }
+        },
+        {
+          "worksheet": "Kpis",
+          "filter_field": {
+            "raw": "[federated.syn5].[Action (Region)]",
+            "datasource": "federated.syn5",
+            "instance": "Action (Region)",
+            "field": "Action (Region)",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": "action_group"
+          },
+          "level": "[region]",
+          "evidence": {
+            "xpath": "/workbook/worksheets/worksheet[3]/table/view/filter[1]",
+            "line": 202
+          }
+        },
+        {
+          "worksheet": "ByGroup",
+          "filter_field": {
+            "raw": "[federated.syn5].[Action (Region)]",
+            "datasource": "federated.syn5",
+            "instance": "Action (Region)",
+            "field": "Action (Region)",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": "action_group"
+          },
+          "level": "[region]",
+          "evidence": {
+            "xpath": "/workbook/worksheets/worksheet[5]/table/view/filter",
+            "line": 245
+          }
+        }
+      ],
+      "source": {
+        "xpath": "/workbook/actions/action",
+        "line": 161
+      }
+    }
+  ]
+}

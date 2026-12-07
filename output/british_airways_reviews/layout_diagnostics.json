@@ -1,0 +1,141 @@
+{
+  "schema_version": "0.2.0",
+  "source": {
+    "file": "British Airways Reviews.twb",
+    "sha256": "c42dc5e0e6eedeb3c6c83a49df18c6e17020e0cc49c7e8a5e519c5c288dd577d",
+    "bytes": 173236,
+    "tableau_version": "18.1",
+    "original_version": "18.1",
+    "source_build": "2024.3.0 (20243.24.1010.1014)",
+    "source_platform": "win"
+  },
+  "summary": {
+    "dashboards": {
+      "Dashboard 1": {
+        "components": 13,
+        "by_type": {
+          "container": 1,
+          "filter_control": 5,
+          "parameter_control": 1,
+          "spacer": 1,
+          "text": 1,
+          "visualization": 4
+        },
+        "by_positioning": {
+          "floating": 7,
+          "tiled": 6
+        },
+        "containers": [
+          "10"
+        ],
+        "reference_canvas": {
+          "width": 1200,
+          "height": 700
+        },
+        "coordinate_units": "normalized",
+        "with_pixel_geometry": 13,
+        "checks": {
+          "unexpected_overlaps": 0,
+          "floating_overlaps": 0,
+          "expected_overlaps": 0,
+          "child_outside_parent": 0,
+          "near_gaps": 1,
+          "canvas_edge_gaps": 2
+        },
+        "diagnostics_by_severity": {
+          "info": 4
+        }
+      }
+    }
+  },
+  "diagnostics": [
+    {
+      "code": "POSITIONING_INFERRED",
+      "severity": "info",
+      "dashboard": "Dashboard 1",
+      "subject": "dashboard.zones",
+      "message": "7 top-level zone(s) classified floating by Tableau's serialization convention (the TWB schema has no floating attribute). Confirm against a Tableau rendering if layering matters.",
+      "details": {
+        "tiled_root": null,
+        "floating": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "10",
+          "11",
+          "12"
+        ]
+      },
+      "source": {
+        "xpath": "/workbook/dashboards/dashboard/zones",
+        "line": 2651
+      }
+    },
+    {
+      "code": "NEAR_ADJACENT_GAP",
+      "severity": "info",
+      "dashboard": "Dashboard 1",
+      "subject": "zone:1->zone:10",
+      "message": "2px gap between #1 and #10 along y.",
+      "details": {
+        "axis": "y",
+        "gap_units": 285.0,
+        "gap_px": 1.995,
+        "cause": {
+          "10": {
+            "container_padding": null,
+            "container_margin": null,
+            "children_tile_exactly": true,
+            "conclusion": "container's own stored x/y/w/h (no padding or margin on the container)"
+          }
+        }
+      },
+      "source": {
+        "xpath": "/workbook/dashboards/dashboard/zones/zone[5]",
+        "line": 2666
+      }
+    },
+    {
+      "code": "CANVAS_EDGE_GAP",
+      "severity": "info",
+      "dashboard": "Dashboard 1",
+      "subject": "zone:2",
+      "message": "0.996px between #2's right edge and the canvas right.",
+      "details": {
+        "edge": "right",
+        "gap_units": 83.0,
+        "gap_px": 0.996,
+        "cause": {}
+      },
+      "source": {
+        "xpath": "/workbook/dashboards/dashboard/zones/zone[2]",
+        "line": 2663
+      }
+    },
+    {
+      "code": "CANVAS_EDGE_GAP",
+      "severity": "info",
+      "dashboard": "Dashboard 1",
+      "subject": "zone:10",
+      "message": "3px between #10's bottom edge and the canvas bottom.",
+      "details": {
+        "edge": "bottom",
+        "gap_units": 429.0,
+        "gap_px": 3.003,
+        "cause": {
+          "10": {
+            "container_padding": null,
+            "container_margin": null,
+            "children_tile_exactly": true,
+            "conclusion": "container's own stored x/y/w/h (no padding or margin on the container)"
+          }
+        }
+      },
+      "source": {
+        "xpath": "/workbook/dashboards/dashboard/zones/zone[5]",
+        "line": 2666
+      }
+    }
+  ]
+}

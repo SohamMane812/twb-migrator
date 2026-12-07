@@ -1,0 +1,369 @@
+{
+  "schema_version": "0.3.0",
+  "source": {
+    "file": "British Airways Reviews.twb",
+    "sha256": "c42dc5e0e6eedeb3c6c83a49df18c6e17020e0cc49c7e8a5e519c5c288dd577d",
+    "bytes": 173236,
+    "tableau_version": "18.1",
+    "original_version": "18.1",
+    "source_build": "2024.3.0 (20243.24.1010.1014)",
+    "source_platform": "win"
+  },
+  "summary": {
+    "queries": 4,
+    "by_status": {
+      "executable": 0,
+      "blocked_missing_data": 4,
+      "unsupported": 0
+    },
+    "levels": {
+      "Aircraft": {
+        "metadata_extracted": true,
+        "sql_generated": true,
+        "sql_syntax_validated": true,
+        "sql_schema_bound": true,
+        "sql_execution_validated": false,
+        "results_validated_against_tableau": false
+      },
+      "Map": {
+        "metadata_extracted": true,
+        "sql_generated": true,
+        "sql_syntax_validated": true,
+        "sql_schema_bound": true,
+        "sql_execution_validated": false,
+        "results_validated_against_tableau": false
+      },
+      "Month": {
+        "metadata_extracted": true,
+        "sql_generated": true,
+        "sql_syntax_validated": true,
+        "sql_schema_bound": true,
+        "sql_execution_validated": false,
+        "results_validated_against_tableau": false
+      },
+      "summary": {
+        "metadata_extracted": true,
+        "sql_generated": true,
+        "sql_syntax_validated": true,
+        "sql_schema_bound": true,
+        "sql_execution_validated": false,
+        "results_validated_against_tableau": false
+      }
+    },
+    "diagnostics_by_severity": {
+      "blocker": 2,
+      "error": 0,
+      "warning": 18,
+      "info": 6
+    }
+  },
+  "diagnostics": [
+    {
+      "code": "CUSTOM_SQL_NONE",
+      "severity": "info",
+      "subject": "workbook",
+      "message": "No custom SQL relations in any datasource; every query is reconstructed from worksheet and datasource metadata. Tableau's runtime SQL is not stored in a TWB.",
+      "query_id": null,
+      "details": {},
+      "source": null
+    },
+    {
+      "code": "SOURCE_DATA_MISSING",
+      "severity": "blocker",
+      "subject": "table:ba_reviews.csv",
+      "message": "ba_reviews.csv is not in the workbook (declared at D:/Projects/British Airways Review Dashboard/ba_reviews.csv); queries cannot execute until it is supplied with --data-dir.",
+      "query_id": null,
+      "details": {},
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[1]",
+        "line": 56
+      }
+    },
+    {
+      "code": "TEXT_FILE_LOCALE",
+      "severity": "warning",
+      "subject": "table:ba_reviews.csv",
+      "message": "Tableau reads ba_reviews.csv with locale 'en_GB'; dates must be parsed the same way when the file is loaded (use --date-format if auto-detection differs).",
+      "query_id": null,
+      "details": {},
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[1]",
+        "line": 56
+      }
+    },
+    {
+      "code": "SOURCE_DATA_MISSING",
+      "severity": "blocker",
+      "subject": "table:Countries.csv",
+      "message": "Countries.csv is not in the workbook (declared at D:/Projects/British Airways Review Dashboard/Countries.csv); queries cannot execute until it is supplied with --data-dir.",
+      "query_id": null,
+      "details": {},
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[2]",
+        "line": 79
+      }
+    },
+    {
+      "code": "TEXT_FILE_LOCALE",
+      "severity": "warning",
+      "subject": "table:Countries.csv",
+      "message": "Tableau reads Countries.csv with locale 'en_GB'; dates must be parsed the same way when the file is loaded (use --date-format if auto-detection differs).",
+      "query_id": null,
+      "details": {},
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[2]",
+        "line": 79
+      }
+    },
+    {
+      "code": "TABLEAU_USED_EXTRACT",
+      "severity": "warning",
+      "subject": "datasource:federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+      "message": "Tableau rendered from an extract refreshed 02/28/2025 07:16:55 PM; results can only be compared with Tableau against that snapshot.",
+      "query_id": null,
+      "details": {},
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/extract",
+        "line": 631
+      }
+    },
+    {
+      "code": "RELATIONSHIP_CARDINALITY_UNDECLARED",
+      "severity": "warning",
+      "subject": "relationship:ba_reviews.csv.[place]=Countries.csv.[Country]",
+      "message": "No unique-key / guaranteed-value options are declared, so neither key uniqueness nor referential integrity is known. Check with the data: is the related key unique, and do all base keys match?",
+      "query_id": null,
+      "details": {},
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/object-graph/relationships/relationship",
+        "line": 1036
+      }
+    },
+    {
+      "code": "SEMANTIC_ROLE_MISMATCH",
+      "severity": "warning",
+      "subject": "relationship:[place]=[Country]",
+      "message": "Join keys carry different geographic roles ([Country].[Name] vs [Country].[ISO3166_2]).",
+      "query_id": null,
+      "details": {
+        "origin": "phase1"
+      },
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/object-graph/relationships/relationship",
+        "line": 1036
+      }
+    },
+    {
+      "code": "UNUSUAL_WHITESPACE",
+      "severity": "warning",
+      "subject": "bin:[Aircraft (group)]:Various",
+      "message": "Member 'Boeing\\xa0777' contains NO-BREAK SPACE; match exactly.",
+      "query_id": null,
+      "details": {
+        "origin": "phase1"
+      },
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/column[1]",
+        "line": 444
+      }
+    },
+    {
+      "code": "BIN_CASE_VARIANTS",
+      "severity": "info",
+      "subject": "bin:[Aircraft (group)]:Various",
+      "message": "140 members but 134 case-insensitively distinct; Tableau lists each spelling separately, so matching must be case-sensitive. Variants: [['A320 neo', 'A320 Neo'], ['A320neo', 'A320Neo', 'A320NEO'], ['A321 neo', 'A321 Neo'], ['A321neo', 'A321Neo', 'A321NEO']]",
+      "query_id": null,
+      "details": {
+        "origin": "phase1"
+      },
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/column[1]",
+        "line": 444
+      }
+    },
+    {
+      "code": "BIN_COVERAGE_UNCERTAIN",
+      "severity": "warning",
+      "subject": "calc:[Aircraft (group)]",
+      "message": "Extract metadata estimates ~140 distinct [aircraft] values and the bins list 140. Read literally, nearly every value falls in ['Various']; approx counts are estimates, so how many values stay ungrouped can only be settled with the data.",
+      "query_id": null,
+      "details": {
+        "origin": "phase1"
+      },
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/column[1]",
+        "line": 444
+      }
+    },
+    {
+      "code": "RELATIONSHIP_FILTER_UNVERIFIED",
+      "severity": "warning",
+      "subject": "worksheet:Aircraft",
+      "message": "Filter on countries_csv reaches ba_reviews_csv through relationship [place]=[Country] (semi-join). Key matching is exact; base rows without a match are excluded only while the filter is restricted.",
+      "query_id": "q_4d2a6ba2-e834-45a0-8080-f4c1278774db",
+      "details": {
+        "join_id": "rel:ba_reviews_csv->countries_csv:semi"
+      },
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/object-graph/relationships/relationship",
+        "line": 1036
+      }
+    },
+    {
+      "code": "DEFAULT_SORT_ASSUMED",
+      "severity": "info",
+      "subject": "worksheet:Aircraft",
+      "message": "Dimensions ['aircraft_group'] are ordered ascending with NULLs last; Tableau's exact default order (and NULL placement) is not verified.",
+      "query_id": "q_4d2a6ba2-e834-45a0-8080-f4c1278774db",
+      "details": {},
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[1]",
+        "line": 1258
+      }
+    },
+    {
+      "code": "GENERATED_GEOGRAPHY_CLIENT_SIDE",
+      "severity": "warning",
+      "subject": "worksheet:Map",
+      "message": "['Geometry (generated)', 'Latitude (generated)', 'Longitude (generated)'] are Tableau-generated; the query returns ['none_place'] and geometry must be joined client-side.",
+      "query_id": "q_976f03f5-0fda-49a7-a543-650ff12c96dd",
+      "details": {},
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[2]",
+        "line": 1592
+      }
+    },
+    {
+      "code": "RELATIONSHIP_FILTER_UNVERIFIED",
+      "severity": "warning",
+      "subject": "worksheet:Map",
+      "message": "Filter on countries_csv reaches ba_reviews_csv through relationship [place]=[Country] (semi-join). Key matching is exact; base rows without a match are excluded only while the filter is restricted.",
+      "query_id": "q_976f03f5-0fda-49a7-a543-650ff12c96dd",
+      "details": {
+        "join_id": "rel:ba_reviews_csv->countries_csv:semi"
+      },
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/object-graph/relationships/relationship",
+        "line": 1036
+      }
+    },
+    {
+      "code": "DEFAULT_SORT_ASSUMED",
+      "severity": "info",
+      "subject": "worksheet:Map",
+      "message": "Dimensions ['none_place'] are ordered ascending with NULLs last; Tableau's exact default order (and NULL placement) is not verified.",
+      "query_id": "q_976f03f5-0fda-49a7-a543-650ff12c96dd",
+      "details": {},
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[2]",
+        "line": 1592
+      }
+    },
+    {
+      "code": "RELATIONSHIP_FILTER_UNVERIFIED",
+      "severity": "warning",
+      "subject": "worksheet:Month",
+      "message": "Filter on countries_csv reaches ba_reviews_csv through relationship [place]=[Country] (semi-join). Key matching is exact; base rows without a match are excluded only while the filter is restricted.",
+      "query_id": "q_3163908f-5561-470f-bb06-17ca21e3adb6",
+      "details": {
+        "join_id": "rel:ba_reviews_csv->countries_csv:semi"
+      },
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/object-graph/relationships/relationship",
+        "line": 1036
+      }
+    },
+    {
+      "code": "DEFAULT_SORT_ASSUMED",
+      "severity": "info",
+      "subject": "worksheet:Month",
+      "message": "Dimensions ['tmn_date'] are ordered ascending with NULLs last; Tableau's exact default order (and NULL placement) is not verified.",
+      "query_id": "q_3163908f-5561-470f-bb06-17ca21e3adb6",
+      "details": {},
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[3]",
+        "line": 1927
+      }
+    },
+    {
+      "code": "MEASURE_NAMES_PIVOT",
+      "severity": "info",
+      "subject": "worksheet:summary",
+      "message": "Measure Names/Values: 7 measures are returned as columns of one row per mark; measure_names gives their display order.",
+      "query_id": "q_f6f09e71-320d-4b2a-9b38-55aa50da48bb",
+      "details": {},
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[4]/table/view/filter[1]",
+        "line": 2365
+      }
+    },
+    {
+      "code": "RELATIONSHIP_FILTER_UNVERIFIED",
+      "severity": "warning",
+      "subject": "worksheet:summary",
+      "message": "Filter on countries_csv reaches ba_reviews_csv through relationship [place]=[Country] (semi-join). Key matching is exact; base rows without a match are excluded only while the filter is restricted.",
+      "query_id": "q_f6f09e71-320d-4b2a-9b38-55aa50da48bb",
+      "details": {
+        "join_id": "rel:ba_reviews_csv->countries_csv:semi"
+      },
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/object-graph/relationships/relationship",
+        "line": 1036
+      }
+    },
+    {
+      "code": "COLLATION_SEMANTICS_UNVERIFIED",
+      "severity": "warning",
+      "subject": "field:[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Continent]",
+      "message": "Continent is compared exactly (case- and whitespace-sensitive) in ['filter Continent']. Tableau's collation {'flag': '0', 'name': 'LEN_RGB'} is not documented; if it is case-insensitive, Tableau could match more values.",
+      "query_id": null,
+      "details": {},
+      "source": null
+    },
+    {
+      "code": "COLLATION_SEMANTICS_UNVERIFIED",
+      "severity": "warning",
+      "subject": "field:[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Country]",
+      "message": "Country is compared exactly (case- and whitespace-sensitive) in ['relationship [place]=[Country]']. Tableau's collation {'flag': '0', 'name': 'LEN_RGB'} is not documented; if it is case-insensitive, Tableau could match more values.",
+      "query_id": null,
+      "details": {},
+      "source": null
+    },
+    {
+      "code": "COLLATION_SEMANTICS_UNVERIFIED",
+      "severity": "warning",
+      "subject": "field:[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[aircraft]",
+      "message": "Aircraft is compared exactly (case- and whitespace-sensitive) in ['group Aircraft (group)']. Tableau's collation {'flag': '0', 'name': 'LEN_RGB'} is not documented; if it is case-insensitive, Tableau could match more values.",
+      "query_id": null,
+      "details": {},
+      "source": null
+    },
+    {
+      "code": "COLLATION_SEMANTICS_UNVERIFIED",
+      "severity": "warning",
+      "subject": "field:[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[place]",
+      "message": "Place is compared exactly (case- and whitespace-sensitive) in ['action Place', 'relationship [place]=[Country]']. Tableau's collation {'flag': '0', 'name': 'LEN_RGB'} is not documented; if it is case-insensitive, Tableau could match more values.",
+      "query_id": null,
+      "details": {},
+      "source": null
+    },
+    {
+      "code": "COLLATION_SEMANTICS_UNVERIFIED",
+      "severity": "warning",
+      "subject": "field:[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[seat_type]",
+      "message": "Seat Type is compared exactly (case- and whitespace-sensitive) in ['filter Seat Type']. Tableau's collation {'flag': '0', 'name': 'LEN_RGB'} is not documented; if it is case-insensitive, Tableau could match more values.",
+      "query_id": null,
+      "details": {},
+      "source": null
+    },
+    {
+      "code": "COLLATION_SEMANTICS_UNVERIFIED",
+      "severity": "warning",
+      "subject": "field:[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[traveller_type]",
+      "message": "Traveller Type is compared exactly (case- and whitespace-sensitive) in ['filter Traveller Type']. Tableau's collation {'flag': '0', 'name': 'LEN_RGB'} is not documented; if it is case-insensitive, Tableau could match more values.",
+      "query_id": null,
+      "details": {},
+      "source": null
+    }
+  ]
+}

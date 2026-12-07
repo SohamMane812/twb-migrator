@@ -1,0 +1,31 @@
+{
+  "dashboards": [
+    {
+      "dashboard_id": "40195db4-6c77-4599-a9a3-3b8978f0c9dd",
+      "name": "Dashboard 1",
+      "workbook_id": "british_airways_reviews",
+      "workbook_file": "British Airways Reviews.twb",
+      "source_sha256": "c42dc5e0e6eedeb3c6c83a49df18c6e17020e0cc49c7e8a5e519c5c288dd577d",
+      "data_label": "user-supplied",
+      "cards": 4,
+      "query_status": {
+        "blocked_missing_data": 4
+      },
+      "cards_execution_ready": 0
+    },
+    {
+      "dashboard_id": "22222222-0000-0000-0000-000000000001",
+      "name": "Sales",
+      "workbook_id": "synthetic_sales_semantics",
+      "workbook_file": "SYNTHETIC_sales_semantics.twb",
+      "source_sha256": "31023591b03bb871afc99ed457051f1b416078e8d71f50fa1bb0c4bdd2151f5d",
+      "data_label": "synthetic-fixture",
+      "cards": 5,
+      "query_status": {
+        "blocked_missing_data": 4,
+        "unsupported": 1
+      },
+      "cards_execution_ready": 4
+    }
+  ]
+}

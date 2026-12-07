@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.2.0",
+  "generator": "twb-migrator/layout 0.2.0",
+  "source": {
+    "file": "British Airways Reviews.twb",
+    "sha256": "c42dc5e0e6eedeb3c6c83a49df18c6e17020e0cc49c7e8a5e519c5c288dd577d",
+    "bytes": 173236,
+    "tableau_version": "18.1",
+    "original_version": "18.1",
+    "source_build": "2024.3.0 (20243.24.1010.1014)",
+    "source_platform": "win"
+  },
+  "files": {
+    "dashboard_layout.json": "d19c65b185973a3702a50b2601382855e50c89fe264b4f2eef8d98cc9fbf73e8",
+    "layout_tree.json": "b304c8dc37256df3b5f8282c89d43108f5362f6e1c09242b6b1de0403df37dcb",
+    "layout_diagnostics.json": "9c0c30b2b0f2176692726ebb0652dcfb5b16da8a1ff4e03a6db03acf53fb433c"
+  }
+}

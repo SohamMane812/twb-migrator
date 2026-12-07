@@ -1,0 +1,287 @@
+{
+  "schema_version": "0.2.0",
+  "source": {
+    "file": "SYNTHETIC_sales_semantics.twb",
+    "sha256": "31023591b03bb871afc99ed457051f1b416078e8d71f50fa1bb0c4bdd2151f5d",
+    "bytes": 17802,
+    "tableau_version": "18.1",
+    "original_version": null,
+    "source_build": "synthetic",
+    "source_platform": "test"
+  },
+  "dashboards": [
+    {
+      "name": "Sales",
+      "canvas": {
+        "width": 1000,
+        "height": 600
+      },
+      "roots": [
+        {
+          "id": "1",
+          "type": "container",
+          "label": null,
+          "positioning": "tiled",
+          "pixels_snapped": {
+            "x": 0.0,
+            "y": 0.0,
+            "w": 1000.0,
+            "h": 600.0
+          },
+          "raw": {
+            "x": 0.0,
+            "y": 0.0,
+            "w": 100000.0,
+            "h": 100000.0
+          },
+          "source_xpath": "/workbook/dashboards/dashboard/zones/zone[1]",
+          "children": [
+            {
+              "id": "2",
+              "type": "container",
+              "label": null,
+              "positioning": "tiled",
+              "pixels_snapped": {
+                "x": 0.0,
+                "y": 0.0,
+                "w": 1000.0,
+                "h": 600.0
+              },
+              "raw": {
+                "x": 0.0,
+                "y": 0.0,
+                "w": 100000.0,
+                "h": 100000.0
+              },
+              "source_xpath": "/workbook/dashboards/dashboard/zones/zone[1]/zone",
+              "children": [
+                {
+                  "id": "3",
+                  "type": "container",
+                  "label": null,
+                  "positioning": "tiled",
+                  "pixels_snapped": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "w": 200.0,
+                    "h": 600.0
+                  },
+                  "raw": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "w": 20000.0,
+                    "h": 100000.0
+                  },
+                  "source_xpath": "/workbook/dashboards/dashboard/zones/zone[1]/zone/zone[1]",
+                  "children": [
+                    {
+                      "id": "20",
+                      "type": "parameter_control",
+                      "label": "Measure pick",
+                      "positioning": "tiled",
+                      "pixels_snapped": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "w": 200.0,
+                        "h": 150.0
+                      },
+                      "raw": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "w": 20000.0,
+                        "h": 25000.0
+                      },
+                      "source_xpath": "/workbook/dashboards/dashboard/zones/zone[1]/zone/zone[1]/zone[1]",
+                      "children": []
+                    },
+                    {
+                      "id": "21",
+                      "type": "filter_control",
+                      "label": "Segment",
+                      "positioning": "tiled",
+                      "pixels_snapped": {
+                        "x": 0.0,
+                        "y": 150.0,
+                        "w": 200.0,
+                        "h": 150.0
+                      },
+                      "raw": {
+                        "x": 0.0,
+                        "y": 25000.0,
+                        "w": 20000.0,
+                        "h": 25000.0
+                      },
+                      "source_xpath": "/workbook/dashboards/dashboard/zones/zone[1]/zone/zone[1]/zone[2]",
+                      "children": []
+                    },
+                    {
+                      "id": "22",
+                      "type": "filter_control",
+                      "label": "Month-Trunc(Order Date)",
+                      "positioning": "tiled",
+                      "pixels_snapped": {
+                        "x": 0.0,
+                        "y": 300.0,
+                        "w": 200.0,
+                        "h": 150.0
+                      },
+                      "raw": {
+                        "x": 0.0,
+                        "y": 50000.0,
+                        "w": 20000.0,
+                        "h": 25000.0
+                      },
+                      "source_xpath": "/workbook/dashboards/dashboard/zones/zone[1]/zone/zone[1]/zone[3]",
+                      "children": []
+                    },
+                    {
+                      "id": "23",
+                      "type": "filter_control",
+                      "label": "Zone",
+                      "positioning": "tiled",
+                      "pixels_snapped": {
+                        "x": 0.0,
+                        "y": 450.0,
+                        "w": 200.0,
+                        "h": 150.0
+                      },
+                      "raw": {
+                        "x": 0.0,
+                        "y": 75000.0,
+                        "w": 20000.0,
+                        "h": 25000.0
+                      },
+                      "source_xpath": "/workbook/dashboards/dashboard/zones/zone[1]/zone/zone[1]/zone[4]",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "id": "4",
+                  "type": "container",
+                  "label": null,
+                  "positioning": "tiled",
+                  "pixels_snapped": {
+                    "x": 200.0,
+                    "y": 0.0,
+                    "w": 800.0,
+                    "h": 600.0
+                  },
+                  "raw": {
+                    "x": 20000.0,
+                    "y": 0.0,
+                    "w": 80000.0,
+                    "h": 100000.0
+                  },
+                  "source_xpath": "/workbook/dashboards/dashboard/zones/zone[1]/zone/zone[2]",
+                  "children": [
+                    {
+                      "id": "10",
+                      "type": "visualization",
+                      "label": "Kpis",
+                      "positioning": "tiled",
+                      "pixels_snapped": {
+                        "x": 200.0,
+                        "y": 0.0,
+                        "w": 800.0,
+                        "h": 120.0
+                      },
+                      "raw": {
+                        "x": 20000.0,
+                        "y": 0.0,
+                        "w": 80000.0,
+                        "h": 20000.0
+                      },
+                      "source_xpath": "/workbook/dashboards/dashboard/zones/zone[1]/zone/zone[2]/zone[1]",
+                      "children": []
+                    },
+                    {
+                      "id": "11",
+                      "type": "visualization",
+                      "label": "ByRegion",
+                      "positioning": "tiled",
+                      "pixels_snapped": {
+                        "x": 200.0,
+                        "y": 120.0,
+                        "w": 800.0,
+                        "h": 240.0
+                      },
+                      "raw": {
+                        "x": 20000.0,
+                        "y": 20000.0,
+                        "w": 80000.0,
+                        "h": 40000.0
+                      },
+                      "source_xpath": "/workbook/dashboards/dashboard/zones/zone[1]/zone/zone[2]/zone[2]",
+                      "children": []
+                    },
+                    {
+                      "id": "12",
+                      "type": "visualization",
+                      "label": "ByMonth",
+                      "positioning": "tiled",
+                      "pixels_snapped": {
+                        "x": 200.0,
+                        "y": 360.0,
+                        "w": 800.0,
+                        "h": 240.0
+                      },
+                      "raw": {
+                        "x": 20000.0,
+                        "y": 60000.0,
+                        "w": 80000.0,
+                        "h": 40000.0
+                      },
+                      "source_xpath": "/workbook/dashboards/dashboard/zones/zone[1]/zone/zone[2]/zone[3]",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "13",
+          "type": "visualization",
+          "label": "ByGroup",
+          "positioning": "floating",
+          "pixels_snapped": {
+            "x": 700.0,
+            "y": 480.0,
+            "w": 300.0,
+            "h": 120.0
+          },
+          "raw": {
+            "x": 70000.0,
+            "y": 80000.0,
+            "w": 30000.0,
+            "h": 20000.0
+          },
+          "source_xpath": "/workbook/dashboards/dashboard/zones/zone[2]",
+          "children": []
+        },
+        {
+          "id": "14",
+          "type": "visualization",
+          "label": "Ranked",
+          "positioning": "floating",
+          "pixels_snapped": {
+            "x": 0.0,
+            "y": 510.0,
+            "w": 200.0,
+            "h": 90.0
+          },
+          "raw": {
+            "x": 0.0,
+            "y": 85000.0,
+            "w": 20000.0,
+            "h": 15000.0
+          },
+          "source_xpath": "/workbook/dashboards/dashboard/zones/zone[3]",
+          "children": []
+        }
+      ]
+    }
+  ]
+}

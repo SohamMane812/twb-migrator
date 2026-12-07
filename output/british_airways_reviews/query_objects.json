@@ -1,0 +1,3846 @@
+{
+  "schema_version": "0.3.0",
+  "generator": "twb-migrator/compiler 0.3.0",
+  "phase1_schema_version": "0.1.0",
+  "phase2_schema_version": "0.2.0",
+  "source": {
+    "file": "British Airways Reviews.twb",
+    "sha256": "c42dc5e0e6eedeb3c6c83a49df18c6e17020e0cc49c7e8a5e519c5c288dd577d",
+    "bytes": 173236,
+    "tableau_version": "18.1",
+    "original_version": "18.1",
+    "source_build": "2024.3.0 (20243.24.1010.1014)",
+    "source_platform": "win"
+  },
+  "queries": [
+    {
+      "query_id": "q_4d2a6ba2-e834-45a0-8080-f4c1278774db",
+      "worksheet_id": "4d2a6ba2-e834-45a0-8080-f4c1278774db",
+      "worksheet_name": "Aircraft",
+      "datasource_id": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+      "datasource_caption": "ba_reviews+",
+      "source_tables": [
+        {
+          "object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "tableau_name": "ba_reviews.csv",
+          "sql_name": "ba_reviews_csv",
+          "relation_type": "table",
+          "custom_sql": null,
+          "custom_sql_dialect": null,
+          "declared_location": "D:/Projects/British Airways Review Dashboard/ba_reviews.csv",
+          "data_availability": "not_embedded",
+          "text_format": {
+            "character-set": "UTF-8",
+            "header": "yes",
+            "locale": "en_GB",
+            "separator": ","
+          },
+          "columns": [
+            {
+              "name": "header",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "author",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "date",
+              "tableau_datatype": "date",
+              "sql_type": "DATE",
+              "collation": {}
+            },
+            {
+              "name": "place",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "content",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "aircraft",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "traveller_type",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "seat_type",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "route",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "date_flown",
+              "tableau_datatype": "date",
+              "sql_type": "DATE",
+              "collation": {}
+            },
+            {
+              "name": "recommended",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "trip_verified",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "rating",
+              "tableau_datatype": "integer",
+              "sql_type": "BIGINT",
+              "collation": {}
+            },
+            {
+              "name": "seat_comfort",
+              "tableau_datatype": "integer",
+              "sql_type": "BIGINT",
+              "collation": {}
+            },
+            {
+              "name": "cabin_staff_service",
+              "tableau_datatype": "integer",
+              "sql_type": "BIGINT",
+              "collation": {}
+            },
+            {
+              "name": "food_beverages",
+              "tableau_datatype": "integer",
+              "sql_type": "BIGINT",
+              "collation": {}
+            },
+            {
+              "name": "ground_service",
+              "tableau_datatype": "integer",
+              "sql_type": "BIGINT",
+              "collation": {}
+            },
+            {
+              "name": "value_for_money",
+              "tableau_datatype": "integer",
+              "sql_type": "BIGINT",
+              "collation": {}
+            },
+            {
+              "name": "entertainment",
+              "tableau_datatype": "integer",
+              "sql_type": "BIGINT",
+              "collation": {}
+            }
+          ],
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[1]",
+            "line": 56
+          }
+        },
+        {
+          "object_id": "Countries.csv_5F7C41CB62144335847D455AD476E874",
+          "tableau_name": "Countries.csv",
+          "sql_name": "countries_csv",
+          "relation_type": "table",
+          "custom_sql": null,
+          "custom_sql_dialect": null,
+          "declared_location": "D:/Projects/British Airways Review Dashboard/Countries.csv",
+          "data_availability": "not_embedded",
+          "text_format": {
+            "character-set": "UTF-8",
+            "header": "yes",
+            "locale": "en_GB",
+            "separator": ","
+          },
+          "columns": [
+            {
+              "name": "Country",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "Code",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "Continent",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "Region",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            }
+          ],
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[2]",
+            "line": 79
+          }
+        }
+      ],
+      "base_table": "ba_reviews_csv",
+      "required_columns": [
+        "ba_reviews_csv.aircraft",
+        "ba_reviews_csv.cabin_staff_service",
+        "ba_reviews_csv.date",
+        "ba_reviews_csv.entertainment",
+        "ba_reviews_csv.food_beverages",
+        "ba_reviews_csv.ground_service",
+        "ba_reviews_csv.place",
+        "ba_reviews_csv.rating",
+        "ba_reviews_csv.seat_comfort",
+        "ba_reviews_csv.seat_type",
+        "ba_reviews_csv.traveller_type",
+        "ba_reviews_csv.value_for_money",
+        "countries_csv.Continent",
+        "countries_csv.Country"
+      ],
+      "field_dependencies": [
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]",
+          "caption": "Aircraft (group)",
+          "kind": "group",
+          "table_object_id": null,
+          "column": null,
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[aircraft]",
+          "caption": "Aircraft",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "aircraft",
+          "datatype": "string",
+          "via": [
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]"
+          ]
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]",
+          "caption": "Selected Metric",
+          "kind": "calculation",
+          "table_object_id": null,
+          "column": null,
+          "datatype": "integer",
+          "via": []
+        },
+        {
+          "key": "[Parameters].[Parameter 1]",
+          "caption": "Pick a metric",
+          "kind": "parameter",
+          "table_object_id": null,
+          "column": null,
+          "datatype": "string",
+          "via": [
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]"
+          ]
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[rating]",
+          "caption": "Rating",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "rating",
+          "datatype": "integer",
+          "via": [
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]"
+          ]
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[cabin_staff_service]",
+          "caption": "Cabin Staff Service",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "cabin_staff_service",
+          "datatype": "integer",
+          "via": [
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]"
+          ]
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[entertainment]",
+          "caption": "Entertainment",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "entertainment",
+          "datatype": "integer",
+          "via": [
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]"
+          ]
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[food_beverages]",
+          "caption": "Food Beverages",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "food_beverages",
+          "datatype": "integer",
+          "via": [
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]"
+          ]
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[ground_service]",
+          "caption": "Ground Service",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "ground_service",
+          "datatype": "integer",
+          "via": [
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]"
+          ]
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[seat_comfort]",
+          "caption": "Seat Comfort",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "seat_comfort",
+          "datatype": "integer",
+          "via": [
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]"
+          ]
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[value_for_money]",
+          "caption": "Value For Money",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "value_for_money",
+          "datatype": "integer",
+          "via": [
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]"
+          ]
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F]",
+          "caption": "ba_reviews.csv",
+          "kind": "table_count",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": null,
+          "datatype": "integer",
+          "via": []
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Continent]",
+          "caption": "Continent",
+          "kind": "physical",
+          "table_object_id": "Countries.csv_5F7C41CB62144335847D455AD476E874",
+          "column": "Continent",
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[place]",
+          "caption": "Place",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "place",
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Country]",
+          "caption": "Country",
+          "kind": "physical",
+          "table_object_id": "Countries.csv_5F7C41CB62144335847D455AD476E874",
+          "column": "Country",
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[seat_type]",
+          "caption": "Seat Type",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "seat_type",
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[traveller_type]",
+          "caption": "Traveller Type",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "traveller_type",
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[date]",
+          "caption": "Date",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "date",
+          "datatype": "date",
+          "via": []
+        }
+      ],
+      "dimensions": [
+        {
+          "output_name": "aircraft_group",
+          "caption": "Aircraft (group)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]",
+          "base_field": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]",
+          "derivation": null,
+          "role_type": null,
+          "sql": "(CASE WHEN \"ba_reviews_csv\".\"aircraft\" IN ('777', '777-300 and A320', '787', 'A19', 'A219', 'A230', 'A318', 'A319 / A380 / Boeing 737', 'A319 / Boeing 747', 'A319 / Boeing 747-400', 'A319 / Boeing 777', 'A319 / Boeing 787-8', 'A319 / Boeing 787-9', 'A319 / Boeing 789', 'A319 / Boeing777', 'A319/320', 'A319/A320', 'A320 / Boeing 747-400', 'A320 / Boeing 767', 'A320 / Boeing 777', 'A320 / Boeing 777-200', 'A320 / Boeing 787', 'A320 / Boeing 787-9', 'A320 A350', 'A320 Finnair', 'A320 neo', 'A320 Neo', 'A320-200', 'A320-233', 'A320, A380', 'A320, Boeing 787', 'A320/319', 'A320/A319', 'A320/B788', 'A320neo', 'A320Neo', 'A320NEO', 'A321 / Boeing 747-400', 'A321 / Boeing 777', 'A321 / Boeing 777-300', 'A321 / Boeing 787-9', 'A321 neo', 'A321 Neo', 'A321-200', 'A321-neo', 'A321neo', 'A321Neo', 'A321NEO', 'A322', 'A330', 'A340-300', 'A340-300, A320', 'A350', 'A350-1000', 'A380 / A319', 'A380 / A320', 'A380 / Boeing 747-400', 'A380 / Boeing 777', 'A380 and 747', 'A380 and Boeing 747', 'A380 and Boeing 767', 'A380 and Boeing 777', 'A380-800', 'A380/A320', 'Airbus A32', 'Airbus A320', 'B737-400 / A380 / A319', 'B747-400', 'B747-400 in retro', 'B777', 'B777-200', 'B777-300ER / A320 / A380', 'Boeing 737', 'Boeing 737 800', 'Boeing 737-800', 'Boeing 744', 'Boeing 747 / 777', 'Boeing 747 / A320', 'Boeing 747 / A380', 'Boeing 747 & A319', 'Boeing 747 400', 'Boeing 747 and Boeing 777', 'Boeing 747-400 / 777', 'Boeing 747-400 / 777-200', 'Boeing 747-400 / A319', 'Boeing 747-400 / A320', 'Boeing 747-400 / A380', 'Boeing 747-400 /A380', 'Boeing 747-400 & A320/321', 'Boeing 757', 'Boeing 767', 'Boeing 767-300', 'Boeing 767, A319', 'Boeing 777', 'Boeing 777 - 200', 'Boeing 777 -200', 'Boeing 777 / 747', 'Boeing 777 / A320', 'Boeing 777 / A380', 'Boeing 777 200', 'Boeing 777 200/300', 'Boeing 777 and Boeing 787', 'Boeing 777-200 / 747-400', 'Boeing 777-200 / 787-9 / A319/ 320', 'Boeing 777-200 and A319', 'Boeing 777-200 ER', 'Boeing 777-200/300', 'Boeing 777-200ER', 'Boeing 777-236 ER', 'Boeing 777-300', 'Boeing 777-300 / A380', 'Boeing 777-300ER', 'Boeing 777-300ER / A320', 'Boeing 787 / A320', 'Boeing 787 Dreamliner', 'Boeing 787-10', 'Boeing 787-8', 'Boeing 787-8 / 787-9', 'Boeing 787-800', 'Boeing 787-9', 'Boeing 787-9 / 777', 'Boeing 787-9 / A319', 'Boeing 787-9 / A380-800', 'Boeing 787-9, A320-200', 'Boeing 787-9, A380', 'Boeing 787-900', 'Boeing 787(9)', 'Boieng 777-200', 'Dreamliner', 'E-190', 'E170 / A319', 'E190', 'EMB190', 'Embraer', 'Embraer 170', 'Embraer 190', 'Embraer 195', 'Embraer-190', 'SAAB 2000', 'Various') THEN 'Various' ELSE \"ba_reviews_csv\".\"aircraft\" END)",
+          "used_in": [
+            "rows"
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "output_name": "avg_calculation_467529988195790848",
+          "caption": "AVG(Selected Metric)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:Calculation_467529988195790848:qk]",
+          "base_field": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]",
+          "aggregation": "AVG",
+          "sql": "AVG((CASE CAST($p_parameter_1 AS TEXT) WHEN 'Overall Rating' THEN \"ba_reviews_csv\".\"rating\" WHEN 'Cabin Staff Service' THEN \"ba_reviews_csv\".\"cabin_staff_service\" WHEN 'Entertainment' THEN \"ba_reviews_csv\".\"entertainment\" WHEN 'Food' THEN \"ba_reviews_csv\".\"food_beverages\" WHEN 'Ground Service' THEN \"ba_reviews_csv\".\"ground_service\" WHEN 'Seat Comfort' THEN \"ba_reviews_csv\".\"seat_comfort\" WHEN 'Value' THEN \"ba_reviews_csv\".\"value_for_money\" END))",
+          "hidden": false,
+          "used_in": [
+            "cols",
+            "pane1:color"
+          ]
+        },
+        {
+          "output_name": "cnt_ba_reviews_csv_693b5ad7c0cc43c9ab5e245d8fb67e5f",
+          "caption": "CNT(ba_reviews.csv)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[__tableau_internal_object_id__].[cnt:ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F:qk]",
+          "base_field": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F]",
+          "aggregation": "COUNT_ROWS",
+          "sql": "COUNT(*)",
+          "hidden": false,
+          "used_in": [
+            "cols",
+            "pane2:color"
+          ]
+        }
+      ],
+      "aggregations": [
+        {
+          "output_name": "avg_calculation_467529988195790848",
+          "function": "AVG",
+          "input": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]"
+        },
+        {
+          "output_name": "cnt_ba_reviews_csv_693b5ad7c0cc43c9ab5e245d8fb67e5f",
+          "function": "COUNT_ROWS",
+          "input": "*"
+        }
+      ],
+      "calculated_expressions": [
+        {
+          "field": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]",
+          "caption": "Aircraft (group)",
+          "calc_class": "categorical-bin",
+          "formula": null,
+          "translator": "categorical-bin",
+          "status": "translated",
+          "sql": "CASE WHEN \"ba_reviews_csv\".\"aircraft\" IN ('777', '777-300 and A320', '787', 'A19', 'A219', 'A230', 'A318', 'A319 / A380 / Boeing 737', 'A319 / Boeing 747', 'A319 / Boeing 747-400', 'A319 / Boeing 777', 'A319 / Boeing 787-8', 'A319 / Boeing 787-9', 'A319 / Boeing 789', 'A319 / Boeing777', 'A319/320', 'A319/A320', 'A320 / Boeing 747-400', 'A320 / Boeing 767', 'A320 / Boeing 777', 'A320 / Boeing 777-200', 'A320 / Boeing 787', 'A320 / Boeing 787-9', 'A320 A350', 'A320 Finnair', 'A320 neo', 'A320 Neo', 'A320-200', 'A320-233', 'A320, A380', 'A320, Boeing 787', 'A320/319', 'A320/A319', 'A320/B788', 'A320neo', 'A320Neo', 'A320NEO', 'A321 / Boeing 747-400', 'A321 / Boeing 777', 'A321 / Boeing 777-300', 'A321 / Boeing 787-9', 'A321 neo', 'A321 Neo', 'A321-200', 'A321-neo', 'A321neo', 'A321Neo', 'A321NEO', 'A322', 'A330', 'A340-300', 'A340-300, A320', 'A350', 'A350-1000', 'A380 / A319', 'A380 / A320', 'A380 / Boeing 747-400', 'A380 / Boeing 777', 'A380 and 747', 'A380 and Boeing 747', 'A380 and Boeing 767', 'A380 and Boeing 777', 'A380-800', 'A380/A320', 'Airbus A32', 'Airbus A320', 'B737-400 / A380 / A319', 'B747-400', 'B747-400 in retro', 'B777', 'B777-200', 'B777-300ER / A320 / A380', 'Boeing 737', 'Boeing 737 800', 'Boeing 737-800', 'Boeing 744', 'Boeing 747 / 777', 'Boeing 747 / A320', 'Boeing 747 / A380', 'Boeing 747 & A319', 'Boeing 747 400', 'Boeing 747 and Boeing 777', 'Boeing 747-400 / 777', 'Boeing 747-400 / 777-200', 'Boeing 747-400 / A319', 'Boeing 747-400 / A320', 'Boeing 747-400 / A380', 'Boeing 747-400 /A380', 'Boeing 747-400 & A320/321', 'Boeing 757', 'Boeing 767', 'Boeing 767-300', 'Boeing 767, A319', 'Boeing 777', 'Boeing 777 - 200', 'Boeing 777 -200', 'Boeing 777 / 747', 'Boeing 777 / A320', 'Boeing 777 / A380', 'Boeing 777 200', 'Boeing 777 200/300', 'Boeing 777 and Boeing 787', 'Boeing 777-200 / 747-400', 'Boeing 777-200 / 787-9 / A319/ 320', 'Boeing 777-200 and A319', 'Boeing 777-200 ER', 'Boeing 777-200/300', 'Boeing 777-200ER', 'Boeing 777-236 ER', 'Boeing 777-300', 'Boeing 777-300 / A380', 'Boeing 777-300ER', 'Boeing 777-300ER / A320', 'Boeing 787 / A320', 'Boeing 787 Dreamliner', 'Boeing 787-10', 'Boeing 787-8', 'Boeing 787-8 / 787-9', 'Boeing 787-800', 'Boeing 787-9', 'Boeing 787-9 / 777', 'Boeing 787-9 / A319', 'Boeing 787-9 / A380-800', 'Boeing 787-9, A320-200', 'Boeing 787-9, A380', 'Boeing 787-900', 'Boeing 787(9)', 'Boieng 777-200', 'Dreamliner', 'E-190', 'E170 / A319', 'E190', 'EMB190', 'Embraer', 'Embraer 170', 'Embraer 190', 'Embraer 195', 'Embraer-190', 'SAAB 2000', 'Various') THEN 'Various' ELSE \"ba_reviews_csv\".\"aircraft\" END",
+          "is_aggregate": false,
+          "parameters": [],
+          "references": [
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[aircraft]"
+          ],
+          "notes": [
+            "Group members are matched exactly (case- and whitespace-sensitive, no normalization); values in no group keep their own value, NULL stays NULL.",
+            "Tableau collation on Aircraft: {'flag': '0', 'name': 'LEN_RGB'}; its case/whitespace semantics are not documented in the TWB schema, so exact matching is unverified against Tableau."
+          ],
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/column[1]",
+            "line": 444
+          }
+        },
+        {
+          "field": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]",
+          "caption": "Selected Metric",
+          "calc_class": "tableau",
+          "formula": "CASE [Parameters].[Parameter 1]\nwhen 'Overall Rating' then [rating]\nwhen 'Cabin Staff Service' then [cabin_staff_service]\nwhen 'Entertainment' then [entertainment]\nwhen 'Food' then [food_beverages]\nwhen 'Ground Service' then [ground_service]\nwhen 'Seat Comfort' then [seat_comfort]\nwhen 'Value' then [value_for_money]\nEND",
+          "translator": "tableau",
+          "status": "translated",
+          "sql": "CASE CAST($p_parameter_1 AS TEXT) WHEN 'Overall Rating' THEN \"ba_reviews_csv\".\"rating\" WHEN 'Cabin Staff Service' THEN \"ba_reviews_csv\".\"cabin_staff_service\" WHEN 'Entertainment' THEN \"ba_reviews_csv\".\"entertainment\" WHEN 'Food' THEN \"ba_reviews_csv\".\"food_beverages\" WHEN 'Ground Service' THEN \"ba_reviews_csv\".\"ground_service\" WHEN 'Seat Comfort' THEN \"ba_reviews_csv\".\"seat_comfort\" WHEN 'Value' THEN \"ba_reviews_csv\".\"value_for_money\" END",
+          "is_aggregate": false,
+          "parameters": [
+            "p_parameter_1"
+          ],
+          "references": [
+            "[Parameters].[Parameter 1]",
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[rating]",
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[cabin_staff_service]",
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[entertainment]",
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[food_beverages]",
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[ground_service]",
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[seat_comfort]",
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[value_for_money]"
+          ],
+          "notes": [
+            "CASE/IF: a NULL condition falls through to ELSE, as in SQL.",
+            "Parameter values are bound at runtime and validated against the parameter's domain."
+          ],
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/column[2]",
+            "line": 590
+          }
+        }
+      ],
+      "joins": [
+        {
+          "join_id": "rel:ba_reviews_csv->countries_csv:semi",
+          "kind": "relationship_semi_join",
+          "left_table": "ba_reviews_csv",
+          "right_table": "countries_csv",
+          "on_sql": "\"ba_reviews_csv\".\"place\" = \"countries_csv\".\"Country\"",
+          "tableau_join_type": null,
+          "applied": "when_filter_active",
+          "for_filters": [
+            "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:2"
+          ],
+          "declared_cardinality": {
+            "left": {
+              "object-id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F"
+            },
+            "right": {
+              "object-id": "Countries.csv_5F7C41CB62144335847D455AD476E874"
+            }
+          },
+          "validated": false,
+          "notes": [
+            "Tableau logical relationship: equality on the declared keys, compared exactly.",
+            "No cardinality / referential-integrity options are declared on the relationship; Tableau applies its defaults, so key uniqueness must be checked against the data.",
+            "Semi-join (IN subquery): filters base rows by the related table without multiplying them."
+          ],
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/object-graph/relationships/relationship",
+            "line": 1036
+          }
+        }
+      ],
+      "filters": [
+        {
+          "filter_id": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:1",
+          "kind": "categorical",
+          "scope": "datasource",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]",
+          "field_caption": "Aircraft (group)",
+          "sql_expression": "(CASE WHEN \"ba_reviews_csv\".\"aircraft\" IN ('777', '777-300 and A320', '787', 'A19', 'A219', 'A230', 'A318', 'A319 / A380 / Boeing 737', 'A319 / Boeing 747', 'A319 / Boeing 747-400', 'A319 / Boeing 777', 'A319 / Boeing 787-8', 'A319 / Boeing 787-9', 'A319 / Boeing 789', 'A319 / Boeing777', 'A319/320', 'A319/A320', 'A320 / Boeing 747-400', 'A320 / Boeing 767', 'A320 / Boeing 777', 'A320 / Boeing 777-200', 'A320 / Boeing 787', 'A320 / Boeing 787-9', 'A320 A350', 'A320 Finnair', 'A320 neo', 'A320 Neo', 'A320-200', 'A320-233', 'A320, A380', 'A320, Boeing 787', 'A320/319', 'A320/A319', 'A320/B788', 'A320neo', 'A320Neo', 'A320NEO', 'A321 / Boeing 747-400', 'A321 / Boeing 777', 'A321 / Boeing 777-300', 'A321 / Boeing 787-9', 'A321 neo', 'A321 Neo', 'A321-200', 'A321-neo', 'A321neo', 'A321Neo', 'A321NEO', 'A322', 'A330', 'A340-300', 'A340-300, A320', 'A350', 'A350-1000', 'A380 / A319', 'A380 / A320', 'A380 / Boeing 747-400', 'A380 / Boeing 777', 'A380 and 747', 'A380 and Boeing 747', 'A380 and Boeing 767', 'A380 and Boeing 777', 'A380-800', 'A380/A320', 'Airbus A32', 'Airbus A320', 'B737-400 / A380 / A319', 'B747-400', 'B747-400 in retro', 'B777', 'B777-200', 'B777-300ER / A320 / A380', 'Boeing 737', 'Boeing 737 800', 'Boeing 737-800', 'Boeing 744', 'Boeing 747 / 777', 'Boeing 747 / A320', 'Boeing 747 / A380', 'Boeing 747 & A319', 'Boeing 747 400', 'Boeing 747 and Boeing 777', 'Boeing 747-400 / 777', 'Boeing 747-400 / 777-200', 'Boeing 747-400 / A319', 'Boeing 747-400 / A320', 'Boeing 747-400 / A380', 'Boeing 747-400 /A380', 'Boeing 747-400 & A320/321', 'Boeing 757', 'Boeing 767', 'Boeing 767-300', 'Boeing 767, A319', 'Boeing 777', 'Boeing 777 - 200', 'Boeing 777 -200', 'Boeing 777 / 747', 'Boeing 777 / A320', 'Boeing 777 / A380', 'Boeing 777 200', 'Boeing 777 200/300', 'Boeing 777 and Boeing 787', 'Boeing 777-200 / 747-400', 'Boeing 777-200 / 787-9 / A319/ 320', 'Boeing 777-200 and A319', 'Boeing 777-200 ER', 'Boeing 777-200/300', 'Boeing 777-200ER', 'Boeing 777-236 ER', 'Boeing 777-300', 'Boeing 777-300 / A380', 'Boeing 777-300ER', 'Boeing 777-300ER / A320', 'Boeing 787 / A320', 'Boeing 787 Dreamliner', 'Boeing 787-10', 'Boeing 787-8', 'Boeing 787-8 / 787-9', 'Boeing 787-800', 'Boeing 787-9', 'Boeing 787-9 / 777', 'Boeing 787-9 / A319', 'Boeing 787-9 / A380-800', 'Boeing 787-9, A320-200', 'Boeing 787-9, A380', 'Boeing 787-900', 'Boeing 787(9)', 'Boieng 777-200', 'Dreamliner', 'E-190', 'E170 / A319', 'E190', 'EMB190', 'Embraer', 'Embraer 170', 'Embraer 190', 'Embraer 195', 'Embraer-190', 'SAAB 2000', 'Various') THEN 'Various' ELSE \"ba_reviews_csv\".\"aircraft\" END)",
+          "predicate_sql": "(CAST($f_aircraft_group_all AS BOOLEAN) OR ARRAY_CONTAINS(CAST($f_aircraft_group_values AS TEXT[]), (CASE WHEN \"ba_reviews_csv\".\"aircraft\" IN ('777', '777-300 and A320', '787', 'A19', 'A219', 'A230', 'A318', 'A319 / A380 / Boeing 737', 'A319 / Boeing 747', 'A319 / Boeing 747-400', 'A319 / Boeing 777', 'A319 / Boeing 787-8', 'A319 / Boeing 787-9', 'A319 / Boeing 789', 'A319 / Boeing777', 'A319/320', 'A319/A320', 'A320 / Boeing 747-400', 'A320 / Boeing 767', 'A320 / Boeing 777', 'A320 / Boeing 777-200', 'A320 / Boeing 787', 'A320 / Boeing 787-9', 'A320 A350', 'A320 Finnair', 'A320 neo', 'A320 Neo', 'A320-200', 'A320-233', 'A320, A380', 'A320, Boeing 787', 'A320/319', 'A320/A319', 'A320/B788', 'A320neo', 'A320Neo', 'A320NEO', 'A321 / Boeing 747-400', 'A321 / Boeing 777', 'A321 / Boeing 777-300', 'A321 / Boeing 787-9', 'A321 neo', 'A321 Neo', 'A321-200', 'A321-neo', 'A321neo', 'A321Neo', 'A321NEO', 'A322', 'A330', 'A340-300', 'A340-300, A320', 'A350', 'A350-1000', 'A380 / A319', 'A380 / A320', 'A380 / Boeing 747-400', 'A380 / Boeing 777', 'A380 and 747', 'A380 and Boeing 747', 'A380 and Boeing 767', 'A380 and Boeing 777', 'A380-800', 'A380/A320', 'Airbus A32', 'Airbus A320', 'B737-400 / A380 / A319', 'B747-400', 'B747-400 in retro', 'B777', 'B777-200', 'B777-300ER / A320 / A380', 'Boeing 737', 'Boeing 737 800', 'Boeing 737-800', 'Boeing 744', 'Boeing 747 / 777', 'Boeing 747 / A320', 'Boeing 747 / A380', 'Boeing 747 & A319', 'Boeing 747 400', 'Boeing 747 and Boeing 777', 'Boeing 747-400 / 777', 'Boeing 747-400 / 777-200', 'Boeing 747-400 / A319', 'Boeing 747-400 / A320', 'Boeing 747-400 / A380', 'Boeing 747-400 /A380', 'Boeing 747-400 & A320/321', 'Boeing 757', 'Boeing 767', 'Boeing 767-300', 'Boeing 767, A319', 'Boeing 777', 'Boeing 777 - 200', 'Boeing 777 -200', 'Boeing 777 / 747', 'Boeing 777 / A320', 'Boeing 777 / A380', 'Boeing 777 200', 'Boeing 777 200/300', 'Boeing 777 and Boeing 787', 'Boeing 777-200 / 747-400', 'Boeing 777-200 / 787-9 / A319/ 320', 'Boeing 777-200 and A319', 'Boeing 777-200 ER', 'Boeing 777-200/300', 'Boeing 777-200ER', 'Boeing 777-236 ER', 'Boeing 777-300', 'Boeing 777-300 / A380', 'Boeing 777-300ER', 'Boeing 777-300ER / A320', 'Boeing 787 / A320', 'Boeing 787 Dreamliner', 'Boeing 787-10', 'Boeing 787-8', 'Boeing 787-8 / 787-9', 'Boeing 787-800', 'Boeing 787-9', 'Boeing 787-9 / 777', 'Boeing 787-9 / A319', 'Boeing 787-9 / A380-800', 'Boeing 787-9, A320-200', 'Boeing 787-9, A380', 'Boeing 787-900', 'Boeing 787(9)', 'Boieng 777-200', 'Dreamliner', 'E-190', 'E170 / A319', 'E190', 'EMB190', 'Embraer', 'Embraer 170', 'Embraer 190', 'Embraer 195', 'Embraer-190', 'SAAB 2000', 'Various') THEN 'Various' ELSE \"ba_reviews_csv\".\"aircraft\" END)))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "f_aircraft_group_all",
+            "f_aircraft_group_values"
+          ],
+          "default": {
+            "all": true,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": null,
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/shared-views/shared-view/filter[1]",
+            "line": 1213
+          }
+        },
+        {
+          "filter_id": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:2",
+          "kind": "categorical",
+          "scope": "datasource",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:Continent:nk]",
+          "field_caption": "Continent",
+          "sql_expression": "\"countries_csv\".\"Continent\"",
+          "predicate_sql": "(CAST($f_none_continent_nk_all AS BOOLEAN) OR \"ba_reviews_csv\".\"place\" IN (SELECT \"countries_csv\".\"Country\" FROM \"countries_csv\" WHERE ARRAY_CONTAINS(CAST($f_none_continent_nk_values AS TEXT[]), \"countries_csv\".\"Continent\")))",
+          "via_relationship": "rel:ba_reviews_csv->countries_csv:semi",
+          "runtime_parameters": [
+            "f_none_continent_nk_all",
+            "f_none_continent_nk_values"
+          ],
+          "default": {
+            "all": true,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": null,
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/shared-views/shared-view/filter[2]",
+            "line": 1216
+          }
+        },
+        {
+          "filter_id": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:3",
+          "kind": "categorical",
+          "scope": "datasource",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:seat_type:nk]",
+          "field_caption": "Seat Type",
+          "sql_expression": "\"ba_reviews_csv\".\"seat_type\"",
+          "predicate_sql": "(CAST($f_none_seat_type_nk_all AS BOOLEAN) OR ARRAY_CONTAINS(CAST($f_none_seat_type_nk_values AS TEXT[]), \"ba_reviews_csv\".\"seat_type\"))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "f_none_seat_type_nk_all",
+            "f_none_seat_type_nk_values"
+          ],
+          "default": {
+            "all": true,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": null,
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/shared-views/shared-view/filter[3]",
+            "line": 1219
+          }
+        },
+        {
+          "filter_id": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:4",
+          "kind": "categorical",
+          "scope": "datasource",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:traveller_type:nk]",
+          "field_caption": "Traveller Type",
+          "sql_expression": "\"ba_reviews_csv\".\"traveller_type\"",
+          "predicate_sql": "(CAST($f_none_traveller_type_nk_all AS BOOLEAN) OR ARRAY_CONTAINS(CAST($f_none_traveller_type_nk_values AS TEXT[]), \"ba_reviews_csv\".\"traveller_type\"))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "f_none_traveller_type_nk_all",
+            "f_none_traveller_type_nk_values"
+          ],
+          "default": {
+            "all": true,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": null,
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/shared-views/shared-view/filter[4]",
+            "line": 1222
+          }
+        },
+        {
+          "filter_id": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:5",
+          "kind": "date_range",
+          "scope": "datasource",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[tmn:date:qk]",
+          "field_caption": "MONTH(Date)",
+          "sql_expression": "CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE)",
+          "predicate_sql": "(CAST($f_tmn_date_qk_all AS BOOLEAN) OR (NOT CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE) IS NULL AND ((CAST($f_tmn_date_qk_min AS DATE) IS NULL OR CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE) >= CAST($f_tmn_date_qk_min AS DATE)) AND (CAST($f_tmn_date_qk_max AS DATE) IS NULL OR CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE) <= CAST($f_tmn_date_qk_max AS DATE)))))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "f_tmn_date_qk_all",
+            "f_tmn_date_qk_min",
+            "f_tmn_date_qk_max"
+          ],
+          "default": {
+            "all": false,
+            "min": "2016-03-01",
+            "max": "2023-10-01"
+          },
+          "include_nulls": false,
+          "action_source_worksheet": null,
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/shared-views/shared-view/filter[5]",
+            "line": 1225
+          }
+        },
+        {
+          "filter_id": "[Action1_D25CC4D590C54A01B6CDE1855BCAB3EB]",
+          "kind": "action",
+          "scope": "action",
+          "field_instance": "[tmn:date:ok]",
+          "field_caption": "MONTH(Date)",
+          "sql_expression": "CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE)",
+          "predicate_sql": "(NOT CAST($a_action1_d25cc4d590c54a01b6cde1855bcab3eb_active AS BOOLEAN) OR ARRAY_CONTAINS(CAST($a_action1_d25cc4d590c54a01b6cde1855bcab3eb_values AS DATE[]), CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE)))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "a_action1_d25cc4d590c54a01b6cde1855bcab3eb_active",
+            "a_action1_d25cc4d590c54a01b6cde1855bcab3eb_values"
+          ],
+          "default": {
+            "active": false,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": "Month",
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[1]/table/view/filter[1]",
+            "line": 1452
+          }
+        },
+        {
+          "filter_id": "[Action2_60AF29553D0E48678329F444BEA25D5C]",
+          "kind": "action",
+          "scope": "action",
+          "field_instance": "[place]",
+          "field_caption": "Place",
+          "sql_expression": "\"ba_reviews_csv\".\"place\"",
+          "predicate_sql": "(NOT CAST($a_action2_60af29553d0e48678329f444bea25d5c_active AS BOOLEAN) OR ARRAY_CONTAINS(CAST($a_action2_60af29553d0e48678329f444bea25d5c_values AS TEXT[]), \"ba_reviews_csv\".\"place\"))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "a_action2_60af29553d0e48678329f444bea25d5c_active",
+            "a_action2_60af29553d0e48678329f444bea25d5c_values"
+          ],
+          "default": {
+            "active": false,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": "Map",
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[1]/table/view/filter[2]",
+            "line": 1455
+          }
+        }
+      ],
+      "runtime_parameters": [
+        "p_parameter_1",
+        "f_aircraft_group_all",
+        "f_aircraft_group_values",
+        "f_none_continent_nk_all",
+        "f_none_continent_nk_values",
+        "f_none_seat_type_nk_all",
+        "f_none_seat_type_nk_values",
+        "f_none_traveller_type_nk_all",
+        "f_none_traveller_type_nk_values",
+        "f_tmn_date_qk_all",
+        "f_tmn_date_qk_min",
+        "f_tmn_date_qk_max",
+        "a_action1_d25cc4d590c54a01b6cde1855bcab3eb_active",
+        "a_action1_d25cc4d590c54a01b6cde1855bcab3eb_values",
+        "a_action2_60af29553d0e48678329f444bea25d5c_active",
+        "a_action2_60af29553d0e48678329f444bea25d5c_values"
+      ],
+      "sort": [
+        {
+          "output_name": "avg_calculation_467529988195790848",
+          "direction": "DESC",
+          "origin": "shelf-sort",
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[1]/table/view/shelf-sorts/shelf-sort-v2",
+            "line": 1459
+          }
+        },
+        {
+          "output_name": "aircraft_group",
+          "direction": "ASC",
+          "origin": "default-ascending",
+          "source": null
+        }
+      ],
+      "measure_names": [],
+      "client_side": [],
+      "output_schema": [
+        {
+          "name": "aircraft_group",
+          "role": "dimension",
+          "sql_type": "VARCHAR",
+          "caption": "Aircraft (group)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]",
+          "hidden": false,
+          "semantic_role": null
+        },
+        {
+          "name": "avg_calculation_467529988195790848",
+          "role": "measure",
+          "sql_type": "DOUBLE",
+          "caption": "AVG(Selected Metric)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:Calculation_467529988195790848:qk]",
+          "hidden": false,
+          "semantic_role": null
+        },
+        {
+          "name": "cnt_ba_reviews_csv_693b5ad7c0cc43c9ab5e245d8fb67e5f",
+          "role": "measure",
+          "sql_type": "BIGINT",
+          "caption": "CNT(ba_reviews.csv)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[__tableau_internal_object_id__].[cnt:ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F:qk]",
+          "hidden": false,
+          "semantic_role": null
+        }
+      ],
+      "sql_id": "sql_4d2a6ba2-e834-45a0-8080-f4c1278774db",
+      "dialect": "duckdb",
+      "source_refs": {
+        "worksheet": {
+          "xpath": "/workbook/worksheets/worksheet[1]",
+          "line": 1258
+        },
+        "rows": {
+          "xpath": "/workbook/worksheets/worksheet[1]",
+          "line": 1258
+        },
+        "cols": {
+          "xpath": "/workbook/worksheets/worksheet[1]",
+          "line": 1258
+        },
+        "pane:0": {
+          "xpath": "/workbook/worksheets/worksheet[1]/table/panes/pane[1]",
+          "line": 1540
+        },
+        "pane:1": {
+          "xpath": "/workbook/worksheets/worksheet[1]/table/panes/pane[2]",
+          "line": 1552
+        },
+        "pane:2": {
+          "xpath": "/workbook/worksheets/worksheet[1]/table/panes/pane[3]",
+          "line": 1567
+        },
+        "calc:[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]": {
+          "xpath": "/workbook/datasources/datasource[2]/column[1]",
+          "line": 444
+        },
+        "calc:[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]": {
+          "xpath": "/workbook/datasources/datasource[2]/column[2]",
+          "line": 590
+        },
+        "filter:shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:1": {
+          "xpath": "/workbook/shared-views/shared-view/filter[1]",
+          "line": 1213
+        },
+        "filter:shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:2": {
+          "xpath": "/workbook/shared-views/shared-view/filter[2]",
+          "line": 1216
+        },
+        "filter:shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:3": {
+          "xpath": "/workbook/shared-views/shared-view/filter[3]",
+          "line": 1219
+        },
+        "filter:shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:4": {
+          "xpath": "/workbook/shared-views/shared-view/filter[4]",
+          "line": 1222
+        },
+        "filter:shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:5": {
+          "xpath": "/workbook/shared-views/shared-view/filter[5]",
+          "line": 1225
+        },
+        "filter:[Action1_D25CC4D590C54A01B6CDE1855BCAB3EB]": {
+          "xpath": "/workbook/worksheets/worksheet[1]/table/view/filter[1]",
+          "line": 1452
+        },
+        "filter:[Action2_60AF29553D0E48678329F444BEA25D5C]": {
+          "xpath": "/workbook/worksheets/worksheet[1]/table/view/filter[2]",
+          "line": 1455
+        },
+        "table:ba_reviews_csv": {
+          "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[1]",
+          "line": 56
+        },
+        "table:countries_csv": {
+          "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[2]",
+          "line": 79
+        },
+        "join:rel:ba_reviews_csv->countries_csv:semi": {
+          "xpath": "/workbook/datasources/datasource[2]/object-graph/relationships/relationship",
+          "line": 1036
+        },
+        "sort:shelf-sort-v2": {
+          "xpath": "/workbook/worksheets/worksheet[1]/table/view/shelf-sorts/shelf-sort-v2",
+          "line": 1459
+        }
+      },
+      "validation": {
+        "metadata_extracted": true,
+        "sql_generated": true,
+        "sql_syntax_validated": true,
+        "sql_schema_bound": true,
+        "sql_execution_validated": false,
+        "execution_data": null,
+        "results_validated_against_tableau": false,
+        "highest_level": "sql_schema_bound",
+        "status": "blocked_missing_data",
+        "blockers": [
+          "source data not supplied: ['ba_reviews.csv', 'Countries.csv']",
+          "no Tableau output (rendered values or extract) is available to compare results against"
+        ],
+        "details": {
+          "schema_bind": {
+            "columns": [
+              [
+                "aircraft_group",
+                "VARCHAR"
+              ],
+              [
+                "avg_calculation_467529988195790848",
+                "DOUBLE"
+              ],
+              [
+                "cnt_ba_reviews_csv_693b5ad7c0cc43c9ab5e245d8fb67e5f",
+                "BIGINT"
+              ]
+            ],
+            "rows_on_empty_tables": 0
+          }
+        }
+      },
+      "warnings": [
+        "DEFAULT_SORT_ASSUMED",
+        "RELATIONSHIP_FILTER_UNVERIFIED"
+      ],
+      "unsupported": []
+    },
+    {
+      "query_id": "q_976f03f5-0fda-49a7-a543-650ff12c96dd",
+      "worksheet_id": "976f03f5-0fda-49a7-a543-650ff12c96dd",
+      "worksheet_name": "Map",
+      "datasource_id": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+      "datasource_caption": "ba_reviews+",
+      "source_tables": [
+        {
+          "object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "tableau_name": "ba_reviews.csv",
+          "sql_name": "ba_reviews_csv",
+          "relation_type": "table",
+          "custom_sql": null,
+          "custom_sql_dialect": null,
+          "declared_location": "D:/Projects/British Airways Review Dashboard/ba_reviews.csv",
+          "data_availability": "not_embedded",
+          "text_format": {
+            "character-set": "UTF-8",
+            "header": "yes",
+            "locale": "en_GB",
+            "separator": ","
+          },
+          "columns": [
+            {
+              "name": "header",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "author",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "date",
+              "tableau_datatype": "date",
+              "sql_type": "DATE",
+              "collation": {}
+            },
+            {
+              "name": "place",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "content",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "aircraft",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "traveller_type",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "seat_type",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "route",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "date_flown",
+              "tableau_datatype": "date",
+              "sql_type": "DATE",
+              "collation": {}
+            },
+            {
+              "name": "recommended",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "trip_verified",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "rating",
+              "tableau_datatype": "integer",
+              "sql_type": "BIGINT",
+              "collation": {}
+            },
+            {
+              "name": "seat_comfort",
+              "tableau_datatype": "integer",
+              "sql_type": "BIGINT",
+              "collation": {}
+            },
+            {
+              "name": "cabin_staff_service",
+              "tableau_datatype": "integer",
+              "sql_type": "BIGINT",
+              "collation": {}
+            },
+            {
+              "name": "food_beverages",
+              "tableau_datatype": "integer",
+              "sql_type": "BIGINT",
+              "collation": {}
+            },
+            {
+              "name": "ground_service",
+              "tableau_datatype": "integer",
+              "sql_type": "BIGINT",
+              "collation": {}
+            },
+            {
+              "name": "value_for_money",
+              "tableau_datatype": "integer",
+              "sql_type": "BIGINT",
+              "collation": {}
+            },
+            {
+              "name": "entertainment",
+              "tableau_datatype": "integer",
+              "sql_type": "BIGINT",
+              "collation": {}
+            }
+          ],
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[1]",
+            "line": 56
+          }
+        },
+        {
+          "object_id": "Countries.csv_5F7C41CB62144335847D455AD476E874",
+          "tableau_name": "Countries.csv",
+          "sql_name": "countries_csv",
+          "relation_type": "table",
+          "custom_sql": null,
+          "custom_sql_dialect": null,
+          "declared_location": "D:/Projects/British Airways Review Dashboard/Countries.csv",
+          "data_availability": "not_embedded",
+          "text_format": {
+            "character-set": "UTF-8",
+            "header": "yes",
+            "locale": "en_GB",
+            "separator": ","
+          },
+          "columns": [
+            {
+              "name": "Country",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "Code",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "Continent",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "Region",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            }
+          ],
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[2]",
+            "line": 79
+          }
+        }
+      ],
+      "base_table": "ba_reviews_csv",
+      "required_columns": [
+        "ba_reviews_csv.aircraft",
+        "ba_reviews_csv.cabin_staff_service",
+        "ba_reviews_csv.date",
+        "ba_reviews_csv.entertainment",
+        "ba_reviews_csv.food_beverages",
+        "ba_reviews_csv.ground_service",
+        "ba_reviews_csv.place",
+        "ba_reviews_csv.rating",
+        "ba_reviews_csv.seat_comfort",
+        "ba_reviews_csv.seat_type",
+        "ba_reviews_csv.traveller_type",
+        "ba_reviews_csv.value_for_money",
+        "countries_csv.Continent",
+        "countries_csv.Country"
+      ],
+      "field_dependencies": [
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]",
+          "caption": "Selected Metric",
+          "kind": "calculation",
+          "table_object_id": null,
+          "column": null,
+          "datatype": "integer",
+          "via": []
+        },
+        {
+          "key": "[Parameters].[Parameter 1]",
+          "caption": "Pick a metric",
+          "kind": "parameter",
+          "table_object_id": null,
+          "column": null,
+          "datatype": "string",
+          "via": [
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]"
+          ]
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[rating]",
+          "caption": "Rating",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "rating",
+          "datatype": "integer",
+          "via": [
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]"
+          ]
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[cabin_staff_service]",
+          "caption": "Cabin Staff Service",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "cabin_staff_service",
+          "datatype": "integer",
+          "via": [
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]"
+          ]
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[entertainment]",
+          "caption": "Entertainment",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "entertainment",
+          "datatype": "integer",
+          "via": [
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]"
+          ]
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[food_beverages]",
+          "caption": "Food Beverages",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "food_beverages",
+          "datatype": "integer",
+          "via": [
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]"
+          ]
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[ground_service]",
+          "caption": "Ground Service",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "ground_service",
+          "datatype": "integer",
+          "via": [
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]"
+          ]
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[seat_comfort]",
+          "caption": "Seat Comfort",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "seat_comfort",
+          "datatype": "integer",
+          "via": [
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]"
+          ]
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[value_for_money]",
+          "caption": "Value For Money",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "value_for_money",
+          "datatype": "integer",
+          "via": [
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]"
+          ]
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[place]",
+          "caption": "Place",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "place",
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F]",
+          "caption": "ba_reviews.csv",
+          "kind": "table_count",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": null,
+          "datatype": "integer",
+          "via": []
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]",
+          "caption": "Aircraft (group)",
+          "kind": "group",
+          "table_object_id": null,
+          "column": null,
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[aircraft]",
+          "caption": "Aircraft",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "aircraft",
+          "datatype": "string",
+          "via": [
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]"
+          ]
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Continent]",
+          "caption": "Continent",
+          "kind": "physical",
+          "table_object_id": "Countries.csv_5F7C41CB62144335847D455AD476E874",
+          "column": "Continent",
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Country]",
+          "caption": "Country",
+          "kind": "physical",
+          "table_object_id": "Countries.csv_5F7C41CB62144335847D455AD476E874",
+          "column": "Country",
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[seat_type]",
+          "caption": "Seat Type",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "seat_type",
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[traveller_type]",
+          "caption": "Traveller Type",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "traveller_type",
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[date]",
+          "caption": "Date",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "date",
+          "datatype": "date",
+          "via": []
+        }
+      ],
+      "dimensions": [
+        {
+          "output_name": "none_place",
+          "caption": "Place",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:place:nk]",
+          "base_field": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[place]",
+          "derivation": "None",
+          "role_type": "nominal",
+          "sql": "\"ba_reviews_csv\".\"place\"",
+          "used_in": [
+            "pane0:lod"
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "output_name": "avg_calculation_467529988195790848",
+          "caption": "AVG(Selected Metric)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:Calculation_467529988195790848:qk]",
+          "base_field": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]",
+          "aggregation": "AVG",
+          "sql": "AVG((CASE CAST($p_parameter_1 AS TEXT) WHEN 'Overall Rating' THEN \"ba_reviews_csv\".\"rating\" WHEN 'Cabin Staff Service' THEN \"ba_reviews_csv\".\"cabin_staff_service\" WHEN 'Entertainment' THEN \"ba_reviews_csv\".\"entertainment\" WHEN 'Food' THEN \"ba_reviews_csv\".\"food_beverages\" WHEN 'Ground Service' THEN \"ba_reviews_csv\".\"ground_service\" WHEN 'Seat Comfort' THEN \"ba_reviews_csv\".\"seat_comfort\" WHEN 'Value' THEN \"ba_reviews_csv\".\"value_for_money\" END))",
+          "hidden": false,
+          "used_in": [
+            "pane0:color"
+          ]
+        },
+        {
+          "output_name": "cnt_ba_reviews_csv_693b5ad7c0cc43c9ab5e245d8fb67e5f",
+          "caption": "CNT(ba_reviews.csv)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[__tableau_internal_object_id__].[cnt:ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F:qk]",
+          "base_field": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F]",
+          "aggregation": "COUNT_ROWS",
+          "sql": "COUNT(*)",
+          "hidden": false,
+          "used_in": [
+            "pane0:tooltip"
+          ]
+        }
+      ],
+      "aggregations": [
+        {
+          "output_name": "avg_calculation_467529988195790848",
+          "function": "AVG",
+          "input": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]"
+        },
+        {
+          "output_name": "cnt_ba_reviews_csv_693b5ad7c0cc43c9ab5e245d8fb67e5f",
+          "function": "COUNT_ROWS",
+          "input": "*"
+        }
+      ],
+      "calculated_expressions": [
+        {
+          "field": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]",
+          "caption": "Selected Metric",
+          "calc_class": "tableau",
+          "formula": "CASE [Parameters].[Parameter 1]\nwhen 'Overall Rating' then [rating]\nwhen 'Cabin Staff Service' then [cabin_staff_service]\nwhen 'Entertainment' then [entertainment]\nwhen 'Food' then [food_beverages]\nwhen 'Ground Service' then [ground_service]\nwhen 'Seat Comfort' then [seat_comfort]\nwhen 'Value' then [value_for_money]\nEND",
+          "translator": "tableau",
+          "status": "translated",
+          "sql": "CASE CAST($p_parameter_1 AS TEXT) WHEN 'Overall Rating' THEN \"ba_reviews_csv\".\"rating\" WHEN 'Cabin Staff Service' THEN \"ba_reviews_csv\".\"cabin_staff_service\" WHEN 'Entertainment' THEN \"ba_reviews_csv\".\"entertainment\" WHEN 'Food' THEN \"ba_reviews_csv\".\"food_beverages\" WHEN 'Ground Service' THEN \"ba_reviews_csv\".\"ground_service\" WHEN 'Seat Comfort' THEN \"ba_reviews_csv\".\"seat_comfort\" WHEN 'Value' THEN \"ba_reviews_csv\".\"value_for_money\" END",
+          "is_aggregate": false,
+          "parameters": [
+            "p_parameter_1"
+          ],
+          "references": [
+            "[Parameters].[Parameter 1]",
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[rating]",
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[cabin_staff_service]",
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[entertainment]",
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[food_beverages]",
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[ground_service]",
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[seat_comfort]",
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[value_for_money]"
+          ],
+          "notes": [
+            "CASE/IF: a NULL condition falls through to ELSE, as in SQL.",
+            "Parameter values are bound at runtime and validated against the parameter's domain."
+          ],
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/column[2]",
+            "line": 590
+          }
+        },
+        {
+          "field": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]",
+          "caption": "Aircraft (group)",
+          "calc_class": "categorical-bin",
+          "formula": null,
+          "translator": "categorical-bin",
+          "status": "translated",
+          "sql": "CASE WHEN \"ba_reviews_csv\".\"aircraft\" IN ('777', '777-300 and A320', '787', 'A19', 'A219', 'A230', 'A318', 'A319 / A380 / Boeing 737', 'A319 / Boeing 747', 'A319 / Boeing 747-400', 'A319 / Boeing 777', 'A319 / Boeing 787-8', 'A319 / Boeing 787-9', 'A319 / Boeing 789', 'A319 / Boeing777', 'A319/320', 'A319/A320', 'A320 / Boeing 747-400', 'A320 / Boeing 767', 'A320 / Boeing 777', 'A320 / Boeing 777-200', 'A320 / Boeing 787', 'A320 / Boeing 787-9', 'A320 A350', 'A320 Finnair', 'A320 neo', 'A320 Neo', 'A320-200', 'A320-233', 'A320, A380', 'A320, Boeing 787', 'A320/319', 'A320/A319', 'A320/B788', 'A320neo', 'A320Neo', 'A320NEO', 'A321 / Boeing 747-400', 'A321 / Boeing 777', 'A321 / Boeing 777-300', 'A321 / Boeing 787-9', 'A321 neo', 'A321 Neo', 'A321-200', 'A321-neo', 'A321neo', 'A321Neo', 'A321NEO', 'A322', 'A330', 'A340-300', 'A340-300, A320', 'A350', 'A350-1000', 'A380 / A319', 'A380 / A320', 'A380 / Boeing 747-400', 'A380 / Boeing 777', 'A380 and 747', 'A380 and Boeing 747', 'A380 and Boeing 767', 'A380 and Boeing 777', 'A380-800', 'A380/A320', 'Airbus A32', 'Airbus A320', 'B737-400 / A380 / A319', 'B747-400', 'B747-400 in retro', 'B777', 'B777-200', 'B777-300ER / A320 / A380', 'Boeing 737', 'Boeing 737 800', 'Boeing 737-800', 'Boeing 744', 'Boeing 747 / 777', 'Boeing 747 / A320', 'Boeing 747 / A380', 'Boeing 747 & A319', 'Boeing 747 400', 'Boeing 747 and Boeing 777', 'Boeing 747-400 / 777', 'Boeing 747-400 / 777-200', 'Boeing 747-400 / A319', 'Boeing 747-400 / A320', 'Boeing 747-400 / A380', 'Boeing 747-400 /A380', 'Boeing 747-400 & A320/321', 'Boeing 757', 'Boeing 767', 'Boeing 767-300', 'Boeing 767, A319', 'Boeing 777', 'Boeing 777 - 200', 'Boeing 777 -200', 'Boeing 777 / 747', 'Boeing 777 / A320', 'Boeing 777 / A380', 'Boeing 777 200', 'Boeing 777 200/300', 'Boeing 777 and Boeing 787', 'Boeing 777-200 / 747-400', 'Boeing 777-200 / 787-9 / A319/ 320', 'Boeing 777-200 and A319', 'Boeing 777-200 ER', 'Boeing 777-200/300', 'Boeing 777-200ER', 'Boeing 777-236 ER', 'Boeing 777-300', 'Boeing 777-300 / A380', 'Boeing 777-300ER', 'Boeing 777-300ER / A320', 'Boeing 787 / A320', 'Boeing 787 Dreamliner', 'Boeing 787-10', 'Boeing 787-8', 'Boeing 787-8 / 787-9', 'Boeing 787-800', 'Boeing 787-9', 'Boeing 787-9 / 777', 'Boeing 787-9 / A319', 'Boeing 787-9 / A380-800', 'Boeing 787-9, A320-200', 'Boeing 787-9, A380', 'Boeing 787-900', 'Boeing 787(9)', 'Boieng 777-200', 'Dreamliner', 'E-190', 'E170 / A319', 'E190', 'EMB190', 'Embraer', 'Embraer 170', 'Embraer 190', 'Embraer 195', 'Embraer-190', 'SAAB 2000', 'Various') THEN 'Various' ELSE \"ba_reviews_csv\".\"aircraft\" END",
+          "is_aggregate": false,
+          "parameters": [],
+          "references": [
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[aircraft]"
+          ],
+          "notes": [
+            "Group members are matched exactly (case- and whitespace-sensitive, no normalization); values in no group keep their own value, NULL stays NULL.",
+            "Tableau collation on Aircraft: {'flag': '0', 'name': 'LEN_RGB'}; its case/whitespace semantics are not documented in the TWB schema, so exact matching is unverified against Tableau."
+          ],
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/column[1]",
+            "line": 444
+          }
+        }
+      ],
+      "joins": [
+        {
+          "join_id": "rel:ba_reviews_csv->countries_csv:semi",
+          "kind": "relationship_semi_join",
+          "left_table": "ba_reviews_csv",
+          "right_table": "countries_csv",
+          "on_sql": "\"ba_reviews_csv\".\"place\" = \"countries_csv\".\"Country\"",
+          "tableau_join_type": null,
+          "applied": "when_filter_active",
+          "for_filters": [
+            "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:2"
+          ],
+          "declared_cardinality": {
+            "left": {
+              "object-id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F"
+            },
+            "right": {
+              "object-id": "Countries.csv_5F7C41CB62144335847D455AD476E874"
+            }
+          },
+          "validated": false,
+          "notes": [
+            "Tableau logical relationship: equality on the declared keys, compared exactly.",
+            "No cardinality / referential-integrity options are declared on the relationship; Tableau applies its defaults, so key uniqueness must be checked against the data.",
+            "Semi-join (IN subquery): filters base rows by the related table without multiplying them."
+          ],
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/object-graph/relationships/relationship",
+            "line": 1036
+          }
+        }
+      ],
+      "filters": [
+        {
+          "filter_id": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:1",
+          "kind": "categorical",
+          "scope": "datasource",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]",
+          "field_caption": "Aircraft (group)",
+          "sql_expression": "(CASE WHEN \"ba_reviews_csv\".\"aircraft\" IN ('777', '777-300 and A320', '787', 'A19', 'A219', 'A230', 'A318', 'A319 / A380 / Boeing 737', 'A319 / Boeing 747', 'A319 / Boeing 747-400', 'A319 / Boeing 777', 'A319 / Boeing 787-8', 'A319 / Boeing 787-9', 'A319 / Boeing 789', 'A319 / Boeing777', 'A319/320', 'A319/A320', 'A320 / Boeing 747-400', 'A320 / Boeing 767', 'A320 / Boeing 777', 'A320 / Boeing 777-200', 'A320 / Boeing 787', 'A320 / Boeing 787-9', 'A320 A350', 'A320 Finnair', 'A320 neo', 'A320 Neo', 'A320-200', 'A320-233', 'A320, A380', 'A320, Boeing 787', 'A320/319', 'A320/A319', 'A320/B788', 'A320neo', 'A320Neo', 'A320NEO', 'A321 / Boeing 747-400', 'A321 / Boeing 777', 'A321 / Boeing 777-300', 'A321 / Boeing 787-9', 'A321 neo', 'A321 Neo', 'A321-200', 'A321-neo', 'A321neo', 'A321Neo', 'A321NEO', 'A322', 'A330', 'A340-300', 'A340-300, A320', 'A350', 'A350-1000', 'A380 / A319', 'A380 / A320', 'A380 / Boeing 747-400', 'A380 / Boeing 777', 'A380 and 747', 'A380 and Boeing 747', 'A380 and Boeing 767', 'A380 and Boeing 777', 'A380-800', 'A380/A320', 'Airbus A32', 'Airbus A320', 'B737-400 / A380 / A319', 'B747-400', 'B747-400 in retro', 'B777', 'B777-200', 'B777-300ER / A320 / A380', 'Boeing 737', 'Boeing 737 800', 'Boeing 737-800', 'Boeing 744', 'Boeing 747 / 777', 'Boeing 747 / A320', 'Boeing 747 / A380', 'Boeing 747 & A319', 'Boeing 747 400', 'Boeing 747 and Boeing 777', 'Boeing 747-400 / 777', 'Boeing 747-400 / 777-200', 'Boeing 747-400 / A319', 'Boeing 747-400 / A320', 'Boeing 747-400 / A380', 'Boeing 747-400 /A380', 'Boeing 747-400 & A320/321', 'Boeing 757', 'Boeing 767', 'Boeing 767-300', 'Boeing 767, A319', 'Boeing 777', 'Boeing 777 - 200', 'Boeing 777 -200', 'Boeing 777 / 747', 'Boeing 777 / A320', 'Boeing 777 / A380', 'Boeing 777 200', 'Boeing 777 200/300', 'Boeing 777 and Boeing 787', 'Boeing 777-200 / 747-400', 'Boeing 777-200 / 787-9 / A319/ 320', 'Boeing 777-200 and A319', 'Boeing 777-200 ER', 'Boeing 777-200/300', 'Boeing 777-200ER', 'Boeing 777-236 ER', 'Boeing 777-300', 'Boeing 777-300 / A380', 'Boeing 777-300ER', 'Boeing 777-300ER / A320', 'Boeing 787 / A320', 'Boeing 787 Dreamliner', 'Boeing 787-10', 'Boeing 787-8', 'Boeing 787-8 / 787-9', 'Boeing 787-800', 'Boeing 787-9', 'Boeing 787-9 / 777', 'Boeing 787-9 / A319', 'Boeing 787-9 / A380-800', 'Boeing 787-9, A320-200', 'Boeing 787-9, A380', 'Boeing 787-900', 'Boeing 787(9)', 'Boieng 777-200', 'Dreamliner', 'E-190', 'E170 / A319', 'E190', 'EMB190', 'Embraer', 'Embraer 170', 'Embraer 190', 'Embraer 195', 'Embraer-190', 'SAAB 2000', 'Various') THEN 'Various' ELSE \"ba_reviews_csv\".\"aircraft\" END)",
+          "predicate_sql": "(CAST($f_aircraft_group_all AS BOOLEAN) OR ARRAY_CONTAINS(CAST($f_aircraft_group_values AS TEXT[]), (CASE WHEN \"ba_reviews_csv\".\"aircraft\" IN ('777', '777-300 and A320', '787', 'A19', 'A219', 'A230', 'A318', 'A319 / A380 / Boeing 737', 'A319 / Boeing 747', 'A319 / Boeing 747-400', 'A319 / Boeing 777', 'A319 / Boeing 787-8', 'A319 / Boeing 787-9', 'A319 / Boeing 789', 'A319 / Boeing777', 'A319/320', 'A319/A320', 'A320 / Boeing 747-400', 'A320 / Boeing 767', 'A320 / Boeing 777', 'A320 / Boeing 777-200', 'A320 / Boeing 787', 'A320 / Boeing 787-9', 'A320 A350', 'A320 Finnair', 'A320 neo', 'A320 Neo', 'A320-200', 'A320-233', 'A320, A380', 'A320, Boeing 787', 'A320/319', 'A320/A319', 'A320/B788', 'A320neo', 'A320Neo', 'A320NEO', 'A321 / Boeing 747-400', 'A321 / Boeing 777', 'A321 / Boeing 777-300', 'A321 / Boeing 787-9', 'A321 neo', 'A321 Neo', 'A321-200', 'A321-neo', 'A321neo', 'A321Neo', 'A321NEO', 'A322', 'A330', 'A340-300', 'A340-300, A320', 'A350', 'A350-1000', 'A380 / A319', 'A380 / A320', 'A380 / Boeing 747-400', 'A380 / Boeing 777', 'A380 and 747', 'A380 and Boeing 747', 'A380 and Boeing 767', 'A380 and Boeing 777', 'A380-800', 'A380/A320', 'Airbus A32', 'Airbus A320', 'B737-400 / A380 / A319', 'B747-400', 'B747-400 in retro', 'B777', 'B777-200', 'B777-300ER / A320 / A380', 'Boeing 737', 'Boeing 737 800', 'Boeing 737-800', 'Boeing 744', 'Boeing 747 / 777', 'Boeing 747 / A320', 'Boeing 747 / A380', 'Boeing 747 & A319', 'Boeing 747 400', 'Boeing 747 and Boeing 777', 'Boeing 747-400 / 777', 'Boeing 747-400 / 777-200', 'Boeing 747-400 / A319', 'Boeing 747-400 / A320', 'Boeing 747-400 / A380', 'Boeing 747-400 /A380', 'Boeing 747-400 & A320/321', 'Boeing 757', 'Boeing 767', 'Boeing 767-300', 'Boeing 767, A319', 'Boeing 777', 'Boeing 777 - 200', 'Boeing 777 -200', 'Boeing 777 / 747', 'Boeing 777 / A320', 'Boeing 777 / A380', 'Boeing 777 200', 'Boeing 777 200/300', 'Boeing 777 and Boeing 787', 'Boeing 777-200 / 747-400', 'Boeing 777-200 / 787-9 / A319/ 320', 'Boeing 777-200 and A319', 'Boeing 777-200 ER', 'Boeing 777-200/300', 'Boeing 777-200ER', 'Boeing 777-236 ER', 'Boeing 777-300', 'Boeing 777-300 / A380', 'Boeing 777-300ER', 'Boeing 777-300ER / A320', 'Boeing 787 / A320', 'Boeing 787 Dreamliner', 'Boeing 787-10', 'Boeing 787-8', 'Boeing 787-8 / 787-9', 'Boeing 787-800', 'Boeing 787-9', 'Boeing 787-9 / 777', 'Boeing 787-9 / A319', 'Boeing 787-9 / A380-800', 'Boeing 787-9, A320-200', 'Boeing 787-9, A380', 'Boeing 787-900', 'Boeing 787(9)', 'Boieng 777-200', 'Dreamliner', 'E-190', 'E170 / A319', 'E190', 'EMB190', 'Embraer', 'Embraer 170', 'Embraer 190', 'Embraer 195', 'Embraer-190', 'SAAB 2000', 'Various') THEN 'Various' ELSE \"ba_reviews_csv\".\"aircraft\" END)))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "f_aircraft_group_all",
+            "f_aircraft_group_values"
+          ],
+          "default": {
+            "all": true,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": null,
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/shared-views/shared-view/filter[1]",
+            "line": 1213
+          }
+        },
+        {
+          "filter_id": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:2",
+          "kind": "categorical",
+          "scope": "datasource",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:Continent:nk]",
+          "field_caption": "Continent",
+          "sql_expression": "\"countries_csv\".\"Continent\"",
+          "predicate_sql": "(CAST($f_none_continent_nk_all AS BOOLEAN) OR \"ba_reviews_csv\".\"place\" IN (SELECT \"countries_csv\".\"Country\" FROM \"countries_csv\" WHERE ARRAY_CONTAINS(CAST($f_none_continent_nk_values AS TEXT[]), \"countries_csv\".\"Continent\")))",
+          "via_relationship": "rel:ba_reviews_csv->countries_csv:semi",
+          "runtime_parameters": [
+            "f_none_continent_nk_all",
+            "f_none_continent_nk_values"
+          ],
+          "default": {
+            "all": true,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": null,
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/shared-views/shared-view/filter[2]",
+            "line": 1216
+          }
+        },
+        {
+          "filter_id": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:3",
+          "kind": "categorical",
+          "scope": "datasource",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:seat_type:nk]",
+          "field_caption": "Seat Type",
+          "sql_expression": "\"ba_reviews_csv\".\"seat_type\"",
+          "predicate_sql": "(CAST($f_none_seat_type_nk_all AS BOOLEAN) OR ARRAY_CONTAINS(CAST($f_none_seat_type_nk_values AS TEXT[]), \"ba_reviews_csv\".\"seat_type\"))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "f_none_seat_type_nk_all",
+            "f_none_seat_type_nk_values"
+          ],
+          "default": {
+            "all": true,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": null,
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/shared-views/shared-view/filter[3]",
+            "line": 1219
+          }
+        },
+        {
+          "filter_id": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:4",
+          "kind": "categorical",
+          "scope": "datasource",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:traveller_type:nk]",
+          "field_caption": "Traveller Type",
+          "sql_expression": "\"ba_reviews_csv\".\"traveller_type\"",
+          "predicate_sql": "(CAST($f_none_traveller_type_nk_all AS BOOLEAN) OR ARRAY_CONTAINS(CAST($f_none_traveller_type_nk_values AS TEXT[]), \"ba_reviews_csv\".\"traveller_type\"))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "f_none_traveller_type_nk_all",
+            "f_none_traveller_type_nk_values"
+          ],
+          "default": {
+            "all": true,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": null,
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/shared-views/shared-view/filter[4]",
+            "line": 1222
+          }
+        },
+        {
+          "filter_id": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:5",
+          "kind": "date_range",
+          "scope": "datasource",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[tmn:date:qk]",
+          "field_caption": "MONTH(Date)",
+          "sql_expression": "CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE)",
+          "predicate_sql": "(CAST($f_tmn_date_qk_all AS BOOLEAN) OR (NOT CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE) IS NULL AND ((CAST($f_tmn_date_qk_min AS DATE) IS NULL OR CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE) >= CAST($f_tmn_date_qk_min AS DATE)) AND (CAST($f_tmn_date_qk_max AS DATE) IS NULL OR CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE) <= CAST($f_tmn_date_qk_max AS DATE)))))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "f_tmn_date_qk_all",
+            "f_tmn_date_qk_min",
+            "f_tmn_date_qk_max"
+          ],
+          "default": {
+            "all": false,
+            "min": "2016-03-01",
+            "max": "2023-10-01"
+          },
+          "include_nulls": false,
+          "action_source_worksheet": null,
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/shared-views/shared-view/filter[5]",
+            "line": 1225
+          }
+        },
+        {
+          "filter_id": "[Action3_809D254237F0479284DABC1762A343DB]",
+          "kind": "action",
+          "scope": "action",
+          "field_instance": "[Aircraft (group)]",
+          "field_caption": "Aircraft (group)",
+          "sql_expression": "(CASE WHEN \"ba_reviews_csv\".\"aircraft\" IN ('777', '777-300 and A320', '787', 'A19', 'A219', 'A230', 'A318', 'A319 / A380 / Boeing 737', 'A319 / Boeing 747', 'A319 / Boeing 747-400', 'A319 / Boeing 777', 'A319 / Boeing 787-8', 'A319 / Boeing 787-9', 'A319 / Boeing 789', 'A319 / Boeing777', 'A319/320', 'A319/A320', 'A320 / Boeing 747-400', 'A320 / Boeing 767', 'A320 / Boeing 777', 'A320 / Boeing 777-200', 'A320 / Boeing 787', 'A320 / Boeing 787-9', 'A320 A350', 'A320 Finnair', 'A320 neo', 'A320 Neo', 'A320-200', 'A320-233', 'A320, A380', 'A320, Boeing 787', 'A320/319', 'A320/A319', 'A320/B788', 'A320neo', 'A320Neo', 'A320NEO', 'A321 / Boeing 747-400', 'A321 / Boeing 777', 'A321 / Boeing 777-300', 'A321 / Boeing 787-9', 'A321 neo', 'A321 Neo', 'A321-200', 'A321-neo', 'A321neo', 'A321Neo', 'A321NEO', 'A322', 'A330', 'A340-300', 'A340-300, A320', 'A350', 'A350-1000', 'A380 / A319', 'A380 / A320', 'A380 / Boeing 747-400', 'A380 / Boeing 777', 'A380 and 747', 'A380 and Boeing 747', 'A380 and Boeing 767', 'A380 and Boeing 777', 'A380-800', 'A380/A320', 'Airbus A32', 'Airbus A320', 'B737-400 / A380 / A319', 'B747-400', 'B747-400 in retro', 'B777', 'B777-200', 'B777-300ER / A320 / A380', 'Boeing 737', 'Boeing 737 800', 'Boeing 737-800', 'Boeing 744', 'Boeing 747 / 777', 'Boeing 747 / A320', 'Boeing 747 / A380', 'Boeing 747 & A319', 'Boeing 747 400', 'Boeing 747 and Boeing 777', 'Boeing 747-400 / 777', 'Boeing 747-400 / 777-200', 'Boeing 747-400 / A319', 'Boeing 747-400 / A320', 'Boeing 747-400 / A380', 'Boeing 747-400 /A380', 'Boeing 747-400 & A320/321', 'Boeing 757', 'Boeing 767', 'Boeing 767-300', 'Boeing 767, A319', 'Boeing 777', 'Boeing 777 - 200', 'Boeing 777 -200', 'Boeing 777 / 747', 'Boeing 777 / A320', 'Boeing 777 / A380', 'Boeing 777 200', 'Boeing 777 200/300', 'Boeing 777 and Boeing 787', 'Boeing 777-200 / 747-400', 'Boeing 777-200 / 787-9 / A319/ 320', 'Boeing 777-200 and A319', 'Boeing 777-200 ER', 'Boeing 777-200/300', 'Boeing 777-200ER', 'Boeing 777-236 ER', 'Boeing 777-300', 'Boeing 777-300 / A380', 'Boeing 777-300ER', 'Boeing 777-300ER / A320', 'Boeing 787 / A320', 'Boeing 787 Dreamliner', 'Boeing 787-10', 'Boeing 787-8', 'Boeing 787-8 / 787-9', 'Boeing 787-800', 'Boeing 787-9', 'Boeing 787-9 / 777', 'Boeing 787-9 / A319', 'Boeing 787-9 / A380-800', 'Boeing 787-9, A320-200', 'Boeing 787-9, A380', 'Boeing 787-900', 'Boeing 787(9)', 'Boieng 777-200', 'Dreamliner', 'E-190', 'E170 / A319', 'E190', 'EMB190', 'Embraer', 'Embraer 170', 'Embraer 190', 'Embraer 195', 'Embraer-190', 'SAAB 2000', 'Various') THEN 'Various' ELSE \"ba_reviews_csv\".\"aircraft\" END)",
+          "predicate_sql": "(NOT CAST($a_action3_809d254237f0479284dabc1762a343db_active AS BOOLEAN) OR ARRAY_CONTAINS(CAST($a_action3_809d254237f0479284dabc1762a343db_values AS TEXT[]), (CASE WHEN \"ba_reviews_csv\".\"aircraft\" IN ('777', '777-300 and A320', '787', 'A19', 'A219', 'A230', 'A318', 'A319 / A380 / Boeing 737', 'A319 / Boeing 747', 'A319 / Boeing 747-400', 'A319 / Boeing 777', 'A319 / Boeing 787-8', 'A319 / Boeing 787-9', 'A319 / Boeing 789', 'A319 / Boeing777', 'A319/320', 'A319/A320', 'A320 / Boeing 747-400', 'A320 / Boeing 767', 'A320 / Boeing 777', 'A320 / Boeing 777-200', 'A320 / Boeing 787', 'A320 / Boeing 787-9', 'A320 A350', 'A320 Finnair', 'A320 neo', 'A320 Neo', 'A320-200', 'A320-233', 'A320, A380', 'A320, Boeing 787', 'A320/319', 'A320/A319', 'A320/B788', 'A320neo', 'A320Neo', 'A320NEO', 'A321 / Boeing 747-400', 'A321 / Boeing 777', 'A321 / Boeing 777-300', 'A321 / Boeing 787-9', 'A321 neo', 'A321 Neo', 'A321-200', 'A321-neo', 'A321neo', 'A321Neo', 'A321NEO', 'A322', 'A330', 'A340-300', 'A340-300, A320', 'A350', 'A350-1000', 'A380 / A319', 'A380 / A320', 'A380 / Boeing 747-400', 'A380 / Boeing 777', 'A380 and 747', 'A380 and Boeing 747', 'A380 and Boeing 767', 'A380 and Boeing 777', 'A380-800', 'A380/A320', 'Airbus A32', 'Airbus A320', 'B737-400 / A380 / A319', 'B747-400', 'B747-400 in retro', 'B777', 'B777-200', 'B777-300ER / A320 / A380', 'Boeing 737', 'Boeing 737 800', 'Boeing 737-800', 'Boeing 744', 'Boeing 747 / 777', 'Boeing 747 / A320', 'Boeing 747 / A380', 'Boeing 747 & A319', 'Boeing 747 400', 'Boeing 747 and Boeing 777', 'Boeing 747-400 / 777', 'Boeing 747-400 / 777-200', 'Boeing 747-400 / A319', 'Boeing 747-400 / A320', 'Boeing 747-400 / A380', 'Boeing 747-400 /A380', 'Boeing 747-400 & A320/321', 'Boeing 757', 'Boeing 767', 'Boeing 767-300', 'Boeing 767, A319', 'Boeing 777', 'Boeing 777 - 200', 'Boeing 777 -200', 'Boeing 777 / 747', 'Boeing 777 / A320', 'Boeing 777 / A380', 'Boeing 777 200', 'Boeing 777 200/300', 'Boeing 777 and Boeing 787', 'Boeing 777-200 / 747-400', 'Boeing 777-200 / 787-9 / A319/ 320', 'Boeing 777-200 and A319', 'Boeing 777-200 ER', 'Boeing 777-200/300', 'Boeing 777-200ER', 'Boeing 777-236 ER', 'Boeing 777-300', 'Boeing 777-300 / A380', 'Boeing 777-300ER', 'Boeing 777-300ER / A320', 'Boeing 787 / A320', 'Boeing 787 Dreamliner', 'Boeing 787-10', 'Boeing 787-8', 'Boeing 787-8 / 787-9', 'Boeing 787-800', 'Boeing 787-9', 'Boeing 787-9 / 777', 'Boeing 787-9 / A319', 'Boeing 787-9 / A380-800', 'Boeing 787-9, A320-200', 'Boeing 787-9, A380', 'Boeing 787-900', 'Boeing 787(9)', 'Boieng 777-200', 'Dreamliner', 'E-190', 'E170 / A319', 'E190', 'EMB190', 'Embraer', 'Embraer 170', 'Embraer 190', 'Embraer 195', 'Embraer-190', 'SAAB 2000', 'Various') THEN 'Various' ELSE \"ba_reviews_csv\".\"aircraft\" END)))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "a_action3_809d254237f0479284dabc1762a343db_active",
+            "a_action3_809d254237f0479284dabc1762a343db_values"
+          ],
+          "default": {
+            "active": false,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": "Aircraft",
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[2]/table/view/filter[1]",
+            "line": 1790
+          }
+        },
+        {
+          "filter_id": "[Action1_D25CC4D590C54A01B6CDE1855BCAB3EB]",
+          "kind": "action",
+          "scope": "action",
+          "field_instance": "[tmn:date:ok]",
+          "field_caption": "MONTH(Date)",
+          "sql_expression": "CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE)",
+          "predicate_sql": "(NOT CAST($a_action1_d25cc4d590c54a01b6cde1855bcab3eb_active AS BOOLEAN) OR ARRAY_CONTAINS(CAST($a_action1_d25cc4d590c54a01b6cde1855bcab3eb_values AS DATE[]), CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE)))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "a_action1_d25cc4d590c54a01b6cde1855bcab3eb_active",
+            "a_action1_d25cc4d590c54a01b6cde1855bcab3eb_values"
+          ],
+          "default": {
+            "active": false,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": "Month",
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[2]/table/view/filter[2]",
+            "line": 1793
+          }
+        }
+      ],
+      "runtime_parameters": [
+        "p_parameter_1",
+        "f_aircraft_group_all",
+        "f_aircraft_group_values",
+        "f_none_continent_nk_all",
+        "f_none_continent_nk_values",
+        "f_none_seat_type_nk_all",
+        "f_none_seat_type_nk_values",
+        "f_none_traveller_type_nk_all",
+        "f_none_traveller_type_nk_values",
+        "f_tmn_date_qk_all",
+        "f_tmn_date_qk_min",
+        "f_tmn_date_qk_max",
+        "a_action3_809d254237f0479284dabc1762a343db_active",
+        "a_action3_809d254237f0479284dabc1762a343db_values",
+        "a_action1_d25cc4d590c54a01b6cde1855bcab3eb_active",
+        "a_action1_d25cc4d590c54a01b6cde1855bcab3eb_values"
+      ],
+      "sort": [
+        {
+          "output_name": "none_place",
+          "direction": "ASC",
+          "origin": "default-ascending",
+          "source": null
+        }
+      ],
+      "measure_names": [],
+      "client_side": [
+        {
+          "kind": "geocode",
+          "output_column": "none_place",
+          "semantic_role": "[Country].[Name]",
+          "generated_fields": [
+            "Geometry (generated)",
+            "Latitude (generated)",
+            "Longitude (generated)"
+          ],
+          "note": "Tableau geocodes this field itself; latitude/longitude/geometry are not data. The renderer must match values to a GeoJSON source and report unmatched names."
+        }
+      ],
+      "output_schema": [
+        {
+          "name": "none_place",
+          "role": "dimension",
+          "sql_type": "VARCHAR",
+          "caption": "Place",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:place:nk]",
+          "hidden": false,
+          "semantic_role": "[Country].[Name]"
+        },
+        {
+          "name": "avg_calculation_467529988195790848",
+          "role": "measure",
+          "sql_type": "DOUBLE",
+          "caption": "AVG(Selected Metric)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:Calculation_467529988195790848:qk]",
+          "hidden": false,
+          "semantic_role": null
+        },
+        {
+          "name": "cnt_ba_reviews_csv_693b5ad7c0cc43c9ab5e245d8fb67e5f",
+          "role": "measure",
+          "sql_type": "BIGINT",
+          "caption": "CNT(ba_reviews.csv)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[__tableau_internal_object_id__].[cnt:ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F:qk]",
+          "hidden": false,
+          "semantic_role": null
+        }
+      ],
+      "sql_id": "sql_976f03f5-0fda-49a7-a543-650ff12c96dd",
+      "dialect": "duckdb",
+      "source_refs": {
+        "worksheet": {
+          "xpath": "/workbook/worksheets/worksheet[2]",
+          "line": 1592
+        },
+        "rows": {
+          "xpath": "/workbook/worksheets/worksheet[2]",
+          "line": 1592
+        },
+        "cols": {
+          "xpath": "/workbook/worksheets/worksheet[2]",
+          "line": 1592
+        },
+        "pane:0": {
+          "xpath": "/workbook/worksheets/worksheet[2]/table/panes/pane",
+          "line": 1895
+        },
+        "calc:[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]": {
+          "xpath": "/workbook/datasources/datasource[2]/column[2]",
+          "line": 590
+        },
+        "calc:[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]": {
+          "xpath": "/workbook/datasources/datasource[2]/column[1]",
+          "line": 444
+        },
+        "filter:shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:1": {
+          "xpath": "/workbook/shared-views/shared-view/filter[1]",
+          "line": 1213
+        },
+        "filter:shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:2": {
+          "xpath": "/workbook/shared-views/shared-view/filter[2]",
+          "line": 1216
+        },
+        "filter:shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:3": {
+          "xpath": "/workbook/shared-views/shared-view/filter[3]",
+          "line": 1219
+        },
+        "filter:shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:4": {
+          "xpath": "/workbook/shared-views/shared-view/filter[4]",
+          "line": 1222
+        },
+        "filter:shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:5": {
+          "xpath": "/workbook/shared-views/shared-view/filter[5]",
+          "line": 1225
+        },
+        "filter:[Action3_809D254237F0479284DABC1762A343DB]": {
+          "xpath": "/workbook/worksheets/worksheet[2]/table/view/filter[1]",
+          "line": 1790
+        },
+        "filter:[Action1_D25CC4D590C54A01B6CDE1855BCAB3EB]": {
+          "xpath": "/workbook/worksheets/worksheet[2]/table/view/filter[2]",
+          "line": 1793
+        },
+        "table:ba_reviews_csv": {
+          "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[1]",
+          "line": 56
+        },
+        "table:countries_csv": {
+          "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[2]",
+          "line": 79
+        },
+        "join:rel:ba_reviews_csv->countries_csv:semi": {
+          "xpath": "/workbook/datasources/datasource[2]/object-graph/relationships/relationship",
+          "line": 1036
+        }
+      },
+      "validation": {
+        "metadata_extracted": true,
+        "sql_generated": true,
+        "sql_syntax_validated": true,
+        "sql_schema_bound": true,
+        "sql_execution_validated": false,
+        "execution_data": null,
+        "results_validated_against_tableau": false,
+        "highest_level": "sql_schema_bound",
+        "status": "blocked_missing_data",
+        "blockers": [
+          "source data not supplied: ['ba_reviews.csv', 'Countries.csv']",
+          "no Tableau output (rendered values or extract) is available to compare results against"
+        ],
+        "details": {
+          "schema_bind": {
+            "columns": [
+              [
+                "none_place",
+                "VARCHAR"
+              ],
+              [
+                "avg_calculation_467529988195790848",
+                "DOUBLE"
+              ],
+              [
+                "cnt_ba_reviews_csv_693b5ad7c0cc43c9ab5e245d8fb67e5f",
+                "BIGINT"
+              ]
+            ],
+            "rows_on_empty_tables": 0
+          }
+        }
+      },
+      "warnings": [
+        "DEFAULT_SORT_ASSUMED",
+        "GENERATED_GEOGRAPHY_CLIENT_SIDE",
+        "RELATIONSHIP_FILTER_UNVERIFIED"
+      ],
+      "unsupported": []
+    },
+    {
+      "query_id": "q_3163908f-5561-470f-bb06-17ca21e3adb6",
+      "worksheet_id": "3163908f-5561-470f-bb06-17ca21e3adb6",
+      "worksheet_name": "Month",
+      "datasource_id": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+      "datasource_caption": "ba_reviews+",
+      "source_tables": [
+        {
+          "object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "tableau_name": "ba_reviews.csv",
+          "sql_name": "ba_reviews_csv",
+          "relation_type": "table",
+          "custom_sql": null,
+          "custom_sql_dialect": null,
+          "declared_location": "D:/Projects/British Airways Review Dashboard/ba_reviews.csv",
+          "data_availability": "not_embedded",
+          "text_format": {
+            "character-set": "UTF-8",
+            "header": "yes",
+            "locale": "en_GB",
+            "separator": ","
+          },
+          "columns": [
+            {
+              "name": "header",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "author",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "date",
+              "tableau_datatype": "date",
+              "sql_type": "DATE",
+              "collation": {}
+            },
+            {
+              "name": "place",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "content",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "aircraft",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "traveller_type",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "seat_type",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "route",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "date_flown",
+              "tableau_datatype": "date",
+              "sql_type": "DATE",
+              "collation": {}
+            },
+            {
+              "name": "recommended",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "trip_verified",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "rating",
+              "tableau_datatype": "integer",
+              "sql_type": "BIGINT",
+              "collation": {}
+            },
+            {
+              "name": "seat_comfort",
+              "tableau_datatype": "integer",
+              "sql_type": "BIGINT",
+              "collation": {}
+            },
+            {
+              "name": "cabin_staff_service",
+              "tableau_datatype": "integer",
+              "sql_type": "BIGINT",
+              "collation": {}
+            },
+            {
+              "name": "food_beverages",
+              "tableau_datatype": "integer",
+              "sql_type": "BIGINT",
+              "collation": {}
+            },
+            {
+              "name": "ground_service",
+              "tableau_datatype": "integer",
+              "sql_type": "BIGINT",
+              "collation": {}
+            },
+            {
+              "name": "value_for_money",
+              "tableau_datatype": "integer",
+              "sql_type": "BIGINT",
+              "collation": {}
+            },
+            {
+              "name": "entertainment",
+              "tableau_datatype": "integer",
+              "sql_type": "BIGINT",
+              "collation": {}
+            }
+          ],
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[1]",
+            "line": 56
+          }
+        },
+        {
+          "object_id": "Countries.csv_5F7C41CB62144335847D455AD476E874",
+          "tableau_name": "Countries.csv",
+          "sql_name": "countries_csv",
+          "relation_type": "table",
+          "custom_sql": null,
+          "custom_sql_dialect": null,
+          "declared_location": "D:/Projects/British Airways Review Dashboard/Countries.csv",
+          "data_availability": "not_embedded",
+          "text_format": {
+            "character-set": "UTF-8",
+            "header": "yes",
+            "locale": "en_GB",
+            "separator": ","
+          },
+          "columns": [
+            {
+              "name": "Country",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "Code",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "Continent",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "Region",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            }
+          ],
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[2]",
+            "line": 79
+          }
+        }
+      ],
+      "base_table": "ba_reviews_csv",
+      "required_columns": [
+        "ba_reviews_csv.aircraft",
+        "ba_reviews_csv.cabin_staff_service",
+        "ba_reviews_csv.date",
+        "ba_reviews_csv.entertainment",
+        "ba_reviews_csv.food_beverages",
+        "ba_reviews_csv.ground_service",
+        "ba_reviews_csv.place",
+        "ba_reviews_csv.rating",
+        "ba_reviews_csv.seat_comfort",
+        "ba_reviews_csv.seat_type",
+        "ba_reviews_csv.traveller_type",
+        "ba_reviews_csv.value_for_money",
+        "countries_csv.Continent",
+        "countries_csv.Country"
+      ],
+      "field_dependencies": [
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]",
+          "caption": "Selected Metric",
+          "kind": "calculation",
+          "table_object_id": null,
+          "column": null,
+          "datatype": "integer",
+          "via": []
+        },
+        {
+          "key": "[Parameters].[Parameter 1]",
+          "caption": "Pick a metric",
+          "kind": "parameter",
+          "table_object_id": null,
+          "column": null,
+          "datatype": "string",
+          "via": [
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]"
+          ]
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[rating]",
+          "caption": "Rating",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "rating",
+          "datatype": "integer",
+          "via": [
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]"
+          ]
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[cabin_staff_service]",
+          "caption": "Cabin Staff Service",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "cabin_staff_service",
+          "datatype": "integer",
+          "via": [
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]"
+          ]
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[entertainment]",
+          "caption": "Entertainment",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "entertainment",
+          "datatype": "integer",
+          "via": [
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]"
+          ]
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[food_beverages]",
+          "caption": "Food Beverages",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "food_beverages",
+          "datatype": "integer",
+          "via": [
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]"
+          ]
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[ground_service]",
+          "caption": "Ground Service",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "ground_service",
+          "datatype": "integer",
+          "via": [
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]"
+          ]
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[seat_comfort]",
+          "caption": "Seat Comfort",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "seat_comfort",
+          "datatype": "integer",
+          "via": [
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]"
+          ]
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[value_for_money]",
+          "caption": "Value For Money",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "value_for_money",
+          "datatype": "integer",
+          "via": [
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]"
+          ]
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[date]",
+          "caption": "Date",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "date",
+          "datatype": "date",
+          "via": []
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]",
+          "caption": "Aircraft (group)",
+          "kind": "group",
+          "table_object_id": null,
+          "column": null,
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[aircraft]",
+          "caption": "Aircraft",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "aircraft",
+          "datatype": "string",
+          "via": [
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]"
+          ]
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Continent]",
+          "caption": "Continent",
+          "kind": "physical",
+          "table_object_id": "Countries.csv_5F7C41CB62144335847D455AD476E874",
+          "column": "Continent",
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[place]",
+          "caption": "Place",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "place",
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Country]",
+          "caption": "Country",
+          "kind": "physical",
+          "table_object_id": "Countries.csv_5F7C41CB62144335847D455AD476E874",
+          "column": "Country",
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[seat_type]",
+          "caption": "Seat Type",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "seat_type",
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[traveller_type]",
+          "caption": "Traveller Type",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "traveller_type",
+          "datatype": "string",
+          "via": []
+        }
+      ],
+      "dimensions": [
+        {
+          "output_name": "tmn_date",
+          "caption": "MONTH(Date)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[tmn:date:qk]",
+          "base_field": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[date]",
+          "derivation": "Month-Trunc",
+          "role_type": "quantitative",
+          "sql": "CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE)",
+          "used_in": [
+            "cols"
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "output_name": "avg_calculation_467529988195790848",
+          "caption": "AVG(Selected Metric)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:Calculation_467529988195790848:qk]",
+          "base_field": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]",
+          "aggregation": "AVG",
+          "sql": "AVG((CASE CAST($p_parameter_1 AS TEXT) WHEN 'Overall Rating' THEN \"ba_reviews_csv\".\"rating\" WHEN 'Cabin Staff Service' THEN \"ba_reviews_csv\".\"cabin_staff_service\" WHEN 'Entertainment' THEN \"ba_reviews_csv\".\"entertainment\" WHEN 'Food' THEN \"ba_reviews_csv\".\"food_beverages\" WHEN 'Ground Service' THEN \"ba_reviews_csv\".\"ground_service\" WHEN 'Seat Comfort' THEN \"ba_reviews_csv\".\"seat_comfort\" WHEN 'Value' THEN \"ba_reviews_csv\".\"value_for_money\" END))",
+          "hidden": false,
+          "used_in": [
+            "rows"
+          ]
+        }
+      ],
+      "aggregations": [
+        {
+          "output_name": "avg_calculation_467529988195790848",
+          "function": "AVG",
+          "input": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]"
+        }
+      ],
+      "calculated_expressions": [
+        {
+          "field": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]",
+          "caption": "Selected Metric",
+          "calc_class": "tableau",
+          "formula": "CASE [Parameters].[Parameter 1]\nwhen 'Overall Rating' then [rating]\nwhen 'Cabin Staff Service' then [cabin_staff_service]\nwhen 'Entertainment' then [entertainment]\nwhen 'Food' then [food_beverages]\nwhen 'Ground Service' then [ground_service]\nwhen 'Seat Comfort' then [seat_comfort]\nwhen 'Value' then [value_for_money]\nEND",
+          "translator": "tableau",
+          "status": "translated",
+          "sql": "CASE CAST($p_parameter_1 AS TEXT) WHEN 'Overall Rating' THEN \"ba_reviews_csv\".\"rating\" WHEN 'Cabin Staff Service' THEN \"ba_reviews_csv\".\"cabin_staff_service\" WHEN 'Entertainment' THEN \"ba_reviews_csv\".\"entertainment\" WHEN 'Food' THEN \"ba_reviews_csv\".\"food_beverages\" WHEN 'Ground Service' THEN \"ba_reviews_csv\".\"ground_service\" WHEN 'Seat Comfort' THEN \"ba_reviews_csv\".\"seat_comfort\" WHEN 'Value' THEN \"ba_reviews_csv\".\"value_for_money\" END",
+          "is_aggregate": false,
+          "parameters": [
+            "p_parameter_1"
+          ],
+          "references": [
+            "[Parameters].[Parameter 1]",
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[rating]",
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[cabin_staff_service]",
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[entertainment]",
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[food_beverages]",
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[ground_service]",
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[seat_comfort]",
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[value_for_money]"
+          ],
+          "notes": [
+            "CASE/IF: a NULL condition falls through to ELSE, as in SQL.",
+            "Parameter values are bound at runtime and validated against the parameter's domain."
+          ],
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/column[2]",
+            "line": 590
+          }
+        },
+        {
+          "field": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]",
+          "caption": "Aircraft (group)",
+          "calc_class": "categorical-bin",
+          "formula": null,
+          "translator": "categorical-bin",
+          "status": "translated",
+          "sql": "CASE WHEN \"ba_reviews_csv\".\"aircraft\" IN ('777', '777-300 and A320', '787', 'A19', 'A219', 'A230', 'A318', 'A319 / A380 / Boeing 737', 'A319 / Boeing 747', 'A319 / Boeing 747-400', 'A319 / Boeing 777', 'A319 / Boeing 787-8', 'A319 / Boeing 787-9', 'A319 / Boeing 789', 'A319 / Boeing777', 'A319/320', 'A319/A320', 'A320 / Boeing 747-400', 'A320 / Boeing 767', 'A320 / Boeing 777', 'A320 / Boeing 777-200', 'A320 / Boeing 787', 'A320 / Boeing 787-9', 'A320 A350', 'A320 Finnair', 'A320 neo', 'A320 Neo', 'A320-200', 'A320-233', 'A320, A380', 'A320, Boeing 787', 'A320/319', 'A320/A319', 'A320/B788', 'A320neo', 'A320Neo', 'A320NEO', 'A321 / Boeing 747-400', 'A321 / Boeing 777', 'A321 / Boeing 777-300', 'A321 / Boeing 787-9', 'A321 neo', 'A321 Neo', 'A321-200', 'A321-neo', 'A321neo', 'A321Neo', 'A321NEO', 'A322', 'A330', 'A340-300', 'A340-300, A320', 'A350', 'A350-1000', 'A380 / A319', 'A380 / A320', 'A380 / Boeing 747-400', 'A380 / Boeing 777', 'A380 and 747', 'A380 and Boeing 747', 'A380 and Boeing 767', 'A380 and Boeing 777', 'A380-800', 'A380/A320', 'Airbus A32', 'Airbus A320', 'B737-400 / A380 / A319', 'B747-400', 'B747-400 in retro', 'B777', 'B777-200', 'B777-300ER / A320 / A380', 'Boeing 737', 'Boeing 737 800', 'Boeing 737-800', 'Boeing 744', 'Boeing 747 / 777', 'Boeing 747 / A320', 'Boeing 747 / A380', 'Boeing 747 & A319', 'Boeing 747 400', 'Boeing 747 and Boeing 777', 'Boeing 747-400 / 777', 'Boeing 747-400 / 777-200', 'Boeing 747-400 / A319', 'Boeing 747-400 / A320', 'Boeing 747-400 / A380', 'Boeing 747-400 /A380', 'Boeing 747-400 & A320/321', 'Boeing 757', 'Boeing 767', 'Boeing 767-300', 'Boeing 767, A319', 'Boeing 777', 'Boeing 777 - 200', 'Boeing 777 -200', 'Boeing 777 / 747', 'Boeing 777 / A320', 'Boeing 777 / A380', 'Boeing 777 200', 'Boeing 777 200/300', 'Boeing 777 and Boeing 787', 'Boeing 777-200 / 747-400', 'Boeing 777-200 / 787-9 / A319/ 320', 'Boeing 777-200 and A319', 'Boeing 777-200 ER', 'Boeing 777-200/300', 'Boeing 777-200ER', 'Boeing 777-236 ER', 'Boeing 777-300', 'Boeing 777-300 / A380', 'Boeing 777-300ER', 'Boeing 777-300ER / A320', 'Boeing 787 / A320', 'Boeing 787 Dreamliner', 'Boeing 787-10', 'Boeing 787-8', 'Boeing 787-8 / 787-9', 'Boeing 787-800', 'Boeing 787-9', 'Boeing 787-9 / 777', 'Boeing 787-9 / A319', 'Boeing 787-9 / A380-800', 'Boeing 787-9, A320-200', 'Boeing 787-9, A380', 'Boeing 787-900', 'Boeing 787(9)', 'Boieng 777-200', 'Dreamliner', 'E-190', 'E170 / A319', 'E190', 'EMB190', 'Embraer', 'Embraer 170', 'Embraer 190', 'Embraer 195', 'Embraer-190', 'SAAB 2000', 'Various') THEN 'Various' ELSE \"ba_reviews_csv\".\"aircraft\" END",
+          "is_aggregate": false,
+          "parameters": [],
+          "references": [
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[aircraft]"
+          ],
+          "notes": [
+            "Group members are matched exactly (case- and whitespace-sensitive, no normalization); values in no group keep their own value, NULL stays NULL.",
+            "Tableau collation on Aircraft: {'flag': '0', 'name': 'LEN_RGB'}; its case/whitespace semantics are not documented in the TWB schema, so exact matching is unverified against Tableau."
+          ],
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/column[1]",
+            "line": 444
+          }
+        }
+      ],
+      "joins": [
+        {
+          "join_id": "rel:ba_reviews_csv->countries_csv:semi",
+          "kind": "relationship_semi_join",
+          "left_table": "ba_reviews_csv",
+          "right_table": "countries_csv",
+          "on_sql": "\"ba_reviews_csv\".\"place\" = \"countries_csv\".\"Country\"",
+          "tableau_join_type": null,
+          "applied": "when_filter_active",
+          "for_filters": [
+            "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:2"
+          ],
+          "declared_cardinality": {
+            "left": {
+              "object-id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F"
+            },
+            "right": {
+              "object-id": "Countries.csv_5F7C41CB62144335847D455AD476E874"
+            }
+          },
+          "validated": false,
+          "notes": [
+            "Tableau logical relationship: equality on the declared keys, compared exactly.",
+            "No cardinality / referential-integrity options are declared on the relationship; Tableau applies its defaults, so key uniqueness must be checked against the data.",
+            "Semi-join (IN subquery): filters base rows by the related table without multiplying them."
+          ],
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/object-graph/relationships/relationship",
+            "line": 1036
+          }
+        }
+      ],
+      "filters": [
+        {
+          "filter_id": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:1",
+          "kind": "categorical",
+          "scope": "datasource",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]",
+          "field_caption": "Aircraft (group)",
+          "sql_expression": "(CASE WHEN \"ba_reviews_csv\".\"aircraft\" IN ('777', '777-300 and A320', '787', 'A19', 'A219', 'A230', 'A318', 'A319 / A380 / Boeing 737', 'A319 / Boeing 747', 'A319 / Boeing 747-400', 'A319 / Boeing 777', 'A319 / Boeing 787-8', 'A319 / Boeing 787-9', 'A319 / Boeing 789', 'A319 / Boeing777', 'A319/320', 'A319/A320', 'A320 / Boeing 747-400', 'A320 / Boeing 767', 'A320 / Boeing 777', 'A320 / Boeing 777-200', 'A320 / Boeing 787', 'A320 / Boeing 787-9', 'A320 A350', 'A320 Finnair', 'A320 neo', 'A320 Neo', 'A320-200', 'A320-233', 'A320, A380', 'A320, Boeing 787', 'A320/319', 'A320/A319', 'A320/B788', 'A320neo', 'A320Neo', 'A320NEO', 'A321 / Boeing 747-400', 'A321 / Boeing 777', 'A321 / Boeing 777-300', 'A321 / Boeing 787-9', 'A321 neo', 'A321 Neo', 'A321-200', 'A321-neo', 'A321neo', 'A321Neo', 'A321NEO', 'A322', 'A330', 'A340-300', 'A340-300, A320', 'A350', 'A350-1000', 'A380 / A319', 'A380 / A320', 'A380 / Boeing 747-400', 'A380 / Boeing 777', 'A380 and 747', 'A380 and Boeing 747', 'A380 and Boeing 767', 'A380 and Boeing 777', 'A380-800', 'A380/A320', 'Airbus A32', 'Airbus A320', 'B737-400 / A380 / A319', 'B747-400', 'B747-400 in retro', 'B777', 'B777-200', 'B777-300ER / A320 / A380', 'Boeing 737', 'Boeing 737 800', 'Boeing 737-800', 'Boeing 744', 'Boeing 747 / 777', 'Boeing 747 / A320', 'Boeing 747 / A380', 'Boeing 747 & A319', 'Boeing 747 400', 'Boeing 747 and Boeing 777', 'Boeing 747-400 / 777', 'Boeing 747-400 / 777-200', 'Boeing 747-400 / A319', 'Boeing 747-400 / A320', 'Boeing 747-400 / A380', 'Boeing 747-400 /A380', 'Boeing 747-400 & A320/321', 'Boeing 757', 'Boeing 767', 'Boeing 767-300', 'Boeing 767, A319', 'Boeing 777', 'Boeing 777 - 200', 'Boeing 777 -200', 'Boeing 777 / 747', 'Boeing 777 / A320', 'Boeing 777 / A380', 'Boeing 777 200', 'Boeing 777 200/300', 'Boeing 777 and Boeing 787', 'Boeing 777-200 / 747-400', 'Boeing 777-200 / 787-9 / A319/ 320', 'Boeing 777-200 and A319', 'Boeing 777-200 ER', 'Boeing 777-200/300', 'Boeing 777-200ER', 'Boeing 777-236 ER', 'Boeing 777-300', 'Boeing 777-300 / A380', 'Boeing 777-300ER', 'Boeing 777-300ER / A320', 'Boeing 787 / A320', 'Boeing 787 Dreamliner', 'Boeing 787-10', 'Boeing 787-8', 'Boeing 787-8 / 787-9', 'Boeing 787-800', 'Boeing 787-9', 'Boeing 787-9 / 777', 'Boeing 787-9 / A319', 'Boeing 787-9 / A380-800', 'Boeing 787-9, A320-200', 'Boeing 787-9, A380', 'Boeing 787-900', 'Boeing 787(9)', 'Boieng 777-200', 'Dreamliner', 'E-190', 'E170 / A319', 'E190', 'EMB190', 'Embraer', 'Embraer 170', 'Embraer 190', 'Embraer 195', 'Embraer-190', 'SAAB 2000', 'Various') THEN 'Various' ELSE \"ba_reviews_csv\".\"aircraft\" END)",
+          "predicate_sql": "(CAST($f_aircraft_group_all AS BOOLEAN) OR ARRAY_CONTAINS(CAST($f_aircraft_group_values AS TEXT[]), (CASE WHEN \"ba_reviews_csv\".\"aircraft\" IN ('777', '777-300 and A320', '787', 'A19', 'A219', 'A230', 'A318', 'A319 / A380 / Boeing 737', 'A319 / Boeing 747', 'A319 / Boeing 747-400', 'A319 / Boeing 777', 'A319 / Boeing 787-8', 'A319 / Boeing 787-9', 'A319 / Boeing 789', 'A319 / Boeing777', 'A319/320', 'A319/A320', 'A320 / Boeing 747-400', 'A320 / Boeing 767', 'A320 / Boeing 777', 'A320 / Boeing 777-200', 'A320 / Boeing 787', 'A320 / Boeing 787-9', 'A320 A350', 'A320 Finnair', 'A320 neo', 'A320 Neo', 'A320-200', 'A320-233', 'A320, A380', 'A320, Boeing 787', 'A320/319', 'A320/A319', 'A320/B788', 'A320neo', 'A320Neo', 'A320NEO', 'A321 / Boeing 747-400', 'A321 / Boeing 777', 'A321 / Boeing 777-300', 'A321 / Boeing 787-9', 'A321 neo', 'A321 Neo', 'A321-200', 'A321-neo', 'A321neo', 'A321Neo', 'A321NEO', 'A322', 'A330', 'A340-300', 'A340-300, A320', 'A350', 'A350-1000', 'A380 / A319', 'A380 / A320', 'A380 / Boeing 747-400', 'A380 / Boeing 777', 'A380 and 747', 'A380 and Boeing 747', 'A380 and Boeing 767', 'A380 and Boeing 777', 'A380-800', 'A380/A320', 'Airbus A32', 'Airbus A320', 'B737-400 / A380 / A319', 'B747-400', 'B747-400 in retro', 'B777', 'B777-200', 'B777-300ER / A320 / A380', 'Boeing 737', 'Boeing 737 800', 'Boeing 737-800', 'Boeing 744', 'Boeing 747 / 777', 'Boeing 747 / A320', 'Boeing 747 / A380', 'Boeing 747 & A319', 'Boeing 747 400', 'Boeing 747 and Boeing 777', 'Boeing 747-400 / 777', 'Boeing 747-400 / 777-200', 'Boeing 747-400 / A319', 'Boeing 747-400 / A320', 'Boeing 747-400 / A380', 'Boeing 747-400 /A380', 'Boeing 747-400 & A320/321', 'Boeing 757', 'Boeing 767', 'Boeing 767-300', 'Boeing 767, A319', 'Boeing 777', 'Boeing 777 - 200', 'Boeing 777 -200', 'Boeing 777 / 747', 'Boeing 777 / A320', 'Boeing 777 / A380', 'Boeing 777 200', 'Boeing 777 200/300', 'Boeing 777 and Boeing 787', 'Boeing 777-200 / 747-400', 'Boeing 777-200 / 787-9 / A319/ 320', 'Boeing 777-200 and A319', 'Boeing 777-200 ER', 'Boeing 777-200/300', 'Boeing 777-200ER', 'Boeing 777-236 ER', 'Boeing 777-300', 'Boeing 777-300 / A380', 'Boeing 777-300ER', 'Boeing 777-300ER / A320', 'Boeing 787 / A320', 'Boeing 787 Dreamliner', 'Boeing 787-10', 'Boeing 787-8', 'Boeing 787-8 / 787-9', 'Boeing 787-800', 'Boeing 787-9', 'Boeing 787-9 / 777', 'Boeing 787-9 / A319', 'Boeing 787-9 / A380-800', 'Boeing 787-9, A320-200', 'Boeing 787-9, A380', 'Boeing 787-900', 'Boeing 787(9)', 'Boieng 777-200', 'Dreamliner', 'E-190', 'E170 / A319', 'E190', 'EMB190', 'Embraer', 'Embraer 170', 'Embraer 190', 'Embraer 195', 'Embraer-190', 'SAAB 2000', 'Various') THEN 'Various' ELSE \"ba_reviews_csv\".\"aircraft\" END)))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "f_aircraft_group_all",
+            "f_aircraft_group_values"
+          ],
+          "default": {
+            "all": true,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": null,
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/shared-views/shared-view/filter[1]",
+            "line": 1213
+          }
+        },
+        {
+          "filter_id": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:2",
+          "kind": "categorical",
+          "scope": "datasource",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:Continent:nk]",
+          "field_caption": "Continent",
+          "sql_expression": "\"countries_csv\".\"Continent\"",
+          "predicate_sql": "(CAST($f_none_continent_nk_all AS BOOLEAN) OR \"ba_reviews_csv\".\"place\" IN (SELECT \"countries_csv\".\"Country\" FROM \"countries_csv\" WHERE ARRAY_CONTAINS(CAST($f_none_continent_nk_values AS TEXT[]), \"countries_csv\".\"Continent\")))",
+          "via_relationship": "rel:ba_reviews_csv->countries_csv:semi",
+          "runtime_parameters": [
+            "f_none_continent_nk_all",
+            "f_none_continent_nk_values"
+          ],
+          "default": {
+            "all": true,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": null,
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/shared-views/shared-view/filter[2]",
+            "line": 1216
+          }
+        },
+        {
+          "filter_id": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:3",
+          "kind": "categorical",
+          "scope": "datasource",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:seat_type:nk]",
+          "field_caption": "Seat Type",
+          "sql_expression": "\"ba_reviews_csv\".\"seat_type\"",
+          "predicate_sql": "(CAST($f_none_seat_type_nk_all AS BOOLEAN) OR ARRAY_CONTAINS(CAST($f_none_seat_type_nk_values AS TEXT[]), \"ba_reviews_csv\".\"seat_type\"))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "f_none_seat_type_nk_all",
+            "f_none_seat_type_nk_values"
+          ],
+          "default": {
+            "all": true,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": null,
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/shared-views/shared-view/filter[3]",
+            "line": 1219
+          }
+        },
+        {
+          "filter_id": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:4",
+          "kind": "categorical",
+          "scope": "datasource",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:traveller_type:nk]",
+          "field_caption": "Traveller Type",
+          "sql_expression": "\"ba_reviews_csv\".\"traveller_type\"",
+          "predicate_sql": "(CAST($f_none_traveller_type_nk_all AS BOOLEAN) OR ARRAY_CONTAINS(CAST($f_none_traveller_type_nk_values AS TEXT[]), \"ba_reviews_csv\".\"traveller_type\"))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "f_none_traveller_type_nk_all",
+            "f_none_traveller_type_nk_values"
+          ],
+          "default": {
+            "all": true,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": null,
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/shared-views/shared-view/filter[4]",
+            "line": 1222
+          }
+        },
+        {
+          "filter_id": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:5",
+          "kind": "date_range",
+          "scope": "datasource",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[tmn:date:qk]",
+          "field_caption": "MONTH(Date)",
+          "sql_expression": "CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE)",
+          "predicate_sql": "(CAST($f_tmn_date_qk_all AS BOOLEAN) OR (NOT CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE) IS NULL AND ((CAST($f_tmn_date_qk_min AS DATE) IS NULL OR CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE) >= CAST($f_tmn_date_qk_min AS DATE)) AND (CAST($f_tmn_date_qk_max AS DATE) IS NULL OR CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE) <= CAST($f_tmn_date_qk_max AS DATE)))))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "f_tmn_date_qk_all",
+            "f_tmn_date_qk_min",
+            "f_tmn_date_qk_max"
+          ],
+          "default": {
+            "all": false,
+            "min": "2016-03-01",
+            "max": "2023-10-01"
+          },
+          "include_nulls": false,
+          "action_source_worksheet": null,
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/shared-views/shared-view/filter[5]",
+            "line": 1225
+          }
+        },
+        {
+          "filter_id": "[Action3_809D254237F0479284DABC1762A343DB]",
+          "kind": "action",
+          "scope": "action",
+          "field_instance": "[Aircraft (group)]",
+          "field_caption": "Aircraft (group)",
+          "sql_expression": "(CASE WHEN \"ba_reviews_csv\".\"aircraft\" IN ('777', '777-300 and A320', '787', 'A19', 'A219', 'A230', 'A318', 'A319 / A380 / Boeing 737', 'A319 / Boeing 747', 'A319 / Boeing 747-400', 'A319 / Boeing 777', 'A319 / Boeing 787-8', 'A319 / Boeing 787-9', 'A319 / Boeing 789', 'A319 / Boeing777', 'A319/320', 'A319/A320', 'A320 / Boeing 747-400', 'A320 / Boeing 767', 'A320 / Boeing 777', 'A320 / Boeing 777-200', 'A320 / Boeing 787', 'A320 / Boeing 787-9', 'A320 A350', 'A320 Finnair', 'A320 neo', 'A320 Neo', 'A320-200', 'A320-233', 'A320, A380', 'A320, Boeing 787', 'A320/319', 'A320/A319', 'A320/B788', 'A320neo', 'A320Neo', 'A320NEO', 'A321 / Boeing 747-400', 'A321 / Boeing 777', 'A321 / Boeing 777-300', 'A321 / Boeing 787-9', 'A321 neo', 'A321 Neo', 'A321-200', 'A321-neo', 'A321neo', 'A321Neo', 'A321NEO', 'A322', 'A330', 'A340-300', 'A340-300, A320', 'A350', 'A350-1000', 'A380 / A319', 'A380 / A320', 'A380 / Boeing 747-400', 'A380 / Boeing 777', 'A380 and 747', 'A380 and Boeing 747', 'A380 and Boeing 767', 'A380 and Boeing 777', 'A380-800', 'A380/A320', 'Airbus A32', 'Airbus A320', 'B737-400 / A380 / A319', 'B747-400', 'B747-400 in retro', 'B777', 'B777-200', 'B777-300ER / A320 / A380', 'Boeing 737', 'Boeing 737 800', 'Boeing 737-800', 'Boeing 744', 'Boeing 747 / 777', 'Boeing 747 / A320', 'Boeing 747 / A380', 'Boeing 747 & A319', 'Boeing 747 400', 'Boeing 747 and Boeing 777', 'Boeing 747-400 / 777', 'Boeing 747-400 / 777-200', 'Boeing 747-400 / A319', 'Boeing 747-400 / A320', 'Boeing 747-400 / A380', 'Boeing 747-400 /A380', 'Boeing 747-400 & A320/321', 'Boeing 757', 'Boeing 767', 'Boeing 767-300', 'Boeing 767, A319', 'Boeing 777', 'Boeing 777 - 200', 'Boeing 777 -200', 'Boeing 777 / 747', 'Boeing 777 / A320', 'Boeing 777 / A380', 'Boeing 777 200', 'Boeing 777 200/300', 'Boeing 777 and Boeing 787', 'Boeing 777-200 / 747-400', 'Boeing 777-200 / 787-9 / A319/ 320', 'Boeing 777-200 and A319', 'Boeing 777-200 ER', 'Boeing 777-200/300', 'Boeing 777-200ER', 'Boeing 777-236 ER', 'Boeing 777-300', 'Boeing 777-300 / A380', 'Boeing 777-300ER', 'Boeing 777-300ER / A320', 'Boeing 787 / A320', 'Boeing 787 Dreamliner', 'Boeing 787-10', 'Boeing 787-8', 'Boeing 787-8 / 787-9', 'Boeing 787-800', 'Boeing 787-9', 'Boeing 787-9 / 777', 'Boeing 787-9 / A319', 'Boeing 787-9 / A380-800', 'Boeing 787-9, A320-200', 'Boeing 787-9, A380', 'Boeing 787-900', 'Boeing 787(9)', 'Boieng 777-200', 'Dreamliner', 'E-190', 'E170 / A319', 'E190', 'EMB190', 'Embraer', 'Embraer 170', 'Embraer 190', 'Embraer 195', 'Embraer-190', 'SAAB 2000', 'Various') THEN 'Various' ELSE \"ba_reviews_csv\".\"aircraft\" END)",
+          "predicate_sql": "(NOT CAST($a_action3_809d254237f0479284dabc1762a343db_active AS BOOLEAN) OR ARRAY_CONTAINS(CAST($a_action3_809d254237f0479284dabc1762a343db_values AS TEXT[]), (CASE WHEN \"ba_reviews_csv\".\"aircraft\" IN ('777', '777-300 and A320', '787', 'A19', 'A219', 'A230', 'A318', 'A319 / A380 / Boeing 737', 'A319 / Boeing 747', 'A319 / Boeing 747-400', 'A319 / Boeing 777', 'A319 / Boeing 787-8', 'A319 / Boeing 787-9', 'A319 / Boeing 789', 'A319 / Boeing777', 'A319/320', 'A319/A320', 'A320 / Boeing 747-400', 'A320 / Boeing 767', 'A320 / Boeing 777', 'A320 / Boeing 777-200', 'A320 / Boeing 787', 'A320 / Boeing 787-9', 'A320 A350', 'A320 Finnair', 'A320 neo', 'A320 Neo', 'A320-200', 'A320-233', 'A320, A380', 'A320, Boeing 787', 'A320/319', 'A320/A319', 'A320/B788', 'A320neo', 'A320Neo', 'A320NEO', 'A321 / Boeing 747-400', 'A321 / Boeing 777', 'A321 / Boeing 777-300', 'A321 / Boeing 787-9', 'A321 neo', 'A321 Neo', 'A321-200', 'A321-neo', 'A321neo', 'A321Neo', 'A321NEO', 'A322', 'A330', 'A340-300', 'A340-300, A320', 'A350', 'A350-1000', 'A380 / A319', 'A380 / A320', 'A380 / Boeing 747-400', 'A380 / Boeing 777', 'A380 and 747', 'A380 and Boeing 747', 'A380 and Boeing 767', 'A380 and Boeing 777', 'A380-800', 'A380/A320', 'Airbus A32', 'Airbus A320', 'B737-400 / A380 / A319', 'B747-400', 'B747-400 in retro', 'B777', 'B777-200', 'B777-300ER / A320 / A380', 'Boeing 737', 'Boeing 737 800', 'Boeing 737-800', 'Boeing 744', 'Boeing 747 / 777', 'Boeing 747 / A320', 'Boeing 747 / A380', 'Boeing 747 & A319', 'Boeing 747 400', 'Boeing 747 and Boeing 777', 'Boeing 747-400 / 777', 'Boeing 747-400 / 777-200', 'Boeing 747-400 / A319', 'Boeing 747-400 / A320', 'Boeing 747-400 / A380', 'Boeing 747-400 /A380', 'Boeing 747-400 & A320/321', 'Boeing 757', 'Boeing 767', 'Boeing 767-300', 'Boeing 767, A319', 'Boeing 777', 'Boeing 777 - 200', 'Boeing 777 -200', 'Boeing 777 / 747', 'Boeing 777 / A320', 'Boeing 777 / A380', 'Boeing 777 200', 'Boeing 777 200/300', 'Boeing 777 and Boeing 787', 'Boeing 777-200 / 747-400', 'Boeing 777-200 / 787-9 / A319/ 320', 'Boeing 777-200 and A319', 'Boeing 777-200 ER', 'Boeing 777-200/300', 'Boeing 777-200ER', 'Boeing 777-236 ER', 'Boeing 777-300', 'Boeing 777-300 / A380', 'Boeing 777-300ER', 'Boeing 777-300ER / A320', 'Boeing 787 / A320', 'Boeing 787 Dreamliner', 'Boeing 787-10', 'Boeing 787-8', 'Boeing 787-8 / 787-9', 'Boeing 787-800', 'Boeing 787-9', 'Boeing 787-9 / 777', 'Boeing 787-9 / A319', 'Boeing 787-9 / A380-800', 'Boeing 787-9, A320-200', 'Boeing 787-9, A380', 'Boeing 787-900', 'Boeing 787(9)', 'Boieng 777-200', 'Dreamliner', 'E-190', 'E170 / A319', 'E190', 'EMB190', 'Embraer', 'Embraer 170', 'Embraer 190', 'Embraer 195', 'Embraer-190', 'SAAB 2000', 'Various') THEN 'Various' ELSE \"ba_reviews_csv\".\"aircraft\" END)))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "a_action3_809d254237f0479284dabc1762a343db_active",
+            "a_action3_809d254237f0479284dabc1762a343db_values"
+          ],
+          "default": {
+            "active": false,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": "Aircraft",
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[3]/table/view/filter[1]",
+            "line": 2118
+          }
+        },
+        {
+          "filter_id": "[Action2_60AF29553D0E48678329F444BEA25D5C]",
+          "kind": "action",
+          "scope": "action",
+          "field_instance": "[place]",
+          "field_caption": "Place",
+          "sql_expression": "\"ba_reviews_csv\".\"place\"",
+          "predicate_sql": "(NOT CAST($a_action2_60af29553d0e48678329f444bea25d5c_active AS BOOLEAN) OR ARRAY_CONTAINS(CAST($a_action2_60af29553d0e48678329f444bea25d5c_values AS TEXT[]), \"ba_reviews_csv\".\"place\"))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "a_action2_60af29553d0e48678329f444bea25d5c_active",
+            "a_action2_60af29553d0e48678329f444bea25d5c_values"
+          ],
+          "default": {
+            "active": false,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": "Map",
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[3]/table/view/filter[2]",
+            "line": 2121
+          }
+        }
+      ],
+      "runtime_parameters": [
+        "p_parameter_1",
+        "f_aircraft_group_all",
+        "f_aircraft_group_values",
+        "f_none_continent_nk_all",
+        "f_none_continent_nk_values",
+        "f_none_seat_type_nk_all",
+        "f_none_seat_type_nk_values",
+        "f_none_traveller_type_nk_all",
+        "f_none_traveller_type_nk_values",
+        "f_tmn_date_qk_all",
+        "f_tmn_date_qk_min",
+        "f_tmn_date_qk_max",
+        "a_action3_809d254237f0479284dabc1762a343db_active",
+        "a_action3_809d254237f0479284dabc1762a343db_values",
+        "a_action2_60af29553d0e48678329f444bea25d5c_active",
+        "a_action2_60af29553d0e48678329f444bea25d5c_values"
+      ],
+      "sort": [
+        {
+          "output_name": "tmn_date",
+          "direction": "ASC",
+          "origin": "default-ascending",
+          "source": null
+        }
+      ],
+      "measure_names": [],
+      "client_side": [],
+      "output_schema": [
+        {
+          "name": "tmn_date",
+          "role": "dimension",
+          "sql_type": "DATE",
+          "caption": "MONTH(Date)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[tmn:date:qk]",
+          "hidden": false,
+          "semantic_role": null
+        },
+        {
+          "name": "avg_calculation_467529988195790848",
+          "role": "measure",
+          "sql_type": "DOUBLE",
+          "caption": "AVG(Selected Metric)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:Calculation_467529988195790848:qk]",
+          "hidden": false,
+          "semantic_role": null
+        }
+      ],
+      "sql_id": "sql_3163908f-5561-470f-bb06-17ca21e3adb6",
+      "dialect": "duckdb",
+      "source_refs": {
+        "worksheet": {
+          "xpath": "/workbook/worksheets/worksheet[3]",
+          "line": 1927
+        },
+        "rows": {
+          "xpath": "/workbook/worksheets/worksheet[3]",
+          "line": 1927
+        },
+        "cols": {
+          "xpath": "/workbook/worksheets/worksheet[3]",
+          "line": 1927
+        },
+        "pane:0": {
+          "xpath": "/workbook/worksheets/worksheet[3]/table/panes/pane",
+          "line": 2164
+        },
+        "calc:[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]": {
+          "xpath": "/workbook/datasources/datasource[2]/column[2]",
+          "line": 590
+        },
+        "calc:[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]": {
+          "xpath": "/workbook/datasources/datasource[2]/column[1]",
+          "line": 444
+        },
+        "filter:shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:1": {
+          "xpath": "/workbook/shared-views/shared-view/filter[1]",
+          "line": 1213
+        },
+        "filter:shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:2": {
+          "xpath": "/workbook/shared-views/shared-view/filter[2]",
+          "line": 1216
+        },
+        "filter:shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:3": {
+          "xpath": "/workbook/shared-views/shared-view/filter[3]",
+          "line": 1219
+        },
+        "filter:shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:4": {
+          "xpath": "/workbook/shared-views/shared-view/filter[4]",
+          "line": 1222
+        },
+        "filter:shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:5": {
+          "xpath": "/workbook/shared-views/shared-view/filter[5]",
+          "line": 1225
+        },
+        "filter:[Action3_809D254237F0479284DABC1762A343DB]": {
+          "xpath": "/workbook/worksheets/worksheet[3]/table/view/filter[1]",
+          "line": 2118
+        },
+        "filter:[Action2_60AF29553D0E48678329F444BEA25D5C]": {
+          "xpath": "/workbook/worksheets/worksheet[3]/table/view/filter[2]",
+          "line": 2121
+        },
+        "table:ba_reviews_csv": {
+          "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[1]",
+          "line": 56
+        },
+        "table:countries_csv": {
+          "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[2]",
+          "line": 79
+        },
+        "join:rel:ba_reviews_csv->countries_csv:semi": {
+          "xpath": "/workbook/datasources/datasource[2]/object-graph/relationships/relationship",
+          "line": 1036
+        }
+      },
+      "validation": {
+        "metadata_extracted": true,
+        "sql_generated": true,
+        "sql_syntax_validated": true,
+        "sql_schema_bound": true,
+        "sql_execution_validated": false,
+        "execution_data": null,
+        "results_validated_against_tableau": false,
+        "highest_level": "sql_schema_bound",
+        "status": "blocked_missing_data",
+        "blockers": [
+          "source data not supplied: ['ba_reviews.csv', 'Countries.csv']",
+          "no Tableau output (rendered values or extract) is available to compare results against"
+        ],
+        "details": {
+          "schema_bind": {
+            "columns": [
+              [
+                "tmn_date",
+                "DATE"
+              ],
+              [
+                "avg_calculation_467529988195790848",
+                "DOUBLE"
+              ]
+            ],
+            "rows_on_empty_tables": 0
+          }
+        }
+      },
+      "warnings": [
+        "DEFAULT_SORT_ASSUMED",
+        "RELATIONSHIP_FILTER_UNVERIFIED"
+      ],
+      "unsupported": []
+    },
+    {
+      "query_id": "q_f6f09e71-320d-4b2a-9b38-55aa50da48bb",
+      "worksheet_id": "f6f09e71-320d-4b2a-9b38-55aa50da48bb",
+      "worksheet_name": "summary",
+      "datasource_id": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+      "datasource_caption": "ba_reviews+",
+      "source_tables": [
+        {
+          "object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "tableau_name": "ba_reviews.csv",
+          "sql_name": "ba_reviews_csv",
+          "relation_type": "table",
+          "custom_sql": null,
+          "custom_sql_dialect": null,
+          "declared_location": "D:/Projects/British Airways Review Dashboard/ba_reviews.csv",
+          "data_availability": "not_embedded",
+          "text_format": {
+            "character-set": "UTF-8",
+            "header": "yes",
+            "locale": "en_GB",
+            "separator": ","
+          },
+          "columns": [
+            {
+              "name": "header",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "author",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "date",
+              "tableau_datatype": "date",
+              "sql_type": "DATE",
+              "collation": {}
+            },
+            {
+              "name": "place",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "content",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "aircraft",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "traveller_type",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "seat_type",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "route",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "date_flown",
+              "tableau_datatype": "date",
+              "sql_type": "DATE",
+              "collation": {}
+            },
+            {
+              "name": "recommended",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "trip_verified",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "rating",
+              "tableau_datatype": "integer",
+              "sql_type": "BIGINT",
+              "collation": {}
+            },
+            {
+              "name": "seat_comfort",
+              "tableau_datatype": "integer",
+              "sql_type": "BIGINT",
+              "collation": {}
+            },
+            {
+              "name": "cabin_staff_service",
+              "tableau_datatype": "integer",
+              "sql_type": "BIGINT",
+              "collation": {}
+            },
+            {
+              "name": "food_beverages",
+              "tableau_datatype": "integer",
+              "sql_type": "BIGINT",
+              "collation": {}
+            },
+            {
+              "name": "ground_service",
+              "tableau_datatype": "integer",
+              "sql_type": "BIGINT",
+              "collation": {}
+            },
+            {
+              "name": "value_for_money",
+              "tableau_datatype": "integer",
+              "sql_type": "BIGINT",
+              "collation": {}
+            },
+            {
+              "name": "entertainment",
+              "tableau_datatype": "integer",
+              "sql_type": "BIGINT",
+              "collation": {}
+            }
+          ],
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[1]",
+            "line": 56
+          }
+        },
+        {
+          "object_id": "Countries.csv_5F7C41CB62144335847D455AD476E874",
+          "tableau_name": "Countries.csv",
+          "sql_name": "countries_csv",
+          "relation_type": "table",
+          "custom_sql": null,
+          "custom_sql_dialect": null,
+          "declared_location": "D:/Projects/British Airways Review Dashboard/Countries.csv",
+          "data_availability": "not_embedded",
+          "text_format": {
+            "character-set": "UTF-8",
+            "header": "yes",
+            "locale": "en_GB",
+            "separator": ","
+          },
+          "columns": [
+            {
+              "name": "Country",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "Code",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "Continent",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "Region",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            }
+          ],
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[2]",
+            "line": 79
+          }
+        }
+      ],
+      "base_table": "ba_reviews_csv",
+      "required_columns": [
+        "ba_reviews_csv.aircraft",
+        "ba_reviews_csv.cabin_staff_service",
+        "ba_reviews_csv.date",
+        "ba_reviews_csv.entertainment",
+        "ba_reviews_csv.food_beverages",
+        "ba_reviews_csv.ground_service",
+        "ba_reviews_csv.place",
+        "ba_reviews_csv.rating",
+        "ba_reviews_csv.seat_comfort",
+        "ba_reviews_csv.seat_type",
+        "ba_reviews_csv.traveller_type",
+        "ba_reviews_csv.value_for_money",
+        "countries_csv.Continent",
+        "countries_csv.Country"
+      ],
+      "field_dependencies": [
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[rating]",
+          "caption": "Rating",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "rating",
+          "datatype": "integer",
+          "via": []
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[cabin_staff_service]",
+          "caption": "Cabin Staff Service",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "cabin_staff_service",
+          "datatype": "integer",
+          "via": []
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[entertainment]",
+          "caption": "Entertainment",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "entertainment",
+          "datatype": "integer",
+          "via": []
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[food_beverages]",
+          "caption": "Food Beverages",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "food_beverages",
+          "datatype": "integer",
+          "via": []
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[ground_service]",
+          "caption": "Ground Service",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "ground_service",
+          "datatype": "integer",
+          "via": []
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[seat_comfort]",
+          "caption": "Seat Comfort",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "seat_comfort",
+          "datatype": "integer",
+          "via": []
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[value_for_money]",
+          "caption": "Value For Money",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "value_for_money",
+          "datatype": "integer",
+          "via": []
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]",
+          "caption": "Aircraft (group)",
+          "kind": "group",
+          "table_object_id": null,
+          "column": null,
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[aircraft]",
+          "caption": "Aircraft",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "aircraft",
+          "datatype": "string",
+          "via": [
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]"
+          ]
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Continent]",
+          "caption": "Continent",
+          "kind": "physical",
+          "table_object_id": "Countries.csv_5F7C41CB62144335847D455AD476E874",
+          "column": "Continent",
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[place]",
+          "caption": "Place",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "place",
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Country]",
+          "caption": "Country",
+          "kind": "physical",
+          "table_object_id": "Countries.csv_5F7C41CB62144335847D455AD476E874",
+          "column": "Country",
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[seat_type]",
+          "caption": "Seat Type",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "seat_type",
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[traveller_type]",
+          "caption": "Traveller Type",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "traveller_type",
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[date]",
+          "caption": "Date",
+          "kind": "physical",
+          "table_object_id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+          "column": "date",
+          "datatype": "date",
+          "via": []
+        }
+      ],
+      "dimensions": [],
+      "measures": [
+        {
+          "output_name": "avg_rating",
+          "caption": "AVG(Rating)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:rating:qk]",
+          "base_field": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[rating]",
+          "aggregation": "AVG",
+          "sql": "AVG(\"ba_reviews_csv\".\"rating\")",
+          "hidden": false,
+          "used_in": [
+            "measure_values"
+          ]
+        },
+        {
+          "output_name": "avg_cabin_staff_service",
+          "caption": "AVG(Cabin Staff Service)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:cabin_staff_service:qk]",
+          "base_field": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[cabin_staff_service]",
+          "aggregation": "AVG",
+          "sql": "AVG(\"ba_reviews_csv\".\"cabin_staff_service\")",
+          "hidden": false,
+          "used_in": [
+            "measure_values"
+          ]
+        },
+        {
+          "output_name": "avg_entertainment",
+          "caption": "AVG(Entertainment)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:entertainment:qk]",
+          "base_field": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[entertainment]",
+          "aggregation": "AVG",
+          "sql": "AVG(\"ba_reviews_csv\".\"entertainment\")",
+          "hidden": false,
+          "used_in": [
+            "measure_values"
+          ]
+        },
+        {
+          "output_name": "avg_food_beverages",
+          "caption": "AVG(Food Beverages)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:food_beverages:qk]",
+          "base_field": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[food_beverages]",
+          "aggregation": "AVG",
+          "sql": "AVG(\"ba_reviews_csv\".\"food_beverages\")",
+          "hidden": false,
+          "used_in": [
+            "measure_values"
+          ]
+        },
+        {
+          "output_name": "avg_ground_service",
+          "caption": "AVG(Ground Service)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:ground_service:qk]",
+          "base_field": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[ground_service]",
+          "aggregation": "AVG",
+          "sql": "AVG(\"ba_reviews_csv\".\"ground_service\")",
+          "hidden": false,
+          "used_in": [
+            "measure_values"
+          ]
+        },
+        {
+          "output_name": "avg_seat_comfort",
+          "caption": "AVG(Seat Comfort)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:seat_comfort:qk]",
+          "base_field": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[seat_comfort]",
+          "aggregation": "AVG",
+          "sql": "AVG(\"ba_reviews_csv\".\"seat_comfort\")",
+          "hidden": false,
+          "used_in": [
+            "measure_values"
+          ]
+        },
+        {
+          "output_name": "avg_value_for_money",
+          "caption": "AVG(Value For Money)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:value_for_money:qk]",
+          "base_field": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[value_for_money]",
+          "aggregation": "AVG",
+          "sql": "AVG(\"ba_reviews_csv\".\"value_for_money\")",
+          "hidden": false,
+          "used_in": [
+            "measure_values"
+          ]
+        }
+      ],
+      "aggregations": [
+        {
+          "output_name": "avg_rating",
+          "function": "AVG",
+          "input": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[rating]"
+        },
+        {
+          "output_name": "avg_cabin_staff_service",
+          "function": "AVG",
+          "input": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[cabin_staff_service]"
+        },
+        {
+          "output_name": "avg_entertainment",
+          "function": "AVG",
+          "input": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[entertainment]"
+        },
+        {
+          "output_name": "avg_food_beverages",
+          "function": "AVG",
+          "input": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[food_beverages]"
+        },
+        {
+          "output_name": "avg_ground_service",
+          "function": "AVG",
+          "input": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[ground_service]"
+        },
+        {
+          "output_name": "avg_seat_comfort",
+          "function": "AVG",
+          "input": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[seat_comfort]"
+        },
+        {
+          "output_name": "avg_value_for_money",
+          "function": "AVG",
+          "input": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[value_for_money]"
+        }
+      ],
+      "calculated_expressions": [
+        {
+          "field": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]",
+          "caption": "Aircraft (group)",
+          "calc_class": "categorical-bin",
+          "formula": null,
+          "translator": "categorical-bin",
+          "status": "translated",
+          "sql": "CASE WHEN \"ba_reviews_csv\".\"aircraft\" IN ('777', '777-300 and A320', '787', 'A19', 'A219', 'A230', 'A318', 'A319 / A380 / Boeing 737', 'A319 / Boeing 747', 'A319 / Boeing 747-400', 'A319 / Boeing 777', 'A319 / Boeing 787-8', 'A319 / Boeing 787-9', 'A319 / Boeing 789', 'A319 / Boeing777', 'A319/320', 'A319/A320', 'A320 / Boeing 747-400', 'A320 / Boeing 767', 'A320 / Boeing 777', 'A320 / Boeing 777-200', 'A320 / Boeing 787', 'A320 / Boeing 787-9', 'A320 A350', 'A320 Finnair', 'A320 neo', 'A320 Neo', 'A320-200', 'A320-233', 'A320, A380', 'A320, Boeing 787', 'A320/319', 'A320/A319', 'A320/B788', 'A320neo', 'A320Neo', 'A320NEO', 'A321 / Boeing 747-400', 'A321 / Boeing 777', 'A321 / Boeing 777-300', 'A321 / Boeing 787-9', 'A321 neo', 'A321 Neo', 'A321-200', 'A321-neo', 'A321neo', 'A321Neo', 'A321NEO', 'A322', 'A330', 'A340-300', 'A340-300, A320', 'A350', 'A350-1000', 'A380 / A319', 'A380 / A320', 'A380 / Boeing 747-400', 'A380 / Boeing 777', 'A380 and 747', 'A380 and Boeing 747', 'A380 and Boeing 767', 'A380 and Boeing 777', 'A380-800', 'A380/A320', 'Airbus A32', 'Airbus A320', 'B737-400 / A380 / A319', 'B747-400', 'B747-400 in retro', 'B777', 'B777-200', 'B777-300ER / A320 / A380', 'Boeing 737', 'Boeing 737 800', 'Boeing 737-800', 'Boeing 744', 'Boeing 747 / 777', 'Boeing 747 / A320', 'Boeing 747 / A380', 'Boeing 747 & A319', 'Boeing 747 400', 'Boeing 747 and Boeing 777', 'Boeing 747-400 / 777', 'Boeing 747-400 / 777-200', 'Boeing 747-400 / A319', 'Boeing 747-400 / A320', 'Boeing 747-400 / A380', 'Boeing 747-400 /A380', 'Boeing 747-400 & A320/321', 'Boeing 757', 'Boeing 767', 'Boeing 767-300', 'Boeing 767, A319', 'Boeing 777', 'Boeing 777 - 200', 'Boeing 777 -200', 'Boeing 777 / 747', 'Boeing 777 / A320', 'Boeing 777 / A380', 'Boeing 777 200', 'Boeing 777 200/300', 'Boeing 777 and Boeing 787', 'Boeing 777-200 / 747-400', 'Boeing 777-200 / 787-9 / A319/ 320', 'Boeing 777-200 and A319', 'Boeing 777-200 ER', 'Boeing 777-200/300', 'Boeing 777-200ER', 'Boeing 777-236 ER', 'Boeing 777-300', 'Boeing 777-300 / A380', 'Boeing 777-300ER', 'Boeing 777-300ER / A320', 'Boeing 787 / A320', 'Boeing 787 Dreamliner', 'Boeing 787-10', 'Boeing 787-8', 'Boeing 787-8 / 787-9', 'Boeing 787-800', 'Boeing 787-9', 'Boeing 787-9 / 777', 'Boeing 787-9 / A319', 'Boeing 787-9 / A380-800', 'Boeing 787-9, A320-200', 'Boeing 787-9, A380', 'Boeing 787-900', 'Boeing 787(9)', 'Boieng 777-200', 'Dreamliner', 'E-190', 'E170 / A319', 'E190', 'EMB190', 'Embraer', 'Embraer 170', 'Embraer 190', 'Embraer 195', 'Embraer-190', 'SAAB 2000', 'Various') THEN 'Various' ELSE \"ba_reviews_csv\".\"aircraft\" END",
+          "is_aggregate": false,
+          "parameters": [],
+          "references": [
+            "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[aircraft]"
+          ],
+          "notes": [
+            "Group members are matched exactly (case- and whitespace-sensitive, no normalization); values in no group keep their own value, NULL stays NULL.",
+            "Tableau collation on Aircraft: {'flag': '0', 'name': 'LEN_RGB'}; its case/whitespace semantics are not documented in the TWB schema, so exact matching is unverified against Tableau."
+          ],
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/column[1]",
+            "line": 444
+          }
+        }
+      ],
+      "joins": [
+        {
+          "join_id": "rel:ba_reviews_csv->countries_csv:semi",
+          "kind": "relationship_semi_join",
+          "left_table": "ba_reviews_csv",
+          "right_table": "countries_csv",
+          "on_sql": "\"ba_reviews_csv\".\"place\" = \"countries_csv\".\"Country\"",
+          "tableau_join_type": null,
+          "applied": "when_filter_active",
+          "for_filters": [
+            "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:2"
+          ],
+          "declared_cardinality": {
+            "left": {
+              "object-id": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F"
+            },
+            "right": {
+              "object-id": "Countries.csv_5F7C41CB62144335847D455AD476E874"
+            }
+          },
+          "validated": false,
+          "notes": [
+            "Tableau logical relationship: equality on the declared keys, compared exactly.",
+            "No cardinality / referential-integrity options are declared on the relationship; Tableau applies its defaults, so key uniqueness must be checked against the data.",
+            "Semi-join (IN subquery): filters base rows by the related table without multiplying them."
+          ],
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/object-graph/relationships/relationship",
+            "line": 1036
+          }
+        }
+      ],
+      "filters": [
+        {
+          "filter_id": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:1",
+          "kind": "categorical",
+          "scope": "datasource",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]",
+          "field_caption": "Aircraft (group)",
+          "sql_expression": "(CASE WHEN \"ba_reviews_csv\".\"aircraft\" IN ('777', '777-300 and A320', '787', 'A19', 'A219', 'A230', 'A318', 'A319 / A380 / Boeing 737', 'A319 / Boeing 747', 'A319 / Boeing 747-400', 'A319 / Boeing 777', 'A319 / Boeing 787-8', 'A319 / Boeing 787-9', 'A319 / Boeing 789', 'A319 / Boeing777', 'A319/320', 'A319/A320', 'A320 / Boeing 747-400', 'A320 / Boeing 767', 'A320 / Boeing 777', 'A320 / Boeing 777-200', 'A320 / Boeing 787', 'A320 / Boeing 787-9', 'A320 A350', 'A320 Finnair', 'A320 neo', 'A320 Neo', 'A320-200', 'A320-233', 'A320, A380', 'A320, Boeing 787', 'A320/319', 'A320/A319', 'A320/B788', 'A320neo', 'A320Neo', 'A320NEO', 'A321 / Boeing 747-400', 'A321 / Boeing 777', 'A321 / Boeing 777-300', 'A321 / Boeing 787-9', 'A321 neo', 'A321 Neo', 'A321-200', 'A321-neo', 'A321neo', 'A321Neo', 'A321NEO', 'A322', 'A330', 'A340-300', 'A340-300, A320', 'A350', 'A350-1000', 'A380 / A319', 'A380 / A320', 'A380 / Boeing 747-400', 'A380 / Boeing 777', 'A380 and 747', 'A380 and Boeing 747', 'A380 and Boeing 767', 'A380 and Boeing 777', 'A380-800', 'A380/A320', 'Airbus A32', 'Airbus A320', 'B737-400 / A380 / A319', 'B747-400', 'B747-400 in retro', 'B777', 'B777-200', 'B777-300ER / A320 / A380', 'Boeing 737', 'Boeing 737 800', 'Boeing 737-800', 'Boeing 744', 'Boeing 747 / 777', 'Boeing 747 / A320', 'Boeing 747 / A380', 'Boeing 747 & A319', 'Boeing 747 400', 'Boeing 747 and Boeing 777', 'Boeing 747-400 / 777', 'Boeing 747-400 / 777-200', 'Boeing 747-400 / A319', 'Boeing 747-400 / A320', 'Boeing 747-400 / A380', 'Boeing 747-400 /A380', 'Boeing 747-400 & A320/321', 'Boeing 757', 'Boeing 767', 'Boeing 767-300', 'Boeing 767, A319', 'Boeing 777', 'Boeing 777 - 200', 'Boeing 777 -200', 'Boeing 777 / 747', 'Boeing 777 / A320', 'Boeing 777 / A380', 'Boeing 777 200', 'Boeing 777 200/300', 'Boeing 777 and Boeing 787', 'Boeing 777-200 / 747-400', 'Boeing 777-200 / 787-9 / A319/ 320', 'Boeing 777-200 and A319', 'Boeing 777-200 ER', 'Boeing 777-200/300', 'Boeing 777-200ER', 'Boeing 777-236 ER', 'Boeing 777-300', 'Boeing 777-300 / A380', 'Boeing 777-300ER', 'Boeing 777-300ER / A320', 'Boeing 787 / A320', 'Boeing 787 Dreamliner', 'Boeing 787-10', 'Boeing 787-8', 'Boeing 787-8 / 787-9', 'Boeing 787-800', 'Boeing 787-9', 'Boeing 787-9 / 777', 'Boeing 787-9 / A319', 'Boeing 787-9 / A380-800', 'Boeing 787-9, A320-200', 'Boeing 787-9, A380', 'Boeing 787-900', 'Boeing 787(9)', 'Boieng 777-200', 'Dreamliner', 'E-190', 'E170 / A319', 'E190', 'EMB190', 'Embraer', 'Embraer 170', 'Embraer 190', 'Embraer 195', 'Embraer-190', 'SAAB 2000', 'Various') THEN 'Various' ELSE \"ba_reviews_csv\".\"aircraft\" END)",
+          "predicate_sql": "(CAST($f_aircraft_group_all AS BOOLEAN) OR ARRAY_CONTAINS(CAST($f_aircraft_group_values AS TEXT[]), (CASE WHEN \"ba_reviews_csv\".\"aircraft\" IN ('777', '777-300 and A320', '787', 'A19', 'A219', 'A230', 'A318', 'A319 / A380 / Boeing 737', 'A319 / Boeing 747', 'A319 / Boeing 747-400', 'A319 / Boeing 777', 'A319 / Boeing 787-8', 'A319 / Boeing 787-9', 'A319 / Boeing 789', 'A319 / Boeing777', 'A319/320', 'A319/A320', 'A320 / Boeing 747-400', 'A320 / Boeing 767', 'A320 / Boeing 777', 'A320 / Boeing 777-200', 'A320 / Boeing 787', 'A320 / Boeing 787-9', 'A320 A350', 'A320 Finnair', 'A320 neo', 'A320 Neo', 'A320-200', 'A320-233', 'A320, A380', 'A320, Boeing 787', 'A320/319', 'A320/A319', 'A320/B788', 'A320neo', 'A320Neo', 'A320NEO', 'A321 / Boeing 747-400', 'A321 / Boeing 777', 'A321 / Boeing 777-300', 'A321 / Boeing 787-9', 'A321 neo', 'A321 Neo', 'A321-200', 'A321-neo', 'A321neo', 'A321Neo', 'A321NEO', 'A322', 'A330', 'A340-300', 'A340-300, A320', 'A350', 'A350-1000', 'A380 / A319', 'A380 / A320', 'A380 / Boeing 747-400', 'A380 / Boeing 777', 'A380 and 747', 'A380 and Boeing 747', 'A380 and Boeing 767', 'A380 and Boeing 777', 'A380-800', 'A380/A320', 'Airbus A32', 'Airbus A320', 'B737-400 / A380 / A319', 'B747-400', 'B747-400 in retro', 'B777', 'B777-200', 'B777-300ER / A320 / A380', 'Boeing 737', 'Boeing 737 800', 'Boeing 737-800', 'Boeing 744', 'Boeing 747 / 777', 'Boeing 747 / A320', 'Boeing 747 / A380', 'Boeing 747 & A319', 'Boeing 747 400', 'Boeing 747 and Boeing 777', 'Boeing 747-400 / 777', 'Boeing 747-400 / 777-200', 'Boeing 747-400 / A319', 'Boeing 747-400 / A320', 'Boeing 747-400 / A380', 'Boeing 747-400 /A380', 'Boeing 747-400 & A320/321', 'Boeing 757', 'Boeing 767', 'Boeing 767-300', 'Boeing 767, A319', 'Boeing 777', 'Boeing 777 - 200', 'Boeing 777 -200', 'Boeing 777 / 747', 'Boeing 777 / A320', 'Boeing 777 / A380', 'Boeing 777 200', 'Boeing 777 200/300', 'Boeing 777 and Boeing 787', 'Boeing 777-200 / 747-400', 'Boeing 777-200 / 787-9 / A319/ 320', 'Boeing 777-200 and A319', 'Boeing 777-200 ER', 'Boeing 777-200/300', 'Boeing 777-200ER', 'Boeing 777-236 ER', 'Boeing 777-300', 'Boeing 777-300 / A380', 'Boeing 777-300ER', 'Boeing 777-300ER / A320', 'Boeing 787 / A320', 'Boeing 787 Dreamliner', 'Boeing 787-10', 'Boeing 787-8', 'Boeing 787-8 / 787-9', 'Boeing 787-800', 'Boeing 787-9', 'Boeing 787-9 / 777', 'Boeing 787-9 / A319', 'Boeing 787-9 / A380-800', 'Boeing 787-9, A320-200', 'Boeing 787-9, A380', 'Boeing 787-900', 'Boeing 787(9)', 'Boieng 777-200', 'Dreamliner', 'E-190', 'E170 / A319', 'E190', 'EMB190', 'Embraer', 'Embraer 170', 'Embraer 190', 'Embraer 195', 'Embraer-190', 'SAAB 2000', 'Various') THEN 'Various' ELSE \"ba_reviews_csv\".\"aircraft\" END)))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "f_aircraft_group_all",
+            "f_aircraft_group_values"
+          ],
+          "default": {
+            "all": true,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": null,
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/shared-views/shared-view/filter[1]",
+            "line": 1213
+          }
+        },
+        {
+          "filter_id": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:2",
+          "kind": "categorical",
+          "scope": "datasource",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:Continent:nk]",
+          "field_caption": "Continent",
+          "sql_expression": "\"countries_csv\".\"Continent\"",
+          "predicate_sql": "(CAST($f_none_continent_nk_all AS BOOLEAN) OR \"ba_reviews_csv\".\"place\" IN (SELECT \"countries_csv\".\"Country\" FROM \"countries_csv\" WHERE ARRAY_CONTAINS(CAST($f_none_continent_nk_values AS TEXT[]), \"countries_csv\".\"Continent\")))",
+          "via_relationship": "rel:ba_reviews_csv->countries_csv:semi",
+          "runtime_parameters": [
+            "f_none_continent_nk_all",
+            "f_none_continent_nk_values"
+          ],
+          "default": {
+            "all": true,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": null,
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/shared-views/shared-view/filter[2]",
+            "line": 1216
+          }
+        },
+        {
+          "filter_id": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:3",
+          "kind": "categorical",
+          "scope": "datasource",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:seat_type:nk]",
+          "field_caption": "Seat Type",
+          "sql_expression": "\"ba_reviews_csv\".\"seat_type\"",
+          "predicate_sql": "(CAST($f_none_seat_type_nk_all AS BOOLEAN) OR ARRAY_CONTAINS(CAST($f_none_seat_type_nk_values AS TEXT[]), \"ba_reviews_csv\".\"seat_type\"))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "f_none_seat_type_nk_all",
+            "f_none_seat_type_nk_values"
+          ],
+          "default": {
+            "all": true,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": null,
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/shared-views/shared-view/filter[3]",
+            "line": 1219
+          }
+        },
+        {
+          "filter_id": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:4",
+          "kind": "categorical",
+          "scope": "datasource",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:traveller_type:nk]",
+          "field_caption": "Traveller Type",
+          "sql_expression": "\"ba_reviews_csv\".\"traveller_type\"",
+          "predicate_sql": "(CAST($f_none_traveller_type_nk_all AS BOOLEAN) OR ARRAY_CONTAINS(CAST($f_none_traveller_type_nk_values AS TEXT[]), \"ba_reviews_csv\".\"traveller_type\"))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "f_none_traveller_type_nk_all",
+            "f_none_traveller_type_nk_values"
+          ],
+          "default": {
+            "all": true,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": null,
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/shared-views/shared-view/filter[4]",
+            "line": 1222
+          }
+        },
+        {
+          "filter_id": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:5",
+          "kind": "date_range",
+          "scope": "datasource",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[tmn:date:qk]",
+          "field_caption": "MONTH(Date)",
+          "sql_expression": "CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE)",
+          "predicate_sql": "(CAST($f_tmn_date_qk_all AS BOOLEAN) OR (NOT CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE) IS NULL AND ((CAST($f_tmn_date_qk_min AS DATE) IS NULL OR CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE) >= CAST($f_tmn_date_qk_min AS DATE)) AND (CAST($f_tmn_date_qk_max AS DATE) IS NULL OR CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE) <= CAST($f_tmn_date_qk_max AS DATE)))))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "f_tmn_date_qk_all",
+            "f_tmn_date_qk_min",
+            "f_tmn_date_qk_max"
+          ],
+          "default": {
+            "all": false,
+            "min": "2016-03-01",
+            "max": "2023-10-01"
+          },
+          "include_nulls": false,
+          "action_source_worksheet": null,
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/shared-views/shared-view/filter[5]",
+            "line": 1225
+          }
+        },
+        {
+          "filter_id": "summary:1",
+          "kind": "measure_names",
+          "scope": "worksheet",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[:Measure Names]",
+          "field_caption": null,
+          "sql_expression": null,
+          "predicate_sql": null,
+          "via_relationship": null,
+          "runtime_parameters": [],
+          "default": {},
+          "include_nulls": null,
+          "action_source_worksheet": null,
+          "status": "static",
+          "reason": "defines which measures the worksheet shows (see measure_names)",
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[4]/table/view/filter[1]",
+            "line": 2365
+          }
+        },
+        {
+          "filter_id": "[Action3_809D254237F0479284DABC1762A343DB]",
+          "kind": "action",
+          "scope": "action",
+          "field_instance": "[Aircraft (group)]",
+          "field_caption": "Aircraft (group)",
+          "sql_expression": "(CASE WHEN \"ba_reviews_csv\".\"aircraft\" IN ('777', '777-300 and A320', '787', 'A19', 'A219', 'A230', 'A318', 'A319 / A380 / Boeing 737', 'A319 / Boeing 747', 'A319 / Boeing 747-400', 'A319 / Boeing 777', 'A319 / Boeing 787-8', 'A319 / Boeing 787-9', 'A319 / Boeing 789', 'A319 / Boeing777', 'A319/320', 'A319/A320', 'A320 / Boeing 747-400', 'A320 / Boeing 767', 'A320 / Boeing 777', 'A320 / Boeing 777-200', 'A320 / Boeing 787', 'A320 / Boeing 787-9', 'A320 A350', 'A320 Finnair', 'A320 neo', 'A320 Neo', 'A320-200', 'A320-233', 'A320, A380', 'A320, Boeing 787', 'A320/319', 'A320/A319', 'A320/B788', 'A320neo', 'A320Neo', 'A320NEO', 'A321 / Boeing 747-400', 'A321 / Boeing 777', 'A321 / Boeing 777-300', 'A321 / Boeing 787-9', 'A321 neo', 'A321 Neo', 'A321-200', 'A321-neo', 'A321neo', 'A321Neo', 'A321NEO', 'A322', 'A330', 'A340-300', 'A340-300, A320', 'A350', 'A350-1000', 'A380 / A319', 'A380 / A320', 'A380 / Boeing 747-400', 'A380 / Boeing 777', 'A380 and 747', 'A380 and Boeing 747', 'A380 and Boeing 767', 'A380 and Boeing 777', 'A380-800', 'A380/A320', 'Airbus A32', 'Airbus A320', 'B737-400 / A380 / A319', 'B747-400', 'B747-400 in retro', 'B777', 'B777-200', 'B777-300ER / A320 / A380', 'Boeing 737', 'Boeing 737 800', 'Boeing 737-800', 'Boeing 744', 'Boeing 747 / 777', 'Boeing 747 / A320', 'Boeing 747 / A380', 'Boeing 747 & A319', 'Boeing 747 400', 'Boeing 747 and Boeing 777', 'Boeing 747-400 / 777', 'Boeing 747-400 / 777-200', 'Boeing 747-400 / A319', 'Boeing 747-400 / A320', 'Boeing 747-400 / A380', 'Boeing 747-400 /A380', 'Boeing 747-400 & A320/321', 'Boeing 757', 'Boeing 767', 'Boeing 767-300', 'Boeing 767, A319', 'Boeing 777', 'Boeing 777 - 200', 'Boeing 777 -200', 'Boeing 777 / 747', 'Boeing 777 / A320', 'Boeing 777 / A380', 'Boeing 777 200', 'Boeing 777 200/300', 'Boeing 777 and Boeing 787', 'Boeing 777-200 / 747-400', 'Boeing 777-200 / 787-9 / A319/ 320', 'Boeing 777-200 and A319', 'Boeing 777-200 ER', 'Boeing 777-200/300', 'Boeing 777-200ER', 'Boeing 777-236 ER', 'Boeing 777-300', 'Boeing 777-300 / A380', 'Boeing 777-300ER', 'Boeing 777-300ER / A320', 'Boeing 787 / A320', 'Boeing 787 Dreamliner', 'Boeing 787-10', 'Boeing 787-8', 'Boeing 787-8 / 787-9', 'Boeing 787-800', 'Boeing 787-9', 'Boeing 787-9 / 777', 'Boeing 787-9 / A319', 'Boeing 787-9 / A380-800', 'Boeing 787-9, A320-200', 'Boeing 787-9, A380', 'Boeing 787-900', 'Boeing 787(9)', 'Boieng 777-200', 'Dreamliner', 'E-190', 'E170 / A319', 'E190', 'EMB190', 'Embraer', 'Embraer 170', 'Embraer 190', 'Embraer 195', 'Embraer-190', 'SAAB 2000', 'Various') THEN 'Various' ELSE \"ba_reviews_csv\".\"aircraft\" END)",
+          "predicate_sql": "(NOT CAST($a_action3_809d254237f0479284dabc1762a343db_active AS BOOLEAN) OR ARRAY_CONTAINS(CAST($a_action3_809d254237f0479284dabc1762a343db_values AS TEXT[]), (CASE WHEN \"ba_reviews_csv\".\"aircraft\" IN ('777', '777-300 and A320', '787', 'A19', 'A219', 'A230', 'A318', 'A319 / A380 / Boeing 737', 'A319 / Boeing 747', 'A319 / Boeing 747-400', 'A319 / Boeing 777', 'A319 / Boeing 787-8', 'A319 / Boeing 787-9', 'A319 / Boeing 789', 'A319 / Boeing777', 'A319/320', 'A319/A320', 'A320 / Boeing 747-400', 'A320 / Boeing 767', 'A320 / Boeing 777', 'A320 / Boeing 777-200', 'A320 / Boeing 787', 'A320 / Boeing 787-9', 'A320 A350', 'A320 Finnair', 'A320 neo', 'A320 Neo', 'A320-200', 'A320-233', 'A320, A380', 'A320, Boeing 787', 'A320/319', 'A320/A319', 'A320/B788', 'A320neo', 'A320Neo', 'A320NEO', 'A321 / Boeing 747-400', 'A321 / Boeing 777', 'A321 / Boeing 777-300', 'A321 / Boeing 787-9', 'A321 neo', 'A321 Neo', 'A321-200', 'A321-neo', 'A321neo', 'A321Neo', 'A321NEO', 'A322', 'A330', 'A340-300', 'A340-300, A320', 'A350', 'A350-1000', 'A380 / A319', 'A380 / A320', 'A380 / Boeing 747-400', 'A380 / Boeing 777', 'A380 and 747', 'A380 and Boeing 747', 'A380 and Boeing 767', 'A380 and Boeing 777', 'A380-800', 'A380/A320', 'Airbus A32', 'Airbus A320', 'B737-400 / A380 / A319', 'B747-400', 'B747-400 in retro', 'B777', 'B777-200', 'B777-300ER / A320 / A380', 'Boeing 737', 'Boeing 737 800', 'Boeing 737-800', 'Boeing 744', 'Boeing 747 / 777', 'Boeing 747 / A320', 'Boeing 747 / A380', 'Boeing 747 & A319', 'Boeing 747 400', 'Boeing 747 and Boeing 777', 'Boeing 747-400 / 777', 'Boeing 747-400 / 777-200', 'Boeing 747-400 / A319', 'Boeing 747-400 / A320', 'Boeing 747-400 / A380', 'Boeing 747-400 /A380', 'Boeing 747-400 & A320/321', 'Boeing 757', 'Boeing 767', 'Boeing 767-300', 'Boeing 767, A319', 'Boeing 777', 'Boeing 777 - 200', 'Boeing 777 -200', 'Boeing 777 / 747', 'Boeing 777 / A320', 'Boeing 777 / A380', 'Boeing 777 200', 'Boeing 777 200/300', 'Boeing 777 and Boeing 787', 'Boeing 777-200 / 747-400', 'Boeing 777-200 / 787-9 / A319/ 320', 'Boeing 777-200 and A319', 'Boeing 777-200 ER', 'Boeing 777-200/300', 'Boeing 777-200ER', 'Boeing 777-236 ER', 'Boeing 777-300', 'Boeing 777-300 / A380', 'Boeing 777-300ER', 'Boeing 777-300ER / A320', 'Boeing 787 / A320', 'Boeing 787 Dreamliner', 'Boeing 787-10', 'Boeing 787-8', 'Boeing 787-8 / 787-9', 'Boeing 787-800', 'Boeing 787-9', 'Boeing 787-9 / 777', 'Boeing 787-9 / A319', 'Boeing 787-9 / A380-800', 'Boeing 787-9, A320-200', 'Boeing 787-9, A380', 'Boeing 787-900', 'Boeing 787(9)', 'Boieng 777-200', 'Dreamliner', 'E-190', 'E170 / A319', 'E190', 'EMB190', 'Embraer', 'Embraer 170', 'Embraer 190', 'Embraer 195', 'Embraer-190', 'SAAB 2000', 'Various') THEN 'Various' ELSE \"ba_reviews_csv\".\"aircraft\" END)))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "a_action3_809d254237f0479284dabc1762a343db_active",
+            "a_action3_809d254237f0479284dabc1762a343db_values"
+          ],
+          "default": {
+            "active": false,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": "Aircraft",
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[4]/table/view/filter[2]",
+            "line": 2387
+          }
+        },
+        {
+          "filter_id": "[Action1_D25CC4D590C54A01B6CDE1855BCAB3EB]",
+          "kind": "action",
+          "scope": "action",
+          "field_instance": "[tmn:date:ok]",
+          "field_caption": "MONTH(Date)",
+          "sql_expression": "CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE)",
+          "predicate_sql": "(NOT CAST($a_action1_d25cc4d590c54a01b6cde1855bcab3eb_active AS BOOLEAN) OR ARRAY_CONTAINS(CAST($a_action1_d25cc4d590c54a01b6cde1855bcab3eb_values AS DATE[]), CAST(DATE_TRUNC('MONTH', \"ba_reviews_csv\".\"date\") AS DATE)))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "a_action1_d25cc4d590c54a01b6cde1855bcab3eb_active",
+            "a_action1_d25cc4d590c54a01b6cde1855bcab3eb_values"
+          ],
+          "default": {
+            "active": false,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": "Month",
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[4]/table/view/filter[3]",
+            "line": 2390
+          }
+        },
+        {
+          "filter_id": "[Action2_60AF29553D0E48678329F444BEA25D5C]",
+          "kind": "action",
+          "scope": "action",
+          "field_instance": "[place]",
+          "field_caption": "Place",
+          "sql_expression": "\"ba_reviews_csv\".\"place\"",
+          "predicate_sql": "(NOT CAST($a_action2_60af29553d0e48678329f444bea25d5c_active AS BOOLEAN) OR ARRAY_CONTAINS(CAST($a_action2_60af29553d0e48678329f444bea25d5c_values AS TEXT[]), \"ba_reviews_csv\".\"place\"))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "a_action2_60af29553d0e48678329f444bea25d5c_active",
+            "a_action2_60af29553d0e48678329f444bea25d5c_values"
+          ],
+          "default": {
+            "active": false,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": "Map",
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[4]/table/view/filter[4]",
+            "line": 2393
+          }
+        }
+      ],
+      "runtime_parameters": [
+        "f_aircraft_group_all",
+        "f_aircraft_group_values",
+        "f_none_continent_nk_all",
+        "f_none_continent_nk_values",
+        "f_none_seat_type_nk_all",
+        "f_none_seat_type_nk_values",
+        "f_none_traveller_type_nk_all",
+        "f_none_traveller_type_nk_values",
+        "f_tmn_date_qk_all",
+        "f_tmn_date_qk_min",
+        "f_tmn_date_qk_max",
+        "a_action3_809d254237f0479284dabc1762a343db_active",
+        "a_action3_809d254237f0479284dabc1762a343db_values",
+        "a_action1_d25cc4d590c54a01b6cde1855bcab3eb_active",
+        "a_action1_d25cc4d590c54a01b6cde1855bcab3eb_values",
+        "a_action2_60af29553d0e48678329f444bea25d5c_active",
+        "a_action2_60af29553d0e48678329f444bea25d5c_values"
+      ],
+      "sort": [],
+      "measure_names": [
+        {
+          "output_name": "avg_rating",
+          "measure_names_member": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:rating:qk]",
+          "caption": "AVG(Rating)",
+          "order": 0
+        },
+        {
+          "output_name": "avg_cabin_staff_service",
+          "measure_names_member": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:cabin_staff_service:qk]",
+          "caption": "AVG(Cabin Staff Service)",
+          "order": 1
+        },
+        {
+          "output_name": "avg_entertainment",
+          "measure_names_member": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:entertainment:qk]",
+          "caption": "AVG(Entertainment)",
+          "order": 2
+        },
+        {
+          "output_name": "avg_food_beverages",
+          "measure_names_member": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:food_beverages:qk]",
+          "caption": "AVG(Food Beverages)",
+          "order": 3
+        },
+        {
+          "output_name": "avg_ground_service",
+          "measure_names_member": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:ground_service:qk]",
+          "caption": "AVG(Ground Service)",
+          "order": 4
+        },
+        {
+          "output_name": "avg_seat_comfort",
+          "measure_names_member": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:seat_comfort:qk]",
+          "caption": "AVG(Seat Comfort)",
+          "order": 5
+        },
+        {
+          "output_name": "avg_value_for_money",
+          "measure_names_member": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:value_for_money:qk]",
+          "caption": "AVG(Value For Money)",
+          "order": 6
+        }
+      ],
+      "client_side": [],
+      "output_schema": [
+        {
+          "name": "avg_rating",
+          "role": "measure",
+          "sql_type": "DOUBLE",
+          "caption": "AVG(Rating)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:rating:qk]",
+          "hidden": false,
+          "semantic_role": null
+        },
+        {
+          "name": "avg_cabin_staff_service",
+          "role": "measure",
+          "sql_type": "DOUBLE",
+          "caption": "AVG(Cabin Staff Service)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:cabin_staff_service:qk]",
+          "hidden": false,
+          "semantic_role": null
+        },
+        {
+          "name": "avg_entertainment",
+          "role": "measure",
+          "sql_type": "DOUBLE",
+          "caption": "AVG(Entertainment)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:entertainment:qk]",
+          "hidden": false,
+          "semantic_role": null
+        },
+        {
+          "name": "avg_food_beverages",
+          "role": "measure",
+          "sql_type": "DOUBLE",
+          "caption": "AVG(Food Beverages)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:food_beverages:qk]",
+          "hidden": false,
+          "semantic_role": null
+        },
+        {
+          "name": "avg_ground_service",
+          "role": "measure",
+          "sql_type": "DOUBLE",
+          "caption": "AVG(Ground Service)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:ground_service:qk]",
+          "hidden": false,
+          "semantic_role": null
+        },
+        {
+          "name": "avg_seat_comfort",
+          "role": "measure",
+          "sql_type": "DOUBLE",
+          "caption": "AVG(Seat Comfort)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:seat_comfort:qk]",
+          "hidden": false,
+          "semantic_role": null
+        },
+        {
+          "name": "avg_value_for_money",
+          "role": "measure",
+          "sql_type": "DOUBLE",
+          "caption": "AVG(Value For Money)",
+          "field_instance": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:value_for_money:qk]",
+          "hidden": false,
+          "semantic_role": null
+        }
+      ],
+      "sql_id": "sql_f6f09e71-320d-4b2a-9b38-55aa50da48bb",
+      "dialect": "duckdb",
+      "source_refs": {
+        "worksheet": {
+          "xpath": "/workbook/worksheets/worksheet[4]",
+          "line": 2185
+        },
+        "rows": {
+          "xpath": "/workbook/worksheets/worksheet[4]",
+          "line": 2185
+        },
+        "cols": {
+          "xpath": "/workbook/worksheets/worksheet[4]",
+          "line": 2185
+        },
+        "pane:0": {
+          "xpath": "/workbook/worksheets/worksheet[4]/table/panes/pane",
+          "line": 2433
+        },
+        "calc:[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]": {
+          "xpath": "/workbook/datasources/datasource[2]/column[1]",
+          "line": 444
+        },
+        "filter:shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:1": {
+          "xpath": "/workbook/shared-views/shared-view/filter[1]",
+          "line": 1213
+        },
+        "filter:shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:2": {
+          "xpath": "/workbook/shared-views/shared-view/filter[2]",
+          "line": 1216
+        },
+        "filter:shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:3": {
+          "xpath": "/workbook/shared-views/shared-view/filter[3]",
+          "line": 1219
+        },
+        "filter:shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:4": {
+          "xpath": "/workbook/shared-views/shared-view/filter[4]",
+          "line": 1222
+        },
+        "filter:shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:5": {
+          "xpath": "/workbook/shared-views/shared-view/filter[5]",
+          "line": 1225
+        },
+        "filter:summary:1": {
+          "xpath": "/workbook/worksheets/worksheet[4]/table/view/filter[1]",
+          "line": 2365
+        },
+        "filter:[Action3_809D254237F0479284DABC1762A343DB]": {
+          "xpath": "/workbook/worksheets/worksheet[4]/table/view/filter[2]",
+          "line": 2387
+        },
+        "filter:[Action1_D25CC4D590C54A01B6CDE1855BCAB3EB]": {
+          "xpath": "/workbook/worksheets/worksheet[4]/table/view/filter[3]",
+          "line": 2390
+        },
+        "filter:[Action2_60AF29553D0E48678329F444BEA25D5C]": {
+          "xpath": "/workbook/worksheets/worksheet[4]/table/view/filter[4]",
+          "line": 2393
+        },
+        "table:ba_reviews_csv": {
+          "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[1]",
+          "line": 56
+        },
+        "table:countries_csv": {
+          "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[2]",
+          "line": 79
+        },
+        "join:rel:ba_reviews_csv->countries_csv:semi": {
+          "xpath": "/workbook/datasources/datasource[2]/object-graph/relationships/relationship",
+          "line": 1036
+        },
+        "sort:manual-sort": {
+          "xpath": "/workbook/worksheets/worksheet[4]/table/view/manual-sort",
+          "line": 2376
+        }
+      },
+      "validation": {
+        "metadata_extracted": true,
+        "sql_generated": true,
+        "sql_syntax_validated": true,
+        "sql_schema_bound": true,
+        "sql_execution_validated": false,
+        "execution_data": null,
+        "results_validated_against_tableau": false,
+        "highest_level": "sql_schema_bound",
+        "status": "blocked_missing_data",
+        "blockers": [
+          "source data not supplied: ['ba_reviews.csv', 'Countries.csv']",
+          "no Tableau output (rendered values or extract) is available to compare results against"
+        ],
+        "details": {
+          "schema_bind": {
+            "columns": [
+              [
+                "avg_rating",
+                "DOUBLE"
+              ],
+              [
+                "avg_cabin_staff_service",
+                "DOUBLE"
+              ],
+              [
+                "avg_entertainment",
+                "DOUBLE"
+              ],
+              [
+                "avg_food_beverages",
+                "DOUBLE"
+              ],
+              [
+                "avg_ground_service",
+                "DOUBLE"
+              ],
+              [
+                "avg_seat_comfort",
+                "DOUBLE"
+              ],
+              [
+                "avg_value_for_money",
+                "DOUBLE"
+              ]
+            ],
+            "rows_on_empty_tables": 1
+          }
+        }
+      },
+      "warnings": [
+        "MEASURE_NAMES_PIVOT",
+        "RELATIONSHIP_FILTER_UNVERIFIED"
+      ],
+      "unsupported": []
+    }
+  ]
+}

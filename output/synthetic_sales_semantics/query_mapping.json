@@ -1,0 +1,154 @@
+{
+  "schema_version": "0.3.0",
+  "source": {
+    "file": "SYNTHETIC_sales_semantics.twb",
+    "sha256": "31023591b03bb871afc99ed457051f1b416078e8d71f50fa1bb0c4bdd2151f5d",
+    "bytes": 17802,
+    "tableau_version": "18.1",
+    "original_version": null,
+    "source_build": "synthetic",
+    "source_platform": "test"
+  },
+  "dashboards": [
+    {
+      "dashboard": "Sales",
+      "dashboard_id": "22222222-0000-0000-0000-000000000001",
+      "cards": [
+        {
+          "card_id": "22222222-0000-0000-0000-000000000001/10",
+          "component_id": "10",
+          "worksheet": "Kpis",
+          "worksheet_id": "11111111-0000-0000-0000-000000000003",
+          "query_id": "q_11111111-0000-0000-0000-000000000003",
+          "layout_ref": "dashboard_layout.json#/dashboards/0/components/10",
+          "worksheet_ref": "worksheets.json#/worksheets/2"
+        },
+        {
+          "card_id": "22222222-0000-0000-0000-000000000001/11",
+          "component_id": "11",
+          "worksheet": "ByRegion",
+          "worksheet_id": "11111111-0000-0000-0000-000000000001",
+          "query_id": "q_11111111-0000-0000-0000-000000000001",
+          "layout_ref": "dashboard_layout.json#/dashboards/0/components/11",
+          "worksheet_ref": "worksheets.json#/worksheets/0"
+        },
+        {
+          "card_id": "22222222-0000-0000-0000-000000000001/12",
+          "component_id": "12",
+          "worksheet": "ByMonth",
+          "worksheet_id": "11111111-0000-0000-0000-000000000002",
+          "query_id": "q_11111111-0000-0000-0000-000000000002",
+          "layout_ref": "dashboard_layout.json#/dashboards/0/components/12",
+          "worksheet_ref": "worksheets.json#/worksheets/1"
+        },
+        {
+          "card_id": "22222222-0000-0000-0000-000000000001/13",
+          "component_id": "13",
+          "worksheet": "ByGroup",
+          "worksheet_id": "11111111-0000-0000-0000-000000000005",
+          "query_id": "q_11111111-0000-0000-0000-000000000005",
+          "layout_ref": "dashboard_layout.json#/dashboards/0/components/13",
+          "worksheet_ref": "worksheets.json#/worksheets/4"
+        },
+        {
+          "card_id": "22222222-0000-0000-0000-000000000001/14",
+          "component_id": "14",
+          "worksheet": "Ranked",
+          "worksheet_id": "11111111-0000-0000-0000-000000000006",
+          "query_id": "q_11111111-0000-0000-0000-000000000006",
+          "layout_ref": "dashboard_layout.json#/dashboards/0/components/14",
+          "worksheet_ref": "worksheets.json#/worksheets/5"
+        }
+      ],
+      "controls": [
+        {
+          "component_id": "20",
+          "component_type": "parameter_control",
+          "filter_id": null,
+          "parameter_id": "[Parameters].[Parameter 1]",
+          "runtime_parameters": [
+            "p_parameter_1"
+          ],
+          "affects_query_ids": [
+            "q_11111111-0000-0000-0000-000000000002"
+          ]
+        },
+        {
+          "component_id": "21",
+          "component_type": "filter_control",
+          "filter_id": "shared:federated.syn5:1",
+          "parameter_id": null,
+          "runtime_parameters": [
+            "f_none_segment_nk_all",
+            "f_none_segment_nk_values"
+          ],
+          "affects_query_ids": [
+            "q_11111111-0000-0000-0000-000000000001",
+            "q_11111111-0000-0000-0000-000000000002",
+            "q_11111111-0000-0000-0000-000000000003",
+            "q_11111111-0000-0000-0000-000000000004",
+            "q_11111111-0000-0000-0000-000000000005"
+          ]
+        },
+        {
+          "component_id": "22",
+          "component_type": "filter_control",
+          "filter_id": "shared:federated.syn5:2",
+          "parameter_id": null,
+          "runtime_parameters": [
+            "f_tmn_order_date_qk_all",
+            "f_tmn_order_date_qk_max",
+            "f_tmn_order_date_qk_min"
+          ],
+          "affects_query_ids": [
+            "q_11111111-0000-0000-0000-000000000001",
+            "q_11111111-0000-0000-0000-000000000002",
+            "q_11111111-0000-0000-0000-000000000003",
+            "q_11111111-0000-0000-0000-000000000004",
+            "q_11111111-0000-0000-0000-000000000005"
+          ]
+        },
+        {
+          "component_id": "23",
+          "component_type": "filter_control",
+          "filter_id": "shared:federated.syn5:3",
+          "parameter_id": null,
+          "runtime_parameters": [
+            "f_none_zone_nk_all",
+            "f_none_zone_nk_values"
+          ],
+          "affects_query_ids": [
+            "q_11111111-0000-0000-0000-000000000001",
+            "q_11111111-0000-0000-0000-000000000002",
+            "q_11111111-0000-0000-0000-000000000003",
+            "q_11111111-0000-0000-0000-000000000004",
+            "q_11111111-0000-0000-0000-000000000005"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "action": "[ActionRegion_1]",
+          "caption": "Filter by region",
+          "source_worksheet": "ByRegion",
+          "source_card_ids": [
+            "22222222-0000-0000-0000-000000000001/11"
+          ],
+          "runtime_parameters": [
+            "a_actionregion_1_active",
+            "a_actionregion_1_values"
+          ],
+          "target_query_ids": [
+            "q_11111111-0000-0000-0000-000000000002",
+            "q_11111111-0000-0000-0000-000000000003",
+            "q_11111111-0000-0000-0000-000000000005"
+          ],
+          "auto_clear": true
+        }
+      ]
+    }
+  ],
+  "worksheets_without_cards": [
+    "ByZone"
+  ]
+}

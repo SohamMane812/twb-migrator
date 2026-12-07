@@ -1,0 +1,33 @@
+{
+  "error": {
+    "code": "unknown_parameter",
+    "message": "query q_f6f09e71-320d-4b2a-9b38-55aa50da48bb (worksheet 'summary') does not accept parameter(s) ['p_parameter_1']. ['p_parameter_1'] belong to this workbook but are not used by query q_f6f09e71-320d-4b2a-9b38-55aa50da48bb (worksheet 'summary'). See GET /api/queries/{query_id}/metadata for accepted names and example_request.",
+    "details": {
+      "unknown": [
+        "p_parameter_1"
+      ],
+      "accepted": [
+        "a_action1_d25cc4d590c54a01b6cde1855bcab3eb_active",
+        "a_action1_d25cc4d590c54a01b6cde1855bcab3eb_values",
+        "a_action2_60af29553d0e48678329f444bea25d5c_active",
+        "a_action2_60af29553d0e48678329f444bea25d5c_values",
+        "a_action3_809d254237f0479284dabc1762a343db_active",
+        "a_action3_809d254237f0479284dabc1762a343db_values",
+        "f_aircraft_group_all",
+        "f_aircraft_group_values",
+        "f_none_continent_nk_all",
+        "f_none_continent_nk_values",
+        "f_none_seat_type_nk_all",
+        "f_none_seat_type_nk_values",
+        "f_none_traveller_type_nk_all",
+        "f_none_traveller_type_nk_values",
+        "f_tmn_date_qk_all",
+        "f_tmn_date_qk_max",
+        "f_tmn_date_qk_min"
+      ],
+      "used_elsewhere_in_workbook": [
+        "p_parameter_1"
+      ]
+    }
+  }
+}

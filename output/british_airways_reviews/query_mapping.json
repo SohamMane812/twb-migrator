@@ -1,0 +1,210 @@
+{
+  "schema_version": "0.3.0",
+  "source": {
+    "file": "British Airways Reviews.twb",
+    "sha256": "c42dc5e0e6eedeb3c6c83a49df18c6e17020e0cc49c7e8a5e519c5c288dd577d",
+    "bytes": 173236,
+    "tableau_version": "18.1",
+    "original_version": "18.1",
+    "source_build": "2024.3.0 (20243.24.1010.1014)",
+    "source_platform": "win"
+  },
+  "dashboards": [
+    {
+      "dashboard": "Dashboard 1",
+      "dashboard_id": "40195db4-6c77-4599-a9a3-3b8978f0c9dd",
+      "cards": [
+        {
+          "card_id": "40195db4-6c77-4599-a9a3-3b8978f0c9dd/2",
+          "component_id": "2",
+          "worksheet": "summary",
+          "worksheet_id": "f6f09e71-320d-4b2a-9b38-55aa50da48bb",
+          "query_id": "q_f6f09e71-320d-4b2a-9b38-55aa50da48bb",
+          "layout_ref": "dashboard_layout.json#/dashboards/0/components/2",
+          "worksheet_ref": "worksheets.json#/worksheets/3"
+        },
+        {
+          "card_id": "40195db4-6c77-4599-a9a3-3b8978f0c9dd/3",
+          "component_id": "3",
+          "worksheet": "Month",
+          "worksheet_id": "3163908f-5561-470f-bb06-17ca21e3adb6",
+          "query_id": "q_3163908f-5561-470f-bb06-17ca21e3adb6",
+          "layout_ref": "dashboard_layout.json#/dashboards/0/components/3",
+          "worksheet_ref": "worksheets.json#/worksheets/2"
+        },
+        {
+          "card_id": "40195db4-6c77-4599-a9a3-3b8978f0c9dd/4",
+          "component_id": "4",
+          "worksheet": "Map",
+          "worksheet_id": "976f03f5-0fda-49a7-a543-650ff12c96dd",
+          "query_id": "q_976f03f5-0fda-49a7-a543-650ff12c96dd",
+          "layout_ref": "dashboard_layout.json#/dashboards/0/components/4",
+          "worksheet_ref": "worksheets.json#/worksheets/1"
+        },
+        {
+          "card_id": "40195db4-6c77-4599-a9a3-3b8978f0c9dd/11",
+          "component_id": "11",
+          "worksheet": "Aircraft",
+          "worksheet_id": "4d2a6ba2-e834-45a0-8080-f4c1278774db",
+          "query_id": "q_4d2a6ba2-e834-45a0-8080-f4c1278774db",
+          "layout_ref": "dashboard_layout.json#/dashboards/0/components/11",
+          "worksheet_ref": "worksheets.json#/worksheets/0"
+        }
+      ],
+      "controls": [
+        {
+          "component_id": "9",
+          "component_type": "parameter_control",
+          "filter_id": null,
+          "parameter_id": "[Parameters].[Parameter 1]",
+          "runtime_parameters": [
+            "p_parameter_1"
+          ],
+          "affects_query_ids": [
+            "q_4d2a6ba2-e834-45a0-8080-f4c1278774db",
+            "q_976f03f5-0fda-49a7-a543-650ff12c96dd",
+            "q_3163908f-5561-470f-bb06-17ca21e3adb6"
+          ]
+        },
+        {
+          "component_id": "5",
+          "component_type": "filter_control",
+          "filter_id": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:5",
+          "parameter_id": null,
+          "runtime_parameters": [
+            "f_tmn_date_qk_all",
+            "f_tmn_date_qk_max",
+            "f_tmn_date_qk_min"
+          ],
+          "affects_query_ids": [
+            "q_4d2a6ba2-e834-45a0-8080-f4c1278774db",
+            "q_976f03f5-0fda-49a7-a543-650ff12c96dd",
+            "q_3163908f-5561-470f-bb06-17ca21e3adb6",
+            "q_f6f09e71-320d-4b2a-9b38-55aa50da48bb"
+          ]
+        },
+        {
+          "component_id": "7",
+          "component_type": "filter_control",
+          "filter_id": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:3",
+          "parameter_id": null,
+          "runtime_parameters": [
+            "f_none_seat_type_nk_all",
+            "f_none_seat_type_nk_values"
+          ],
+          "affects_query_ids": [
+            "q_4d2a6ba2-e834-45a0-8080-f4c1278774db",
+            "q_976f03f5-0fda-49a7-a543-650ff12c96dd",
+            "q_3163908f-5561-470f-bb06-17ca21e3adb6",
+            "q_f6f09e71-320d-4b2a-9b38-55aa50da48bb"
+          ]
+        },
+        {
+          "component_id": "6",
+          "component_type": "filter_control",
+          "filter_id": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:4",
+          "parameter_id": null,
+          "runtime_parameters": [
+            "f_none_traveller_type_nk_all",
+            "f_none_traveller_type_nk_values"
+          ],
+          "affects_query_ids": [
+            "q_4d2a6ba2-e834-45a0-8080-f4c1278774db",
+            "q_976f03f5-0fda-49a7-a543-650ff12c96dd",
+            "q_3163908f-5561-470f-bb06-17ca21e3adb6",
+            "q_f6f09e71-320d-4b2a-9b38-55aa50da48bb"
+          ]
+        },
+        {
+          "component_id": "8",
+          "component_type": "filter_control",
+          "filter_id": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:1",
+          "parameter_id": null,
+          "runtime_parameters": [
+            "f_aircraft_group_all",
+            "f_aircraft_group_values"
+          ],
+          "affects_query_ids": [
+            "q_4d2a6ba2-e834-45a0-8080-f4c1278774db",
+            "q_976f03f5-0fda-49a7-a543-650ff12c96dd",
+            "q_3163908f-5561-470f-bb06-17ca21e3adb6",
+            "q_f6f09e71-320d-4b2a-9b38-55aa50da48bb"
+          ]
+        },
+        {
+          "component_id": "13",
+          "component_type": "filter_control",
+          "filter_id": "shared:federated.1pcnwoo1g4pvph10ksfk00hadk1e:2",
+          "parameter_id": null,
+          "runtime_parameters": [
+            "f_none_continent_nk_all",
+            "f_none_continent_nk_values"
+          ],
+          "affects_query_ids": [
+            "q_4d2a6ba2-e834-45a0-8080-f4c1278774db",
+            "q_976f03f5-0fda-49a7-a543-650ff12c96dd",
+            "q_3163908f-5561-470f-bb06-17ca21e3adb6",
+            "q_f6f09e71-320d-4b2a-9b38-55aa50da48bb"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "action": "[Action1_D25CC4D590C54A01B6CDE1855BCAB3EB]",
+          "caption": "Filter 1 (generated)",
+          "source_worksheet": "Month",
+          "source_card_ids": [
+            "40195db4-6c77-4599-a9a3-3b8978f0c9dd/3"
+          ],
+          "runtime_parameters": [
+            "a_action1_d25cc4d590c54a01b6cde1855bcab3eb_active",
+            "a_action1_d25cc4d590c54a01b6cde1855bcab3eb_values"
+          ],
+          "target_query_ids": [
+            "q_4d2a6ba2-e834-45a0-8080-f4c1278774db",
+            "q_976f03f5-0fda-49a7-a543-650ff12c96dd",
+            "q_f6f09e71-320d-4b2a-9b38-55aa50da48bb"
+          ],
+          "auto_clear": true
+        },
+        {
+          "action": "[Action2_60AF29553D0E48678329F444BEA25D5C]",
+          "caption": "Filter 2 (generated)",
+          "source_worksheet": "Map",
+          "source_card_ids": [
+            "40195db4-6c77-4599-a9a3-3b8978f0c9dd/4"
+          ],
+          "runtime_parameters": [
+            "a_action2_60af29553d0e48678329f444bea25d5c_active",
+            "a_action2_60af29553d0e48678329f444bea25d5c_values"
+          ],
+          "target_query_ids": [
+            "q_4d2a6ba2-e834-45a0-8080-f4c1278774db",
+            "q_3163908f-5561-470f-bb06-17ca21e3adb6",
+            "q_f6f09e71-320d-4b2a-9b38-55aa50da48bb"
+          ],
+          "auto_clear": true
+        },
+        {
+          "action": "[Action3_809D254237F0479284DABC1762A343DB]",
+          "caption": "Filter 3 (generated)",
+          "source_worksheet": "Aircraft",
+          "source_card_ids": [
+            "40195db4-6c77-4599-a9a3-3b8978f0c9dd/11"
+          ],
+          "runtime_parameters": [
+            "a_action3_809d254237f0479284dabc1762a343db_active",
+            "a_action3_809d254237f0479284dabc1762a343db_values"
+          ],
+          "target_query_ids": [
+            "q_976f03f5-0fda-49a7-a543-650ff12c96dd",
+            "q_3163908f-5561-470f-bb06-17ca21e3adb6",
+            "q_f6f09e71-320d-4b2a-9b38-55aa50da48bb"
+          ],
+          "auto_clear": true
+        }
+      ]
+    }
+  ],
+  "worksheets_without_cards": []
+}

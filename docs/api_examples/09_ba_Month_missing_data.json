@@ -1,0 +1,24 @@
+{
+  "error": {
+    "code": "missing_data_source",
+    "message": "execution is blocked: required data for 'Month' is not available",
+    "details": {
+      "workbook_id": "british_airways_reviews",
+      "query_id": "q_3163908f-5561-470f-bb06-17ca21e3adb6",
+      "required_sources": [
+        {
+          "table": "ba_reviews.csv",
+          "state": "missing",
+          "expected_file_name": "ba_reviews.csv"
+        },
+        {
+          "table": "Countries.csv",
+          "state": "missing",
+          "expected_file_name": "Countries.csv"
+        }
+      ],
+      "data_dir_configured": true,
+      "how_to_fix": "place the files, under these exact names, in the data_dir configured for this workbook"
+    }
+  }
+}

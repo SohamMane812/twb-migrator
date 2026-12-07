@@ -1,0 +1,20 @@
+{
+  "schema_version": "0.3.0",
+  "generator": "twb-migrator/compiler 0.3.0",
+  "source": {
+    "file": "SYNTHETIC_sales_semantics.twb",
+    "sha256": "31023591b03bb871afc99ed457051f1b416078e8d71f50fa1bb0c4bdd2151f5d",
+    "bytes": 17802,
+    "tableau_version": "18.1",
+    "original_version": null,
+    "source_build": "synthetic",
+    "source_platform": "test"
+  },
+  "files": {
+    "query_objects.json": "851d2d2aa21ffd4fb94e0541502b2a15af3dd493669b859bc2872c8aa56aa2e7",
+    "query_mapping.json": "0226b21d1b88215e9f35a26dd6052435459bf3ee6a02945c051c1a291768fe3b",
+    "sql_queries.json": "7771b67c5e3cdfb0df7b52fa0011344a7588a4b4badb17993f019fd59456c98e",
+    "query_diagnostics.json": "a483406e262f377bc9d8b6559aeb9dbbbce124bae3c00185b820a0b3f8f43074",
+    "query_report.md": "6c7b12c6fa73c35fccbe57365866e925715bcddcd3576019c7d5621488e5392f"
+  }
+}

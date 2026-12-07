@@ -1,0 +1,22 @@
+{
+  "workbooks": [
+    {
+      "id": "british_airways_reviews",
+      "output_dir": "output/british_airways_reviews",
+      "data_dir": "data/british_airways_reviews",
+      "data_label": "user-supplied",
+      "date_format": null
+    },
+    {
+      "id": "synthetic_sales_semantics",
+      "output_dir": "output/synthetic_sales_semantics",
+      "data_dir": "tests/fixtures/SYNTHETIC_sales_data",
+      "data_label": "synthetic-fixture",
+      "date_format": null
+    }
+  ],
+  "cache_dir": ".cache/backend",
+  "default_limit": 1000,
+  "max_rows": 5000,
+  "cors_origins": ["http://localhost:5173", "http://127.0.0.1:5173"]
+}

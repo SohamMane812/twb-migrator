@@ -1,0 +1,267 @@
+{
+  "schema_version": "0.1.0",
+  "generator": "twb-migrator/extractor 0.1.0",
+  "source": {
+    "file": "British Airways Reviews.twb",
+    "sha256": "c42dc5e0e6eedeb3c6c83a49df18c6e17020e0cc49c7e8a5e519c5c288dd577d",
+    "bytes": 173236,
+    "tableau_version": "18.1",
+    "original_version": "18.1",
+    "source_build": "2024.3.0 (20243.24.1010.1014)",
+    "source_platform": "win"
+  },
+  "actions": [
+    {
+      "name": "[Action1_D25CC4D590C54A01B6CDE1855BCAB3EB]",
+      "caption": "Filter 1 (generated)",
+      "activation": "on-select",
+      "auto_clear": true,
+      "source_dashboard": "Dashboard 1",
+      "source_worksheet": "Month",
+      "source_type": "sheet",
+      "command": "tsc:tsl-filter",
+      "behavior": "filter",
+      "params": {
+        "special-fields": "all",
+        "target": "Dashboard 1"
+      },
+      "target_dashboard": "Dashboard 1",
+      "excluded_sheets": [],
+      "field_mapping": "all",
+      "effective_targets": [
+        {
+          "worksheet": "Aircraft",
+          "filter_field": {
+            "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (MONTH(Date))]",
+            "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+            "instance": "Action (MONTH(Date))",
+            "field": "Action (MONTH(Date))",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": "action_group"
+          },
+          "level": "[tmn:date:ok]",
+          "evidence": {
+            "xpath": "/workbook/worksheets/worksheet[1]/table/view/filter[1]",
+            "line": 1452
+          }
+        },
+        {
+          "worksheet": "Map",
+          "filter_field": {
+            "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (MONTH(Date))]",
+            "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+            "instance": "Action (MONTH(Date))",
+            "field": "Action (MONTH(Date))",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": "action_group"
+          },
+          "level": "[tmn:date:ok]",
+          "evidence": {
+            "xpath": "/workbook/worksheets/worksheet[2]/table/view/filter[2]",
+            "line": 1793
+          }
+        },
+        {
+          "worksheet": "summary",
+          "filter_field": {
+            "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (MONTH(Date))]",
+            "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+            "instance": "Action (MONTH(Date))",
+            "field": "Action (MONTH(Date))",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": "action_group"
+          },
+          "level": "[tmn:date:ok]",
+          "evidence": {
+            "xpath": "/workbook/worksheets/worksheet[4]/table/view/filter[3]",
+            "line": 2390
+          }
+        }
+      ],
+      "source": {
+        "xpath": "/workbook/actions/action[1]",
+        "line": 1232
+      }
+    },
+    {
+      "name": "[Action2_60AF29553D0E48678329F444BEA25D5C]",
+      "caption": "Filter 2 (generated)",
+      "activation": "on-select",
+      "auto_clear": true,
+      "source_dashboard": "Dashboard 1",
+      "source_worksheet": "Map",
+      "source_type": "sheet",
+      "command": "tsc:tsl-filter",
+      "behavior": "filter",
+      "params": {
+        "special-fields": "all",
+        "target": "Dashboard 1"
+      },
+      "target_dashboard": "Dashboard 1",
+      "excluded_sheets": [],
+      "field_mapping": "all",
+      "effective_targets": [
+        {
+          "worksheet": "Aircraft",
+          "filter_field": {
+            "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (Place)]",
+            "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+            "instance": "Action (Place)",
+            "field": "Action (Place)",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": "action_group"
+          },
+          "level": "[place]",
+          "evidence": {
+            "xpath": "/workbook/worksheets/worksheet[1]/table/view/filter[2]",
+            "line": 1455
+          }
+        },
+        {
+          "worksheet": "Month",
+          "filter_field": {
+            "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (Place)]",
+            "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+            "instance": "Action (Place)",
+            "field": "Action (Place)",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": "action_group"
+          },
+          "level": "[place]",
+          "evidence": {
+            "xpath": "/workbook/worksheets/worksheet[3]/table/view/filter[2]",
+            "line": 2121
+          }
+        },
+        {
+          "worksheet": "summary",
+          "filter_field": {
+            "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (Place)]",
+            "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+            "instance": "Action (Place)",
+            "field": "Action (Place)",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": "action_group"
+          },
+          "level": "[place]",
+          "evidence": {
+            "xpath": "/workbook/worksheets/worksheet[4]/table/view/filter[4]",
+            "line": 2393
+          }
+        }
+      ],
+      "source": {
+        "xpath": "/workbook/actions/action[2]",
+        "line": 1240
+      }
+    },
+    {
+      "name": "[Action3_809D254237F0479284DABC1762A343DB]",
+      "caption": "Filter 3 (generated)",
+      "activation": "on-select",
+      "auto_clear": true,
+      "source_dashboard": "Dashboard 1",
+      "source_worksheet": "Aircraft",
+      "source_type": "sheet",
+      "command": "tsc:tsl-filter",
+      "behavior": "filter",
+      "params": {
+        "special-fields": "all",
+        "target": "Dashboard 1"
+      },
+      "target_dashboard": "Dashboard 1",
+      "excluded_sheets": [],
+      "field_mapping": "all",
+      "effective_targets": [
+        {
+          "worksheet": "Map",
+          "filter_field": {
+            "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (Aircraft (group))]",
+            "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+            "instance": "Action (Aircraft (group))",
+            "field": "Action (Aircraft (group))",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": "action_group"
+          },
+          "level": "[Aircraft (group)]",
+          "evidence": {
+            "xpath": "/workbook/worksheets/worksheet[2]/table/view/filter[1]",
+            "line": 1790
+          }
+        },
+        {
+          "worksheet": "Month",
+          "filter_field": {
+            "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (Aircraft (group))]",
+            "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+            "instance": "Action (Aircraft (group))",
+            "field": "Action (Aircraft (group))",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": "action_group"
+          },
+          "level": "[Aircraft (group)]",
+          "evidence": {
+            "xpath": "/workbook/worksheets/worksheet[3]/table/view/filter[1]",
+            "line": 2118
+          }
+        },
+        {
+          "worksheet": "summary",
+          "filter_field": {
+            "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (Aircraft (group))]",
+            "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+            "instance": "Action (Aircraft (group))",
+            "field": "Action (Aircraft (group))",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": "action_group"
+          },
+          "level": "[Aircraft (group)]",
+          "evidence": {
+            "xpath": "/workbook/worksheets/worksheet[4]/table/view/filter[2]",
+            "line": 2387
+          }
+        }
+      ],
+      "source": {
+        "xpath": "/workbook/actions/action[3]",
+        "line": 1248
+      }
+    }
+  ]
+}

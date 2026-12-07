@@ -1,0 +1,250 @@
+{
+  "$defs": {
+    "RuntimeParameter": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "tableau_parameter",
+            "filter_values",
+            "filter_all",
+            "range_min",
+            "range_max",
+            "action_values",
+            "action_active"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "sql_type": {
+          "title": "Sql Type",
+          "type": "string"
+        },
+        "default": {
+          "default": null,
+          "title": "Default"
+        },
+        "allowed_values": {
+          "anyOf": [
+            {
+              "items": {},
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Allowed Values"
+        },
+        "nullable": {
+          "default": false,
+          "title": "Nullable",
+          "type": "boolean"
+        },
+        "owner": {
+          "title": "Owner",
+          "type": "string"
+        },
+        "description": {
+          "default": "",
+          "title": "Description",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "kind",
+        "sql_type",
+        "owner"
+      ],
+      "title": "RuntimeParameter",
+      "type": "object"
+    },
+    "SourceFile": {
+      "additionalProperties": false,
+      "properties": {
+        "file": {
+          "title": "File",
+          "type": "string"
+        },
+        "sha256": {
+          "title": "Sha256",
+          "type": "string"
+        },
+        "bytes": {
+          "title": "Bytes",
+          "type": "integer"
+        },
+        "tableau_version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Tableau Version"
+        },
+        "original_version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Original Version"
+        },
+        "source_build": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Build"
+        },
+        "source_platform": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Platform"
+        }
+      },
+      "required": [
+        "file",
+        "sha256",
+        "bytes"
+      ],
+      "title": "SourceFile",
+      "type": "object"
+    },
+    "SqlQuery": {
+      "additionalProperties": false,
+      "properties": {
+        "sql_id": {
+          "title": "Sql Id",
+          "type": "string"
+        },
+        "query_id": {
+          "title": "Query Id",
+          "type": "string"
+        },
+        "dialect": {
+          "default": "duckdb",
+          "title": "Dialect",
+          "type": "string"
+        },
+        "sql": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sql"
+        },
+        "sql_sha256": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sql Sha256"
+        },
+        "parameters": {
+          "items": {
+            "$ref": "#/$defs/RuntimeParameter"
+          },
+          "title": "Parameters",
+          "type": "array"
+        },
+        "default_bindings": {
+          "additionalProperties": true,
+          "title": "Default Bindings",
+          "type": "object"
+        },
+        "display_sql_with_defaults": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Display Sql With Defaults"
+        }
+      },
+      "required": [
+        "sql_id",
+        "query_id"
+      ],
+      "title": "SqlQuery",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "default": "0.3.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "source": {
+      "$ref": "#/$defs/SourceFile"
+    },
+    "dialect": {
+      "default": "duckdb",
+      "title": "Dialect",
+      "type": "string"
+    },
+    "parameters": {
+      "items": {
+        "$ref": "#/$defs/RuntimeParameter"
+      },
+      "title": "Parameters",
+      "type": "array"
+    },
+    "queries": {
+      "items": {
+        "$ref": "#/$defs/SqlQuery"
+      },
+      "title": "Queries",
+      "type": "array"
+    }
+  },
+  "required": [
+    "source",
+    "parameters",
+    "queries"
+  ],
+  "title": "SqlDocument",
+  "type": "object"
+}

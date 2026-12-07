@@ -1,0 +1,416 @@
+{
+  "dashboard_id": "22222222-0000-0000-0000-000000000001",
+  "workbook_id": "synthetic_sales_semantics",
+  "cards": [
+    {
+      "card_id": "22222222-0000-0000-0000-000000000001/10",
+      "component_id": "10",
+      "component_type": "visualization",
+      "label": "Kpis",
+      "worksheet": "Kpis",
+      "worksheet_id": "11111111-0000-0000-0000-000000000003",
+      "query_id": "q_11111111-0000-0000-0000-000000000003",
+      "pixels_snapped": {
+        "x": 200.0,
+        "y": 0.0,
+        "w": 800.0,
+        "h": 120.0
+      },
+      "layout_ref": "dashboard_layout.json#/dashboards/0/components/10",
+      "metadata_status": "blocked_missing_data",
+      "highest_level": "sql_schema_bound",
+      "execution_ready": true,
+      "blocked_by": [],
+      "output_schema": [
+        {
+          "name": "sum_sales",
+          "role": "measure",
+          "sql_type": "DOUBLE",
+          "caption": "SUM(Sales)",
+          "field_instance": "[federated.syn5].[sum:sales:qk]",
+          "hidden": false,
+          "semantic_role": null
+        },
+        {
+          "name": "cnt_orders_csv_aaa111",
+          "role": "measure",
+          "sql_type": "BIGINT",
+          "caption": "CNT(orders.csv)",
+          "field_instance": "[federated.syn5].[__tableau_internal_object_id__].[cnt:orders.csv_AAA111:qk]",
+          "hidden": false,
+          "semantic_role": null
+        },
+        {
+          "name": "avg_quantity",
+          "role": "measure",
+          "sql_type": "DOUBLE",
+          "caption": "AVG(Quantity)",
+          "field_instance": "[federated.syn5].[avg:quantity:qk]",
+          "hidden": false,
+          "semantic_role": null
+        }
+      ]
+    },
+    {
+      "card_id": "22222222-0000-0000-0000-000000000001/11",
+      "component_id": "11",
+      "component_type": "visualization",
+      "label": "ByRegion",
+      "worksheet": "ByRegion",
+      "worksheet_id": "11111111-0000-0000-0000-000000000001",
+      "query_id": "q_11111111-0000-0000-0000-000000000001",
+      "pixels_snapped": {
+        "x": 200.0,
+        "y": 120.0,
+        "w": 800.0,
+        "h": 240.0
+      },
+      "layout_ref": "dashboard_layout.json#/dashboards/0/components/11",
+      "metadata_status": "blocked_missing_data",
+      "highest_level": "sql_schema_bound",
+      "execution_ready": true,
+      "blocked_by": [],
+      "output_schema": [
+        {
+          "name": "none_region",
+          "role": "dimension",
+          "sql_type": "VARCHAR",
+          "caption": "Region",
+          "field_instance": "[federated.syn5].[none:region:nk]",
+          "hidden": false,
+          "semantic_role": null
+        },
+        {
+          "name": "sum_sales",
+          "role": "measure",
+          "sql_type": "DOUBLE",
+          "caption": "SUM(Sales)",
+          "field_instance": "[federated.syn5].[sum:sales:qk]",
+          "hidden": false,
+          "semantic_role": null
+        }
+      ]
+    },
+    {
+      "card_id": "22222222-0000-0000-0000-000000000001/12",
+      "component_id": "12",
+      "component_type": "visualization",
+      "label": "ByMonth",
+      "worksheet": "ByMonth",
+      "worksheet_id": "11111111-0000-0000-0000-000000000002",
+      "query_id": "q_11111111-0000-0000-0000-000000000002",
+      "pixels_snapped": {
+        "x": 200.0,
+        "y": 360.0,
+        "w": 800.0,
+        "h": 240.0
+      },
+      "layout_ref": "dashboard_layout.json#/dashboards/0/components/12",
+      "metadata_status": "blocked_missing_data",
+      "highest_level": "sql_schema_bound",
+      "execution_ready": true,
+      "blocked_by": [],
+      "output_schema": [
+        {
+          "name": "tmn_order_date",
+          "role": "dimension",
+          "sql_type": "DATE",
+          "caption": "MONTH(Order Date)",
+          "field_instance": "[federated.syn5].[tmn:order_date:qk]",
+          "hidden": false,
+          "semantic_role": null
+        },
+        {
+          "name": "avg_calculation_picked",
+          "role": "measure",
+          "sql_type": "DOUBLE",
+          "caption": "AVG(Picked)",
+          "field_instance": "[federated.syn5].[avg:Calculation_picked:qk]",
+          "hidden": false,
+          "semantic_role": null
+        }
+      ]
+    },
+    {
+      "card_id": "22222222-0000-0000-0000-000000000001/13",
+      "component_id": "13",
+      "component_type": "visualization",
+      "label": "ByGroup",
+      "worksheet": "ByGroup",
+      "worksheet_id": "11111111-0000-0000-0000-000000000005",
+      "query_id": "q_11111111-0000-0000-0000-000000000005",
+      "pixels_snapped": {
+        "x": 700.0,
+        "y": 480.0,
+        "w": 300.0,
+        "h": 120.0
+      },
+      "layout_ref": "dashboard_layout.json#/dashboards/0/components/13",
+      "metadata_status": "blocked_missing_data",
+      "highest_level": "sql_schema_bound",
+      "execution_ready": true,
+      "blocked_by": [],
+      "output_schema": [
+        {
+          "name": "product_group",
+          "role": "dimension",
+          "sql_type": "VARCHAR",
+          "caption": "Product (group)",
+          "field_instance": "[federated.syn5].[Product (group)]",
+          "hidden": false,
+          "semantic_role": null
+        },
+        {
+          "name": "cnt_orders_csv_aaa111",
+          "role": "measure",
+          "sql_type": "BIGINT",
+          "caption": "CNT(orders.csv)",
+          "field_instance": "[federated.syn5].[__tableau_internal_object_id__].[cnt:orders.csv_AAA111:qk]",
+          "hidden": false,
+          "semantic_role": null
+        }
+      ]
+    },
+    {
+      "card_id": "22222222-0000-0000-0000-000000000001/14",
+      "component_id": "14",
+      "component_type": "visualization",
+      "label": "Ranked",
+      "worksheet": "Ranked",
+      "worksheet_id": "11111111-0000-0000-0000-000000000006",
+      "query_id": "q_11111111-0000-0000-0000-000000000006",
+      "pixels_snapped": {
+        "x": 0.0,
+        "y": 510.0,
+        "w": 200.0,
+        "h": 90.0
+      },
+      "layout_ref": "dashboard_layout.json#/dashboards/0/components/14",
+      "metadata_status": "unsupported",
+      "highest_level": "metadata_extracted",
+      "execution_ready": false,
+      "blocked_by": [
+        "unsupported: calculation 'Sales Rank' cannot be translated: table calculation RANK() depends on Tableau partitioning/addressing"
+      ],
+      "output_schema": [
+        {
+          "name": "none_region",
+          "role": "dimension",
+          "sql_type": null,
+          "caption": "Region",
+          "field_instance": "[federated.syn5].[none:region:nk]",
+          "hidden": false,
+          "semantic_role": null
+        }
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "component_id": "20",
+      "component_type": "parameter_control",
+      "label": "Measure pick",
+      "filter_id": null,
+      "parameter_id": "[Parameters].[Parameter 1]",
+      "runtime_parameters": [
+        {
+          "name": "p_parameter_1",
+          "kind": "tableau_parameter",
+          "sql_type": "VARCHAR",
+          "default": "Sales",
+          "allowed_values": [
+            "Sales",
+            "Quantity"
+          ],
+          "nullable": false,
+          "owner": "[Parameters].[Parameter 1]",
+          "description": "Tableau parameter 'Measure pick' (list)"
+        }
+      ],
+      "affects_card_ids": [
+        "22222222-0000-0000-0000-000000000001/12"
+      ],
+      "affects_query_ids": [
+        "q_11111111-0000-0000-0000-000000000002"
+      ]
+    },
+    {
+      "component_id": "21",
+      "component_type": "filter_control",
+      "label": "Segment",
+      "filter_id": "shared:federated.syn5:1",
+      "parameter_id": null,
+      "runtime_parameters": [
+        {
+          "name": "f_none_segment_nk_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": true,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.syn5:1",
+          "description": "true = no restriction on Segment"
+        },
+        {
+          "name": "f_none_segment_nk_values",
+          "kind": "filter_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.syn5:1",
+          "description": "selected Segment values (exact match)"
+        }
+      ],
+      "affects_card_ids": [
+        "22222222-0000-0000-0000-000000000001/10",
+        "22222222-0000-0000-0000-000000000001/11",
+        "22222222-0000-0000-0000-000000000001/12",
+        "22222222-0000-0000-0000-000000000001/13"
+      ],
+      "affects_query_ids": [
+        "q_11111111-0000-0000-0000-000000000001",
+        "q_11111111-0000-0000-0000-000000000002",
+        "q_11111111-0000-0000-0000-000000000003",
+        "q_11111111-0000-0000-0000-000000000004",
+        "q_11111111-0000-0000-0000-000000000005"
+      ]
+    },
+    {
+      "component_id": "22",
+      "component_type": "filter_control",
+      "label": "Month-Trunc(Order Date)",
+      "filter_id": "shared:federated.syn5:2",
+      "parameter_id": null,
+      "runtime_parameters": [
+        {
+          "name": "f_tmn_order_date_qk_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": false,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.syn5:2",
+          "description": "true = no restriction on MONTH(Order Date)"
+        },
+        {
+          "name": "f_tmn_order_date_qk_max",
+          "kind": "range_max",
+          "sql_type": "DATE",
+          "default": "2024-03-01",
+          "allowed_values": null,
+          "nullable": true,
+          "owner": "shared:federated.syn5:2",
+          "description": "upper bound for MONTH(Order Date) (inclusive; null = open)"
+        },
+        {
+          "name": "f_tmn_order_date_qk_min",
+          "kind": "range_min",
+          "sql_type": "DATE",
+          "default": "2024-01-01",
+          "allowed_values": null,
+          "nullable": true,
+          "owner": "shared:federated.syn5:2",
+          "description": "lower bound for MONTH(Order Date) (inclusive; null = open)"
+        }
+      ],
+      "affects_card_ids": [
+        "22222222-0000-0000-0000-000000000001/10",
+        "22222222-0000-0000-0000-000000000001/11",
+        "22222222-0000-0000-0000-000000000001/12",
+        "22222222-0000-0000-0000-000000000001/13"
+      ],
+      "affects_query_ids": [
+        "q_11111111-0000-0000-0000-000000000001",
+        "q_11111111-0000-0000-0000-000000000002",
+        "q_11111111-0000-0000-0000-000000000003",
+        "q_11111111-0000-0000-0000-000000000004",
+        "q_11111111-0000-0000-0000-000000000005"
+      ]
+    },
+    {
+      "component_id": "23",
+      "component_type": "filter_control",
+      "label": "Zone",
+      "filter_id": "shared:federated.syn5:3",
+      "parameter_id": null,
+      "runtime_parameters": [
+        {
+          "name": "f_none_zone_nk_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": true,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.syn5:3",
+          "description": "true = no restriction on Zone"
+        },
+        {
+          "name": "f_none_zone_nk_values",
+          "kind": "filter_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.syn5:3",
+          "description": "selected Zone values (exact match)"
+        }
+      ],
+      "affects_card_ids": [
+        "22222222-0000-0000-0000-000000000001/10",
+        "22222222-0000-0000-0000-000000000001/11",
+        "22222222-0000-0000-0000-000000000001/12",
+        "22222222-0000-0000-0000-000000000001/13"
+      ],
+      "affects_query_ids": [
+        "q_11111111-0000-0000-0000-000000000001",
+        "q_11111111-0000-0000-0000-000000000002",
+        "q_11111111-0000-0000-0000-000000000003",
+        "q_11111111-0000-0000-0000-000000000004",
+        "q_11111111-0000-0000-0000-000000000005"
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "action": "[ActionRegion_1]",
+      "caption": "Filter by region",
+      "source_card_ids": [
+        "22222222-0000-0000-0000-000000000001/11"
+      ],
+      "runtime_parameters": [
+        {
+          "name": "a_actionregion_1_active",
+          "kind": "action_active",
+          "sql_type": "BOOLEAN",
+          "default": false,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "[ActionRegion_1]",
+          "description": "true while marks are selected on 'ByRegion'"
+        },
+        {
+          "name": "a_actionregion_1_values",
+          "kind": "action_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "[ActionRegion_1]",
+          "description": "selected Region values from 'ByRegion'"
+        }
+      ],
+      "target_card_ids": [
+        "22222222-0000-0000-0000-000000000001/10",
+        "22222222-0000-0000-0000-000000000001/12",
+        "22222222-0000-0000-0000-000000000001/13"
+      ],
+      "target_query_ids": [
+        "q_11111111-0000-0000-0000-000000000002",
+        "q_11111111-0000-0000-0000-000000000003",
+        "q_11111111-0000-0000-0000-000000000005"
+      ],
+      "auto_clear": true
+    }
+  ]
+}

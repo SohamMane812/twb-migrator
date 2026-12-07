@@ -1,0 +1,141 @@
+{
+  "schema_version": "0.1.0",
+  "generator": "twb-migrator/extractor 0.1.0",
+  "source": {
+    "file": "SYNTHETIC_sales_semantics.twb",
+    "sha256": "31023591b03bb871afc99ed457051f1b416078e8d71f50fa1bb0c4bdd2151f5d",
+    "bytes": 17802,
+    "tableau_version": "18.1",
+    "original_version": null,
+    "source_build": "synthetic",
+    "source_platform": "test"
+  },
+  "calculations": [
+    {
+      "field": "[Product (group)]",
+      "caption": null,
+      "datasource": "federated.syn5",
+      "calc_class": "categorical-bin",
+      "datatype": "string",
+      "role": "dimension",
+      "type": "nominal",
+      "formula": null,
+      "base_column": "[product]",
+      "bins": [
+        {
+          "value": "Widgets",
+          "value_raw": "\"Widgets\"",
+          "default_name": "false",
+          "members": [
+            "Widget A",
+            "Widget B"
+          ],
+          "members_raw": [
+            "\"Widget A\"",
+            "\"Widget B\""
+          ]
+        },
+        {
+          "value": "Gadgets",
+          "value_raw": "\"Gadgets\"",
+          "default_name": "false",
+          "members": [
+            "Gadget"
+          ],
+          "members_raw": [
+            "\"Gadget\""
+          ]
+        }
+      ],
+      "referenced_fields": [],
+      "references_parameters": [],
+      "parse_status": "not_parsed",
+      "notes": [
+        "Tableau group (categorical-bin). Members are matched exactly (case- and whitespace-sensitive). Tableau's documented default is that values not listed in any bin keep their own value as the label; no 'Other' bin is declared here. Coverage must be validated against the source data."
+      ],
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/column[1]",
+        "line": 97
+      }
+    },
+    {
+      "field": "[Calculation_picked]",
+      "caption": "Picked",
+      "datasource": "federated.syn5",
+      "calc_class": "tableau",
+      "datatype": "real",
+      "role": "measure",
+      "type": "quantitative",
+      "formula": "CASE [Parameters].[Parameter 1]\nWHEN 'Sales' THEN [sales]\nWHEN 'Quantity' THEN [quantity]\nEND",
+      "base_column": null,
+      "bins": [],
+      "referenced_fields": [
+        "[Parameters].[Parameter 1]",
+        "[sales]",
+        "[quantity]"
+      ],
+      "references_parameters": [
+        "[Parameters].[Parameter 1]"
+      ],
+      "parse_status": "not_parsed",
+      "notes": [],
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/column[2]",
+        "line": 108
+      }
+    },
+    {
+      "field": "[Calculation_rank]",
+      "caption": "Sales Rank",
+      "datasource": "federated.syn5",
+      "calc_class": "tableau",
+      "datatype": "integer",
+      "role": "measure",
+      "type": "quantitative",
+      "formula": "RANK(SUM([sales]))",
+      "base_column": null,
+      "bins": [],
+      "referenced_fields": [
+        "[sales]"
+      ],
+      "references_parameters": [],
+      "parse_status": "not_parsed",
+      "notes": [],
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/column[3]",
+        "line": 111
+      }
+    }
+  ],
+  "parameters": [
+    {
+      "parameter_id": "[Parameters].[Parameter 1]",
+      "name": "[Parameter 1]",
+      "caption": "Measure pick",
+      "datatype": "string",
+      "domain_type": "list",
+      "current_value": "Sales",
+      "current_value_raw": "\"Sales\"",
+      "members": [
+        {
+          "value": "Sales",
+          "value_raw": "\"Sales\"",
+          "alias": null
+        },
+        {
+          "value": "Quantity",
+          "value_raw": "\"Quantity\"",
+          "alias": null
+        }
+      ],
+      "range": null,
+      "used_by_calculations": [
+        "[federated.syn5].[Calculation_picked]"
+      ],
+      "source": {
+        "xpath": "/workbook/datasources/datasource[1]/column",
+        "line": 9
+      }
+    }
+  ]
+}

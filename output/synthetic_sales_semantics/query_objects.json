@@ -1,0 +1,3090 @@
+{
+  "schema_version": "0.3.0",
+  "generator": "twb-migrator/compiler 0.3.0",
+  "phase1_schema_version": "0.1.0",
+  "phase2_schema_version": "0.2.0",
+  "source": {
+    "file": "SYNTHETIC_sales_semantics.twb",
+    "sha256": "31023591b03bb871afc99ed457051f1b416078e8d71f50fa1bb0c4bdd2151f5d",
+    "bytes": 17802,
+    "tableau_version": "18.1",
+    "original_version": null,
+    "source_build": "synthetic",
+    "source_platform": "test"
+  },
+  "queries": [
+    {
+      "query_id": "q_11111111-0000-0000-0000-000000000001",
+      "worksheet_id": "11111111-0000-0000-0000-000000000001",
+      "worksheet_name": "ByRegion",
+      "datasource_id": "federated.syn5",
+      "datasource_caption": "sales+",
+      "source_tables": [
+        {
+          "object_id": "orders.csv_AAA111",
+          "tableau_name": "orders.csv",
+          "sql_name": "orders_csv",
+          "relation_type": "table",
+          "custom_sql": null,
+          "custom_sql_dialect": null,
+          "declared_location": "C:/synthetic/orders.csv",
+          "data_availability": "not_embedded",
+          "text_format": {
+            "character-set": "UTF-8",
+            "header": "yes",
+            "locale": "en_US",
+            "separator": ","
+          },
+          "columns": [
+            {
+              "name": "order_id",
+              "tableau_datatype": "integer",
+              "sql_type": "BIGINT",
+              "collation": {}
+            },
+            {
+              "name": "order_date",
+              "tableau_datatype": "date",
+              "sql_type": "DATE",
+              "collation": {}
+            },
+            {
+              "name": "region",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "segment",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "product",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "sales",
+              "tableau_datatype": "real",
+              "sql_type": "DOUBLE",
+              "collation": {}
+            },
+            {
+              "name": "quantity",
+              "tableau_datatype": "integer",
+              "sql_type": "BIGINT",
+              "collation": {}
+            }
+          ],
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[1]",
+            "line": 22
+          }
+        },
+        {
+          "object_id": "regions.csv_BBB222",
+          "tableau_name": "regions.csv",
+          "sql_name": "regions_csv",
+          "relation_type": "table",
+          "custom_sql": null,
+          "custom_sql_dialect": null,
+          "declared_location": "C:/synthetic/regions.csv",
+          "data_availability": "not_embedded",
+          "text_format": {
+            "character-set": "UTF-8",
+            "header": "yes",
+            "locale": "en_US",
+            "separator": ","
+          },
+          "columns": [
+            {
+              "name": "Region",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "Zone",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            }
+          ],
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[2]",
+            "line": 33
+          }
+        }
+      ],
+      "base_table": "orders_csv",
+      "required_columns": [
+        "orders_csv.order_date",
+        "orders_csv.product",
+        "orders_csv.region",
+        "orders_csv.sales",
+        "orders_csv.segment",
+        "regions_csv.Region",
+        "regions_csv.Zone"
+      ],
+      "field_dependencies": [
+        {
+          "key": "[federated.syn5].[region]",
+          "caption": "Region",
+          "kind": "physical",
+          "table_object_id": "orders.csv_AAA111",
+          "column": "region",
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.syn5].[sales]",
+          "caption": "Sales",
+          "kind": "physical",
+          "table_object_id": "orders.csv_AAA111",
+          "column": "sales",
+          "datatype": "real",
+          "via": []
+        },
+        {
+          "key": "[federated.syn5].[segment]",
+          "caption": "Segment",
+          "kind": "physical",
+          "table_object_id": "orders.csv_AAA111",
+          "column": "segment",
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.syn5].[order_date]",
+          "caption": "Order Date",
+          "kind": "physical",
+          "table_object_id": "orders.csv_AAA111",
+          "column": "order_date",
+          "datatype": "date",
+          "via": []
+        },
+        {
+          "key": "[federated.syn5].[Zone]",
+          "caption": "Zone",
+          "kind": "physical",
+          "table_object_id": "regions.csv_BBB222",
+          "column": "Zone",
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.syn5].[Region]",
+          "caption": "Region",
+          "kind": "physical",
+          "table_object_id": "regions.csv_BBB222",
+          "column": "Region",
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.syn5].[Product (group)]",
+          "caption": "Product (group)",
+          "kind": "group",
+          "table_object_id": null,
+          "column": null,
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.syn5].[product]",
+          "caption": "Product",
+          "kind": "physical",
+          "table_object_id": "orders.csv_AAA111",
+          "column": "product",
+          "datatype": "string",
+          "via": [
+            "[federated.syn5].[Product (group)]"
+          ]
+        }
+      ],
+      "dimensions": [
+        {
+          "output_name": "none_region",
+          "caption": "Region",
+          "field_instance": "[federated.syn5].[none:region:nk]",
+          "base_field": "[federated.syn5].[region]",
+          "derivation": "None",
+          "role_type": "nominal",
+          "sql": "\"orders_csv\".\"region\"",
+          "used_in": [
+            "rows"
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "output_name": "sum_sales",
+          "caption": "SUM(Sales)",
+          "field_instance": "[federated.syn5].[sum:sales:qk]",
+          "base_field": "[federated.syn5].[sales]",
+          "aggregation": "SUM",
+          "sql": "SUM(\"orders_csv\".\"sales\")",
+          "hidden": false,
+          "used_in": [
+            "cols"
+          ]
+        }
+      ],
+      "aggregations": [
+        {
+          "output_name": "sum_sales",
+          "function": "SUM",
+          "input": "[federated.syn5].[sales]"
+        }
+      ],
+      "calculated_expressions": [
+        {
+          "field": "[federated.syn5].[Product (group)]",
+          "caption": "Product (group)",
+          "calc_class": "categorical-bin",
+          "formula": null,
+          "translator": "categorical-bin",
+          "status": "translated",
+          "sql": "CASE WHEN \"orders_csv\".\"product\" IN ('Widget A', 'Widget B') THEN 'Widgets' WHEN \"orders_csv\".\"product\" IN ('Gadget') THEN 'Gadgets' ELSE \"orders_csv\".\"product\" END",
+          "is_aggregate": false,
+          "parameters": [],
+          "references": [
+            "[federated.syn5].[product]"
+          ],
+          "notes": [
+            "Group members are matched exactly (case- and whitespace-sensitive, no normalization); values in no group keep their own value, NULL stays NULL.",
+            "Tableau collation on Product: {'flag': '0', 'name': 'LEN_RGB'}; its case/whitespace semantics are not documented in the TWB schema, so exact matching is unverified against Tableau."
+          ],
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/column[1]",
+            "line": 97
+          }
+        }
+      ],
+      "joins": [
+        {
+          "join_id": "rel:orders_csv->regions_csv:semi",
+          "kind": "relationship_semi_join",
+          "left_table": "orders_csv",
+          "right_table": "regions_csv",
+          "on_sql": "\"orders_csv\".\"region\" = \"regions_csv\".\"Region\"",
+          "tableau_join_type": null,
+          "applied": "when_filter_active",
+          "for_filters": [
+            "shared:federated.syn5:3"
+          ],
+          "declared_cardinality": {
+            "left": {
+              "object-id": "orders.csv_AAA111"
+            },
+            "right": {
+              "object-id": "regions.csv_BBB222"
+            }
+          },
+          "validated": false,
+          "notes": [
+            "Tableau logical relationship: equality on the declared keys, compared exactly.",
+            "No cardinality / referential-integrity options are declared on the relationship; Tableau applies its defaults, so key uniqueness must be checked against the data.",
+            "Semi-join (IN subquery): filters base rows by the related table without multiplying them."
+          ],
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/object-graph/relationships/relationship",
+            "line": 133
+          }
+        }
+      ],
+      "filters": [
+        {
+          "filter_id": "shared:federated.syn5:1",
+          "kind": "categorical",
+          "scope": "datasource",
+          "field_instance": "[federated.syn5].[none:segment:nk]",
+          "field_caption": "Segment",
+          "sql_expression": "\"orders_csv\".\"segment\"",
+          "predicate_sql": "(CAST($f_none_segment_nk_all AS BOOLEAN) OR ARRAY_CONTAINS(CAST($f_none_segment_nk_values AS TEXT[]), \"orders_csv\".\"segment\"))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "f_none_segment_nk_all",
+            "f_none_segment_nk_values"
+          ],
+          "default": {
+            "all": true,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": null,
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/shared-views/shared-view/filter[1]",
+            "line": 145
+          }
+        },
+        {
+          "filter_id": "shared:federated.syn5:2",
+          "kind": "date_range",
+          "scope": "datasource",
+          "field_instance": "[federated.syn5].[tmn:order_date:qk]",
+          "field_caption": "MONTH(Order Date)",
+          "sql_expression": "CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE)",
+          "predicate_sql": "(CAST($f_tmn_order_date_qk_all AS BOOLEAN) OR (NOT CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) IS NULL AND ((CAST($f_tmn_order_date_qk_min AS DATE) IS NULL OR CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) >= CAST($f_tmn_order_date_qk_min AS DATE)) AND (CAST($f_tmn_order_date_qk_max AS DATE) IS NULL OR CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) <= CAST($f_tmn_order_date_qk_max AS DATE)))))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "f_tmn_order_date_qk_all",
+            "f_tmn_order_date_qk_min",
+            "f_tmn_order_date_qk_max"
+          ],
+          "default": {
+            "all": false,
+            "min": "2024-01-01",
+            "max": "2024-03-01"
+          },
+          "include_nulls": false,
+          "action_source_worksheet": null,
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/shared-views/shared-view/filter[2]",
+            "line": 148
+          }
+        },
+        {
+          "filter_id": "shared:federated.syn5:3",
+          "kind": "categorical",
+          "scope": "datasource",
+          "field_instance": "[federated.syn5].[none:Zone:nk]",
+          "field_caption": "Zone",
+          "sql_expression": "\"regions_csv\".\"Zone\"",
+          "predicate_sql": "(CAST($f_none_zone_nk_all AS BOOLEAN) OR \"orders_csv\".\"region\" IN (SELECT \"regions_csv\".\"Region\" FROM \"regions_csv\" WHERE ARRAY_CONTAINS(CAST($f_none_zone_nk_values AS TEXT[]), \"regions_csv\".\"Zone\")))",
+          "via_relationship": "rel:orders_csv->regions_csv:semi",
+          "runtime_parameters": [
+            "f_none_zone_nk_all",
+            "f_none_zone_nk_values"
+          ],
+          "default": {
+            "all": true,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": null,
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/shared-views/shared-view/filter[3]",
+            "line": 152
+          }
+        },
+        {
+          "filter_id": "shared:federated.syn5:4",
+          "kind": "categorical",
+          "scope": "datasource",
+          "field_instance": "[federated.syn5].[Product (group)]",
+          "field_caption": "Product (group)",
+          "sql_expression": "(CASE WHEN \"orders_csv\".\"product\" IN ('Widget A', 'Widget B') THEN 'Widgets' WHEN \"orders_csv\".\"product\" IN ('Gadget') THEN 'Gadgets' ELSE \"orders_csv\".\"product\" END)",
+          "predicate_sql": "(CAST($f_product_group_all AS BOOLEAN) OR ARRAY_CONTAINS(CAST($f_product_group_values AS TEXT[]), (CASE WHEN \"orders_csv\".\"product\" IN ('Widget A', 'Widget B') THEN 'Widgets' WHEN \"orders_csv\".\"product\" IN ('Gadget') THEN 'Gadgets' ELSE \"orders_csv\".\"product\" END)))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "f_product_group_all",
+            "f_product_group_values"
+          ],
+          "default": {
+            "all": true,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": null,
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/shared-views/shared-view/filter[4]",
+            "line": 155
+          }
+        }
+      ],
+      "runtime_parameters": [
+        "f_none_segment_nk_all",
+        "f_none_segment_nk_values",
+        "f_tmn_order_date_qk_all",
+        "f_tmn_order_date_qk_min",
+        "f_tmn_order_date_qk_max",
+        "f_none_zone_nk_all",
+        "f_none_zone_nk_values",
+        "f_product_group_all",
+        "f_product_group_values"
+      ],
+      "sort": [
+        {
+          "output_name": "sum_sales",
+          "direction": "DESC",
+          "origin": "shelf-sort",
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[1]/table/view/shelf-sorts/shelf-sort-v2",
+            "line": 172
+          }
+        },
+        {
+          "output_name": "none_region",
+          "direction": "ASC",
+          "origin": "default-ascending",
+          "source": null
+        }
+      ],
+      "measure_names": [],
+      "client_side": [],
+      "output_schema": [
+        {
+          "name": "none_region",
+          "role": "dimension",
+          "sql_type": "VARCHAR",
+          "caption": "Region",
+          "field_instance": "[federated.syn5].[none:region:nk]",
+          "hidden": false,
+          "semantic_role": null
+        },
+        {
+          "name": "sum_sales",
+          "role": "measure",
+          "sql_type": "DOUBLE",
+          "caption": "SUM(Sales)",
+          "field_instance": "[federated.syn5].[sum:sales:qk]",
+          "hidden": false,
+          "semantic_role": null
+        }
+      ],
+      "sql_id": "sql_11111111-0000-0000-0000-000000000001",
+      "dialect": "duckdb",
+      "source_refs": {
+        "worksheet": {
+          "xpath": "/workbook/worksheets/worksheet[1]",
+          "line": 168
+        },
+        "rows": {
+          "xpath": "/workbook/worksheets/worksheet[1]",
+          "line": 168
+        },
+        "cols": {
+          "xpath": "/workbook/worksheets/worksheet[1]",
+          "line": 168
+        },
+        "pane:0": {
+          "xpath": "/workbook/worksheets/worksheet[1]/table/panes/pane",
+          "line": 176
+        },
+        "calc:[federated.syn5].[Product (group)]": {
+          "xpath": "/workbook/datasources/datasource[2]/column[1]",
+          "line": 97
+        },
+        "filter:shared:federated.syn5:1": {
+          "xpath": "/workbook/shared-views/shared-view/filter[1]",
+          "line": 145
+        },
+        "filter:shared:federated.syn5:2": {
+          "xpath": "/workbook/shared-views/shared-view/filter[2]",
+          "line": 148
+        },
+        "filter:shared:federated.syn5:3": {
+          "xpath": "/workbook/shared-views/shared-view/filter[3]",
+          "line": 152
+        },
+        "filter:shared:federated.syn5:4": {
+          "xpath": "/workbook/shared-views/shared-view/filter[4]",
+          "line": 155
+        },
+        "table:orders_csv": {
+          "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[1]",
+          "line": 22
+        },
+        "table:regions_csv": {
+          "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[2]",
+          "line": 33
+        },
+        "join:rel:orders_csv->regions_csv:semi": {
+          "xpath": "/workbook/datasources/datasource[2]/object-graph/relationships/relationship",
+          "line": 133
+        },
+        "sort:shelf-sort-v2": {
+          "xpath": "/workbook/worksheets/worksheet[1]/table/view/shelf-sorts/shelf-sort-v2",
+          "line": 172
+        }
+      },
+      "validation": {
+        "metadata_extracted": true,
+        "sql_generated": true,
+        "sql_syntax_validated": true,
+        "sql_schema_bound": true,
+        "sql_execution_validated": false,
+        "execution_data": null,
+        "results_validated_against_tableau": false,
+        "highest_level": "sql_schema_bound",
+        "status": "blocked_missing_data",
+        "blockers": [
+          "source data not supplied: ['orders.csv', 'regions.csv']",
+          "no Tableau output (rendered values or extract) is available to compare results against"
+        ],
+        "details": {
+          "schema_bind": {
+            "columns": [
+              [
+                "none_region",
+                "VARCHAR"
+              ],
+              [
+                "sum_sales",
+                "DOUBLE"
+              ]
+            ],
+            "rows_on_empty_tables": 0
+          }
+        }
+      },
+      "warnings": [
+        "DEFAULT_SORT_ASSUMED",
+        "RELATIONSHIP_FILTER_UNVERIFIED"
+      ],
+      "unsupported": []
+    },
+    {
+      "query_id": "q_11111111-0000-0000-0000-000000000002",
+      "worksheet_id": "11111111-0000-0000-0000-000000000002",
+      "worksheet_name": "ByMonth",
+      "datasource_id": "federated.syn5",
+      "datasource_caption": "sales+",
+      "source_tables": [
+        {
+          "object_id": "orders.csv_AAA111",
+          "tableau_name": "orders.csv",
+          "sql_name": "orders_csv",
+          "relation_type": "table",
+          "custom_sql": null,
+          "custom_sql_dialect": null,
+          "declared_location": "C:/synthetic/orders.csv",
+          "data_availability": "not_embedded",
+          "text_format": {
+            "character-set": "UTF-8",
+            "header": "yes",
+            "locale": "en_US",
+            "separator": ","
+          },
+          "columns": [
+            {
+              "name": "order_id",
+              "tableau_datatype": "integer",
+              "sql_type": "BIGINT",
+              "collation": {}
+            },
+            {
+              "name": "order_date",
+              "tableau_datatype": "date",
+              "sql_type": "DATE",
+              "collation": {}
+            },
+            {
+              "name": "region",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "segment",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "product",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "sales",
+              "tableau_datatype": "real",
+              "sql_type": "DOUBLE",
+              "collation": {}
+            },
+            {
+              "name": "quantity",
+              "tableau_datatype": "integer",
+              "sql_type": "BIGINT",
+              "collation": {}
+            }
+          ],
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[1]",
+            "line": 22
+          }
+        },
+        {
+          "object_id": "regions.csv_BBB222",
+          "tableau_name": "regions.csv",
+          "sql_name": "regions_csv",
+          "relation_type": "table",
+          "custom_sql": null,
+          "custom_sql_dialect": null,
+          "declared_location": "C:/synthetic/regions.csv",
+          "data_availability": "not_embedded",
+          "text_format": {
+            "character-set": "UTF-8",
+            "header": "yes",
+            "locale": "en_US",
+            "separator": ","
+          },
+          "columns": [
+            {
+              "name": "Region",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "Zone",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            }
+          ],
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[2]",
+            "line": 33
+          }
+        }
+      ],
+      "base_table": "orders_csv",
+      "required_columns": [
+        "orders_csv.order_date",
+        "orders_csv.product",
+        "orders_csv.quantity",
+        "orders_csv.region",
+        "orders_csv.sales",
+        "orders_csv.segment",
+        "regions_csv.Region",
+        "regions_csv.Zone"
+      ],
+      "field_dependencies": [
+        {
+          "key": "[federated.syn5].[Calculation_picked]",
+          "caption": "Picked",
+          "kind": "calculation",
+          "table_object_id": null,
+          "column": null,
+          "datatype": "real",
+          "via": []
+        },
+        {
+          "key": "[Parameters].[Parameter 1]",
+          "caption": "Measure pick",
+          "kind": "parameter",
+          "table_object_id": null,
+          "column": null,
+          "datatype": "string",
+          "via": [
+            "[federated.syn5].[Calculation_picked]"
+          ]
+        },
+        {
+          "key": "[federated.syn5].[sales]",
+          "caption": "Sales",
+          "kind": "physical",
+          "table_object_id": "orders.csv_AAA111",
+          "column": "sales",
+          "datatype": "real",
+          "via": [
+            "[federated.syn5].[Calculation_picked]"
+          ]
+        },
+        {
+          "key": "[federated.syn5].[quantity]",
+          "caption": "Quantity",
+          "kind": "physical",
+          "table_object_id": "orders.csv_AAA111",
+          "column": "quantity",
+          "datatype": "integer",
+          "via": [
+            "[federated.syn5].[Calculation_picked]"
+          ]
+        },
+        {
+          "key": "[federated.syn5].[order_date]",
+          "caption": "Order Date",
+          "kind": "physical",
+          "table_object_id": "orders.csv_AAA111",
+          "column": "order_date",
+          "datatype": "date",
+          "via": []
+        },
+        {
+          "key": "[federated.syn5].[segment]",
+          "caption": "Segment",
+          "kind": "physical",
+          "table_object_id": "orders.csv_AAA111",
+          "column": "segment",
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.syn5].[Zone]",
+          "caption": "Zone",
+          "kind": "physical",
+          "table_object_id": "regions.csv_BBB222",
+          "column": "Zone",
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.syn5].[region]",
+          "caption": "Region",
+          "kind": "physical",
+          "table_object_id": "orders.csv_AAA111",
+          "column": "region",
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.syn5].[Region]",
+          "caption": "Region",
+          "kind": "physical",
+          "table_object_id": "regions.csv_BBB222",
+          "column": "Region",
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.syn5].[Product (group)]",
+          "caption": "Product (group)",
+          "kind": "group",
+          "table_object_id": null,
+          "column": null,
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.syn5].[product]",
+          "caption": "Product",
+          "kind": "physical",
+          "table_object_id": "orders.csv_AAA111",
+          "column": "product",
+          "datatype": "string",
+          "via": [
+            "[federated.syn5].[Product (group)]"
+          ]
+        }
+      ],
+      "dimensions": [
+        {
+          "output_name": "tmn_order_date",
+          "caption": "MONTH(Order Date)",
+          "field_instance": "[federated.syn5].[tmn:order_date:qk]",
+          "base_field": "[federated.syn5].[order_date]",
+          "derivation": "Month-Trunc",
+          "role_type": "quantitative",
+          "sql": "CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE)",
+          "used_in": [
+            "cols"
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "output_name": "avg_calculation_picked",
+          "caption": "AVG(Picked)",
+          "field_instance": "[federated.syn5].[avg:Calculation_picked:qk]",
+          "base_field": "[federated.syn5].[Calculation_picked]",
+          "aggregation": "AVG",
+          "sql": "AVG((CASE CAST($p_parameter_1 AS TEXT) WHEN 'Sales' THEN \"orders_csv\".\"sales\" WHEN 'Quantity' THEN \"orders_csv\".\"quantity\" END))",
+          "hidden": false,
+          "used_in": [
+            "rows"
+          ]
+        }
+      ],
+      "aggregations": [
+        {
+          "output_name": "avg_calculation_picked",
+          "function": "AVG",
+          "input": "[federated.syn5].[Calculation_picked]"
+        }
+      ],
+      "calculated_expressions": [
+        {
+          "field": "[federated.syn5].[Calculation_picked]",
+          "caption": "Picked",
+          "calc_class": "tableau",
+          "formula": "CASE [Parameters].[Parameter 1]\nWHEN 'Sales' THEN [sales]\nWHEN 'Quantity' THEN [quantity]\nEND",
+          "translator": "tableau",
+          "status": "translated",
+          "sql": "CASE CAST($p_parameter_1 AS TEXT) WHEN 'Sales' THEN \"orders_csv\".\"sales\" WHEN 'Quantity' THEN \"orders_csv\".\"quantity\" END",
+          "is_aggregate": false,
+          "parameters": [
+            "p_parameter_1"
+          ],
+          "references": [
+            "[Parameters].[Parameter 1]",
+            "[federated.syn5].[sales]",
+            "[federated.syn5].[quantity]"
+          ],
+          "notes": [
+            "CASE/IF: a NULL condition falls through to ELSE, as in SQL.",
+            "Parameter values are bound at runtime and validated against the parameter's domain."
+          ],
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/column[2]",
+            "line": 108
+          }
+        },
+        {
+          "field": "[federated.syn5].[Product (group)]",
+          "caption": "Product (group)",
+          "calc_class": "categorical-bin",
+          "formula": null,
+          "translator": "categorical-bin",
+          "status": "translated",
+          "sql": "CASE WHEN \"orders_csv\".\"product\" IN ('Widget A', 'Widget B') THEN 'Widgets' WHEN \"orders_csv\".\"product\" IN ('Gadget') THEN 'Gadgets' ELSE \"orders_csv\".\"product\" END",
+          "is_aggregate": false,
+          "parameters": [],
+          "references": [
+            "[federated.syn5].[product]"
+          ],
+          "notes": [
+            "Group members are matched exactly (case- and whitespace-sensitive, no normalization); values in no group keep their own value, NULL stays NULL.",
+            "Tableau collation on Product: {'flag': '0', 'name': 'LEN_RGB'}; its case/whitespace semantics are not documented in the TWB schema, so exact matching is unverified against Tableau."
+          ],
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/column[1]",
+            "line": 97
+          }
+        }
+      ],
+      "joins": [
+        {
+          "join_id": "rel:orders_csv->regions_csv:semi",
+          "kind": "relationship_semi_join",
+          "left_table": "orders_csv",
+          "right_table": "regions_csv",
+          "on_sql": "\"orders_csv\".\"region\" = \"regions_csv\".\"Region\"",
+          "tableau_join_type": null,
+          "applied": "when_filter_active",
+          "for_filters": [
+            "shared:federated.syn5:3"
+          ],
+          "declared_cardinality": {
+            "left": {
+              "object-id": "orders.csv_AAA111"
+            },
+            "right": {
+              "object-id": "regions.csv_BBB222"
+            }
+          },
+          "validated": false,
+          "notes": [
+            "Tableau logical relationship: equality on the declared keys, compared exactly.",
+            "No cardinality / referential-integrity options are declared on the relationship; Tableau applies its defaults, so key uniqueness must be checked against the data.",
+            "Semi-join (IN subquery): filters base rows by the related table without multiplying them."
+          ],
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/object-graph/relationships/relationship",
+            "line": 133
+          }
+        }
+      ],
+      "filters": [
+        {
+          "filter_id": "shared:federated.syn5:1",
+          "kind": "categorical",
+          "scope": "datasource",
+          "field_instance": "[federated.syn5].[none:segment:nk]",
+          "field_caption": "Segment",
+          "sql_expression": "\"orders_csv\".\"segment\"",
+          "predicate_sql": "(CAST($f_none_segment_nk_all AS BOOLEAN) OR ARRAY_CONTAINS(CAST($f_none_segment_nk_values AS TEXT[]), \"orders_csv\".\"segment\"))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "f_none_segment_nk_all",
+            "f_none_segment_nk_values"
+          ],
+          "default": {
+            "all": true,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": null,
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/shared-views/shared-view/filter[1]",
+            "line": 145
+          }
+        },
+        {
+          "filter_id": "shared:federated.syn5:2",
+          "kind": "date_range",
+          "scope": "datasource",
+          "field_instance": "[federated.syn5].[tmn:order_date:qk]",
+          "field_caption": "MONTH(Order Date)",
+          "sql_expression": "CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE)",
+          "predicate_sql": "(CAST($f_tmn_order_date_qk_all AS BOOLEAN) OR (NOT CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) IS NULL AND ((CAST($f_tmn_order_date_qk_min AS DATE) IS NULL OR CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) >= CAST($f_tmn_order_date_qk_min AS DATE)) AND (CAST($f_tmn_order_date_qk_max AS DATE) IS NULL OR CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) <= CAST($f_tmn_order_date_qk_max AS DATE)))))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "f_tmn_order_date_qk_all",
+            "f_tmn_order_date_qk_min",
+            "f_tmn_order_date_qk_max"
+          ],
+          "default": {
+            "all": false,
+            "min": "2024-01-01",
+            "max": "2024-03-01"
+          },
+          "include_nulls": false,
+          "action_source_worksheet": null,
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/shared-views/shared-view/filter[2]",
+            "line": 148
+          }
+        },
+        {
+          "filter_id": "shared:federated.syn5:3",
+          "kind": "categorical",
+          "scope": "datasource",
+          "field_instance": "[federated.syn5].[none:Zone:nk]",
+          "field_caption": "Zone",
+          "sql_expression": "\"regions_csv\".\"Zone\"",
+          "predicate_sql": "(CAST($f_none_zone_nk_all AS BOOLEAN) OR \"orders_csv\".\"region\" IN (SELECT \"regions_csv\".\"Region\" FROM \"regions_csv\" WHERE ARRAY_CONTAINS(CAST($f_none_zone_nk_values AS TEXT[]), \"regions_csv\".\"Zone\")))",
+          "via_relationship": "rel:orders_csv->regions_csv:semi",
+          "runtime_parameters": [
+            "f_none_zone_nk_all",
+            "f_none_zone_nk_values"
+          ],
+          "default": {
+            "all": true,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": null,
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/shared-views/shared-view/filter[3]",
+            "line": 152
+          }
+        },
+        {
+          "filter_id": "shared:federated.syn5:4",
+          "kind": "categorical",
+          "scope": "datasource",
+          "field_instance": "[federated.syn5].[Product (group)]",
+          "field_caption": "Product (group)",
+          "sql_expression": "(CASE WHEN \"orders_csv\".\"product\" IN ('Widget A', 'Widget B') THEN 'Widgets' WHEN \"orders_csv\".\"product\" IN ('Gadget') THEN 'Gadgets' ELSE \"orders_csv\".\"product\" END)",
+          "predicate_sql": "(CAST($f_product_group_all AS BOOLEAN) OR ARRAY_CONTAINS(CAST($f_product_group_values AS TEXT[]), (CASE WHEN \"orders_csv\".\"product\" IN ('Widget A', 'Widget B') THEN 'Widgets' WHEN \"orders_csv\".\"product\" IN ('Gadget') THEN 'Gadgets' ELSE \"orders_csv\".\"product\" END)))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "f_product_group_all",
+            "f_product_group_values"
+          ],
+          "default": {
+            "all": true,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": null,
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/shared-views/shared-view/filter[4]",
+            "line": 155
+          }
+        },
+        {
+          "filter_id": "[ActionRegion_1]",
+          "kind": "action",
+          "scope": "action",
+          "field_instance": "[region]",
+          "field_caption": "Region",
+          "sql_expression": "\"orders_csv\".\"region\"",
+          "predicate_sql": "(NOT CAST($a_actionregion_1_active AS BOOLEAN) OR ARRAY_CONTAINS(CAST($a_actionregion_1_values AS TEXT[]), \"orders_csv\".\"region\"))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "a_actionregion_1_active",
+            "a_actionregion_1_values"
+          ],
+          "default": {
+            "active": false,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": "ByRegion",
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[2]/table/view/filter",
+            "line": 186
+          }
+        }
+      ],
+      "runtime_parameters": [
+        "p_parameter_1",
+        "f_none_segment_nk_all",
+        "f_none_segment_nk_values",
+        "f_tmn_order_date_qk_all",
+        "f_tmn_order_date_qk_min",
+        "f_tmn_order_date_qk_max",
+        "f_none_zone_nk_all",
+        "f_none_zone_nk_values",
+        "f_product_group_all",
+        "f_product_group_values",
+        "a_actionregion_1_active",
+        "a_actionregion_1_values"
+      ],
+      "sort": [
+        {
+          "output_name": "tmn_order_date",
+          "direction": "ASC",
+          "origin": "default-ascending",
+          "source": null
+        }
+      ],
+      "measure_names": [],
+      "client_side": [],
+      "output_schema": [
+        {
+          "name": "tmn_order_date",
+          "role": "dimension",
+          "sql_type": "DATE",
+          "caption": "MONTH(Order Date)",
+          "field_instance": "[federated.syn5].[tmn:order_date:qk]",
+          "hidden": false,
+          "semantic_role": null
+        },
+        {
+          "name": "avg_calculation_picked",
+          "role": "measure",
+          "sql_type": "DOUBLE",
+          "caption": "AVG(Picked)",
+          "field_instance": "[federated.syn5].[avg:Calculation_picked:qk]",
+          "hidden": false,
+          "semantic_role": null
+        }
+      ],
+      "sql_id": "sql_11111111-0000-0000-0000-000000000002",
+      "dialect": "duckdb",
+      "source_refs": {
+        "worksheet": {
+          "xpath": "/workbook/worksheets/worksheet[2]",
+          "line": 182
+        },
+        "rows": {
+          "xpath": "/workbook/worksheets/worksheet[2]",
+          "line": 182
+        },
+        "cols": {
+          "xpath": "/workbook/worksheets/worksheet[2]",
+          "line": 182
+        },
+        "pane:0": {
+          "xpath": "/workbook/worksheets/worksheet[2]/table/panes/pane",
+          "line": 192
+        },
+        "calc:[federated.syn5].[Calculation_picked]": {
+          "xpath": "/workbook/datasources/datasource[2]/column[2]",
+          "line": 108
+        },
+        "calc:[federated.syn5].[Product (group)]": {
+          "xpath": "/workbook/datasources/datasource[2]/column[1]",
+          "line": 97
+        },
+        "filter:shared:federated.syn5:1": {
+          "xpath": "/workbook/shared-views/shared-view/filter[1]",
+          "line": 145
+        },
+        "filter:shared:federated.syn5:2": {
+          "xpath": "/workbook/shared-views/shared-view/filter[2]",
+          "line": 148
+        },
+        "filter:shared:federated.syn5:3": {
+          "xpath": "/workbook/shared-views/shared-view/filter[3]",
+          "line": 152
+        },
+        "filter:shared:federated.syn5:4": {
+          "xpath": "/workbook/shared-views/shared-view/filter[4]",
+          "line": 155
+        },
+        "filter:[ActionRegion_1]": {
+          "xpath": "/workbook/worksheets/worksheet[2]/table/view/filter",
+          "line": 186
+        },
+        "table:orders_csv": {
+          "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[1]",
+          "line": 22
+        },
+        "table:regions_csv": {
+          "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[2]",
+          "line": 33
+        },
+        "join:rel:orders_csv->regions_csv:semi": {
+          "xpath": "/workbook/datasources/datasource[2]/object-graph/relationships/relationship",
+          "line": 133
+        }
+      },
+      "validation": {
+        "metadata_extracted": true,
+        "sql_generated": true,
+        "sql_syntax_validated": true,
+        "sql_schema_bound": true,
+        "sql_execution_validated": false,
+        "execution_data": null,
+        "results_validated_against_tableau": false,
+        "highest_level": "sql_schema_bound",
+        "status": "blocked_missing_data",
+        "blockers": [
+          "source data not supplied: ['orders.csv', 'regions.csv']",
+          "no Tableau output (rendered values or extract) is available to compare results against"
+        ],
+        "details": {
+          "schema_bind": {
+            "columns": [
+              [
+                "tmn_order_date",
+                "DATE"
+              ],
+              [
+                "avg_calculation_picked",
+                "DOUBLE"
+              ]
+            ],
+            "rows_on_empty_tables": 0
+          }
+        }
+      },
+      "warnings": [
+        "DEFAULT_SORT_ASSUMED",
+        "RELATIONSHIP_FILTER_UNVERIFIED"
+      ],
+      "unsupported": []
+    },
+    {
+      "query_id": "q_11111111-0000-0000-0000-000000000003",
+      "worksheet_id": "11111111-0000-0000-0000-000000000003",
+      "worksheet_name": "Kpis",
+      "datasource_id": "federated.syn5",
+      "datasource_caption": "sales+",
+      "source_tables": [
+        {
+          "object_id": "orders.csv_AAA111",
+          "tableau_name": "orders.csv",
+          "sql_name": "orders_csv",
+          "relation_type": "table",
+          "custom_sql": null,
+          "custom_sql_dialect": null,
+          "declared_location": "C:/synthetic/orders.csv",
+          "data_availability": "not_embedded",
+          "text_format": {
+            "character-set": "UTF-8",
+            "header": "yes",
+            "locale": "en_US",
+            "separator": ","
+          },
+          "columns": [
+            {
+              "name": "order_id",
+              "tableau_datatype": "integer",
+              "sql_type": "BIGINT",
+              "collation": {}
+            },
+            {
+              "name": "order_date",
+              "tableau_datatype": "date",
+              "sql_type": "DATE",
+              "collation": {}
+            },
+            {
+              "name": "region",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "segment",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "product",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "sales",
+              "tableau_datatype": "real",
+              "sql_type": "DOUBLE",
+              "collation": {}
+            },
+            {
+              "name": "quantity",
+              "tableau_datatype": "integer",
+              "sql_type": "BIGINT",
+              "collation": {}
+            }
+          ],
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[1]",
+            "line": 22
+          }
+        },
+        {
+          "object_id": "regions.csv_BBB222",
+          "tableau_name": "regions.csv",
+          "sql_name": "regions_csv",
+          "relation_type": "table",
+          "custom_sql": null,
+          "custom_sql_dialect": null,
+          "declared_location": "C:/synthetic/regions.csv",
+          "data_availability": "not_embedded",
+          "text_format": {
+            "character-set": "UTF-8",
+            "header": "yes",
+            "locale": "en_US",
+            "separator": ","
+          },
+          "columns": [
+            {
+              "name": "Region",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "Zone",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            }
+          ],
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[2]",
+            "line": 33
+          }
+        }
+      ],
+      "base_table": "orders_csv",
+      "required_columns": [
+        "orders_csv.order_date",
+        "orders_csv.product",
+        "orders_csv.quantity",
+        "orders_csv.region",
+        "orders_csv.sales",
+        "orders_csv.segment",
+        "regions_csv.Region",
+        "regions_csv.Zone"
+      ],
+      "field_dependencies": [
+        {
+          "key": "[federated.syn5].[sales]",
+          "caption": "Sales",
+          "kind": "physical",
+          "table_object_id": "orders.csv_AAA111",
+          "column": "sales",
+          "datatype": "real",
+          "via": []
+        },
+        {
+          "key": "[federated.syn5].[orders.csv_AAA111]",
+          "caption": "orders.csv",
+          "kind": "table_count",
+          "table_object_id": "orders.csv_AAA111",
+          "column": null,
+          "datatype": "integer",
+          "via": []
+        },
+        {
+          "key": "[federated.syn5].[quantity]",
+          "caption": "Quantity",
+          "kind": "physical",
+          "table_object_id": "orders.csv_AAA111",
+          "column": "quantity",
+          "datatype": "integer",
+          "via": []
+        },
+        {
+          "key": "[federated.syn5].[segment]",
+          "caption": "Segment",
+          "kind": "physical",
+          "table_object_id": "orders.csv_AAA111",
+          "column": "segment",
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.syn5].[order_date]",
+          "caption": "Order Date",
+          "kind": "physical",
+          "table_object_id": "orders.csv_AAA111",
+          "column": "order_date",
+          "datatype": "date",
+          "via": []
+        },
+        {
+          "key": "[federated.syn5].[Zone]",
+          "caption": "Zone",
+          "kind": "physical",
+          "table_object_id": "regions.csv_BBB222",
+          "column": "Zone",
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.syn5].[region]",
+          "caption": "Region",
+          "kind": "physical",
+          "table_object_id": "orders.csv_AAA111",
+          "column": "region",
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.syn5].[Region]",
+          "caption": "Region",
+          "kind": "physical",
+          "table_object_id": "regions.csv_BBB222",
+          "column": "Region",
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.syn5].[Product (group)]",
+          "caption": "Product (group)",
+          "kind": "group",
+          "table_object_id": null,
+          "column": null,
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.syn5].[product]",
+          "caption": "Product",
+          "kind": "physical",
+          "table_object_id": "orders.csv_AAA111",
+          "column": "product",
+          "datatype": "string",
+          "via": [
+            "[federated.syn5].[Product (group)]"
+          ]
+        }
+      ],
+      "dimensions": [],
+      "measures": [
+        {
+          "output_name": "sum_sales",
+          "caption": "SUM(Sales)",
+          "field_instance": "[federated.syn5].[sum:sales:qk]",
+          "base_field": "[federated.syn5].[sales]",
+          "aggregation": "SUM",
+          "sql": "SUM(\"orders_csv\".\"sales\")",
+          "hidden": false,
+          "used_in": [
+            "measure_values"
+          ]
+        },
+        {
+          "output_name": "cnt_orders_csv_aaa111",
+          "caption": "CNT(orders.csv)",
+          "field_instance": "[federated.syn5].[__tableau_internal_object_id__].[cnt:orders.csv_AAA111:qk]",
+          "base_field": "[federated.syn5].[orders.csv_AAA111]",
+          "aggregation": "COUNT_ROWS",
+          "sql": "COUNT(*)",
+          "hidden": false,
+          "used_in": [
+            "measure_values"
+          ]
+        },
+        {
+          "output_name": "avg_quantity",
+          "caption": "AVG(Quantity)",
+          "field_instance": "[federated.syn5].[avg:quantity:qk]",
+          "base_field": "[federated.syn5].[quantity]",
+          "aggregation": "AVG",
+          "sql": "AVG(\"orders_csv\".\"quantity\")",
+          "hidden": false,
+          "used_in": [
+            "measure_values"
+          ]
+        }
+      ],
+      "aggregations": [
+        {
+          "output_name": "sum_sales",
+          "function": "SUM",
+          "input": "[federated.syn5].[sales]"
+        },
+        {
+          "output_name": "cnt_orders_csv_aaa111",
+          "function": "COUNT_ROWS",
+          "input": "*"
+        },
+        {
+          "output_name": "avg_quantity",
+          "function": "AVG",
+          "input": "[federated.syn5].[quantity]"
+        }
+      ],
+      "calculated_expressions": [
+        {
+          "field": "[federated.syn5].[Product (group)]",
+          "caption": "Product (group)",
+          "calc_class": "categorical-bin",
+          "formula": null,
+          "translator": "categorical-bin",
+          "status": "translated",
+          "sql": "CASE WHEN \"orders_csv\".\"product\" IN ('Widget A', 'Widget B') THEN 'Widgets' WHEN \"orders_csv\".\"product\" IN ('Gadget') THEN 'Gadgets' ELSE \"orders_csv\".\"product\" END",
+          "is_aggregate": false,
+          "parameters": [],
+          "references": [
+            "[federated.syn5].[product]"
+          ],
+          "notes": [
+            "Group members are matched exactly (case- and whitespace-sensitive, no normalization); values in no group keep their own value, NULL stays NULL.",
+            "Tableau collation on Product: {'flag': '0', 'name': 'LEN_RGB'}; its case/whitespace semantics are not documented in the TWB schema, so exact matching is unverified against Tableau."
+          ],
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/column[1]",
+            "line": 97
+          }
+        }
+      ],
+      "joins": [
+        {
+          "join_id": "rel:orders_csv->regions_csv:semi",
+          "kind": "relationship_semi_join",
+          "left_table": "orders_csv",
+          "right_table": "regions_csv",
+          "on_sql": "\"orders_csv\".\"region\" = \"regions_csv\".\"Region\"",
+          "tableau_join_type": null,
+          "applied": "when_filter_active",
+          "for_filters": [
+            "shared:federated.syn5:3"
+          ],
+          "declared_cardinality": {
+            "left": {
+              "object-id": "orders.csv_AAA111"
+            },
+            "right": {
+              "object-id": "regions.csv_BBB222"
+            }
+          },
+          "validated": false,
+          "notes": [
+            "Tableau logical relationship: equality on the declared keys, compared exactly.",
+            "No cardinality / referential-integrity options are declared on the relationship; Tableau applies its defaults, so key uniqueness must be checked against the data.",
+            "Semi-join (IN subquery): filters base rows by the related table without multiplying them."
+          ],
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/object-graph/relationships/relationship",
+            "line": 133
+          }
+        }
+      ],
+      "filters": [
+        {
+          "filter_id": "shared:federated.syn5:1",
+          "kind": "categorical",
+          "scope": "datasource",
+          "field_instance": "[federated.syn5].[none:segment:nk]",
+          "field_caption": "Segment",
+          "sql_expression": "\"orders_csv\".\"segment\"",
+          "predicate_sql": "(CAST($f_none_segment_nk_all AS BOOLEAN) OR ARRAY_CONTAINS(CAST($f_none_segment_nk_values AS TEXT[]), \"orders_csv\".\"segment\"))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "f_none_segment_nk_all",
+            "f_none_segment_nk_values"
+          ],
+          "default": {
+            "all": true,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": null,
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/shared-views/shared-view/filter[1]",
+            "line": 145
+          }
+        },
+        {
+          "filter_id": "shared:federated.syn5:2",
+          "kind": "date_range",
+          "scope": "datasource",
+          "field_instance": "[federated.syn5].[tmn:order_date:qk]",
+          "field_caption": "MONTH(Order Date)",
+          "sql_expression": "CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE)",
+          "predicate_sql": "(CAST($f_tmn_order_date_qk_all AS BOOLEAN) OR (NOT CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) IS NULL AND ((CAST($f_tmn_order_date_qk_min AS DATE) IS NULL OR CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) >= CAST($f_tmn_order_date_qk_min AS DATE)) AND (CAST($f_tmn_order_date_qk_max AS DATE) IS NULL OR CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) <= CAST($f_tmn_order_date_qk_max AS DATE)))))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "f_tmn_order_date_qk_all",
+            "f_tmn_order_date_qk_min",
+            "f_tmn_order_date_qk_max"
+          ],
+          "default": {
+            "all": false,
+            "min": "2024-01-01",
+            "max": "2024-03-01"
+          },
+          "include_nulls": false,
+          "action_source_worksheet": null,
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/shared-views/shared-view/filter[2]",
+            "line": 148
+          }
+        },
+        {
+          "filter_id": "shared:federated.syn5:3",
+          "kind": "categorical",
+          "scope": "datasource",
+          "field_instance": "[federated.syn5].[none:Zone:nk]",
+          "field_caption": "Zone",
+          "sql_expression": "\"regions_csv\".\"Zone\"",
+          "predicate_sql": "(CAST($f_none_zone_nk_all AS BOOLEAN) OR \"orders_csv\".\"region\" IN (SELECT \"regions_csv\".\"Region\" FROM \"regions_csv\" WHERE ARRAY_CONTAINS(CAST($f_none_zone_nk_values AS TEXT[]), \"regions_csv\".\"Zone\")))",
+          "via_relationship": "rel:orders_csv->regions_csv:semi",
+          "runtime_parameters": [
+            "f_none_zone_nk_all",
+            "f_none_zone_nk_values"
+          ],
+          "default": {
+            "all": true,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": null,
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/shared-views/shared-view/filter[3]",
+            "line": 152
+          }
+        },
+        {
+          "filter_id": "shared:federated.syn5:4",
+          "kind": "categorical",
+          "scope": "datasource",
+          "field_instance": "[federated.syn5].[Product (group)]",
+          "field_caption": "Product (group)",
+          "sql_expression": "(CASE WHEN \"orders_csv\".\"product\" IN ('Widget A', 'Widget B') THEN 'Widgets' WHEN \"orders_csv\".\"product\" IN ('Gadget') THEN 'Gadgets' ELSE \"orders_csv\".\"product\" END)",
+          "predicate_sql": "(CAST($f_product_group_all AS BOOLEAN) OR ARRAY_CONTAINS(CAST($f_product_group_values AS TEXT[]), (CASE WHEN \"orders_csv\".\"product\" IN ('Widget A', 'Widget B') THEN 'Widgets' WHEN \"orders_csv\".\"product\" IN ('Gadget') THEN 'Gadgets' ELSE \"orders_csv\".\"product\" END)))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "f_product_group_all",
+            "f_product_group_values"
+          ],
+          "default": {
+            "all": true,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": null,
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/shared-views/shared-view/filter[4]",
+            "line": 155
+          }
+        },
+        {
+          "filter_id": "[ActionRegion_1]",
+          "kind": "action",
+          "scope": "action",
+          "field_instance": "[region]",
+          "field_caption": "Region",
+          "sql_expression": "\"orders_csv\".\"region\"",
+          "predicate_sql": "(NOT CAST($a_actionregion_1_active AS BOOLEAN) OR ARRAY_CONTAINS(CAST($a_actionregion_1_values AS TEXT[]), \"orders_csv\".\"region\"))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "a_actionregion_1_active",
+            "a_actionregion_1_values"
+          ],
+          "default": {
+            "active": false,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": "ByRegion",
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[3]/table/view/filter[1]",
+            "line": 202
+          }
+        },
+        {
+          "filter_id": "Kpis:2",
+          "kind": "measure_names",
+          "scope": "worksheet",
+          "field_instance": "[federated.syn5].[:Measure Names]",
+          "field_caption": null,
+          "sql_expression": null,
+          "predicate_sql": null,
+          "via_relationship": null,
+          "runtime_parameters": [],
+          "default": {},
+          "include_nulls": null,
+          "action_source_worksheet": null,
+          "status": "static",
+          "reason": "defines which measures the worksheet shows (see measure_names)",
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[3]/table/view/filter[2]",
+            "line": 205
+          }
+        }
+      ],
+      "runtime_parameters": [
+        "f_none_segment_nk_all",
+        "f_none_segment_nk_values",
+        "f_tmn_order_date_qk_all",
+        "f_tmn_order_date_qk_min",
+        "f_tmn_order_date_qk_max",
+        "f_none_zone_nk_all",
+        "f_none_zone_nk_values",
+        "f_product_group_all",
+        "f_product_group_values",
+        "a_actionregion_1_active",
+        "a_actionregion_1_values"
+      ],
+      "sort": [],
+      "measure_names": [
+        {
+          "output_name": "sum_sales",
+          "measure_names_member": "[federated.syn5].[sum:sales:qk]",
+          "caption": "SUM(Sales)",
+          "order": 0
+        },
+        {
+          "output_name": "cnt_orders_csv_aaa111",
+          "measure_names_member": "[federated.syn5].[__tableau_internal_object_id__].[cnt:orders.csv_AAA111:qk]",
+          "caption": "CNT(orders.csv)",
+          "order": 1
+        },
+        {
+          "output_name": "avg_quantity",
+          "measure_names_member": "[federated.syn5].[avg:quantity:qk]",
+          "caption": "AVG(Quantity)",
+          "order": 2
+        }
+      ],
+      "client_side": [],
+      "output_schema": [
+        {
+          "name": "sum_sales",
+          "role": "measure",
+          "sql_type": "DOUBLE",
+          "caption": "SUM(Sales)",
+          "field_instance": "[federated.syn5].[sum:sales:qk]",
+          "hidden": false,
+          "semantic_role": null
+        },
+        {
+          "name": "cnt_orders_csv_aaa111",
+          "role": "measure",
+          "sql_type": "BIGINT",
+          "caption": "CNT(orders.csv)",
+          "field_instance": "[federated.syn5].[__tableau_internal_object_id__].[cnt:orders.csv_AAA111:qk]",
+          "hidden": false,
+          "semantic_role": null
+        },
+        {
+          "name": "avg_quantity",
+          "role": "measure",
+          "sql_type": "DOUBLE",
+          "caption": "AVG(Quantity)",
+          "field_instance": "[federated.syn5].[avg:quantity:qk]",
+          "hidden": false,
+          "semantic_role": null
+        }
+      ],
+      "sql_id": "sql_11111111-0000-0000-0000-000000000003",
+      "dialect": "duckdb",
+      "source_refs": {
+        "worksheet": {
+          "xpath": "/workbook/worksheets/worksheet[3]",
+          "line": 198
+        },
+        "rows": {
+          "xpath": "/workbook/worksheets/worksheet[3]",
+          "line": 198
+        },
+        "cols": {
+          "xpath": "/workbook/worksheets/worksheet[3]",
+          "line": 198
+        },
+        "pane:0": {
+          "xpath": "/workbook/worksheets/worksheet[3]/table/panes/pane",
+          "line": 222
+        },
+        "calc:[federated.syn5].[Product (group)]": {
+          "xpath": "/workbook/datasources/datasource[2]/column[1]",
+          "line": 97
+        },
+        "filter:shared:federated.syn5:1": {
+          "xpath": "/workbook/shared-views/shared-view/filter[1]",
+          "line": 145
+        },
+        "filter:shared:federated.syn5:2": {
+          "xpath": "/workbook/shared-views/shared-view/filter[2]",
+          "line": 148
+        },
+        "filter:shared:federated.syn5:3": {
+          "xpath": "/workbook/shared-views/shared-view/filter[3]",
+          "line": 152
+        },
+        "filter:shared:federated.syn5:4": {
+          "xpath": "/workbook/shared-views/shared-view/filter[4]",
+          "line": 155
+        },
+        "filter:[ActionRegion_1]": {
+          "xpath": "/workbook/worksheets/worksheet[3]/table/view/filter[1]",
+          "line": 202
+        },
+        "filter:Kpis:2": {
+          "xpath": "/workbook/worksheets/worksheet[3]/table/view/filter[2]",
+          "line": 205
+        },
+        "table:orders_csv": {
+          "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[1]",
+          "line": 22
+        },
+        "table:regions_csv": {
+          "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[2]",
+          "line": 33
+        },
+        "join:rel:orders_csv->regions_csv:semi": {
+          "xpath": "/workbook/datasources/datasource[2]/object-graph/relationships/relationship",
+          "line": 133
+        },
+        "sort:manual-sort": {
+          "xpath": "/workbook/worksheets/worksheet[3]/table/view/manual-sort",
+          "line": 212
+        }
+      },
+      "validation": {
+        "metadata_extracted": true,
+        "sql_generated": true,
+        "sql_syntax_validated": true,
+        "sql_schema_bound": true,
+        "sql_execution_validated": false,
+        "execution_data": null,
+        "results_validated_against_tableau": false,
+        "highest_level": "sql_schema_bound",
+        "status": "blocked_missing_data",
+        "blockers": [
+          "source data not supplied: ['orders.csv', 'regions.csv']",
+          "no Tableau output (rendered values or extract) is available to compare results against"
+        ],
+        "details": {
+          "schema_bind": {
+            "columns": [
+              [
+                "sum_sales",
+                "DOUBLE"
+              ],
+              [
+                "cnt_orders_csv_aaa111",
+                "BIGINT"
+              ],
+              [
+                "avg_quantity",
+                "DOUBLE"
+              ]
+            ],
+            "rows_on_empty_tables": 1
+          }
+        }
+      },
+      "warnings": [
+        "MEASURE_NAMES_PIVOT",
+        "RELATIONSHIP_FILTER_UNVERIFIED"
+      ],
+      "unsupported": []
+    },
+    {
+      "query_id": "q_11111111-0000-0000-0000-000000000004",
+      "worksheet_id": "11111111-0000-0000-0000-000000000004",
+      "worksheet_name": "ByZone",
+      "datasource_id": "federated.syn5",
+      "datasource_caption": "sales+",
+      "source_tables": [
+        {
+          "object_id": "orders.csv_AAA111",
+          "tableau_name": "orders.csv",
+          "sql_name": "orders_csv",
+          "relation_type": "table",
+          "custom_sql": null,
+          "custom_sql_dialect": null,
+          "declared_location": "C:/synthetic/orders.csv",
+          "data_availability": "not_embedded",
+          "text_format": {
+            "character-set": "UTF-8",
+            "header": "yes",
+            "locale": "en_US",
+            "separator": ","
+          },
+          "columns": [
+            {
+              "name": "order_id",
+              "tableau_datatype": "integer",
+              "sql_type": "BIGINT",
+              "collation": {}
+            },
+            {
+              "name": "order_date",
+              "tableau_datatype": "date",
+              "sql_type": "DATE",
+              "collation": {}
+            },
+            {
+              "name": "region",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "segment",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "product",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "sales",
+              "tableau_datatype": "real",
+              "sql_type": "DOUBLE",
+              "collation": {}
+            },
+            {
+              "name": "quantity",
+              "tableau_datatype": "integer",
+              "sql_type": "BIGINT",
+              "collation": {}
+            }
+          ],
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[1]",
+            "line": 22
+          }
+        },
+        {
+          "object_id": "regions.csv_BBB222",
+          "tableau_name": "regions.csv",
+          "sql_name": "regions_csv",
+          "relation_type": "table",
+          "custom_sql": null,
+          "custom_sql_dialect": null,
+          "declared_location": "C:/synthetic/regions.csv",
+          "data_availability": "not_embedded",
+          "text_format": {
+            "character-set": "UTF-8",
+            "header": "yes",
+            "locale": "en_US",
+            "separator": ","
+          },
+          "columns": [
+            {
+              "name": "Region",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "Zone",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            }
+          ],
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[2]",
+            "line": 33
+          }
+        }
+      ],
+      "base_table": "orders_csv",
+      "required_columns": [
+        "orders_csv.order_date",
+        "orders_csv.product",
+        "orders_csv.region",
+        "orders_csv.sales",
+        "orders_csv.segment",
+        "regions_csv.Region",
+        "regions_csv.Zone"
+      ],
+      "field_dependencies": [
+        {
+          "key": "[federated.syn5].[Zone]",
+          "caption": "Zone",
+          "kind": "physical",
+          "table_object_id": "regions.csv_BBB222",
+          "column": "Zone",
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.syn5].[sales]",
+          "caption": "Sales",
+          "kind": "physical",
+          "table_object_id": "orders.csv_AAA111",
+          "column": "sales",
+          "datatype": "real",
+          "via": []
+        },
+        {
+          "key": "[federated.syn5].[region]",
+          "caption": "Region",
+          "kind": "physical",
+          "table_object_id": "orders.csv_AAA111",
+          "column": "region",
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.syn5].[Region]",
+          "caption": "Region",
+          "kind": "physical",
+          "table_object_id": "regions.csv_BBB222",
+          "column": "Region",
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.syn5].[segment]",
+          "caption": "Segment",
+          "kind": "physical",
+          "table_object_id": "orders.csv_AAA111",
+          "column": "segment",
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.syn5].[order_date]",
+          "caption": "Order Date",
+          "kind": "physical",
+          "table_object_id": "orders.csv_AAA111",
+          "column": "order_date",
+          "datatype": "date",
+          "via": []
+        },
+        {
+          "key": "[federated.syn5].[Product (group)]",
+          "caption": "Product (group)",
+          "kind": "group",
+          "table_object_id": null,
+          "column": null,
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.syn5].[product]",
+          "caption": "Product",
+          "kind": "physical",
+          "table_object_id": "orders.csv_AAA111",
+          "column": "product",
+          "datatype": "string",
+          "via": [
+            "[federated.syn5].[Product (group)]"
+          ]
+        }
+      ],
+      "dimensions": [
+        {
+          "output_name": "none_zone",
+          "caption": "Zone",
+          "field_instance": "[federated.syn5].[none:Zone:nk]",
+          "base_field": "[federated.syn5].[Zone]",
+          "derivation": "None",
+          "role_type": "nominal",
+          "sql": "\"regions_csv\".\"Zone\"",
+          "used_in": [
+            "rows"
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "output_name": "sum_sales",
+          "caption": "SUM(Sales)",
+          "field_instance": "[federated.syn5].[sum:sales:qk]",
+          "base_field": "[federated.syn5].[sales]",
+          "aggregation": "SUM",
+          "sql": "SUM(\"orders_csv\".\"sales\")",
+          "hidden": false,
+          "used_in": [
+            "cols"
+          ]
+        }
+      ],
+      "aggregations": [
+        {
+          "output_name": "sum_sales",
+          "function": "SUM",
+          "input": "[federated.syn5].[sales]"
+        }
+      ],
+      "calculated_expressions": [
+        {
+          "field": "[federated.syn5].[Product (group)]",
+          "caption": "Product (group)",
+          "calc_class": "categorical-bin",
+          "formula": null,
+          "translator": "categorical-bin",
+          "status": "translated",
+          "sql": "CASE WHEN \"orders_csv\".\"product\" IN ('Widget A', 'Widget B') THEN 'Widgets' WHEN \"orders_csv\".\"product\" IN ('Gadget') THEN 'Gadgets' ELSE \"orders_csv\".\"product\" END",
+          "is_aggregate": false,
+          "parameters": [],
+          "references": [
+            "[federated.syn5].[product]"
+          ],
+          "notes": [
+            "Group members are matched exactly (case- and whitespace-sensitive, no normalization); values in no group keep their own value, NULL stays NULL.",
+            "Tableau collation on Product: {'flag': '0', 'name': 'LEN_RGB'}; its case/whitespace semantics are not documented in the TWB schema, so exact matching is unverified against Tableau."
+          ],
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/column[1]",
+            "line": 97
+          }
+        }
+      ],
+      "joins": [
+        {
+          "join_id": "rel:orders_csv->regions_csv:left",
+          "kind": "relationship_left_join",
+          "left_table": "orders_csv",
+          "right_table": "regions_csv",
+          "on_sql": "\"orders_csv\".\"region\" = \"regions_csv\".\"Region\"",
+          "tableau_join_type": null,
+          "applied": "always",
+          "for_filters": [],
+          "declared_cardinality": {
+            "left": {
+              "object-id": "orders.csv_AAA111"
+            },
+            "right": {
+              "object-id": "regions.csv_BBB222"
+            }
+          },
+          "validated": false,
+          "notes": [
+            "Tableau logical relationship: equality on the declared keys, compared exactly.",
+            "No cardinality / referential-integrity options are declared on the relationship; Tableau applies its defaults, so key uniqueness must be checked against the data.",
+            "LEFT JOIN keeps unmatched base rows (Tableau keeps unmatched measure values). Exact only if the related key is unique; otherwise base measures would be repeated."
+          ],
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/object-graph/relationships/relationship",
+            "line": 133
+          }
+        }
+      ],
+      "filters": [
+        {
+          "filter_id": "shared:federated.syn5:1",
+          "kind": "categorical",
+          "scope": "datasource",
+          "field_instance": "[federated.syn5].[none:segment:nk]",
+          "field_caption": "Segment",
+          "sql_expression": "\"orders_csv\".\"segment\"",
+          "predicate_sql": "(CAST($f_none_segment_nk_all AS BOOLEAN) OR ARRAY_CONTAINS(CAST($f_none_segment_nk_values AS TEXT[]), \"orders_csv\".\"segment\"))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "f_none_segment_nk_all",
+            "f_none_segment_nk_values"
+          ],
+          "default": {
+            "all": true,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": null,
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/shared-views/shared-view/filter[1]",
+            "line": 145
+          }
+        },
+        {
+          "filter_id": "shared:federated.syn5:2",
+          "kind": "date_range",
+          "scope": "datasource",
+          "field_instance": "[federated.syn5].[tmn:order_date:qk]",
+          "field_caption": "MONTH(Order Date)",
+          "sql_expression": "CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE)",
+          "predicate_sql": "(CAST($f_tmn_order_date_qk_all AS BOOLEAN) OR (NOT CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) IS NULL AND ((CAST($f_tmn_order_date_qk_min AS DATE) IS NULL OR CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) >= CAST($f_tmn_order_date_qk_min AS DATE)) AND (CAST($f_tmn_order_date_qk_max AS DATE) IS NULL OR CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) <= CAST($f_tmn_order_date_qk_max AS DATE)))))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "f_tmn_order_date_qk_all",
+            "f_tmn_order_date_qk_min",
+            "f_tmn_order_date_qk_max"
+          ],
+          "default": {
+            "all": false,
+            "min": "2024-01-01",
+            "max": "2024-03-01"
+          },
+          "include_nulls": false,
+          "action_source_worksheet": null,
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/shared-views/shared-view/filter[2]",
+            "line": 148
+          }
+        },
+        {
+          "filter_id": "shared:federated.syn5:3",
+          "kind": "categorical",
+          "scope": "datasource",
+          "field_instance": "[federated.syn5].[none:Zone:nk]",
+          "field_caption": "Zone",
+          "sql_expression": "\"regions_csv\".\"Zone\"",
+          "predicate_sql": "(CAST($f_none_zone_nk_all AS BOOLEAN) OR ARRAY_CONTAINS(CAST($f_none_zone_nk_values AS TEXT[]), \"regions_csv\".\"Zone\"))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "f_none_zone_nk_all",
+            "f_none_zone_nk_values"
+          ],
+          "default": {
+            "all": true,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": null,
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/shared-views/shared-view/filter[3]",
+            "line": 152
+          }
+        },
+        {
+          "filter_id": "shared:federated.syn5:4",
+          "kind": "categorical",
+          "scope": "datasource",
+          "field_instance": "[federated.syn5].[Product (group)]",
+          "field_caption": "Product (group)",
+          "sql_expression": "(CASE WHEN \"orders_csv\".\"product\" IN ('Widget A', 'Widget B') THEN 'Widgets' WHEN \"orders_csv\".\"product\" IN ('Gadget') THEN 'Gadgets' ELSE \"orders_csv\".\"product\" END)",
+          "predicate_sql": "(CAST($f_product_group_all AS BOOLEAN) OR ARRAY_CONTAINS(CAST($f_product_group_values AS TEXT[]), (CASE WHEN \"orders_csv\".\"product\" IN ('Widget A', 'Widget B') THEN 'Widgets' WHEN \"orders_csv\".\"product\" IN ('Gadget') THEN 'Gadgets' ELSE \"orders_csv\".\"product\" END)))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "f_product_group_all",
+            "f_product_group_values"
+          ],
+          "default": {
+            "all": true,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": null,
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/shared-views/shared-view/filter[4]",
+            "line": 155
+          }
+        }
+      ],
+      "runtime_parameters": [
+        "f_none_segment_nk_all",
+        "f_none_segment_nk_values",
+        "f_tmn_order_date_qk_all",
+        "f_tmn_order_date_qk_min",
+        "f_tmn_order_date_qk_max",
+        "f_none_zone_nk_all",
+        "f_none_zone_nk_values",
+        "f_product_group_all",
+        "f_product_group_values"
+      ],
+      "sort": [
+        {
+          "output_name": "none_zone",
+          "direction": "ASC",
+          "origin": "default-ascending",
+          "source": null
+        }
+      ],
+      "measure_names": [],
+      "client_side": [],
+      "output_schema": [
+        {
+          "name": "none_zone",
+          "role": "dimension",
+          "sql_type": "VARCHAR",
+          "caption": "Zone",
+          "field_instance": "[federated.syn5].[none:Zone:nk]",
+          "hidden": false,
+          "semantic_role": null
+        },
+        {
+          "name": "sum_sales",
+          "role": "measure",
+          "sql_type": "DOUBLE",
+          "caption": "SUM(Sales)",
+          "field_instance": "[federated.syn5].[sum:sales:qk]",
+          "hidden": false,
+          "semantic_role": null
+        }
+      ],
+      "sql_id": "sql_11111111-0000-0000-0000-000000000004",
+      "dialect": "duckdb",
+      "source_refs": {
+        "worksheet": {
+          "xpath": "/workbook/worksheets/worksheet[4]",
+          "line": 228
+        },
+        "rows": {
+          "xpath": "/workbook/worksheets/worksheet[4]",
+          "line": 228
+        },
+        "cols": {
+          "xpath": "/workbook/worksheets/worksheet[4]",
+          "line": 228
+        },
+        "pane:0": {
+          "xpath": "/workbook/worksheets/worksheet[4]/table/panes/pane",
+          "line": 235
+        },
+        "calc:[federated.syn5].[Product (group)]": {
+          "xpath": "/workbook/datasources/datasource[2]/column[1]",
+          "line": 97
+        },
+        "filter:shared:federated.syn5:1": {
+          "xpath": "/workbook/shared-views/shared-view/filter[1]",
+          "line": 145
+        },
+        "filter:shared:federated.syn5:2": {
+          "xpath": "/workbook/shared-views/shared-view/filter[2]",
+          "line": 148
+        },
+        "filter:shared:federated.syn5:3": {
+          "xpath": "/workbook/shared-views/shared-view/filter[3]",
+          "line": 152
+        },
+        "filter:shared:federated.syn5:4": {
+          "xpath": "/workbook/shared-views/shared-view/filter[4]",
+          "line": 155
+        },
+        "table:orders_csv": {
+          "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[1]",
+          "line": 22
+        },
+        "table:regions_csv": {
+          "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[2]",
+          "line": 33
+        },
+        "join:rel:orders_csv->regions_csv:left": {
+          "xpath": "/workbook/datasources/datasource[2]/object-graph/relationships/relationship",
+          "line": 133
+        }
+      },
+      "validation": {
+        "metadata_extracted": true,
+        "sql_generated": true,
+        "sql_syntax_validated": true,
+        "sql_schema_bound": true,
+        "sql_execution_validated": false,
+        "execution_data": null,
+        "results_validated_against_tableau": false,
+        "highest_level": "sql_schema_bound",
+        "status": "blocked_missing_data",
+        "blockers": [
+          "source data not supplied: ['orders.csv', 'regions.csv']",
+          "no Tableau output (rendered values or extract) is available to compare results against"
+        ],
+        "details": {
+          "schema_bind": {
+            "columns": [
+              [
+                "none_zone",
+                "VARCHAR"
+              ],
+              [
+                "sum_sales",
+                "DOUBLE"
+              ]
+            ],
+            "rows_on_empty_tables": 0
+          }
+        }
+      },
+      "warnings": [
+        "DEFAULT_SORT_ASSUMED",
+        "RELATIONSHIP_JOIN_UNVERIFIED"
+      ],
+      "unsupported": []
+    },
+    {
+      "query_id": "q_11111111-0000-0000-0000-000000000005",
+      "worksheet_id": "11111111-0000-0000-0000-000000000005",
+      "worksheet_name": "ByGroup",
+      "datasource_id": "federated.syn5",
+      "datasource_caption": "sales+",
+      "source_tables": [
+        {
+          "object_id": "orders.csv_AAA111",
+          "tableau_name": "orders.csv",
+          "sql_name": "orders_csv",
+          "relation_type": "table",
+          "custom_sql": null,
+          "custom_sql_dialect": null,
+          "declared_location": "C:/synthetic/orders.csv",
+          "data_availability": "not_embedded",
+          "text_format": {
+            "character-set": "UTF-8",
+            "header": "yes",
+            "locale": "en_US",
+            "separator": ","
+          },
+          "columns": [
+            {
+              "name": "order_id",
+              "tableau_datatype": "integer",
+              "sql_type": "BIGINT",
+              "collation": {}
+            },
+            {
+              "name": "order_date",
+              "tableau_datatype": "date",
+              "sql_type": "DATE",
+              "collation": {}
+            },
+            {
+              "name": "region",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "segment",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "product",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "sales",
+              "tableau_datatype": "real",
+              "sql_type": "DOUBLE",
+              "collation": {}
+            },
+            {
+              "name": "quantity",
+              "tableau_datatype": "integer",
+              "sql_type": "BIGINT",
+              "collation": {}
+            }
+          ],
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[1]",
+            "line": 22
+          }
+        },
+        {
+          "object_id": "regions.csv_BBB222",
+          "tableau_name": "regions.csv",
+          "sql_name": "regions_csv",
+          "relation_type": "table",
+          "custom_sql": null,
+          "custom_sql_dialect": null,
+          "declared_location": "C:/synthetic/regions.csv",
+          "data_availability": "not_embedded",
+          "text_format": {
+            "character-set": "UTF-8",
+            "header": "yes",
+            "locale": "en_US",
+            "separator": ","
+          },
+          "columns": [
+            {
+              "name": "Region",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            },
+            {
+              "name": "Zone",
+              "tableau_datatype": "string",
+              "sql_type": "VARCHAR",
+              "collation": {
+                "flag": "0",
+                "name": "LEN_RGB"
+              }
+            }
+          ],
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[2]",
+            "line": 33
+          }
+        }
+      ],
+      "base_table": "orders_csv",
+      "required_columns": [
+        "orders_csv.order_date",
+        "orders_csv.product",
+        "orders_csv.region",
+        "orders_csv.segment",
+        "regions_csv.Region",
+        "regions_csv.Zone"
+      ],
+      "field_dependencies": [
+        {
+          "key": "[federated.syn5].[Product (group)]",
+          "caption": "Product (group)",
+          "kind": "group",
+          "table_object_id": null,
+          "column": null,
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.syn5].[product]",
+          "caption": "Product",
+          "kind": "physical",
+          "table_object_id": "orders.csv_AAA111",
+          "column": "product",
+          "datatype": "string",
+          "via": [
+            "[federated.syn5].[Product (group)]"
+          ]
+        },
+        {
+          "key": "[federated.syn5].[orders.csv_AAA111]",
+          "caption": "orders.csv",
+          "kind": "table_count",
+          "table_object_id": "orders.csv_AAA111",
+          "column": null,
+          "datatype": "integer",
+          "via": []
+        },
+        {
+          "key": "[federated.syn5].[segment]",
+          "caption": "Segment",
+          "kind": "physical",
+          "table_object_id": "orders.csv_AAA111",
+          "column": "segment",
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.syn5].[order_date]",
+          "caption": "Order Date",
+          "kind": "physical",
+          "table_object_id": "orders.csv_AAA111",
+          "column": "order_date",
+          "datatype": "date",
+          "via": []
+        },
+        {
+          "key": "[federated.syn5].[Zone]",
+          "caption": "Zone",
+          "kind": "physical",
+          "table_object_id": "regions.csv_BBB222",
+          "column": "Zone",
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.syn5].[region]",
+          "caption": "Region",
+          "kind": "physical",
+          "table_object_id": "orders.csv_AAA111",
+          "column": "region",
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.syn5].[Region]",
+          "caption": "Region",
+          "kind": "physical",
+          "table_object_id": "regions.csv_BBB222",
+          "column": "Region",
+          "datatype": "string",
+          "via": []
+        }
+      ],
+      "dimensions": [
+        {
+          "output_name": "product_group",
+          "caption": "Product (group)",
+          "field_instance": "[federated.syn5].[Product (group)]",
+          "base_field": "[federated.syn5].[Product (group)]",
+          "derivation": null,
+          "role_type": null,
+          "sql": "(CASE WHEN \"orders_csv\".\"product\" IN ('Widget A', 'Widget B') THEN 'Widgets' WHEN \"orders_csv\".\"product\" IN ('Gadget') THEN 'Gadgets' ELSE \"orders_csv\".\"product\" END)",
+          "used_in": [
+            "rows"
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "output_name": "cnt_orders_csv_aaa111",
+          "caption": "CNT(orders.csv)",
+          "field_instance": "[federated.syn5].[__tableau_internal_object_id__].[cnt:orders.csv_AAA111:qk]",
+          "base_field": "[federated.syn5].[orders.csv_AAA111]",
+          "aggregation": "COUNT_ROWS",
+          "sql": "COUNT(*)",
+          "hidden": false,
+          "used_in": [
+            "cols"
+          ]
+        }
+      ],
+      "aggregations": [
+        {
+          "output_name": "cnt_orders_csv_aaa111",
+          "function": "COUNT_ROWS",
+          "input": "*"
+        }
+      ],
+      "calculated_expressions": [
+        {
+          "field": "[federated.syn5].[Product (group)]",
+          "caption": "Product (group)",
+          "calc_class": "categorical-bin",
+          "formula": null,
+          "translator": "categorical-bin",
+          "status": "translated",
+          "sql": "CASE WHEN \"orders_csv\".\"product\" IN ('Widget A', 'Widget B') THEN 'Widgets' WHEN \"orders_csv\".\"product\" IN ('Gadget') THEN 'Gadgets' ELSE \"orders_csv\".\"product\" END",
+          "is_aggregate": false,
+          "parameters": [],
+          "references": [
+            "[federated.syn5].[product]"
+          ],
+          "notes": [
+            "Group members are matched exactly (case- and whitespace-sensitive, no normalization); values in no group keep their own value, NULL stays NULL.",
+            "Tableau collation on Product: {'flag': '0', 'name': 'LEN_RGB'}; its case/whitespace semantics are not documented in the TWB schema, so exact matching is unverified against Tableau."
+          ],
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/column[1]",
+            "line": 97
+          }
+        }
+      ],
+      "joins": [
+        {
+          "join_id": "rel:orders_csv->regions_csv:semi",
+          "kind": "relationship_semi_join",
+          "left_table": "orders_csv",
+          "right_table": "regions_csv",
+          "on_sql": "\"orders_csv\".\"region\" = \"regions_csv\".\"Region\"",
+          "tableau_join_type": null,
+          "applied": "when_filter_active",
+          "for_filters": [
+            "shared:federated.syn5:3"
+          ],
+          "declared_cardinality": {
+            "left": {
+              "object-id": "orders.csv_AAA111"
+            },
+            "right": {
+              "object-id": "regions.csv_BBB222"
+            }
+          },
+          "validated": false,
+          "notes": [
+            "Tableau logical relationship: equality on the declared keys, compared exactly.",
+            "No cardinality / referential-integrity options are declared on the relationship; Tableau applies its defaults, so key uniqueness must be checked against the data.",
+            "Semi-join (IN subquery): filters base rows by the related table without multiplying them."
+          ],
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/object-graph/relationships/relationship",
+            "line": 133
+          }
+        }
+      ],
+      "filters": [
+        {
+          "filter_id": "shared:federated.syn5:1",
+          "kind": "categorical",
+          "scope": "datasource",
+          "field_instance": "[federated.syn5].[none:segment:nk]",
+          "field_caption": "Segment",
+          "sql_expression": "\"orders_csv\".\"segment\"",
+          "predicate_sql": "(CAST($f_none_segment_nk_all AS BOOLEAN) OR ARRAY_CONTAINS(CAST($f_none_segment_nk_values AS TEXT[]), \"orders_csv\".\"segment\"))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "f_none_segment_nk_all",
+            "f_none_segment_nk_values"
+          ],
+          "default": {
+            "all": true,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": null,
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/shared-views/shared-view/filter[1]",
+            "line": 145
+          }
+        },
+        {
+          "filter_id": "shared:federated.syn5:2",
+          "kind": "date_range",
+          "scope": "datasource",
+          "field_instance": "[federated.syn5].[tmn:order_date:qk]",
+          "field_caption": "MONTH(Order Date)",
+          "sql_expression": "CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE)",
+          "predicate_sql": "(CAST($f_tmn_order_date_qk_all AS BOOLEAN) OR (NOT CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) IS NULL AND ((CAST($f_tmn_order_date_qk_min AS DATE) IS NULL OR CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) >= CAST($f_tmn_order_date_qk_min AS DATE)) AND (CAST($f_tmn_order_date_qk_max AS DATE) IS NULL OR CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) <= CAST($f_tmn_order_date_qk_max AS DATE)))))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "f_tmn_order_date_qk_all",
+            "f_tmn_order_date_qk_min",
+            "f_tmn_order_date_qk_max"
+          ],
+          "default": {
+            "all": false,
+            "min": "2024-01-01",
+            "max": "2024-03-01"
+          },
+          "include_nulls": false,
+          "action_source_worksheet": null,
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/shared-views/shared-view/filter[2]",
+            "line": 148
+          }
+        },
+        {
+          "filter_id": "shared:federated.syn5:3",
+          "kind": "categorical",
+          "scope": "datasource",
+          "field_instance": "[federated.syn5].[none:Zone:nk]",
+          "field_caption": "Zone",
+          "sql_expression": "\"regions_csv\".\"Zone\"",
+          "predicate_sql": "(CAST($f_none_zone_nk_all AS BOOLEAN) OR \"orders_csv\".\"region\" IN (SELECT \"regions_csv\".\"Region\" FROM \"regions_csv\" WHERE ARRAY_CONTAINS(CAST($f_none_zone_nk_values AS TEXT[]), \"regions_csv\".\"Zone\")))",
+          "via_relationship": "rel:orders_csv->regions_csv:semi",
+          "runtime_parameters": [
+            "f_none_zone_nk_all",
+            "f_none_zone_nk_values"
+          ],
+          "default": {
+            "all": true,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": null,
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/shared-views/shared-view/filter[3]",
+            "line": 152
+          }
+        },
+        {
+          "filter_id": "shared:federated.syn5:4",
+          "kind": "categorical",
+          "scope": "datasource",
+          "field_instance": "[federated.syn5].[Product (group)]",
+          "field_caption": "Product (group)",
+          "sql_expression": "(CASE WHEN \"orders_csv\".\"product\" IN ('Widget A', 'Widget B') THEN 'Widgets' WHEN \"orders_csv\".\"product\" IN ('Gadget') THEN 'Gadgets' ELSE \"orders_csv\".\"product\" END)",
+          "predicate_sql": "(CAST($f_product_group_all AS BOOLEAN) OR ARRAY_CONTAINS(CAST($f_product_group_values AS TEXT[]), (CASE WHEN \"orders_csv\".\"product\" IN ('Widget A', 'Widget B') THEN 'Widgets' WHEN \"orders_csv\".\"product\" IN ('Gadget') THEN 'Gadgets' ELSE \"orders_csv\".\"product\" END)))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "f_product_group_all",
+            "f_product_group_values"
+          ],
+          "default": {
+            "all": true,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": null,
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/shared-views/shared-view/filter[4]",
+            "line": 155
+          }
+        },
+        {
+          "filter_id": "[ActionRegion_1]",
+          "kind": "action",
+          "scope": "action",
+          "field_instance": "[region]",
+          "field_caption": "Region",
+          "sql_expression": "\"orders_csv\".\"region\"",
+          "predicate_sql": "(NOT CAST($a_actionregion_1_active AS BOOLEAN) OR ARRAY_CONTAINS(CAST($a_actionregion_1_values AS TEXT[]), \"orders_csv\".\"region\"))",
+          "via_relationship": null,
+          "runtime_parameters": [
+            "a_actionregion_1_active",
+            "a_actionregion_1_values"
+          ],
+          "default": {
+            "active": false,
+            "values": []
+          },
+          "include_nulls": null,
+          "action_source_worksheet": "ByRegion",
+          "status": "compiled",
+          "reason": null,
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[5]/table/view/filter",
+            "line": 245
+          }
+        }
+      ],
+      "runtime_parameters": [
+        "f_none_segment_nk_all",
+        "f_none_segment_nk_values",
+        "f_tmn_order_date_qk_all",
+        "f_tmn_order_date_qk_min",
+        "f_tmn_order_date_qk_max",
+        "f_none_zone_nk_all",
+        "f_none_zone_nk_values",
+        "f_product_group_all",
+        "f_product_group_values",
+        "a_actionregion_1_active",
+        "a_actionregion_1_values"
+      ],
+      "sort": [
+        {
+          "output_name": "product_group",
+          "direction": "ASC",
+          "origin": "default-ascending",
+          "source": null
+        }
+      ],
+      "measure_names": [],
+      "client_side": [],
+      "output_schema": [
+        {
+          "name": "product_group",
+          "role": "dimension",
+          "sql_type": "VARCHAR",
+          "caption": "Product (group)",
+          "field_instance": "[federated.syn5].[Product (group)]",
+          "hidden": false,
+          "semantic_role": null
+        },
+        {
+          "name": "cnt_orders_csv_aaa111",
+          "role": "measure",
+          "sql_type": "BIGINT",
+          "caption": "CNT(orders.csv)",
+          "field_instance": "[federated.syn5].[__tableau_internal_object_id__].[cnt:orders.csv_AAA111:qk]",
+          "hidden": false,
+          "semantic_role": null
+        }
+      ],
+      "sql_id": "sql_11111111-0000-0000-0000-000000000005",
+      "dialect": "duckdb",
+      "source_refs": {
+        "worksheet": {
+          "xpath": "/workbook/worksheets/worksheet[5]",
+          "line": 241
+        },
+        "rows": {
+          "xpath": "/workbook/worksheets/worksheet[5]",
+          "line": 241
+        },
+        "cols": {
+          "xpath": "/workbook/worksheets/worksheet[5]",
+          "line": 241
+        },
+        "pane:0": {
+          "xpath": "/workbook/worksheets/worksheet[5]/table/panes/pane",
+          "line": 251
+        },
+        "calc:[federated.syn5].[Product (group)]": {
+          "xpath": "/workbook/datasources/datasource[2]/column[1]",
+          "line": 97
+        },
+        "filter:shared:federated.syn5:1": {
+          "xpath": "/workbook/shared-views/shared-view/filter[1]",
+          "line": 145
+        },
+        "filter:shared:federated.syn5:2": {
+          "xpath": "/workbook/shared-views/shared-view/filter[2]",
+          "line": 148
+        },
+        "filter:shared:federated.syn5:3": {
+          "xpath": "/workbook/shared-views/shared-view/filter[3]",
+          "line": 152
+        },
+        "filter:shared:federated.syn5:4": {
+          "xpath": "/workbook/shared-views/shared-view/filter[4]",
+          "line": 155
+        },
+        "filter:[ActionRegion_1]": {
+          "xpath": "/workbook/worksheets/worksheet[5]/table/view/filter",
+          "line": 245
+        },
+        "table:orders_csv": {
+          "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[1]",
+          "line": 22
+        },
+        "table:regions_csv": {
+          "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[2]",
+          "line": 33
+        },
+        "join:rel:orders_csv->regions_csv:semi": {
+          "xpath": "/workbook/datasources/datasource[2]/object-graph/relationships/relationship",
+          "line": 133
+        }
+      },
+      "validation": {
+        "metadata_extracted": true,
+        "sql_generated": true,
+        "sql_syntax_validated": true,
+        "sql_schema_bound": true,
+        "sql_execution_validated": false,
+        "execution_data": null,
+        "results_validated_against_tableau": false,
+        "highest_level": "sql_schema_bound",
+        "status": "blocked_missing_data",
+        "blockers": [
+          "source data not supplied: ['orders.csv', 'regions.csv']",
+          "no Tableau output (rendered values or extract) is available to compare results against"
+        ],
+        "details": {
+          "schema_bind": {
+            "columns": [
+              [
+                "product_group",
+                "VARCHAR"
+              ],
+              [
+                "cnt_orders_csv_aaa111",
+                "BIGINT"
+              ]
+            ],
+            "rows_on_empty_tables": 0
+          }
+        }
+      },
+      "warnings": [
+        "DEFAULT_SORT_ASSUMED",
+        "RELATIONSHIP_FILTER_UNVERIFIED"
+      ],
+      "unsupported": []
+    },
+    {
+      "query_id": "q_11111111-0000-0000-0000-000000000006",
+      "worksheet_id": "11111111-0000-0000-0000-000000000006",
+      "worksheet_name": "Ranked",
+      "datasource_id": "federated.syn5",
+      "datasource_caption": "sales+",
+      "source_tables": [],
+      "base_table": null,
+      "required_columns": [
+        "orders_csv.region"
+      ],
+      "field_dependencies": [
+        {
+          "key": "[federated.syn5].[region]",
+          "caption": "Region",
+          "kind": "physical",
+          "table_object_id": "orders.csv_AAA111",
+          "column": "region",
+          "datatype": "string",
+          "via": []
+        },
+        {
+          "key": "[federated.syn5].[Calculation_rank]",
+          "caption": "Sales Rank",
+          "kind": "calculation",
+          "table_object_id": null,
+          "column": null,
+          "datatype": "integer",
+          "via": []
+        }
+      ],
+      "dimensions": [
+        {
+          "output_name": "none_region",
+          "caption": "Region",
+          "field_instance": "[federated.syn5].[none:region:nk]",
+          "base_field": "[federated.syn5].[region]",
+          "derivation": "None",
+          "role_type": "nominal",
+          "sql": "\"orders_csv\".\"region\"",
+          "used_in": [
+            "rows"
+          ]
+        }
+      ],
+      "measures": [],
+      "aggregations": [],
+      "calculated_expressions": [
+        {
+          "field": "[federated.syn5].[Calculation_rank]",
+          "caption": "Sales Rank",
+          "calc_class": "tableau",
+          "formula": "RANK(SUM([sales]))",
+          "translator": "tableau",
+          "status": "unsupported",
+          "sql": null,
+          "is_aggregate": false,
+          "parameters": [],
+          "references": [],
+          "notes": [],
+          "reason": "table calculation RANK() depends on Tableau partitioning/addressing",
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/column[3]",
+            "line": 111
+          }
+        }
+      ],
+      "joins": [],
+      "filters": [],
+      "runtime_parameters": [],
+      "sort": [],
+      "measure_names": [],
+      "client_side": [],
+      "output_schema": [
+        {
+          "name": "none_region",
+          "role": "dimension",
+          "sql_type": null,
+          "caption": "Region",
+          "field_instance": "[federated.syn5].[none:region:nk]",
+          "hidden": false,
+          "semantic_role": null
+        }
+      ],
+      "sql_id": null,
+      "dialect": "duckdb",
+      "source_refs": {
+        "worksheet": {
+          "xpath": "/workbook/worksheets/worksheet[6]",
+          "line": 257
+        },
+        "rows": {
+          "xpath": "/workbook/worksheets/worksheet[6]",
+          "line": 257
+        },
+        "cols": {
+          "xpath": "/workbook/worksheets/worksheet[6]",
+          "line": 257
+        },
+        "pane:0": {
+          "xpath": "/workbook/worksheets/worksheet[6]/table/panes/pane",
+          "line": 264
+        },
+        "calc:[federated.syn5].[Calculation_rank]": {
+          "xpath": "/workbook/datasources/datasource[2]/column[3]",
+          "line": 111
+        }
+      },
+      "validation": {
+        "metadata_extracted": true,
+        "sql_generated": false,
+        "sql_syntax_validated": false,
+        "sql_schema_bound": false,
+        "sql_execution_validated": false,
+        "execution_data": null,
+        "results_validated_against_tableau": false,
+        "highest_level": "metadata_extracted",
+        "status": "unsupported",
+        "blockers": [
+          "unsupported: calculation 'Sales Rank' cannot be translated: table calculation RANK() depends on Tableau partitioning/addressing"
+        ],
+        "details": {}
+      },
+      "warnings": [],
+      "unsupported": [
+        "calculation 'Sales Rank' cannot be translated: table calculation RANK() depends on Tableau partitioning/addressing"
+      ]
+    }
+  ]
+}

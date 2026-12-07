@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<!-- SYNTHETIC TEST FIXTURE (hand-written, NOT a Tableau export, contains no data).
+     Purpose: deliberately broken / unusual layout so every Phase 2 diagnostic
+     fires: tiled siblings overlapping, a child outside its parent, a flow
+     container with gaps, a zone missing its width, an unknown zone kind, a
+     hidden zone, a non-numeric style value, a near-adjacent gap and a phone
+     device layout. -->
+<workbook version='18.1' source-build='synthetic' source-platform='test' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <datasources>
+    <datasource caption='d' inline='true' name='federated.syn3'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='db' name='postgres.syn3'>
+            <connection class='postgres' dbname='synthetic' server='example.invalid'/>
+          </named-connection>
+        </named-connections>
+        <relation connection='postgres.syn3' name='t' table='[public].[t]' type='table'/>
+      </connection>
+      <column caption='A' datatype='string' name='[a]' role='dimension' type='nominal'/>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='S1'>
+      <table>
+        <view><datasources><datasource caption='d' name='federated.syn3'/></datasources></view>
+        <panes><pane><mark class='Text'/></pane></panes>
+        <rows>[federated.syn3].[none:a:nk]</rows><cols/>
+      </table>
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard name='Broken'>
+      <size maxheight='500' maxwidth='1000' minheight='500' minwidth='1000' sizing-mode='fixed'/>
+      <zones>
+        <zone h='50000' id='1' param='vert' type-v2='layout-flow' w='50000' x='0' y='0'>
+          <zone h='30000' id='2' name='S1' w='50000' x='0' y='0'/>
+          <zone h='30000' id='3' type-v2='text' w='50000' x='0' y='20000'>
+            <formatted-text><run>overlaps zone 2</run></formatted-text>
+          </zone>
+        </zone>
+        <zone h='40000' id='4' param='horz' type-v2='layout-flow' w='40000' x='55000' y='0'>
+          <zone h='40000' id='5' type-v2='empty' w='10000' x='55000' y='0'/>
+          <zone h='40000' id='6' type-v2='empty' w='10000' x='70000' y='0' hidden='true'/>
+          <zone h='45000' id='7' type-v2='empty' w='10000' x='80000' y='0'/>
+        </zone>
+        <zone h='10000' id='8' type-v2='text' x='0' y='60000'>
+          <formatted-text><run>no width</run></formatted-text>
+        </zone>
+        <zone h='10000' id='9' type-v2='mystery-widget' w='10000' x='0' y='50600'>
+          <zone-style><format attr='padding' value='wide'/></zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='700' minheight='700' sizing-mode='vscroll'/>
+          <zones/>
+        </devicelayout>
+      </devicelayouts>
+    </dashboard>
+  </dashboards>
+</workbook>

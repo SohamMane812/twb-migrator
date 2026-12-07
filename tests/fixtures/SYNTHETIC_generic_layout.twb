@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<!-- SYNTHETIC TEST FIXTURE: hand-written to exercise generic zone/action handling.
+     It is NOT a real Tableau export and contains no real data. -->
+<workbook version='18.1' source-build='synthetic' source-platform='test' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <datasources>
+    <datasource name='Parameters' hasconnection='false' inline='true'>
+      <column caption='Top N' datatype='integer' name='[Parameter 1]' param-domain-type='range' role='measure' type='quantitative' value='10'>
+        <calculation class='tableau' formula='10'/>
+        <range granularity='1' max='50' min='1'/>
+      </column>
+    </datasource>
+    <datasource caption='sales' inline='true' name='federated.syn1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='db' name='postgres.abc'>
+            <connection class='postgres' dbname='synthetic' server='example.invalid'/>
+          </named-connection>
+        </named-connections>
+        <relation connection='postgres.abc' name='orders' table='[public].[orders]' type='table'/>
+      </connection>
+      <column caption='Region' datatype='string' name='[region]' role='dimension' type='nominal'/>
+      <column caption='Sales' datatype='real' name='[sales]' role='measure' type='quantitative'/>
+    </datasource>
+  </datasources>
+  <actions>
+    <action caption='Highlight 1' name='[ActionH]'>
+      <activation type='on-hover'/>
+      <source dashboard='Overview' type='sheet' worksheet='Bars'/>
+      <command command='tsc:brush'><param name='target' value='Overview'/></command>
+    </action>
+  </actions>
+  <worksheets>
+    <worksheet name='Bars'>
+      <table>
+        <view>
+          <datasources><datasource caption='sales' name='federated.syn1'/></datasources>
+          <aggregation value='true'/>
+          <reference-line axis-column='[federated.syn1].[sum:sales:qk]'/>
+        </view>
+        <panes><pane><mark class='Bar'/></pane></panes>
+        <rows>[federated.syn1].[none:region:nk]</rows>
+        <cols>[federated.syn1].[sum:sales:qk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name='Table'>
+      <table>
+        <view><datasources><datasource caption='sales' name='federated.syn1'/></datasources></view>
+        <panes><pane><mark class='Text'/></pane></panes>
+        <rows>([federated.syn1].[none:region:nk] / [federated.syn1].[none:region:nk])</rows>
+        <cols/>
+      </table>
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard name='Overview'>
+      <size maxheight='800' maxwidth='1000' minheight='800' minwidth='1000' sizing-mode='fixed'/>
+      <zones>
+        <zone h='100000' id='1' param='horz' type-v2='layout-flow' w='100000' x='0' y='0'>
+          <zone h='100000' id='2' param='vert' type-v2='layout-flow' w='50000' x='0' y='0'>
+            <zone h='50000' id='3' name='Bars' w='50000' x='0' y='0'/>
+            <zone h='25000' id='4' type-v2='color' name='Bars' param='[federated.syn1].[sum:sales:qk]' w='50000' x='0' y='50000'/>
+            <zone h='25000' id='5' type-v2='bitmap' w='50000' x='0' y='75000'/>
+          </zone>
+          <zone h='100000' id='6' type-v2='layout-basic' w='50000' x='50000' y='0'>
+            <zone h='50000' id='7' name='Table' w='50000' x='50000' y='0'/>
+            <zone h='25000' id='8' type-v2='paramctrl' mode='slider' param='[Parameters].[Parameter 1]' w='50000' x='50000' y='50000'/>
+            <zone h='25000' id='9' type-v2='mystery-widget' w='50000' x='50000' y='75000'/>
+          </zone>
+        </zone>
+        <zone h='10000' id='10' name='Ghost Sheet' w='10000' x='0' y='0'/>
+      </zones>
+    </dashboard>
+  </dashboards>
+</workbook>

@@ -1,0 +1,284 @@
+{
+  "schema_version": "0.2.0",
+  "source": {
+    "file": "British Airways Reviews.twb",
+    "sha256": "c42dc5e0e6eedeb3c6c83a49df18c6e17020e0cc49c7e8a5e519c5c288dd577d",
+    "bytes": 173236,
+    "tableau_version": "18.1",
+    "original_version": "18.1",
+    "source_build": "2024.3.0 (20243.24.1010.1014)",
+    "source_platform": "win"
+  },
+  "dashboards": [
+    {
+      "name": "Dashboard 1",
+      "canvas": {
+        "width": 1200,
+        "height": 700
+      },
+      "roots": [
+        {
+          "id": "1",
+          "type": "text",
+          "label": "British Airways Reviews",
+          "positioning": "floating",
+          "pixels_snapped": {
+            "x": 0.0,
+            "y": 0.0,
+            "w": 200.0,
+            "h": 100.0
+          },
+          "raw": {
+            "x": 0.0,
+            "y": 0.0,
+            "w": 16667.0,
+            "h": 14286.0
+          },
+          "source_xpath": "/workbook/dashboards/dashboard/zones/zone[1]",
+          "children": []
+        },
+        {
+          "id": "2",
+          "type": "visualization",
+          "label": "summary",
+          "positioning": "floating",
+          "pixels_snapped": {
+            "x": 200.0,
+            "y": 0.0,
+            "w": 999.0,
+            "h": 100.0
+          },
+          "raw": {
+            "x": 16667.0,
+            "y": 0.0,
+            "w": 83250.0,
+            "h": 14286.0
+          },
+          "source_xpath": "/workbook/dashboards/dashboard/zones/zone[2]",
+          "children": []
+        },
+        {
+          "id": "3",
+          "type": "visualization",
+          "label": "Month",
+          "positioning": "floating",
+          "pixels_snapped": {
+            "x": 220.0,
+            "y": 110.0,
+            "w": 444.0,
+            "h": 280.0
+          },
+          "raw": {
+            "x": 18333.0,
+            "y": 15714.0,
+            "w": 37000.0,
+            "h": 40000.0
+          },
+          "source_xpath": "/workbook/dashboards/dashboard/zones/zone[3]",
+          "children": []
+        },
+        {
+          "id": "4",
+          "type": "visualization",
+          "label": "Map",
+          "positioning": "floating",
+          "pixels_snapped": {
+            "x": 675.0,
+            "y": 110.0,
+            "w": 517.0,
+            "h": 280.0
+          },
+          "raw": {
+            "x": 56250.0,
+            "y": 15714.0,
+            "w": 43083.0,
+            "h": 40000.0
+          },
+          "source_xpath": "/workbook/dashboards/dashboard/zones/zone[4]",
+          "children": []
+        },
+        {
+          "id": "10",
+          "type": "container",
+          "label": null,
+          "positioning": "floating",
+          "pixels_snapped": {
+            "x": 0.0,
+            "y": 102.0,
+            "w": 200.0,
+            "h": 595.0
+          },
+          "raw": {
+            "x": 0.0,
+            "y": 14571.0,
+            "w": 16667.0,
+            "h": 85000.0
+          },
+          "source_xpath": "/workbook/dashboards/dashboard/zones/zone[5]",
+          "children": [
+            {
+              "id": "9",
+              "type": "parameter_control",
+              "label": "Pick a metric",
+              "positioning": "tiled",
+              "pixels_snapped": {
+                "x": 0.0,
+                "y": 102.0,
+                "w": 200.0,
+                "h": 133.0
+              },
+              "raw": {
+                "x": 0.0,
+                "y": 14571.0,
+                "w": 16667.0,
+                "h": 19047.0
+              },
+              "source_xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[1]",
+              "children": []
+            },
+            {
+              "id": "5",
+              "type": "filter_control",
+              "label": "Month-Trunc(Date)",
+              "positioning": "tiled",
+              "pixels_snapped": {
+                "x": 0.0,
+                "y": 235.0,
+                "w": 200.0,
+                "h": 73.0
+              },
+              "raw": {
+                "x": 0.0,
+                "y": 33618.0,
+                "w": 16667.0,
+                "h": 10429.0
+              },
+              "source_xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[2]",
+              "children": []
+            },
+            {
+              "id": "7",
+              "type": "filter_control",
+              "label": "Seat Type",
+              "positioning": "tiled",
+              "pixels_snapped": {
+                "x": 0.0,
+                "y": 308.0,
+                "w": 200.0,
+                "h": 134.0
+              },
+              "raw": {
+                "x": 0.0,
+                "y": 44047.0,
+                "w": 16667.0,
+                "h": 19047.0
+              },
+              "source_xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[3]",
+              "children": []
+            },
+            {
+              "id": "6",
+              "type": "filter_control",
+              "label": "Traveller Type",
+              "positioning": "tiled",
+              "pixels_snapped": {
+                "x": 0.0,
+                "y": 442.0,
+                "w": 200.0,
+                "h": 133.0
+              },
+              "raw": {
+                "x": 0.0,
+                "y": 63094.0,
+                "w": 16667.0,
+                "h": 19047.0
+              },
+              "source_xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[4]",
+              "children": []
+            },
+            {
+              "id": "8",
+              "type": "filter_control",
+              "label": "Aircraft (group)",
+              "positioning": "tiled",
+              "pixels_snapped": {
+                "x": 0.0,
+                "y": 575.0,
+                "w": 200.0,
+                "h": 61.0
+              },
+              "raw": {
+                "x": 0.0,
+                "y": 82141.0,
+                "w": 16667.0,
+                "h": 8714.0
+              },
+              "source_xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[5]",
+              "children": []
+            },
+            {
+              "id": "13",
+              "type": "filter_control",
+              "label": "Continent",
+              "positioning": "tiled",
+              "pixels_snapped": {
+                "x": 0.0,
+                "y": 636.0,
+                "w": 200.0,
+                "h": 61.0
+              },
+              "raw": {
+                "x": 0.0,
+                "y": 90855.0,
+                "w": 16667.0,
+                "h": 8716.0
+              },
+              "source_xpath": "/workbook/dashboards/dashboard/zones/zone[5]/zone[6]",
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "11",
+          "type": "visualization",
+          "label": "Aircraft",
+          "positioning": "floating",
+          "pixels_snapped": {
+            "x": 220.0,
+            "y": 395.0,
+            "w": 971.0,
+            "h": 300.0
+          },
+          "raw": {
+            "x": 18333.0,
+            "y": 56429.0,
+            "w": 80917.0,
+            "h": 42857.0
+          },
+          "source_xpath": "/workbook/dashboards/dashboard/zones/zone[6]",
+          "children": []
+        },
+        {
+          "id": "12",
+          "type": "spacer",
+          "label": null,
+          "positioning": "floating",
+          "pixels_snapped": {
+            "x": 200.0,
+            "y": 100.0,
+            "w": 3.0,
+            "h": 600.0
+          },
+          "raw": {
+            "x": 16667.0,
+            "y": 14286.0,
+            "w": 250.0,
+            "h": 85714.0
+          },
+          "source_xpath": "/workbook/dashboards/dashboard/zones/zone[7]",
+          "children": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+Dashboard 1  [1200x700px]  snapped pixels
+├─ #1   text               floating  British Airways Reviews  x=0     y=0     w=200   h=100  
+├─ #2   visualization      floating  summary                  x=200   y=0     w=999   h=100  
+├─ #3   visualization      floating  Month                    x=220   y=110   w=444   h=280  
+├─ #4   visualization      floating  Map                      x=675   y=110   w=517   h=280  
+├─ #10  container          floating                           x=0     y=102   w=200   h=595  
+│  ├─ #9   parameter_control  tiled     Pick a metric            x=0     y=102   w=200   h=133  
+│  ├─ #5   filter_control     tiled     Month-Trunc(Date)        x=0     y=235   w=200   h=73   
+│  ├─ #7   filter_control     tiled     Seat Type                x=0     y=308   w=200   h=134  
+│  ├─ #6   filter_control     tiled     Traveller Type           x=0     y=442   w=200   h=133  
+│  ├─ #8   filter_control     tiled     Aircraft (group)         x=0     y=575   w=200   h=61   
+│  └─ #13  filter_control     tiled     Continent                x=0     y=636   w=200   h=61   
+├─ #11  visualization      floating  Aircraft                 x=220   y=395   w=971   h=300  
+└─ #12  spacer             floating                           x=200   y=100   w=3     h=600  

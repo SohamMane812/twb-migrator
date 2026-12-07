@@ -1,0 +1,785 @@
+{
+  "schema_version": "0.3.0",
+  "source": {
+    "file": "SYNTHETIC_sales_semantics.twb",
+    "sha256": "31023591b03bb871afc99ed457051f1b416078e8d71f50fa1bb0c4bdd2151f5d",
+    "bytes": 17802,
+    "tableau_version": "18.1",
+    "original_version": null,
+    "source_build": "synthetic",
+    "source_platform": "test"
+  },
+  "dialect": "duckdb",
+  "parameters": [
+    {
+      "name": "a_actionregion_1_active",
+      "kind": "action_active",
+      "sql_type": "BOOLEAN",
+      "default": false,
+      "allowed_values": null,
+      "nullable": false,
+      "owner": "[ActionRegion_1]",
+      "description": "true while marks are selected on 'ByRegion'"
+    },
+    {
+      "name": "a_actionregion_1_values",
+      "kind": "action_values",
+      "sql_type": "VARCHAR[]",
+      "default": [],
+      "allowed_values": null,
+      "nullable": false,
+      "owner": "[ActionRegion_1]",
+      "description": "selected Region values from 'ByRegion'"
+    },
+    {
+      "name": "f_none_segment_nk_all",
+      "kind": "filter_all",
+      "sql_type": "BOOLEAN",
+      "default": true,
+      "allowed_values": null,
+      "nullable": false,
+      "owner": "shared:federated.syn5:1",
+      "description": "true = no restriction on Segment"
+    },
+    {
+      "name": "f_none_segment_nk_values",
+      "kind": "filter_values",
+      "sql_type": "VARCHAR[]",
+      "default": [],
+      "allowed_values": null,
+      "nullable": false,
+      "owner": "shared:federated.syn5:1",
+      "description": "selected Segment values (exact match)"
+    },
+    {
+      "name": "f_none_zone_nk_all",
+      "kind": "filter_all",
+      "sql_type": "BOOLEAN",
+      "default": true,
+      "allowed_values": null,
+      "nullable": false,
+      "owner": "shared:federated.syn5:3",
+      "description": "true = no restriction on Zone"
+    },
+    {
+      "name": "f_none_zone_nk_values",
+      "kind": "filter_values",
+      "sql_type": "VARCHAR[]",
+      "default": [],
+      "allowed_values": null,
+      "nullable": false,
+      "owner": "shared:federated.syn5:3",
+      "description": "selected Zone values (exact match)"
+    },
+    {
+      "name": "f_product_group_all",
+      "kind": "filter_all",
+      "sql_type": "BOOLEAN",
+      "default": true,
+      "allowed_values": null,
+      "nullable": false,
+      "owner": "shared:federated.syn5:4",
+      "description": "true = no restriction on Product (group)"
+    },
+    {
+      "name": "f_product_group_values",
+      "kind": "filter_values",
+      "sql_type": "VARCHAR[]",
+      "default": [],
+      "allowed_values": null,
+      "nullable": false,
+      "owner": "shared:federated.syn5:4",
+      "description": "selected Product (group) values (exact match)"
+    },
+    {
+      "name": "f_tmn_order_date_qk_all",
+      "kind": "filter_all",
+      "sql_type": "BOOLEAN",
+      "default": false,
+      "allowed_values": null,
+      "nullable": false,
+      "owner": "shared:federated.syn5:2",
+      "description": "true = no restriction on MONTH(Order Date)"
+    },
+    {
+      "name": "f_tmn_order_date_qk_max",
+      "kind": "range_max",
+      "sql_type": "DATE",
+      "default": "2024-03-01",
+      "allowed_values": null,
+      "nullable": true,
+      "owner": "shared:federated.syn5:2",
+      "description": "upper bound for MONTH(Order Date) (inclusive; null = open)"
+    },
+    {
+      "name": "f_tmn_order_date_qk_min",
+      "kind": "range_min",
+      "sql_type": "DATE",
+      "default": "2024-01-01",
+      "allowed_values": null,
+      "nullable": true,
+      "owner": "shared:federated.syn5:2",
+      "description": "lower bound for MONTH(Order Date) (inclusive; null = open)"
+    },
+    {
+      "name": "p_parameter_1",
+      "kind": "tableau_parameter",
+      "sql_type": "VARCHAR",
+      "default": "Sales",
+      "allowed_values": [
+        "Sales",
+        "Quantity"
+      ],
+      "nullable": false,
+      "owner": "[Parameters].[Parameter 1]",
+      "description": "Tableau parameter 'Measure pick' (list)"
+    }
+  ],
+  "queries": [
+    {
+      "sql_id": "sql_11111111-0000-0000-0000-000000000001",
+      "query_id": "q_11111111-0000-0000-0000-000000000001",
+      "dialect": "duckdb",
+      "sql": "SELECT\n  \"orders_csv\".\"region\" AS \"none_region\",\n  SUM(\"orders_csv\".\"sales\") AS \"sum_sales\"\nFROM \"orders_csv\"\nWHERE\n  (\n    CAST($f_none_segment_nk_all AS BOOLEAN)\n    OR ARRAY_CONTAINS(CAST($f_none_segment_nk_values AS TEXT[]), \"orders_csv\".\"segment\")\n  )\n  AND (\n    CAST($f_tmn_order_date_qk_all AS BOOLEAN)\n    OR (\n      NOT CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) IS NULL\n      AND (\n        (\n          CAST($f_tmn_order_date_qk_min AS DATE) IS NULL\n          OR CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) >= CAST($f_tmn_order_date_qk_min AS DATE)\n        )\n        AND (\n          CAST($f_tmn_order_date_qk_max AS DATE) IS NULL\n          OR CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) <= CAST($f_tmn_order_date_qk_max AS DATE)\n        )\n      )\n    )\n  )\n  AND (\n    CAST($f_none_zone_nk_all AS BOOLEAN)\n    OR \"orders_csv\".\"region\" IN (\n      SELECT\n        \"regions_csv\".\"Region\"\n      FROM \"regions_csv\"\n      WHERE\n        ARRAY_CONTAINS(CAST($f_none_zone_nk_values AS TEXT[]), \"regions_csv\".\"Zone\")\n    )\n  )\n  AND (\n    CAST($f_product_group_all AS BOOLEAN)\n    OR ARRAY_CONTAINS(\n      CAST($f_product_group_values AS TEXT[]),\n      (\n        CASE\n          WHEN \"orders_csv\".\"product\" IN ('Widget A', 'Widget B')\n          THEN 'Widgets'\n          WHEN \"orders_csv\".\"product\" IN ('Gadget')\n          THEN 'Gadgets'\n          ELSE \"orders_csv\".\"product\"\n        END\n      )\n    )\n  )\nGROUP BY\n  1\nORDER BY\n  \"sum_sales\" DESC,\n  \"none_region\" ASC",
+      "sql_sha256": "bd7536a49b9720badd7528273ad9b2f46d317821b5b51aefb05627b20f857d80",
+      "parameters": [
+        {
+          "name": "f_none_segment_nk_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": true,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.syn5:1",
+          "description": "true = no restriction on Segment"
+        },
+        {
+          "name": "f_none_segment_nk_values",
+          "kind": "filter_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.syn5:1",
+          "description": "selected Segment values (exact match)"
+        },
+        {
+          "name": "f_tmn_order_date_qk_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": false,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.syn5:2",
+          "description": "true = no restriction on MONTH(Order Date)"
+        },
+        {
+          "name": "f_tmn_order_date_qk_min",
+          "kind": "range_min",
+          "sql_type": "DATE",
+          "default": "2024-01-01",
+          "allowed_values": null,
+          "nullable": true,
+          "owner": "shared:federated.syn5:2",
+          "description": "lower bound for MONTH(Order Date) (inclusive; null = open)"
+        },
+        {
+          "name": "f_tmn_order_date_qk_max",
+          "kind": "range_max",
+          "sql_type": "DATE",
+          "default": "2024-03-01",
+          "allowed_values": null,
+          "nullable": true,
+          "owner": "shared:federated.syn5:2",
+          "description": "upper bound for MONTH(Order Date) (inclusive; null = open)"
+        },
+        {
+          "name": "f_none_zone_nk_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": true,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.syn5:3",
+          "description": "true = no restriction on Zone"
+        },
+        {
+          "name": "f_none_zone_nk_values",
+          "kind": "filter_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.syn5:3",
+          "description": "selected Zone values (exact match)"
+        },
+        {
+          "name": "f_product_group_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": true,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.syn5:4",
+          "description": "true = no restriction on Product (group)"
+        },
+        {
+          "name": "f_product_group_values",
+          "kind": "filter_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.syn5:4",
+          "description": "selected Product (group) values (exact match)"
+        }
+      ],
+      "default_bindings": {
+        "f_none_segment_nk_all": true,
+        "f_none_segment_nk_values": [],
+        "f_tmn_order_date_qk_all": false,
+        "f_tmn_order_date_qk_min": "2024-01-01",
+        "f_tmn_order_date_qk_max": "2024-03-01",
+        "f_none_zone_nk_all": true,
+        "f_none_zone_nk_values": [],
+        "f_product_group_all": true,
+        "f_product_group_values": []
+      },
+      "display_sql_with_defaults": "SELECT\n  \"orders_csv\".\"region\" AS \"none_region\",\n  SUM(\"orders_csv\".\"sales\") AS \"sum_sales\"\nFROM \"orders_csv\"\nWHERE\n  (\n    CAST(TRUE AS BOOLEAN)\n    OR ARRAY_CONTAINS(CAST([] AS TEXT[]), \"orders_csv\".\"segment\")\n  )\n  AND (\n    CAST(FALSE AS BOOLEAN)\n    OR (\n      NOT CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) IS NULL\n      AND (\n        (\n          CAST('2024-01-01' AS DATE) IS NULL\n          OR CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) >= CAST('2024-01-01' AS DATE)\n        )\n        AND (\n          CAST('2024-03-01' AS DATE) IS NULL\n          OR CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) <= CAST('2024-03-01' AS DATE)\n        )\n      )\n    )\n  )\n  AND (\n    CAST(TRUE AS BOOLEAN)\n    OR \"orders_csv\".\"region\" IN (\n      SELECT\n        \"regions_csv\".\"Region\"\n      FROM \"regions_csv\"\n      WHERE\n        ARRAY_CONTAINS(CAST([] AS TEXT[]), \"regions_csv\".\"Zone\")\n    )\n  )\n  AND (\n    CAST(TRUE AS BOOLEAN)\n    OR ARRAY_CONTAINS(\n      CAST([] AS TEXT[]),\n      (\n        CASE\n          WHEN \"orders_csv\".\"product\" IN ('Widget A', 'Widget B')\n          THEN 'Widgets'\n          WHEN \"orders_csv\".\"product\" IN ('Gadget')\n          THEN 'Gadgets'\n          ELSE \"orders_csv\".\"product\"\n        END\n      )\n    )\n  )\nGROUP BY\n  1\nORDER BY\n  \"sum_sales\" DESC,\n  \"none_region\" ASC"
+    },
+    {
+      "sql_id": "sql_11111111-0000-0000-0000-000000000002",
+      "query_id": "q_11111111-0000-0000-0000-000000000002",
+      "dialect": "duckdb",
+      "sql": "SELECT\n  CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) AS \"tmn_order_date\",\n  AVG(\n    (\n      CASE CAST($p_parameter_1 AS TEXT)\n        WHEN 'Sales'\n        THEN \"orders_csv\".\"sales\"\n        WHEN 'Quantity'\n        THEN \"orders_csv\".\"quantity\"\n      END\n    )\n  ) AS \"avg_calculation_picked\"\nFROM \"orders_csv\"\nWHERE\n  (\n    CAST($f_none_segment_nk_all AS BOOLEAN)\n    OR ARRAY_CONTAINS(CAST($f_none_segment_nk_values AS TEXT[]), \"orders_csv\".\"segment\")\n  )\n  AND (\n    CAST($f_tmn_order_date_qk_all AS BOOLEAN)\n    OR (\n      NOT CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) IS NULL\n      AND (\n        (\n          CAST($f_tmn_order_date_qk_min AS DATE) IS NULL\n          OR CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) >= CAST($f_tmn_order_date_qk_min AS DATE)\n        )\n        AND (\n          CAST($f_tmn_order_date_qk_max AS DATE) IS NULL\n          OR CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) <= CAST($f_tmn_order_date_qk_max AS DATE)\n        )\n      )\n    )\n  )\n  AND (\n    CAST($f_none_zone_nk_all AS BOOLEAN)\n    OR \"orders_csv\".\"region\" IN (\n      SELECT\n        \"regions_csv\".\"Region\"\n      FROM \"regions_csv\"\n      WHERE\n        ARRAY_CONTAINS(CAST($f_none_zone_nk_values AS TEXT[]), \"regions_csv\".\"Zone\")\n    )\n  )\n  AND (\n    CAST($f_product_group_all AS BOOLEAN)\n    OR ARRAY_CONTAINS(\n      CAST($f_product_group_values AS TEXT[]),\n      (\n        CASE\n          WHEN \"orders_csv\".\"product\" IN ('Widget A', 'Widget B')\n          THEN 'Widgets'\n          WHEN \"orders_csv\".\"product\" IN ('Gadget')\n          THEN 'Gadgets'\n          ELSE \"orders_csv\".\"product\"\n        END\n      )\n    )\n  )\n  AND (\n    NOT CAST($a_actionregion_1_active AS BOOLEAN)\n    OR ARRAY_CONTAINS(CAST($a_actionregion_1_values AS TEXT[]), \"orders_csv\".\"region\")\n  )\nGROUP BY\n  1\nORDER BY\n  \"tmn_order_date\" ASC",
+      "sql_sha256": "bd34386e7dc2a2c0b7f6578f9bb2a668962fe48fd525f66b1a607a02d3e405b0",
+      "parameters": [
+        {
+          "name": "p_parameter_1",
+          "kind": "tableau_parameter",
+          "sql_type": "VARCHAR",
+          "default": "Sales",
+          "allowed_values": [
+            "Sales",
+            "Quantity"
+          ],
+          "nullable": false,
+          "owner": "[Parameters].[Parameter 1]",
+          "description": "Tableau parameter 'Measure pick' (list)"
+        },
+        {
+          "name": "f_none_segment_nk_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": true,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.syn5:1",
+          "description": "true = no restriction on Segment"
+        },
+        {
+          "name": "f_none_segment_nk_values",
+          "kind": "filter_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.syn5:1",
+          "description": "selected Segment values (exact match)"
+        },
+        {
+          "name": "f_tmn_order_date_qk_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": false,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.syn5:2",
+          "description": "true = no restriction on MONTH(Order Date)"
+        },
+        {
+          "name": "f_tmn_order_date_qk_min",
+          "kind": "range_min",
+          "sql_type": "DATE",
+          "default": "2024-01-01",
+          "allowed_values": null,
+          "nullable": true,
+          "owner": "shared:federated.syn5:2",
+          "description": "lower bound for MONTH(Order Date) (inclusive; null = open)"
+        },
+        {
+          "name": "f_tmn_order_date_qk_max",
+          "kind": "range_max",
+          "sql_type": "DATE",
+          "default": "2024-03-01",
+          "allowed_values": null,
+          "nullable": true,
+          "owner": "shared:federated.syn5:2",
+          "description": "upper bound for MONTH(Order Date) (inclusive; null = open)"
+        },
+        {
+          "name": "f_none_zone_nk_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": true,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.syn5:3",
+          "description": "true = no restriction on Zone"
+        },
+        {
+          "name": "f_none_zone_nk_values",
+          "kind": "filter_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.syn5:3",
+          "description": "selected Zone values (exact match)"
+        },
+        {
+          "name": "f_product_group_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": true,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.syn5:4",
+          "description": "true = no restriction on Product (group)"
+        },
+        {
+          "name": "f_product_group_values",
+          "kind": "filter_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.syn5:4",
+          "description": "selected Product (group) values (exact match)"
+        },
+        {
+          "name": "a_actionregion_1_active",
+          "kind": "action_active",
+          "sql_type": "BOOLEAN",
+          "default": false,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "[ActionRegion_1]",
+          "description": "true while marks are selected on 'ByRegion'"
+        },
+        {
+          "name": "a_actionregion_1_values",
+          "kind": "action_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "[ActionRegion_1]",
+          "description": "selected Region values from 'ByRegion'"
+        }
+      ],
+      "default_bindings": {
+        "p_parameter_1": "Sales",
+        "f_none_segment_nk_all": true,
+        "f_none_segment_nk_values": [],
+        "f_tmn_order_date_qk_all": false,
+        "f_tmn_order_date_qk_min": "2024-01-01",
+        "f_tmn_order_date_qk_max": "2024-03-01",
+        "f_none_zone_nk_all": true,
+        "f_none_zone_nk_values": [],
+        "f_product_group_all": true,
+        "f_product_group_values": [],
+        "a_actionregion_1_active": false,
+        "a_actionregion_1_values": []
+      },
+      "display_sql_with_defaults": "SELECT\n  CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) AS \"tmn_order_date\",\n  AVG(\n    (\n      CASE CAST('Sales' AS TEXT)\n        WHEN 'Sales'\n        THEN \"orders_csv\".\"sales\"\n        WHEN 'Quantity'\n        THEN \"orders_csv\".\"quantity\"\n      END\n    )\n  ) AS \"avg_calculation_picked\"\nFROM \"orders_csv\"\nWHERE\n  (\n    CAST(TRUE AS BOOLEAN)\n    OR ARRAY_CONTAINS(CAST([] AS TEXT[]), \"orders_csv\".\"segment\")\n  )\n  AND (\n    CAST(FALSE AS BOOLEAN)\n    OR (\n      NOT CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) IS NULL\n      AND (\n        (\n          CAST('2024-01-01' AS DATE) IS NULL\n          OR CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) >= CAST('2024-01-01' AS DATE)\n        )\n        AND (\n          CAST('2024-03-01' AS DATE) IS NULL\n          OR CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) <= CAST('2024-03-01' AS DATE)\n        )\n      )\n    )\n  )\n  AND (\n    CAST(TRUE AS BOOLEAN)\n    OR \"orders_csv\".\"region\" IN (\n      SELECT\n        \"regions_csv\".\"Region\"\n      FROM \"regions_csv\"\n      WHERE\n        ARRAY_CONTAINS(CAST([] AS TEXT[]), \"regions_csv\".\"Zone\")\n    )\n  )\n  AND (\n    CAST(TRUE AS BOOLEAN)\n    OR ARRAY_CONTAINS(\n      CAST([] AS TEXT[]),\n      (\n        CASE\n          WHEN \"orders_csv\".\"product\" IN ('Widget A', 'Widget B')\n          THEN 'Widgets'\n          WHEN \"orders_csv\".\"product\" IN ('Gadget')\n          THEN 'Gadgets'\n          ELSE \"orders_csv\".\"product\"\n        END\n      )\n    )\n  )\n  AND (\n    NOT CAST(FALSE AS BOOLEAN)\n    OR ARRAY_CONTAINS(CAST([] AS TEXT[]), \"orders_csv\".\"region\")\n  )\nGROUP BY\n  1\nORDER BY\n  \"tmn_order_date\" ASC"
+    },
+    {
+      "sql_id": "sql_11111111-0000-0000-0000-000000000003",
+      "query_id": "q_11111111-0000-0000-0000-000000000003",
+      "dialect": "duckdb",
+      "sql": "SELECT\n  SUM(\"orders_csv\".\"sales\") AS \"sum_sales\",\n  COUNT(*) AS \"cnt_orders_csv_aaa111\",\n  AVG(\"orders_csv\".\"quantity\") AS \"avg_quantity\"\nFROM \"orders_csv\"\nWHERE\n  (\n    CAST($f_none_segment_nk_all AS BOOLEAN)\n    OR ARRAY_CONTAINS(CAST($f_none_segment_nk_values AS TEXT[]), \"orders_csv\".\"segment\")\n  )\n  AND (\n    CAST($f_tmn_order_date_qk_all AS BOOLEAN)\n    OR (\n      NOT CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) IS NULL\n      AND (\n        (\n          CAST($f_tmn_order_date_qk_min AS DATE) IS NULL\n          OR CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) >= CAST($f_tmn_order_date_qk_min AS DATE)\n        )\n        AND (\n          CAST($f_tmn_order_date_qk_max AS DATE) IS NULL\n          OR CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) <= CAST($f_tmn_order_date_qk_max AS DATE)\n        )\n      )\n    )\n  )\n  AND (\n    CAST($f_none_zone_nk_all AS BOOLEAN)\n    OR \"orders_csv\".\"region\" IN (\n      SELECT\n        \"regions_csv\".\"Region\"\n      FROM \"regions_csv\"\n      WHERE\n        ARRAY_CONTAINS(CAST($f_none_zone_nk_values AS TEXT[]), \"regions_csv\".\"Zone\")\n    )\n  )\n  AND (\n    CAST($f_product_group_all AS BOOLEAN)\n    OR ARRAY_CONTAINS(\n      CAST($f_product_group_values AS TEXT[]),\n      (\n        CASE\n          WHEN \"orders_csv\".\"product\" IN ('Widget A', 'Widget B')\n          THEN 'Widgets'\n          WHEN \"orders_csv\".\"product\" IN ('Gadget')\n          THEN 'Gadgets'\n          ELSE \"orders_csv\".\"product\"\n        END\n      )\n    )\n  )\n  AND (\n    NOT CAST($a_actionregion_1_active AS BOOLEAN)\n    OR ARRAY_CONTAINS(CAST($a_actionregion_1_values AS TEXT[]), \"orders_csv\".\"region\")\n  )",
+      "sql_sha256": "e908227aef0120f62e028713fa6716581cd0ddfc8768664d1c03b4b053075fee",
+      "parameters": [
+        {
+          "name": "f_none_segment_nk_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": true,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.syn5:1",
+          "description": "true = no restriction on Segment"
+        },
+        {
+          "name": "f_none_segment_nk_values",
+          "kind": "filter_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.syn5:1",
+          "description": "selected Segment values (exact match)"
+        },
+        {
+          "name": "f_tmn_order_date_qk_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": false,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.syn5:2",
+          "description": "true = no restriction on MONTH(Order Date)"
+        },
+        {
+          "name": "f_tmn_order_date_qk_min",
+          "kind": "range_min",
+          "sql_type": "DATE",
+          "default": "2024-01-01",
+          "allowed_values": null,
+          "nullable": true,
+          "owner": "shared:federated.syn5:2",
+          "description": "lower bound for MONTH(Order Date) (inclusive; null = open)"
+        },
+        {
+          "name": "f_tmn_order_date_qk_max",
+          "kind": "range_max",
+          "sql_type": "DATE",
+          "default": "2024-03-01",
+          "allowed_values": null,
+          "nullable": true,
+          "owner": "shared:federated.syn5:2",
+          "description": "upper bound for MONTH(Order Date) (inclusive; null = open)"
+        },
+        {
+          "name": "f_none_zone_nk_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": true,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.syn5:3",
+          "description": "true = no restriction on Zone"
+        },
+        {
+          "name": "f_none_zone_nk_values",
+          "kind": "filter_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.syn5:3",
+          "description": "selected Zone values (exact match)"
+        },
+        {
+          "name": "f_product_group_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": true,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.syn5:4",
+          "description": "true = no restriction on Product (group)"
+        },
+        {
+          "name": "f_product_group_values",
+          "kind": "filter_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.syn5:4",
+          "description": "selected Product (group) values (exact match)"
+        },
+        {
+          "name": "a_actionregion_1_active",
+          "kind": "action_active",
+          "sql_type": "BOOLEAN",
+          "default": false,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "[ActionRegion_1]",
+          "description": "true while marks are selected on 'ByRegion'"
+        },
+        {
+          "name": "a_actionregion_1_values",
+          "kind": "action_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "[ActionRegion_1]",
+          "description": "selected Region values from 'ByRegion'"
+        }
+      ],
+      "default_bindings": {
+        "f_none_segment_nk_all": true,
+        "f_none_segment_nk_values": [],
+        "f_tmn_order_date_qk_all": false,
+        "f_tmn_order_date_qk_min": "2024-01-01",
+        "f_tmn_order_date_qk_max": "2024-03-01",
+        "f_none_zone_nk_all": true,
+        "f_none_zone_nk_values": [],
+        "f_product_group_all": true,
+        "f_product_group_values": [],
+        "a_actionregion_1_active": false,
+        "a_actionregion_1_values": []
+      },
+      "display_sql_with_defaults": "SELECT\n  SUM(\"orders_csv\".\"sales\") AS \"sum_sales\",\n  COUNT(*) AS \"cnt_orders_csv_aaa111\",\n  AVG(\"orders_csv\".\"quantity\") AS \"avg_quantity\"\nFROM \"orders_csv\"\nWHERE\n  (\n    CAST(TRUE AS BOOLEAN)\n    OR ARRAY_CONTAINS(CAST([] AS TEXT[]), \"orders_csv\".\"segment\")\n  )\n  AND (\n    CAST(FALSE AS BOOLEAN)\n    OR (\n      NOT CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) IS NULL\n      AND (\n        (\n          CAST('2024-01-01' AS DATE) IS NULL\n          OR CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) >= CAST('2024-01-01' AS DATE)\n        )\n        AND (\n          CAST('2024-03-01' AS DATE) IS NULL\n          OR CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) <= CAST('2024-03-01' AS DATE)\n        )\n      )\n    )\n  )\n  AND (\n    CAST(TRUE AS BOOLEAN)\n    OR \"orders_csv\".\"region\" IN (\n      SELECT\n        \"regions_csv\".\"Region\"\n      FROM \"regions_csv\"\n      WHERE\n        ARRAY_CONTAINS(CAST([] AS TEXT[]), \"regions_csv\".\"Zone\")\n    )\n  )\n  AND (\n    CAST(TRUE AS BOOLEAN)\n    OR ARRAY_CONTAINS(\n      CAST([] AS TEXT[]),\n      (\n        CASE\n          WHEN \"orders_csv\".\"product\" IN ('Widget A', 'Widget B')\n          THEN 'Widgets'\n          WHEN \"orders_csv\".\"product\" IN ('Gadget')\n          THEN 'Gadgets'\n          ELSE \"orders_csv\".\"product\"\n        END\n      )\n    )\n  )\n  AND (\n    NOT CAST(FALSE AS BOOLEAN)\n    OR ARRAY_CONTAINS(CAST([] AS TEXT[]), \"orders_csv\".\"region\")\n  )"
+    },
+    {
+      "sql_id": "sql_11111111-0000-0000-0000-000000000004",
+      "query_id": "q_11111111-0000-0000-0000-000000000004",
+      "dialect": "duckdb",
+      "sql": "SELECT\n  \"regions_csv\".\"Zone\" AS \"none_zone\",\n  SUM(\"orders_csv\".\"sales\") AS \"sum_sales\"\nFROM \"orders_csv\"\nLEFT JOIN \"regions_csv\"\n  ON \"orders_csv\".\"region\" = \"regions_csv\".\"Region\"\nWHERE\n  (\n    CAST($f_none_segment_nk_all AS BOOLEAN)\n    OR ARRAY_CONTAINS(CAST($f_none_segment_nk_values AS TEXT[]), \"orders_csv\".\"segment\")\n  )\n  AND (\n    CAST($f_tmn_order_date_qk_all AS BOOLEAN)\n    OR (\n      NOT CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) IS NULL\n      AND (\n        (\n          CAST($f_tmn_order_date_qk_min AS DATE) IS NULL\n          OR CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) >= CAST($f_tmn_order_date_qk_min AS DATE)\n        )\n        AND (\n          CAST($f_tmn_order_date_qk_max AS DATE) IS NULL\n          OR CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) <= CAST($f_tmn_order_date_qk_max AS DATE)\n        )\n      )\n    )\n  )\n  AND (\n    CAST($f_none_zone_nk_all AS BOOLEAN)\n    OR ARRAY_CONTAINS(CAST($f_none_zone_nk_values AS TEXT[]), \"regions_csv\".\"Zone\")\n  )\n  AND (\n    CAST($f_product_group_all AS BOOLEAN)\n    OR ARRAY_CONTAINS(\n      CAST($f_product_group_values AS TEXT[]),\n      (\n        CASE\n          WHEN \"orders_csv\".\"product\" IN ('Widget A', 'Widget B')\n          THEN 'Widgets'\n          WHEN \"orders_csv\".\"product\" IN ('Gadget')\n          THEN 'Gadgets'\n          ELSE \"orders_csv\".\"product\"\n        END\n      )\n    )\n  )\nGROUP BY\n  1\nORDER BY\n  \"none_zone\" ASC",
+      "sql_sha256": "986eb6bb293a0984aeb3d5e64f0d77f41ddd986956809c40d026471f6fe8d588",
+      "parameters": [
+        {
+          "name": "f_none_segment_nk_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": true,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.syn5:1",
+          "description": "true = no restriction on Segment"
+        },
+        {
+          "name": "f_none_segment_nk_values",
+          "kind": "filter_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.syn5:1",
+          "description": "selected Segment values (exact match)"
+        },
+        {
+          "name": "f_tmn_order_date_qk_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": false,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.syn5:2",
+          "description": "true = no restriction on MONTH(Order Date)"
+        },
+        {
+          "name": "f_tmn_order_date_qk_min",
+          "kind": "range_min",
+          "sql_type": "DATE",
+          "default": "2024-01-01",
+          "allowed_values": null,
+          "nullable": true,
+          "owner": "shared:federated.syn5:2",
+          "description": "lower bound for MONTH(Order Date) (inclusive; null = open)"
+        },
+        {
+          "name": "f_tmn_order_date_qk_max",
+          "kind": "range_max",
+          "sql_type": "DATE",
+          "default": "2024-03-01",
+          "allowed_values": null,
+          "nullable": true,
+          "owner": "shared:federated.syn5:2",
+          "description": "upper bound for MONTH(Order Date) (inclusive; null = open)"
+        },
+        {
+          "name": "f_none_zone_nk_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": true,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.syn5:3",
+          "description": "true = no restriction on Zone"
+        },
+        {
+          "name": "f_none_zone_nk_values",
+          "kind": "filter_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.syn5:3",
+          "description": "selected Zone values (exact match)"
+        },
+        {
+          "name": "f_product_group_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": true,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.syn5:4",
+          "description": "true = no restriction on Product (group)"
+        },
+        {
+          "name": "f_product_group_values",
+          "kind": "filter_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.syn5:4",
+          "description": "selected Product (group) values (exact match)"
+        }
+      ],
+      "default_bindings": {
+        "f_none_segment_nk_all": true,
+        "f_none_segment_nk_values": [],
+        "f_tmn_order_date_qk_all": false,
+        "f_tmn_order_date_qk_min": "2024-01-01",
+        "f_tmn_order_date_qk_max": "2024-03-01",
+        "f_none_zone_nk_all": true,
+        "f_none_zone_nk_values": [],
+        "f_product_group_all": true,
+        "f_product_group_values": []
+      },
+      "display_sql_with_defaults": "SELECT\n  \"regions_csv\".\"Zone\" AS \"none_zone\",\n  SUM(\"orders_csv\".\"sales\") AS \"sum_sales\"\nFROM \"orders_csv\"\nLEFT JOIN \"regions_csv\"\n  ON \"orders_csv\".\"region\" = \"regions_csv\".\"Region\"\nWHERE\n  (\n    CAST(TRUE AS BOOLEAN)\n    OR ARRAY_CONTAINS(CAST([] AS TEXT[]), \"orders_csv\".\"segment\")\n  )\n  AND (\n    CAST(FALSE AS BOOLEAN)\n    OR (\n      NOT CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) IS NULL\n      AND (\n        (\n          CAST('2024-01-01' AS DATE) IS NULL\n          OR CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) >= CAST('2024-01-01' AS DATE)\n        )\n        AND (\n          CAST('2024-03-01' AS DATE) IS NULL\n          OR CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) <= CAST('2024-03-01' AS DATE)\n        )\n      )\n    )\n  )\n  AND (\n    CAST(TRUE AS BOOLEAN) OR ARRAY_CONTAINS(CAST([] AS TEXT[]), \"regions_csv\".\"Zone\")\n  )\n  AND (\n    CAST(TRUE AS BOOLEAN)\n    OR ARRAY_CONTAINS(\n      CAST([] AS TEXT[]),\n      (\n        CASE\n          WHEN \"orders_csv\".\"product\" IN ('Widget A', 'Widget B')\n          THEN 'Widgets'\n          WHEN \"orders_csv\".\"product\" IN ('Gadget')\n          THEN 'Gadgets'\n          ELSE \"orders_csv\".\"product\"\n        END\n      )\n    )\n  )\nGROUP BY\n  1\nORDER BY\n  \"none_zone\" ASC"
+    },
+    {
+      "sql_id": "sql_11111111-0000-0000-0000-000000000005",
+      "query_id": "q_11111111-0000-0000-0000-000000000005",
+      "dialect": "duckdb",
+      "sql": "SELECT\n  (\n    CASE\n      WHEN \"orders_csv\".\"product\" IN ('Widget A', 'Widget B')\n      THEN 'Widgets'\n      WHEN \"orders_csv\".\"product\" IN ('Gadget')\n      THEN 'Gadgets'\n      ELSE \"orders_csv\".\"product\"\n    END\n  ) AS \"product_group\",\n  COUNT(*) AS \"cnt_orders_csv_aaa111\"\nFROM \"orders_csv\"\nWHERE\n  (\n    CAST($f_none_segment_nk_all AS BOOLEAN)\n    OR ARRAY_CONTAINS(CAST($f_none_segment_nk_values AS TEXT[]), \"orders_csv\".\"segment\")\n  )\n  AND (\n    CAST($f_tmn_order_date_qk_all AS BOOLEAN)\n    OR (\n      NOT CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) IS NULL\n      AND (\n        (\n          CAST($f_tmn_order_date_qk_min AS DATE) IS NULL\n          OR CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) >= CAST($f_tmn_order_date_qk_min AS DATE)\n        )\n        AND (\n          CAST($f_tmn_order_date_qk_max AS DATE) IS NULL\n          OR CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) <= CAST($f_tmn_order_date_qk_max AS DATE)\n        )\n      )\n    )\n  )\n  AND (\n    CAST($f_none_zone_nk_all AS BOOLEAN)\n    OR \"orders_csv\".\"region\" IN (\n      SELECT\n        \"regions_csv\".\"Region\"\n      FROM \"regions_csv\"\n      WHERE\n        ARRAY_CONTAINS(CAST($f_none_zone_nk_values AS TEXT[]), \"regions_csv\".\"Zone\")\n    )\n  )\n  AND (\n    CAST($f_product_group_all AS BOOLEAN)\n    OR ARRAY_CONTAINS(\n      CAST($f_product_group_values AS TEXT[]),\n      (\n        CASE\n          WHEN \"orders_csv\".\"product\" IN ('Widget A', 'Widget B')\n          THEN 'Widgets'\n          WHEN \"orders_csv\".\"product\" IN ('Gadget')\n          THEN 'Gadgets'\n          ELSE \"orders_csv\".\"product\"\n        END\n      )\n    )\n  )\n  AND (\n    NOT CAST($a_actionregion_1_active AS BOOLEAN)\n    OR ARRAY_CONTAINS(CAST($a_actionregion_1_values AS TEXT[]), \"orders_csv\".\"region\")\n  )\nGROUP BY\n  1\nORDER BY\n  \"product_group\" ASC",
+      "sql_sha256": "6b5bd63c6fa3def05cb92612084e184af8fd106f43e3eaeb9648c62916d1cffb",
+      "parameters": [
+        {
+          "name": "f_none_segment_nk_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": true,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.syn5:1",
+          "description": "true = no restriction on Segment"
+        },
+        {
+          "name": "f_none_segment_nk_values",
+          "kind": "filter_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.syn5:1",
+          "description": "selected Segment values (exact match)"
+        },
+        {
+          "name": "f_tmn_order_date_qk_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": false,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.syn5:2",
+          "description": "true = no restriction on MONTH(Order Date)"
+        },
+        {
+          "name": "f_tmn_order_date_qk_min",
+          "kind": "range_min",
+          "sql_type": "DATE",
+          "default": "2024-01-01",
+          "allowed_values": null,
+          "nullable": true,
+          "owner": "shared:federated.syn5:2",
+          "description": "lower bound for MONTH(Order Date) (inclusive; null = open)"
+        },
+        {
+          "name": "f_tmn_order_date_qk_max",
+          "kind": "range_max",
+          "sql_type": "DATE",
+          "default": "2024-03-01",
+          "allowed_values": null,
+          "nullable": true,
+          "owner": "shared:federated.syn5:2",
+          "description": "upper bound for MONTH(Order Date) (inclusive; null = open)"
+        },
+        {
+          "name": "f_none_zone_nk_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": true,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.syn5:3",
+          "description": "true = no restriction on Zone"
+        },
+        {
+          "name": "f_none_zone_nk_values",
+          "kind": "filter_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.syn5:3",
+          "description": "selected Zone values (exact match)"
+        },
+        {
+          "name": "f_product_group_all",
+          "kind": "filter_all",
+          "sql_type": "BOOLEAN",
+          "default": true,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.syn5:4",
+          "description": "true = no restriction on Product (group)"
+        },
+        {
+          "name": "f_product_group_values",
+          "kind": "filter_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "shared:federated.syn5:4",
+          "description": "selected Product (group) values (exact match)"
+        },
+        {
+          "name": "a_actionregion_1_active",
+          "kind": "action_active",
+          "sql_type": "BOOLEAN",
+          "default": false,
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "[ActionRegion_1]",
+          "description": "true while marks are selected on 'ByRegion'"
+        },
+        {
+          "name": "a_actionregion_1_values",
+          "kind": "action_values",
+          "sql_type": "VARCHAR[]",
+          "default": [],
+          "allowed_values": null,
+          "nullable": false,
+          "owner": "[ActionRegion_1]",
+          "description": "selected Region values from 'ByRegion'"
+        }
+      ],
+      "default_bindings": {
+        "f_none_segment_nk_all": true,
+        "f_none_segment_nk_values": [],
+        "f_tmn_order_date_qk_all": false,
+        "f_tmn_order_date_qk_min": "2024-01-01",
+        "f_tmn_order_date_qk_max": "2024-03-01",
+        "f_none_zone_nk_all": true,
+        "f_none_zone_nk_values": [],
+        "f_product_group_all": true,
+        "f_product_group_values": [],
+        "a_actionregion_1_active": false,
+        "a_actionregion_1_values": []
+      },
+      "display_sql_with_defaults": "SELECT\n  (\n    CASE\n      WHEN \"orders_csv\".\"product\" IN ('Widget A', 'Widget B')\n      THEN 'Widgets'\n      WHEN \"orders_csv\".\"product\" IN ('Gadget')\n      THEN 'Gadgets'\n      ELSE \"orders_csv\".\"product\"\n    END\n  ) AS \"product_group\",\n  COUNT(*) AS \"cnt_orders_csv_aaa111\"\nFROM \"orders_csv\"\nWHERE\n  (\n    CAST(TRUE AS BOOLEAN)\n    OR ARRAY_CONTAINS(CAST([] AS TEXT[]), \"orders_csv\".\"segment\")\n  )\n  AND (\n    CAST(FALSE AS BOOLEAN)\n    OR (\n      NOT CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) IS NULL\n      AND (\n        (\n          CAST('2024-01-01' AS DATE) IS NULL\n          OR CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) >= CAST('2024-01-01' AS DATE)\n        )\n        AND (\n          CAST('2024-03-01' AS DATE) IS NULL\n          OR CAST(DATE_TRUNC('MONTH', \"orders_csv\".\"order_date\") AS DATE) <= CAST('2024-03-01' AS DATE)\n        )\n      )\n    )\n  )\n  AND (\n    CAST(TRUE AS BOOLEAN)\n    OR \"orders_csv\".\"region\" IN (\n      SELECT\n        \"regions_csv\".\"Region\"\n      FROM \"regions_csv\"\n      WHERE\n        ARRAY_CONTAINS(CAST([] AS TEXT[]), \"regions_csv\".\"Zone\")\n    )\n  )\n  AND (\n    CAST(TRUE AS BOOLEAN)\n    OR ARRAY_CONTAINS(\n      CAST([] AS TEXT[]),\n      (\n        CASE\n          WHEN \"orders_csv\".\"product\" IN ('Widget A', 'Widget B')\n          THEN 'Widgets'\n          WHEN \"orders_csv\".\"product\" IN ('Gadget')\n          THEN 'Gadgets'\n          ELSE \"orders_csv\".\"product\"\n        END\n      )\n    )\n  )\n  AND (\n    NOT CAST(FALSE AS BOOLEAN)\n    OR ARRAY_CONTAINS(CAST([] AS TEXT[]), \"orders_csv\".\"region\")\n  )\nGROUP BY\n  1\nORDER BY\n  \"product_group\" ASC"
+    },
+    {
+      "sql_id": "sql_11111111-0000-0000-0000-000000000006",
+      "query_id": "q_11111111-0000-0000-0000-000000000006",
+      "dialect": "duckdb",
+      "sql": null,
+      "sql_sha256": null,
+      "parameters": [],
+      "default_bindings": {},
+      "display_sql_with_defaults": null
+    }
+  ]
+}

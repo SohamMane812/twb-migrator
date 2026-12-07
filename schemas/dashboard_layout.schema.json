@@ -1,0 +1,1356 @@
+{
+  "$defs": {
+    "Border": {
+      "additionalProperties": false,
+      "properties": {
+        "width": {
+          "$ref": "#/$defs/Sides"
+        },
+        "style": {
+          "additionalProperties": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "title": "Style",
+          "type": "object"
+        },
+        "color": {
+          "additionalProperties": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "title": "Color",
+          "type": "object"
+        }
+      },
+      "title": "Border",
+      "type": "object"
+    },
+    "BoxModel": {
+      "additionalProperties": false,
+      "description": "Only values present in <zone-style>; absent means 'Tableau default', not 0.",
+      "properties": {
+        "margin": {
+          "$ref": "#/$defs/Sides"
+        },
+        "padding": {
+          "$ref": "#/$defs/Sides"
+        },
+        "border": {
+          "$ref": "#/$defs/Border"
+        },
+        "background_color": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Background Color"
+        },
+        "background_transparency": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Background Transparency"
+        },
+        "halign": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Halign"
+        },
+        "valign": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Valign"
+        },
+        "raw_formats": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "title": "Raw Formats",
+          "type": "object"
+        },
+        "unmapped_formats": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "title": "Unmapped Formats",
+          "type": "object"
+        },
+        "sources": {
+          "items": {
+            "$ref": "#/$defs/SourceRef"
+          },
+          "title": "Sources",
+          "type": "array"
+        }
+      },
+      "title": "BoxModel",
+      "type": "object"
+    },
+    "Canvas": {
+      "additionalProperties": false,
+      "properties": {
+        "width": {
+          "title": "Width",
+          "type": "integer"
+        },
+        "height": {
+          "title": "Height",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "width",
+        "height"
+      ],
+      "title": "Canvas",
+      "type": "object"
+    },
+    "Component": {
+      "additionalProperties": false,
+      "properties": {
+        "component_id": {
+          "title": "Component Id",
+          "type": "string"
+        },
+        "component_type": {
+          "enum": [
+            "visualization",
+            "text",
+            "title",
+            "container",
+            "filter_control",
+            "highlight_control",
+            "parameter_control",
+            "legend",
+            "image",
+            "web",
+            "spacer",
+            "extension",
+            "navigation",
+            "button",
+            "unknown"
+          ],
+          "title": "Component Type",
+          "type": "string"
+        },
+        "tableau_kind": {
+          "title": "Tableau Kind",
+          "type": "string"
+        },
+        "label": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Label"
+        },
+        "parent_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Parent Id"
+        },
+        "children": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Children",
+          "type": "array"
+        },
+        "depth": {
+          "title": "Depth",
+          "type": "integer"
+        },
+        "sibling_index": {
+          "title": "Sibling Index",
+          "type": "integer"
+        },
+        "path": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Path",
+          "type": "array"
+        },
+        "render_order": {
+          "title": "Render Order",
+          "type": "integer"
+        },
+        "positioning": {
+          "$ref": "#/$defs/Positioning"
+        },
+        "geometry": {
+          "$ref": "#/$defs/Geometry"
+        },
+        "container": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ContainerInfo"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "constraints": {
+          "$ref": "#/$defs/SizeConstraints"
+        },
+        "box": {
+          "$ref": "#/$defs/BoxModel"
+        },
+        "content": {
+          "$ref": "#/$defs/Content"
+        },
+        "dependencies": {
+          "$ref": "#/$defs/Dependencies"
+        },
+        "raw_attributes": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "title": "Raw Attributes",
+          "type": "object"
+        },
+        "source": {
+          "$ref": "#/$defs/SourceRef"
+        }
+      },
+      "required": [
+        "component_id",
+        "component_type",
+        "tableau_kind",
+        "depth",
+        "sibling_index",
+        "path",
+        "render_order",
+        "positioning",
+        "geometry",
+        "raw_attributes",
+        "source"
+      ],
+      "title": "Component",
+      "type": "object"
+    },
+    "ContainerInfo": {
+      "additionalProperties": false,
+      "properties": {
+        "tableau_type": {
+          "title": "Tableau Type",
+          "type": "string"
+        },
+        "orientation": {
+          "anyOf": [
+            {
+              "enum": [
+                "vertical",
+                "horizontal"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Orientation"
+        },
+        "layout_strategy": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Layout Strategy"
+        },
+        "child_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Child Ids",
+          "type": "array"
+        },
+        "tiling": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Tiling"
+        }
+      },
+      "required": [
+        "tableau_type"
+      ],
+      "title": "ContainerInfo",
+      "type": "object"
+    },
+    "Content": {
+      "additionalProperties": false,
+      "description": "References to what the component shows. Never chart configuration.",
+      "properties": {
+        "worksheet": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Worksheet"
+        },
+        "show_title": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Show Title"
+        },
+        "text": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/TextContent"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "control_field": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/FieldRef"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "control_mode": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Control Mode"
+        },
+        "filter_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Filter Id"
+        },
+        "filter_scope": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Filter Scope"
+        },
+        "card_origin_sheet": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Card Origin Sheet"
+        },
+        "parameter_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Parameter Id"
+        },
+        "legend_kind": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Legend Kind"
+        },
+        "url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Url"
+        },
+        "image": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "title": "Image",
+          "type": "object"
+        },
+        "control_options": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "title": "Control Options",
+          "type": "object"
+        }
+      },
+      "title": "Content",
+      "type": "object"
+    },
+    "CoordinateSystem": {
+      "additionalProperties": false,
+      "properties": {
+        "units": {
+          "enum": [
+            "normalized",
+            "pixels"
+          ],
+          "title": "Units",
+          "type": "string"
+        },
+        "scale": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Scale"
+        },
+        "origin": {
+          "const": "top-left",
+          "default": "top-left",
+          "title": "Origin",
+          "type": "string"
+        },
+        "y_axis": {
+          "const": "down",
+          "default": "down",
+          "title": "Y Axis",
+          "type": "string"
+        },
+        "zones_attributes": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "title": "Zones Attributes",
+          "type": "object"
+        },
+        "max_right": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Max Right"
+        },
+        "max_bottom": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Max Bottom"
+        },
+        "pixel_grid_max_residual": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Pixel Grid Max Residual"
+        },
+        "evidence": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence",
+          "type": "array"
+        }
+      },
+      "required": [
+        "units"
+      ],
+      "title": "CoordinateSystem",
+      "type": "object"
+    },
+    "Dependencies": {
+      "additionalProperties": false,
+      "properties": {
+        "datasources": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Datasources",
+          "type": "array"
+        },
+        "fields": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Fields",
+          "type": "array"
+        },
+        "parameters": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Parameters",
+          "type": "array"
+        },
+        "filters": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Filters",
+          "type": "array"
+        },
+        "action_sources": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Action Sources",
+          "type": "array"
+        },
+        "action_targets": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Action Targets",
+          "type": "array"
+        },
+        "affects_components": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Affects Components",
+          "type": "array"
+        }
+      },
+      "title": "Dependencies",
+      "type": "object"
+    },
+    "FieldRef": {
+      "additionalProperties": false,
+      "properties": {
+        "raw": {
+          "title": "Raw",
+          "type": "string"
+        },
+        "datasource": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Datasource"
+        },
+        "instance": {
+          "title": "Instance",
+          "type": "string"
+        },
+        "field": {
+          "title": "Field",
+          "type": "string"
+        },
+        "derivation_code": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Derivation Code"
+        },
+        "derivation": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Derivation"
+        },
+        "type_code": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Type Code"
+        },
+        "role_type": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Role Type"
+        },
+        "is_table_object": {
+          "default": false,
+          "title": "Is Table Object",
+          "type": "boolean"
+        },
+        "special": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Special"
+        }
+      },
+      "required": [
+        "raw",
+        "instance",
+        "field"
+      ],
+      "title": "FieldRef",
+      "type": "object"
+    },
+    "FormattedRun": {
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "attributes": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "title": "Attributes",
+          "type": "object"
+        }
+      },
+      "required": [
+        "text"
+      ],
+      "title": "FormattedRun",
+      "type": "object"
+    },
+    "Geometry": {
+      "additionalProperties": false,
+      "properties": {
+        "raw": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Rect"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "fraction": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Rect"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "pixels": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Rect"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "pixels_snapped": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Rect"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "parent_relative_fraction": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Rect"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "parent_relative_pixels": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Rect"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "title": "Geometry",
+      "type": "object"
+    },
+    "LayoutDashboard": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "sizing": {
+          "$ref": "#/$defs/Sizing"
+        },
+        "coordinate_system": {
+          "$ref": "#/$defs/CoordinateSystem"
+        },
+        "root_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Root Ids",
+          "type": "array"
+        },
+        "component_order": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Component Order",
+          "type": "array"
+        },
+        "components": {
+          "additionalProperties": {
+            "$ref": "#/$defs/Component"
+          },
+          "title": "Components",
+          "type": "object"
+        },
+        "device_layouts": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Device Layouts",
+          "type": "array"
+        },
+        "source": {
+          "$ref": "#/$defs/SourceRef"
+        }
+      },
+      "required": [
+        "name",
+        "sizing",
+        "coordinate_system",
+        "root_ids",
+        "component_order",
+        "components",
+        "source"
+      ],
+      "title": "LayoutDashboard",
+      "type": "object"
+    },
+    "Positioning": {
+      "additionalProperties": false,
+      "properties": {
+        "mode": {
+          "enum": [
+            "floating",
+            "tiled",
+            "unknown"
+          ],
+          "title": "Mode",
+          "type": "string"
+        },
+        "evidence_level": {
+          "enum": [
+            "structural",
+            "inferred"
+          ],
+          "title": "Evidence Level",
+          "type": "string"
+        },
+        "basis": {
+          "title": "Basis",
+          "type": "string"
+        }
+      },
+      "required": [
+        "mode",
+        "evidence_level",
+        "basis"
+      ],
+      "title": "Positioning",
+      "type": "object"
+    },
+    "Rect": {
+      "additionalProperties": false,
+      "properties": {
+        "x": {
+          "title": "X",
+          "type": "number"
+        },
+        "y": {
+          "title": "Y",
+          "type": "number"
+        },
+        "w": {
+          "title": "W",
+          "type": "number"
+        },
+        "h": {
+          "title": "H",
+          "type": "number"
+        }
+      },
+      "required": [
+        "x",
+        "y",
+        "w",
+        "h"
+      ],
+      "title": "Rect",
+      "type": "object"
+    },
+    "Sides": {
+      "additionalProperties": false,
+      "properties": {
+        "top": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Top"
+        },
+        "right": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Right"
+        },
+        "bottom": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Bottom"
+        },
+        "left": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Left"
+        }
+      },
+      "title": "Sides",
+      "type": "object"
+    },
+    "SizeConstraints": {
+      "additionalProperties": false,
+      "properties": {
+        "is_fixed": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Is Fixed"
+        },
+        "fixed_size": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Fixed Size"
+        },
+        "hidden": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Hidden"
+        },
+        "hidden_by_user": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Hidden By User"
+        },
+        "layout_cache": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "title": "Layout Cache",
+          "type": "object"
+        }
+      },
+      "title": "SizeConstraints",
+      "type": "object"
+    },
+    "Sizing": {
+      "additionalProperties": false,
+      "properties": {
+        "mode": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Mode"
+        },
+        "min_width": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Min Width"
+        },
+        "min_height": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Min Height"
+        },
+        "max_width": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Max Width"
+        },
+        "max_height": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Max Height"
+        },
+        "reference_canvas": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Canvas"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "reference_source": {
+          "anyOf": [
+            {
+              "enum": [
+                "fixed-size",
+                "user-supplied"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reference Source"
+        },
+        "raw_attributes": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "title": "Raw Attributes",
+          "type": "object"
+        },
+        "source": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/SourceRef"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "title": "Sizing",
+      "type": "object"
+    },
+    "SourceFile": {
+      "additionalProperties": false,
+      "properties": {
+        "file": {
+          "title": "File",
+          "type": "string"
+        },
+        "sha256": {
+          "title": "Sha256",
+          "type": "string"
+        },
+        "bytes": {
+          "title": "Bytes",
+          "type": "integer"
+        },
+        "tableau_version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Tableau Version"
+        },
+        "original_version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Original Version"
+        },
+        "source_build": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Build"
+        },
+        "source_platform": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Platform"
+        }
+      },
+      "required": [
+        "file",
+        "sha256",
+        "bytes"
+      ],
+      "title": "SourceFile",
+      "type": "object"
+    },
+    "SourceRef": {
+      "additionalProperties": false,
+      "description": "Pointer to the originating XML element.",
+      "properties": {
+        "xpath": {
+          "title": "Xpath",
+          "type": "string"
+        },
+        "line": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Line"
+        }
+      },
+      "required": [
+        "xpath"
+      ],
+      "title": "SourceRef",
+      "type": "object"
+    },
+    "TextContent": {
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "runs": {
+          "items": {
+            "$ref": "#/$defs/FormattedRun"
+          },
+          "title": "Runs",
+          "type": "array"
+        },
+        "field_refs": {
+          "items": {
+            "$ref": "#/$defs/FieldRef"
+          },
+          "title": "Field Refs",
+          "type": "array"
+        },
+        "source": {
+          "$ref": "#/$defs/SourceRef"
+        }
+      },
+      "required": [
+        "text",
+        "runs",
+        "source"
+      ],
+      "title": "TextContent",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "default": "0.2.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "generator": {
+      "title": "Generator",
+      "type": "string"
+    },
+    "phase1_schema_version": {
+      "title": "Phase1 Schema Version",
+      "type": "string"
+    },
+    "source": {
+      "$ref": "#/$defs/SourceFile"
+    },
+    "dashboards": {
+      "items": {
+        "$ref": "#/$defs/LayoutDashboard"
+      },
+      "title": "Dashboards",
+      "type": "array"
+    }
+  },
+  "required": [
+    "generator",
+    "phase1_schema_version",
+    "source",
+    "dashboards"
+  ],
+  "title": "LayoutDocument",
+  "type": "object"
+}

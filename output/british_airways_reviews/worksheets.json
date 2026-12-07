@@ -1,0 +1,3660 @@
+{
+  "schema_version": "0.1.0",
+  "generator": "twb-migrator/extractor 0.1.0",
+  "source": {
+    "file": "British Airways Reviews.twb",
+    "sha256": "c42dc5e0e6eedeb3c6c83a49df18c6e17020e0cc49c7e8a5e519c5c288dd577d",
+    "bytes": 173236,
+    "tableau_version": "18.1",
+    "original_version": "18.1",
+    "source_build": "2024.3.0 (20243.24.1010.1014)",
+    "source_platform": "win"
+  },
+  "worksheets": [
+    {
+      "name": "Aircraft",
+      "title": {
+        "text": "Average <[Parameters].[Parameter 1]> By Aircraft",
+        "runs": [
+          {
+            "text": "Average <",
+            "attributes": {
+              "bold": "true",
+              "fontalignment": "1"
+            }
+          },
+          {
+            "text": "[Parameters].[Parameter 1]",
+            "attributes": {
+              "bold": "true",
+              "fontalignment": "1"
+            }
+          },
+          {
+            "text": "> By Aircraft",
+            "attributes": {
+              "bold": "true",
+              "fontalignment": "1"
+            }
+          }
+        ],
+        "field_refs": [
+          {
+            "raw": "[Parameters].[Parameter 1]",
+            "datasource": "Parameters",
+            "instance": "Parameter 1",
+            "field": "Parameter 1",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": null
+          }
+        ],
+        "source": {
+          "xpath": "/workbook/worksheets/worksheet[1]/layout-options/title/formatted-text",
+          "line": 1261
+        }
+      },
+      "datasources": [
+        "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+        "Parameters"
+      ],
+      "column_instances": [
+        {
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "name": "[__tableau_internal_object_id__].[cnt:ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F:qk]",
+          "column": "[__tableau_internal_object_id__].[ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F]",
+          "derivation": "Count",
+          "type": "quantitative",
+          "pivot": "key",
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[1]/table/view/datasource-dependencies[2]/column-instance[1]",
+            "line": 1432
+          }
+        },
+        {
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "name": "[avg:Calculation_467529988195790848:qk]",
+          "column": "[Calculation_467529988195790848]",
+          "derivation": "Avg",
+          "type": "quantitative",
+          "pivot": "key",
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[1]/table/view/datasource-dependencies[2]/column-instance[2]",
+            "line": 1434
+          }
+        },
+        {
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "name": "[none:Continent:nk]",
+          "column": "[Continent]",
+          "derivation": "None",
+          "type": "nominal",
+          "pivot": "key",
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[1]/table/view/datasource-dependencies[2]/column-instance[3]",
+            "line": 1440
+          }
+        },
+        {
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "name": "[none:seat_type:nk]",
+          "column": "[seat_type]",
+          "derivation": "None",
+          "type": "nominal",
+          "pivot": "key",
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[1]/table/view/datasource-dependencies[2]/column-instance[4]",
+            "line": 1441
+          }
+        },
+        {
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "name": "[none:traveller_type:nk]",
+          "column": "[traveller_type]",
+          "derivation": "None",
+          "type": "nominal",
+          "pivot": "key",
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[1]/table/view/datasource-dependencies[2]/column-instance[5]",
+            "line": 1442
+          }
+        },
+        {
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "name": "[tmn:date:ok]",
+          "column": "[date]",
+          "derivation": "Month-Trunc",
+          "type": "ordinal",
+          "pivot": "key",
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[1]/table/view/datasource-dependencies[2]/column-instance[6]",
+            "line": 1447
+          }
+        },
+        {
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "name": "[tmn:date:qk]",
+          "column": "[date]",
+          "derivation": "Month-Trunc",
+          "type": "quantitative",
+          "pivot": "key",
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[1]/table/view/datasource-dependencies[2]/column-instance[7]",
+            "line": 1448
+          }
+        }
+      ],
+      "rows": {
+        "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]",
+        "fields": [
+          {
+            "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]",
+            "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+            "instance": "Aircraft (group)",
+            "field": "Aircraft (group)",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": null
+          }
+        ],
+        "operators": []
+      },
+      "cols": {
+        "raw": "([federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:Calculation_467529988195790848:qk] + [federated.1pcnwoo1g4pvph10ksfk00hadk1e].[__tableau_internal_object_id__].[cnt:ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F:qk])",
+        "fields": [
+          {
+            "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:Calculation_467529988195790848:qk]",
+            "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+            "instance": "avg:Calculation_467529988195790848:qk",
+            "field": "Calculation_467529988195790848",
+            "derivation_code": "avg",
+            "derivation": "Avg",
+            "type_code": "qk",
+            "role_type": "quantitative",
+            "is_table_object": false,
+            "special": null
+          },
+          {
+            "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[__tableau_internal_object_id__].[cnt:ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F:qk]",
+            "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+            "instance": "cnt:ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F:qk",
+            "field": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+            "derivation_code": "cnt",
+            "derivation": "Count",
+            "type_code": "qk",
+            "role_type": "quantitative",
+            "is_table_object": true,
+            "special": null
+          }
+        ],
+        "operators": [
+          "+"
+        ]
+      },
+      "panes": [
+        {
+          "pane_id": null,
+          "mark_class": "Automatic",
+          "mark_resolved": false,
+          "x_axis_field": null,
+          "y_axis_field": null,
+          "encodings": [],
+          "tooltip": null,
+          "label": null,
+          "style": {
+            "formats": [
+              {
+                "element": "mark",
+                "attr": "mark-labels-show",
+                "value": "true",
+                "qualifiers": {},
+                "source": {
+                  "xpath": "/workbook/worksheets/worksheet[1]/table/panes/pane[1]/style/style-rule/format[1]",
+                  "line": 1547
+                }
+              },
+              {
+                "element": "mark",
+                "attr": "mark-labels-cull",
+                "value": "true",
+                "qualifiers": {},
+                "source": {
+                  "xpath": "/workbook/worksheets/worksheet[1]/table/panes/pane[1]/style/style-rule/format[2]",
+                  "line": 1548
+                }
+              }
+            ],
+            "encodings": []
+          },
+          "attributes": {
+            "selection-relaxation-option": "selection-relaxation-allow"
+          },
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[1]/table/panes/pane[1]",
+            "line": 1540
+          }
+        },
+        {
+          "pane_id": "1",
+          "mark_class": "Automatic",
+          "mark_resolved": false,
+          "x_axis_field": {
+            "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:Calculation_467529988195790848:qk]",
+            "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+            "instance": "avg:Calculation_467529988195790848:qk",
+            "field": "Calculation_467529988195790848",
+            "derivation_code": "avg",
+            "derivation": "Avg",
+            "type_code": "qk",
+            "role_type": "quantitative",
+            "is_table_object": false,
+            "special": null
+          },
+          "y_axis_field": null,
+          "encodings": [
+            {
+              "channel": "color",
+              "field": {
+                "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:Calculation_467529988195790848:qk]",
+                "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+                "instance": "avg:Calculation_467529988195790848:qk",
+                "field": "Calculation_467529988195790848",
+                "derivation_code": "avg",
+                "derivation": "Avg",
+                "type_code": "qk",
+                "role_type": "quantitative",
+                "is_table_object": false,
+                "special": null
+              },
+              "attributes": {},
+              "source": {
+                "xpath": "/workbook/worksheets/worksheet[1]/table/panes/pane[2]/encodings/color",
+                "line": 1558
+              }
+            }
+          ],
+          "tooltip": null,
+          "label": null,
+          "style": {
+            "formats": [
+              {
+                "element": "mark",
+                "attr": "mark-labels-show",
+                "value": "true",
+                "qualifiers": {},
+                "source": {
+                  "xpath": "/workbook/worksheets/worksheet[1]/table/panes/pane[2]/style/style-rule/format[1]",
+                  "line": 1562
+                }
+              },
+              {
+                "element": "mark",
+                "attr": "mark-labels-cull",
+                "value": "true",
+                "qualifiers": {},
+                "source": {
+                  "xpath": "/workbook/worksheets/worksheet[1]/table/panes/pane[2]/style/style-rule/format[2]",
+                  "line": 1563
+                }
+              }
+            ],
+            "encodings": []
+          },
+          "attributes": {
+            "id": "1",
+            "selection-relaxation-option": "selection-relaxation-allow",
+            "x-axis-name": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:Calculation_467529988195790848:qk]"
+          },
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[1]/table/panes/pane[2]",
+            "line": 1552
+          }
+        },
+        {
+          "pane_id": "2",
+          "mark_class": "Automatic",
+          "mark_resolved": false,
+          "x_axis_field": {
+            "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[__tableau_internal_object_id__].[cnt:ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F:qk]",
+            "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+            "instance": "cnt:ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F:qk",
+            "field": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+            "derivation_code": "cnt",
+            "derivation": "Count",
+            "type_code": "qk",
+            "role_type": "quantitative",
+            "is_table_object": true,
+            "special": null
+          },
+          "y_axis_field": null,
+          "encodings": [
+            {
+              "channel": "color",
+              "field": {
+                "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[__tableau_internal_object_id__].[cnt:ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F:qk]",
+                "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+                "instance": "cnt:ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F:qk",
+                "field": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+                "derivation_code": "cnt",
+                "derivation": "Count",
+                "type_code": "qk",
+                "role_type": "quantitative",
+                "is_table_object": true,
+                "special": null
+              },
+              "attributes": {},
+              "source": {
+                "xpath": "/workbook/worksheets/worksheet[1]/table/panes/pane[3]/encodings/color",
+                "line": 1573
+              }
+            }
+          ],
+          "tooltip": null,
+          "label": null,
+          "style": {
+            "formats": [
+              {
+                "element": "mark",
+                "attr": "mark-labels-show",
+                "value": "true",
+                "qualifiers": {},
+                "source": {
+                  "xpath": "/workbook/worksheets/worksheet[1]/table/panes/pane[3]/style/style-rule[1]/format[1]",
+                  "line": 1577
+                }
+              },
+              {
+                "element": "mark",
+                "attr": "mark-labels-cull",
+                "value": "true",
+                "qualifiers": {},
+                "source": {
+                  "xpath": "/workbook/worksheets/worksheet[1]/table/panes/pane[3]/style/style-rule[1]/format[2]",
+                  "line": 1578
+                }
+              },
+              {
+                "element": "trendline",
+                "attr": "stroke-size",
+                "value": "0",
+                "qualifiers": {},
+                "source": {
+                  "xpath": "/workbook/worksheets/worksheet[1]/table/panes/pane[3]/style/style-rule[2]/format[1]",
+                  "line": 1581
+                }
+              },
+              {
+                "element": "trendline",
+                "attr": "line-visibility",
+                "value": "off",
+                "qualifiers": {},
+                "source": {
+                  "xpath": "/workbook/worksheets/worksheet[1]/table/panes/pane[3]/style/style-rule[2]/format[2]",
+                  "line": 1582
+                }
+              }
+            ],
+            "encodings": []
+          },
+          "attributes": {
+            "id": "2",
+            "selection-relaxation-option": "selection-relaxation-allow",
+            "x-axis-name": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[__tableau_internal_object_id__].[cnt:ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F:qk]"
+          },
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[1]/table/panes/pane[3]",
+            "line": 1567
+          }
+        }
+      ],
+      "filters": [
+        {
+          "filter_id": "Aircraft:1",
+          "scope": "worksheet",
+          "owner": "Aircraft",
+          "field": {
+            "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (MONTH(Date))]",
+            "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+            "instance": "Action (MONTH(Date))",
+            "field": "Action (MONTH(Date))",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": "action_group"
+          },
+          "filter_class": "categorical",
+          "kind": "action",
+          "action_name": "[Action1_D25CC4D590C54A01B6CDE1855BCAB3EB]",
+          "enumeration": "all",
+          "members": [],
+          "range": null,
+          "groupfilter": {
+            "function": "level-members",
+            "level": "[tmn:date:ok]",
+            "member": null,
+            "attributes": {
+              "function": "level-members",
+              "level": "[tmn:date:ok]",
+              "user:ui-action-filter": "[Action1_D25CC4D590C54A01B6CDE1855BCAB3EB]",
+              "user:ui-enumeration": "all",
+              "user:ui-marker": "enumerate"
+            },
+            "children": []
+          },
+          "attributes": {
+            "class": "categorical",
+            "column": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (MONTH(Date))]"
+          },
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[1]/table/view/filter[1]",
+            "line": 1452
+          }
+        },
+        {
+          "filter_id": "Aircraft:2",
+          "scope": "worksheet",
+          "owner": "Aircraft",
+          "field": {
+            "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (Place)]",
+            "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+            "instance": "Action (Place)",
+            "field": "Action (Place)",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": "action_group"
+          },
+          "filter_class": "categorical",
+          "kind": "action",
+          "action_name": "[Action2_60AF29553D0E48678329F444BEA25D5C]",
+          "enumeration": "all",
+          "members": [],
+          "range": null,
+          "groupfilter": {
+            "function": "level-members",
+            "level": "[place]",
+            "member": null,
+            "attributes": {
+              "function": "level-members",
+              "level": "[place]",
+              "user:ui-action-filter": "[Action2_60AF29553D0E48678329F444BEA25D5C]",
+              "user:ui-enumeration": "all",
+              "user:ui-marker": "enumerate"
+            },
+            "children": []
+          },
+          "attributes": {
+            "class": "categorical",
+            "column": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (Place)]"
+          },
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[1]/table/view/filter[2]",
+            "line": 1455
+          }
+        }
+      ],
+      "sorts": [
+        {
+          "kind": "shelf-sort-v2",
+          "field": {
+            "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]",
+            "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+            "instance": "Aircraft (group)",
+            "field": "Aircraft (group)",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": null
+          },
+          "direction": "DESC",
+          "by_field": {
+            "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:Calculation_467529988195790848:qk]",
+            "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+            "instance": "avg:Calculation_467529988195790848:qk",
+            "field": "Calculation_467529988195790848",
+            "derivation_code": "avg",
+            "derivation": "Avg",
+            "type_code": "qk",
+            "role_type": "quantitative",
+            "is_table_object": false,
+            "special": null
+          },
+          "order": [],
+          "attributes": {
+            "dimension-to-sort": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]",
+            "direction": "DESC",
+            "is-on-innermost-dimension": "true",
+            "measure-to-sort-by": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:Calculation_467529988195790848:qk]",
+            "shelf": "rows"
+          },
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[1]/table/view/shelf-sorts/shelf-sort-v2",
+            "line": 1459
+          }
+        }
+      ],
+      "slices": [
+        {
+          "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]",
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "instance": "Aircraft (group)",
+          "field": "Aircraft (group)",
+          "derivation_code": null,
+          "derivation": null,
+          "type_code": null,
+          "role_type": null,
+          "is_table_object": false,
+          "special": null
+        },
+        {
+          "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:seat_type:nk]",
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "instance": "none:seat_type:nk",
+          "field": "seat_type",
+          "derivation_code": "none",
+          "derivation": "None",
+          "type_code": "nk",
+          "role_type": "nominal",
+          "is_table_object": false,
+          "special": null
+        },
+        {
+          "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:traveller_type:nk]",
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "instance": "none:traveller_type:nk",
+          "field": "traveller_type",
+          "derivation_code": "none",
+          "derivation": "None",
+          "type_code": "nk",
+          "role_type": "nominal",
+          "is_table_object": false,
+          "special": null
+        },
+        {
+          "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[tmn:date:qk]",
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "instance": "tmn:date:qk",
+          "field": "date",
+          "derivation_code": "tmn",
+          "derivation": "Month-Trunc",
+          "type_code": "qk",
+          "role_type": "quantitative",
+          "is_table_object": false,
+          "special": null
+        },
+        {
+          "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (Place)]",
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "instance": "Action (Place)",
+          "field": "Action (Place)",
+          "derivation_code": null,
+          "derivation": null,
+          "type_code": null,
+          "role_type": null,
+          "is_table_object": false,
+          "special": "action_group"
+        },
+        {
+          "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:Continent:nk]",
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "instance": "none:Continent:nk",
+          "field": "Continent",
+          "derivation_code": "none",
+          "derivation": "None",
+          "type_code": "nk",
+          "role_type": "nominal",
+          "is_table_object": false,
+          "special": null
+        },
+        {
+          "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (MONTH(Date))]",
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "instance": "Action (MONTH(Date))",
+          "field": "Action (MONTH(Date))",
+          "derivation_code": null,
+          "derivation": null,
+          "type_code": null,
+          "role_type": null,
+          "is_table_object": false,
+          "special": "action_group"
+        }
+      ],
+      "aggregated": true,
+      "mapsources": [],
+      "style": {
+        "formats": [
+          {
+            "element": "axis",
+            "attr": "title",
+            "value": "Overall Rating",
+            "qualifiers": {
+              "class": "0",
+              "field": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:Calculation_467529988195790848:qk]",
+              "scope": "cols"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[1]/table/style/style-rule[1]/format[1]",
+              "line": 1474
+            }
+          },
+          {
+            "element": "axis",
+            "attr": "title",
+            "value": "Number of Reviews",
+            "qualifiers": {
+              "class": "0",
+              "field": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[__tableau_internal_object_id__].[cnt:ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F:qk]",
+              "scope": "cols"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[1]/table/style/style-rule[1]/format[2]",
+              "line": 1475
+            }
+          },
+          {
+            "element": "cell",
+            "attr": "text-format",
+            "value": "n#,##0.0;-#,##0.0",
+            "qualifiers": {
+              "field": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:Calculation_467529988195790848:qk]"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[1]/table/style/style-rule[2]/format",
+              "line": 1478
+            }
+          },
+          {
+            "element": "header",
+            "attr": "border-width",
+            "value": "0",
+            "qualifiers": {
+              "data-class": "total"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[1]/table/style/style-rule[3]/format[1]",
+              "line": 1481
+            }
+          },
+          {
+            "element": "header",
+            "attr": "border-style",
+            "value": "none",
+            "qualifiers": {
+              "data-class": "total"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[1]/table/style/style-rule[3]/format[2]",
+              "line": 1482
+            }
+          },
+          {
+            "element": "pane",
+            "attr": "border-width",
+            "value": "0",
+            "qualifiers": {
+              "data-class": "total"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[1]/table/style/style-rule[5]/format[1]",
+              "line": 1517
+            }
+          },
+          {
+            "element": "pane",
+            "attr": "border-style",
+            "value": "none",
+            "qualifiers": {
+              "data-class": "total"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[1]/table/style/style-rule[5]/format[2]",
+              "line": 1518
+            }
+          },
+          {
+            "element": "worksheet",
+            "attr": "display-field-labels",
+            "value": "false",
+            "qualifiers": {
+              "scope": "rows"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[1]/table/style/style-rule[6]/format",
+              "line": 1521
+            }
+          },
+          {
+            "element": "gridline",
+            "attr": "stroke-size",
+            "value": "0",
+            "qualifiers": {
+              "scope": "cols"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[1]/table/style/style-rule[7]/format[1]",
+              "line": 1524
+            }
+          },
+          {
+            "element": "gridline",
+            "attr": "line-visibility",
+            "value": "off",
+            "qualifiers": {
+              "scope": "cols"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[1]/table/style/style-rule[7]/format[2]",
+              "line": 1525
+            }
+          },
+          {
+            "element": "zeroline",
+            "attr": "stroke-size",
+            "value": "0",
+            "qualifiers": {},
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[1]/table/style/style-rule[8]/format[1]",
+              "line": 1528
+            }
+          },
+          {
+            "element": "zeroline",
+            "attr": "line-visibility",
+            "value": "off",
+            "qualifiers": {},
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[1]/table/style/style-rule[8]/format[2]",
+              "line": 1529
+            }
+          },
+          {
+            "element": "table-div",
+            "attr": "stroke-size",
+            "value": "0",
+            "qualifiers": {
+              "scope": "rows"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[1]/table/style/style-rule[9]/format[1]",
+              "line": 1532
+            }
+          },
+          {
+            "element": "table-div",
+            "attr": "line-visibility",
+            "value": "off",
+            "qualifiers": {
+              "scope": "rows"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[1]/table/style/style-rule[9]/format[2]",
+              "line": 1533
+            }
+          },
+          {
+            "element": "table-div",
+            "attr": "stroke-size",
+            "value": "0",
+            "qualifiers": {
+              "scope": "cols"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[1]/table/style/style-rule[9]/format[3]",
+              "line": 1534
+            }
+          },
+          {
+            "element": "table-div",
+            "attr": "line-visibility",
+            "value": "off",
+            "qualifiers": {
+              "scope": "cols"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[1]/table/style/style-rule[9]/format[4]",
+              "line": 1535
+            }
+          },
+          {
+            "element": "table-div",
+            "attr": "div-level",
+            "value": "0",
+            "qualifiers": {
+              "scope": "cols"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[1]/table/style/style-rule[9]/format[5]",
+              "line": 1536
+            }
+          }
+        ],
+        "encodings": [
+          {
+            "element": "mark",
+            "attributes": {
+              "attr": "color",
+              "field": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:Calculation_467529988195790848:qk]",
+              "type": "custom-interpolated"
+            },
+            "palette": {
+              "custom": "true",
+              "name": "",
+              "type": "ordered-sequential",
+              "colors": [
+                "#f1f1f1",
+                "#c8ddd5",
+                "#a3cabc",
+                "#81b7a3",
+                "#64a48c",
+                "#4a9177",
+                "#347e63",
+                "#216b50",
+                "#13583e",
+                "#08452e",
+                "#013220"
+              ]
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[1]/table/style/style-rule[4]/encoding[1]",
+              "line": 1485
+            }
+          },
+          {
+            "element": "mark",
+            "attributes": {
+              "attr": "color",
+              "field": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[__tableau_internal_object_id__].[cnt:ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F:qk]",
+              "type": "custom-interpolated"
+            },
+            "palette": {
+              "custom": "true",
+              "name": "",
+              "type": "ordered-sequential",
+              "colors": [
+                "#f1f1f1",
+                "#f0e0e5",
+                "#efd0d9",
+                "#eec0ce",
+                "#edb0c2",
+                "#eca0b7",
+                "#eb91ac",
+                "#ea81a0",
+                "#e97295",
+                "#e8638a",
+                "#e75480"
+              ]
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[1]/table/style/style-rule[4]/encoding[2]",
+              "line": 1500
+            }
+          }
+        ]
+      },
+      "field_dependencies": [
+        "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]",
+        "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]",
+        "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F]"
+      ],
+      "uuid": "4d2a6ba2-e834-45a0-8080-f4c1278774db",
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[1]",
+        "line": 1258
+      }
+    },
+    {
+      "name": "Map",
+      "title": {
+        "text": "Average <[Parameters].[Parameter 1]> By Country",
+        "runs": [
+          {
+            "text": "Average <",
+            "attributes": {
+              "bold": "true",
+              "fontalignment": "1"
+            }
+          },
+          {
+            "text": "[Parameters].[Parameter 1]",
+            "attributes": {
+              "bold": "true",
+              "fontalignment": "1"
+            }
+          },
+          {
+            "text": "> By Country",
+            "attributes": {
+              "bold": "true",
+              "fontalignment": "1"
+            }
+          }
+        ],
+        "field_refs": [
+          {
+            "raw": "[Parameters].[Parameter 1]",
+            "datasource": "Parameters",
+            "instance": "Parameter 1",
+            "field": "Parameter 1",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": null
+          }
+        ],
+        "source": {
+          "xpath": "/workbook/worksheets/worksheet[2]/layout-options/title/formatted-text",
+          "line": 1595
+        }
+      },
+      "datasources": [
+        "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+        "Parameters"
+      ],
+      "column_instances": [
+        {
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "name": "[__tableau_internal_object_id__].[cnt:ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F:qk]",
+          "column": "[__tableau_internal_object_id__].[ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F]",
+          "derivation": "Count",
+          "type": "quantitative",
+          "pivot": "key",
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[2]/table/view/datasource-dependencies[2]/column-instance[1]",
+            "line": 1769
+          }
+        },
+        {
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "name": "[avg:Calculation_467529988195790848:qk]",
+          "column": "[Calculation_467529988195790848]",
+          "derivation": "Avg",
+          "type": "quantitative",
+          "pivot": "key",
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[2]/table/view/datasource-dependencies[2]/column-instance[2]",
+            "line": 1771
+          }
+        },
+        {
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "name": "[none:Continent:nk]",
+          "column": "[Continent]",
+          "derivation": "None",
+          "type": "nominal",
+          "pivot": "key",
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[2]/table/view/datasource-dependencies[2]/column-instance[3]",
+            "line": 1777
+          }
+        },
+        {
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "name": "[none:place:nk]",
+          "column": "[place]",
+          "derivation": "None",
+          "type": "nominal",
+          "pivot": "key",
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[2]/table/view/datasource-dependencies[2]/column-instance[4]",
+            "line": 1778
+          }
+        },
+        {
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "name": "[none:seat_type:nk]",
+          "column": "[seat_type]",
+          "derivation": "None",
+          "type": "nominal",
+          "pivot": "key",
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[2]/table/view/datasource-dependencies[2]/column-instance[5]",
+            "line": 1779
+          }
+        },
+        {
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "name": "[none:traveller_type:nk]",
+          "column": "[traveller_type]",
+          "derivation": "None",
+          "type": "nominal",
+          "pivot": "key",
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[2]/table/view/datasource-dependencies[2]/column-instance[6]",
+            "line": 1780
+          }
+        },
+        {
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "name": "[tmn:date:ok]",
+          "column": "[date]",
+          "derivation": "Month-Trunc",
+          "type": "ordinal",
+          "pivot": "key",
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[2]/table/view/datasource-dependencies[2]/column-instance[7]",
+            "line": 1785
+          }
+        },
+        {
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "name": "[tmn:date:qk]",
+          "column": "[date]",
+          "derivation": "Month-Trunc",
+          "type": "quantitative",
+          "pivot": "key",
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[2]/table/view/datasource-dependencies[2]/column-instance[8]",
+            "line": 1786
+          }
+        }
+      ],
+      "rows": {
+        "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Latitude (generated)]",
+        "fields": [
+          {
+            "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Latitude (generated)]",
+            "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+            "instance": "Latitude (generated)",
+            "field": "Latitude (generated)",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": "generated_geo"
+          }
+        ],
+        "operators": []
+      },
+      "cols": {
+        "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Longitude (generated)]",
+        "fields": [
+          {
+            "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Longitude (generated)]",
+            "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+            "instance": "Longitude (generated)",
+            "field": "Longitude (generated)",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": "generated_geo"
+          }
+        ],
+        "operators": []
+      },
+      "panes": [
+        {
+          "pane_id": null,
+          "mark_class": "Automatic",
+          "mark_resolved": false,
+          "x_axis_field": null,
+          "y_axis_field": null,
+          "encodings": [
+            {
+              "channel": "color",
+              "field": {
+                "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:Calculation_467529988195790848:qk]",
+                "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+                "instance": "avg:Calculation_467529988195790848:qk",
+                "field": "Calculation_467529988195790848",
+                "derivation_code": "avg",
+                "derivation": "Avg",
+                "type_code": "qk",
+                "role_type": "quantitative",
+                "is_table_object": false,
+                "special": null
+              },
+              "attributes": {},
+              "source": {
+                "xpath": "/workbook/worksheets/worksheet[2]/table/panes/pane/encodings/color",
+                "line": 1901
+              }
+            },
+            {
+              "channel": "lod",
+              "field": {
+                "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:place:nk]",
+                "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+                "instance": "none:place:nk",
+                "field": "place",
+                "derivation_code": "none",
+                "derivation": "None",
+                "type_code": "nk",
+                "role_type": "nominal",
+                "is_table_object": false,
+                "special": null
+              },
+              "attributes": {},
+              "source": {
+                "xpath": "/workbook/worksheets/worksheet[2]/table/panes/pane/encodings/lod",
+                "line": 1902
+              }
+            },
+            {
+              "channel": "tooltip",
+              "field": {
+                "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[__tableau_internal_object_id__].[cnt:ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F:qk]",
+                "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+                "instance": "cnt:ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F:qk",
+                "field": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+                "derivation_code": "cnt",
+                "derivation": "Count",
+                "type_code": "qk",
+                "role_type": "quantitative",
+                "is_table_object": true,
+                "special": null
+              },
+              "attributes": {},
+              "source": {
+                "xpath": "/workbook/worksheets/worksheet[2]/table/panes/pane/encodings/tooltip",
+                "line": 1903
+              }
+            },
+            {
+              "channel": "geometry",
+              "field": {
+                "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Geometry (generated)]",
+                "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+                "instance": "Geometry (generated)",
+                "field": "Geometry (generated)",
+                "derivation_code": null,
+                "derivation": null,
+                "type_code": null,
+                "role_type": null,
+                "is_table_object": false,
+                "special": "generated_geo"
+              },
+              "attributes": {},
+              "source": {
+                "xpath": "/workbook/worksheets/worksheet[2]/table/panes/pane/encodings/geometry",
+                "line": 1904
+              }
+            }
+          ],
+          "tooltip": {
+            "text": "<[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:place:nk]>Æ\nAverage <[Parameters].[Parameter 1]>:\t<[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:Calculation_467529988195790848:qk]>Æ\nNumber of Reviews: <[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[__tableau_internal_object_id__].[cnt:ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F:qk]>",
+            "runs": [
+              {
+                "text": "<[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:place:nk]>",
+                "attributes": {
+                  "bold": "true",
+                  "fontcolor": "#555555"
+                }
+              },
+              {
+                "text": "Æ\n",
+                "attributes": {}
+              },
+              {
+                "text": "Average <[Parameters].[Parameter 1]>:\t<[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:Calculation_467529988195790848:qk]>",
+                "attributes": {
+                  "bold": "true",
+                  "fontcolor": "#555555"
+                }
+              },
+              {
+                "text": "Æ\n",
+                "attributes": {}
+              },
+              {
+                "text": "Number of Reviews: <[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[__tableau_internal_object_id__].[cnt:ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F:qk]>",
+                "attributes": {
+                  "bold": "true",
+                  "fontcolor": "#555555"
+                }
+              }
+            ],
+            "field_refs": [
+              {
+                "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:place:nk]",
+                "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+                "instance": "none:place:nk",
+                "field": "place",
+                "derivation_code": "none",
+                "derivation": "None",
+                "type_code": "nk",
+                "role_type": "nominal",
+                "is_table_object": false,
+                "special": null
+              },
+              {
+                "raw": "[Parameters].[Parameter 1]",
+                "datasource": "Parameters",
+                "instance": "Parameter 1",
+                "field": "Parameter 1",
+                "derivation_code": null,
+                "derivation": null,
+                "type_code": null,
+                "role_type": null,
+                "is_table_object": false,
+                "special": null
+              },
+              {
+                "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:Calculation_467529988195790848:qk]",
+                "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+                "instance": "avg:Calculation_467529988195790848:qk",
+                "field": "Calculation_467529988195790848",
+                "derivation_code": "avg",
+                "derivation": "Avg",
+                "type_code": "qk",
+                "role_type": "quantitative",
+                "is_table_object": false,
+                "special": null
+              },
+              {
+                "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[__tableau_internal_object_id__].[cnt:ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F:qk]",
+                "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+                "instance": "cnt:ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F:qk",
+                "field": "ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F",
+                "derivation_code": "cnt",
+                "derivation": "Count",
+                "type_code": "qk",
+                "role_type": "quantitative",
+                "is_table_object": true,
+                "special": null
+              }
+            ],
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/panes/pane/customized-tooltip/formatted-text",
+              "line": 1907
+            }
+          },
+          "label": null,
+          "style": {
+            "formats": [
+              {
+                "element": "mark",
+                "attr": "mark-transparency",
+                "value": "255",
+                "qualifiers": {},
+                "source": {
+                  "xpath": "/workbook/worksheets/worksheet[2]/table/panes/pane/style/style-rule/format",
+                  "line": 1917
+                }
+              }
+            ],
+            "encodings": []
+          },
+          "attributes": {
+            "selection-relaxation-option": "selection-relaxation-disallow"
+          },
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[2]/table/panes/pane",
+            "line": 1895
+          }
+        }
+      ],
+      "filters": [
+        {
+          "filter_id": "Map:1",
+          "scope": "worksheet",
+          "owner": "Map",
+          "field": {
+            "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (Aircraft (group))]",
+            "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+            "instance": "Action (Aircraft (group))",
+            "field": "Action (Aircraft (group))",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": "action_group"
+          },
+          "filter_class": "categorical",
+          "kind": "action",
+          "action_name": "[Action3_809D254237F0479284DABC1762A343DB]",
+          "enumeration": "all",
+          "members": [],
+          "range": null,
+          "groupfilter": {
+            "function": "level-members",
+            "level": "[Aircraft (group)]",
+            "member": null,
+            "attributes": {
+              "function": "level-members",
+              "level": "[Aircraft (group)]",
+              "user:ui-action-filter": "[Action3_809D254237F0479284DABC1762A343DB]",
+              "user:ui-enumeration": "all",
+              "user:ui-marker": "enumerate"
+            },
+            "children": []
+          },
+          "attributes": {
+            "class": "categorical",
+            "column": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (Aircraft (group))]"
+          },
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[2]/table/view/filter[1]",
+            "line": 1790
+          }
+        },
+        {
+          "filter_id": "Map:2",
+          "scope": "worksheet",
+          "owner": "Map",
+          "field": {
+            "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (MONTH(Date))]",
+            "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+            "instance": "Action (MONTH(Date))",
+            "field": "Action (MONTH(Date))",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": "action_group"
+          },
+          "filter_class": "categorical",
+          "kind": "action",
+          "action_name": "[Action1_D25CC4D590C54A01B6CDE1855BCAB3EB]",
+          "enumeration": "all",
+          "members": [],
+          "range": null,
+          "groupfilter": {
+            "function": "level-members",
+            "level": "[tmn:date:ok]",
+            "member": null,
+            "attributes": {
+              "function": "level-members",
+              "level": "[tmn:date:ok]",
+              "user:ui-action-filter": "[Action1_D25CC4D590C54A01B6CDE1855BCAB3EB]",
+              "user:ui-enumeration": "all",
+              "user:ui-marker": "enumerate"
+            },
+            "children": []
+          },
+          "attributes": {
+            "class": "categorical",
+            "column": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (MONTH(Date))]"
+          },
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[2]/table/view/filter[2]",
+            "line": 1793
+          }
+        }
+      ],
+      "sorts": [],
+      "slices": [
+        {
+          "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[tmn:date:qk]",
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "instance": "tmn:date:qk",
+          "field": "date",
+          "derivation_code": "tmn",
+          "derivation": "Month-Trunc",
+          "type_code": "qk",
+          "role_type": "quantitative",
+          "is_table_object": false,
+          "special": null
+        },
+        {
+          "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:seat_type:nk]",
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "instance": "none:seat_type:nk",
+          "field": "seat_type",
+          "derivation_code": "none",
+          "derivation": "None",
+          "type_code": "nk",
+          "role_type": "nominal",
+          "is_table_object": false,
+          "special": null
+        },
+        {
+          "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:traveller_type:nk]",
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "instance": "none:traveller_type:nk",
+          "field": "traveller_type",
+          "derivation_code": "none",
+          "derivation": "None",
+          "type_code": "nk",
+          "role_type": "nominal",
+          "is_table_object": false,
+          "special": null
+        },
+        {
+          "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]",
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "instance": "Aircraft (group)",
+          "field": "Aircraft (group)",
+          "derivation_code": null,
+          "derivation": null,
+          "type_code": null,
+          "role_type": null,
+          "is_table_object": false,
+          "special": null
+        },
+        {
+          "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:Continent:nk]",
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "instance": "none:Continent:nk",
+          "field": "Continent",
+          "derivation_code": "none",
+          "derivation": "None",
+          "type_code": "nk",
+          "role_type": "nominal",
+          "is_table_object": false,
+          "special": null
+        },
+        {
+          "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (Aircraft (group))]",
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "instance": "Action (Aircraft (group))",
+          "field": "Action (Aircraft (group))",
+          "derivation_code": null,
+          "derivation": null,
+          "type_code": null,
+          "role_type": null,
+          "is_table_object": false,
+          "special": "action_group"
+        },
+        {
+          "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (MONTH(Date))]",
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "instance": "Action (MONTH(Date))",
+          "field": "Action (MONTH(Date))",
+          "derivation_code": null,
+          "derivation": null,
+          "type_code": null,
+          "role_type": null,
+          "is_table_object": false,
+          "special": "action_group"
+        }
+      ],
+      "aggregated": true,
+      "mapsources": [
+        "Tableau"
+      ],
+      "style": {
+        "formats": [
+          {
+            "element": "cell",
+            "attr": "text-format",
+            "value": "n#,##0.0;-#,##0.0",
+            "qualifiers": {
+              "field": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:Calculation_467529988195790848:qk]"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[2]/format",
+              "line": 1813
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "b01002_001e"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[1]",
+              "line": 1833
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "b01002_002e"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[2]",
+              "line": 1834
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "b01002_003e"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[3]",
+              "line": 1835
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "dp02_0001e"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[4]",
+              "line": 1836
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "dp02_0015e"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[5]",
+              "line": 1837
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "dp03_0027e_plus_dp03_0029e"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[6]",
+              "line": 1838
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "dp03_0028e"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[7]",
+              "line": 1839
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "dp03_0030e_plus_dp03_0031e"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[8]",
+              "line": 1840
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "dp03_0062e"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[9]",
+              "line": 1841
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "dp03_0088e"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[10]",
+              "line": 1842
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "dp04_0001e"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[11]",
+              "line": 1843
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "dp04_0046e"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[12]",
+              "line": 1844
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "dp04_0047e"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[13]",
+              "line": 1845
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "dp04_0089e"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[14]",
+              "line": 1846
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "dp05_0001e"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[15]",
+              "line": 1847
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "dp05_0002e_div_dp05_0003e"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[16]",
+              "line": 1848
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "dp05_0032e"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[17]",
+              "line": 1849
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "dp05_0033e"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[18]",
+              "line": 1850
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "dp05_0034e"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[19]",
+              "line": 1851
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "dp05_0039e"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[20]",
+              "line": 1852
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "dp05_0047e"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[21]",
+              "line": 1853
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "dp05_0053e"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[22]",
+              "line": 1854
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "dp05_0066e"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[23]",
+              "line": 1855
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "dp05_0077e"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[24]",
+              "line": 1856
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "true",
+            "qualifiers": {
+              "id": "Coastline"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[25]",
+              "line": 1857
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "admin-0-boundaries-bg-sub"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[26]",
+              "line": 1858
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "admin-1-boundaries-supress-bg"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[27]",
+              "line": 1859
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "admin-1-boundaries-sm-parents-bg"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[28]",
+              "line": 1860
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "admin-1-boundaries-md-parents-bg"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[29]",
+              "line": 1861
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "admin-1-boundaries-lg-parents-bg"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[30]",
+              "line": 1862
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "admin-0-boundaries-dispute-sub"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[31]",
+              "line": 1863
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "admin-0-boundaries-sub"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[32]",
+              "line": 1864
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "admin-1-boundaries-supress"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[33]",
+              "line": 1865
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "admin-1-boundaries-sm-parents"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[34]",
+              "line": 1866
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "admin-1-boundaries-md-parents"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[35]",
+              "line": 1867
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "admin-1-boundaries-lg-parents"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[36]",
+              "line": 1868
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "admin1-water-lines-usa-tableau"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[37]",
+              "line": 1869
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "9-dash-line-casing"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[38]",
+              "line": 1870
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "9-dash-line"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[39]",
+              "line": 1871
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "admin-1-label-9th-tier"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[40]",
+              "line": 1872
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "admin-1-label-8th-tier"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[41]",
+              "line": 1873
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "admin-1-label-7th-tier"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[42]",
+              "line": 1874
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "admin-1-label-6th-tier"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[43]",
+              "line": 1875
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "admin-1-label-5th-tier"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[44]",
+              "line": 1876
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "admin-1-label-4th-tier"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[45]",
+              "line": 1877
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "admin-1-label-3rd-tier"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[46]",
+              "line": 1878
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "admin-1-label-2nd-tier"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[47]",
+              "line": 1879
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "admin-1-label-1st-tier"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[48]",
+              "line": 1880
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "us-admin-1-label-abbr-3rd-tier"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[49]",
+              "line": 1881
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "us-admin-1-label-abbr-2nd-tier"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[50]",
+              "line": 1882
+            }
+          },
+          {
+            "element": "map-layer",
+            "attr": "enabled",
+            "value": "false",
+            "qualifiers": {
+              "id": "us-admin-1-label-abbr-1st-tier"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[4]/format[51]",
+              "line": 1883
+            }
+          },
+          {
+            "element": "map",
+            "attr": "washout",
+            "value": "0.5",
+            "qualifiers": {},
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[5]/format[1]",
+              "line": 1886
+            }
+          },
+          {
+            "element": "map",
+            "attr": "map-style",
+            "value": "normal",
+            "qualifiers": {},
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[5]/format[2]",
+              "line": 1887
+            }
+          },
+          {
+            "element": "map-data-layer",
+            "attr": "palette",
+            "value": "tableau-map-blue-green-light",
+            "qualifiers": {},
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[6]/format[1]",
+              "line": 1890
+            }
+          },
+          {
+            "element": "map-data-layer",
+            "attr": "geo-area-type",
+            "value": "State",
+            "qualifiers": {},
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[6]/format[2]",
+              "line": 1891
+            }
+          }
+        ],
+        "encodings": [
+          {
+            "element": "axis",
+            "attributes": {
+              "attr": "space",
+              "class": "0",
+              "field": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Longitude (generated)]",
+              "field-type": "quantitative",
+              "max": "12335624.173836082",
+              "min": "-18172524.551533796",
+              "projection": "EPSG:3857",
+              "range-type": "fixed",
+              "scope": "cols",
+              "type": "space"
+            },
+            "palette": null,
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[1]/encoding[1]",
+              "line": 1809
+            }
+          },
+          {
+            "element": "axis",
+            "attributes": {
+              "attr": "space",
+              "class": "0",
+              "field": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Latitude (generated)]",
+              "field-type": "quantitative",
+              "max": "10379430.543519434",
+              "min": "-3573909.084965718",
+              "projection": "EPSG:3857",
+              "range-type": "fixed",
+              "scope": "rows",
+              "type": "space"
+            },
+            "palette": null,
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[1]/encoding[2]",
+              "line": 1810
+            }
+          },
+          {
+            "element": "mark",
+            "attributes": {
+              "attr": "color",
+              "field": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:Calculation_467529988195790848:qk]",
+              "type": "custom-interpolated"
+            },
+            "palette": {
+              "custom": "true",
+              "name": "",
+              "type": "ordered-sequential",
+              "colors": [
+                "#f1f1f1",
+                "#c8ddd5",
+                "#a3cabc",
+                "#81b7a3",
+                "#64a48c",
+                "#4a9177",
+                "#347e63",
+                "#216b50",
+                "#13583e",
+                "#08452e",
+                "#013220"
+              ]
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[2]/table/style/style-rule[3]/encoding",
+              "line": 1816
+            }
+          }
+        ]
+      },
+      "field_dependencies": [
+        "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Latitude (generated)]",
+        "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Longitude (generated)]",
+        "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]",
+        "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[place]",
+        "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[ba_reviews.csv_693B5AD7C0CC43C9AB5E245D8FB67E5F]",
+        "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Geometry (generated)]"
+      ],
+      "uuid": "976f03f5-0fda-49a7-a543-650ff12c96dd",
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[2]",
+        "line": 1592
+      }
+    },
+    {
+      "name": "Month",
+      "title": {
+        "text": "Average <[Parameters].[Parameter 1]> By Month",
+        "runs": [
+          {
+            "text": "Average <",
+            "attributes": {
+              "bold": "true",
+              "fontalignment": "1"
+            }
+          },
+          {
+            "text": "[Parameters].[Parameter 1]",
+            "attributes": {
+              "bold": "true",
+              "fontalignment": "1"
+            }
+          },
+          {
+            "text": "> By Month",
+            "attributes": {
+              "bold": "true",
+              "fontalignment": "1"
+            }
+          }
+        ],
+        "field_refs": [
+          {
+            "raw": "[Parameters].[Parameter 1]",
+            "datasource": "Parameters",
+            "instance": "Parameter 1",
+            "field": "Parameter 1",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": null
+          }
+        ],
+        "source": {
+          "xpath": "/workbook/worksheets/worksheet[3]/layout-options/title/formatted-text",
+          "line": 1930
+        }
+      },
+      "datasources": [
+        "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+        "Parameters"
+      ],
+      "column_instances": [
+        {
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "name": "[avg:Calculation_467529988195790848:qk]",
+          "column": "[Calculation_467529988195790848]",
+          "derivation": "Avg",
+          "type": "quantitative",
+          "pivot": "key",
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[3]/table/view/datasource-dependencies[2]/column-instance[1]",
+            "line": 2101
+          }
+        },
+        {
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "name": "[none:Continent:nk]",
+          "column": "[Continent]",
+          "derivation": "None",
+          "type": "nominal",
+          "pivot": "key",
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[3]/table/view/datasource-dependencies[2]/column-instance[2]",
+            "line": 2107
+          }
+        },
+        {
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "name": "[none:seat_type:nk]",
+          "column": "[seat_type]",
+          "derivation": "None",
+          "type": "nominal",
+          "pivot": "key",
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[3]/table/view/datasource-dependencies[2]/column-instance[3]",
+            "line": 2108
+          }
+        },
+        {
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "name": "[none:traveller_type:nk]",
+          "column": "[traveller_type]",
+          "derivation": "None",
+          "type": "nominal",
+          "pivot": "key",
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[3]/table/view/datasource-dependencies[2]/column-instance[4]",
+            "line": 2109
+          }
+        },
+        {
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "name": "[tmn:date:qk]",
+          "column": "[date]",
+          "derivation": "Month-Trunc",
+          "type": "quantitative",
+          "pivot": "key",
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[3]/table/view/datasource-dependencies[2]/column-instance[5]",
+            "line": 2114
+          }
+        }
+      ],
+      "rows": {
+        "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:Calculation_467529988195790848:qk]",
+        "fields": [
+          {
+            "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:Calculation_467529988195790848:qk]",
+            "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+            "instance": "avg:Calculation_467529988195790848:qk",
+            "field": "Calculation_467529988195790848",
+            "derivation_code": "avg",
+            "derivation": "Avg",
+            "type_code": "qk",
+            "role_type": "quantitative",
+            "is_table_object": false,
+            "special": null
+          }
+        ],
+        "operators": []
+      },
+      "cols": {
+        "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[tmn:date:qk]",
+        "fields": [
+          {
+            "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[tmn:date:qk]",
+            "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+            "instance": "tmn:date:qk",
+            "field": "date",
+            "derivation_code": "tmn",
+            "derivation": "Month-Trunc",
+            "type_code": "qk",
+            "role_type": "quantitative",
+            "is_table_object": false,
+            "special": null
+          }
+        ],
+        "operators": []
+      },
+      "panes": [
+        {
+          "pane_id": null,
+          "mark_class": "Automatic",
+          "mark_resolved": false,
+          "x_axis_field": null,
+          "y_axis_field": null,
+          "encodings": [],
+          "tooltip": null,
+          "label": null,
+          "style": {
+            "formats": [
+              {
+                "element": "mark",
+                "attr": "mark-color",
+                "value": "#013220",
+                "qualifiers": {},
+                "source": {
+                  "xpath": "/workbook/worksheets/worksheet[3]/table/panes/pane/style/style-rule[1]/format",
+                  "line": 2171
+                }
+              },
+              {
+                "element": "trendline",
+                "attr": "stroke-size",
+                "value": "0",
+                "qualifiers": {},
+                "source": {
+                  "xpath": "/workbook/worksheets/worksheet[3]/table/panes/pane/style/style-rule[2]/format[1]",
+                  "line": 2174
+                }
+              },
+              {
+                "element": "trendline",
+                "attr": "line-visibility",
+                "value": "off",
+                "qualifiers": {},
+                "source": {
+                  "xpath": "/workbook/worksheets/worksheet[3]/table/panes/pane/style/style-rule[2]/format[2]",
+                  "line": 2175
+                }
+              }
+            ],
+            "encodings": []
+          },
+          "attributes": {
+            "selection-relaxation-option": "selection-relaxation-allow"
+          },
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[3]/table/panes/pane",
+            "line": 2164
+          }
+        }
+      ],
+      "filters": [
+        {
+          "filter_id": "Month:1",
+          "scope": "worksheet",
+          "owner": "Month",
+          "field": {
+            "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (Aircraft (group))]",
+            "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+            "instance": "Action (Aircraft (group))",
+            "field": "Action (Aircraft (group))",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": "action_group"
+          },
+          "filter_class": "categorical",
+          "kind": "action",
+          "action_name": "[Action3_809D254237F0479284DABC1762A343DB]",
+          "enumeration": "all",
+          "members": [],
+          "range": null,
+          "groupfilter": {
+            "function": "level-members",
+            "level": "[Aircraft (group)]",
+            "member": null,
+            "attributes": {
+              "function": "level-members",
+              "level": "[Aircraft (group)]",
+              "user:ui-action-filter": "[Action3_809D254237F0479284DABC1762A343DB]",
+              "user:ui-enumeration": "all",
+              "user:ui-marker": "enumerate"
+            },
+            "children": []
+          },
+          "attributes": {
+            "class": "categorical",
+            "column": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (Aircraft (group))]"
+          },
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[3]/table/view/filter[1]",
+            "line": 2118
+          }
+        },
+        {
+          "filter_id": "Month:2",
+          "scope": "worksheet",
+          "owner": "Month",
+          "field": {
+            "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (Place)]",
+            "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+            "instance": "Action (Place)",
+            "field": "Action (Place)",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": "action_group"
+          },
+          "filter_class": "categorical",
+          "kind": "action",
+          "action_name": "[Action2_60AF29553D0E48678329F444BEA25D5C]",
+          "enumeration": "all",
+          "members": [],
+          "range": null,
+          "groupfilter": {
+            "function": "level-members",
+            "level": "[place]",
+            "member": null,
+            "attributes": {
+              "function": "level-members",
+              "level": "[place]",
+              "user:ui-action-filter": "[Action2_60AF29553D0E48678329F444BEA25D5C]",
+              "user:ui-enumeration": "all",
+              "user:ui-marker": "enumerate"
+            },
+            "children": []
+          },
+          "attributes": {
+            "class": "categorical",
+            "column": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (Place)]"
+          },
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[3]/table/view/filter[2]",
+            "line": 2121
+          }
+        }
+      ],
+      "sorts": [],
+      "slices": [
+        {
+          "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[tmn:date:qk]",
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "instance": "tmn:date:qk",
+          "field": "date",
+          "derivation_code": "tmn",
+          "derivation": "Month-Trunc",
+          "type_code": "qk",
+          "role_type": "quantitative",
+          "is_table_object": false,
+          "special": null
+        },
+        {
+          "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:seat_type:nk]",
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "instance": "none:seat_type:nk",
+          "field": "seat_type",
+          "derivation_code": "none",
+          "derivation": "None",
+          "type_code": "nk",
+          "role_type": "nominal",
+          "is_table_object": false,
+          "special": null
+        },
+        {
+          "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:traveller_type:nk]",
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "instance": "none:traveller_type:nk",
+          "field": "traveller_type",
+          "derivation_code": "none",
+          "derivation": "None",
+          "type_code": "nk",
+          "role_type": "nominal",
+          "is_table_object": false,
+          "special": null
+        },
+        {
+          "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]",
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "instance": "Aircraft (group)",
+          "field": "Aircraft (group)",
+          "derivation_code": null,
+          "derivation": null,
+          "type_code": null,
+          "role_type": null,
+          "is_table_object": false,
+          "special": null
+        },
+        {
+          "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (Aircraft (group))]",
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "instance": "Action (Aircraft (group))",
+          "field": "Action (Aircraft (group))",
+          "derivation_code": null,
+          "derivation": null,
+          "type_code": null,
+          "role_type": null,
+          "is_table_object": false,
+          "special": "action_group"
+        },
+        {
+          "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (Place)]",
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "instance": "Action (Place)",
+          "field": "Action (Place)",
+          "derivation_code": null,
+          "derivation": null,
+          "type_code": null,
+          "role_type": null,
+          "is_table_object": false,
+          "special": "action_group"
+        },
+        {
+          "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:Continent:nk]",
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "instance": "none:Continent:nk",
+          "field": "Continent",
+          "derivation_code": "none",
+          "derivation": "None",
+          "type_code": "nk",
+          "role_type": "nominal",
+          "is_table_object": false,
+          "special": null
+        }
+      ],
+      "aggregated": true,
+      "mapsources": [],
+      "style": {
+        "formats": [
+          {
+            "element": "axis",
+            "attr": "stroke-size",
+            "value": "0",
+            "qualifiers": {},
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[3]/table/style/style-rule[1]/format[1]",
+              "line": 2137
+            }
+          },
+          {
+            "element": "axis",
+            "attr": "line-visibility",
+            "value": "off",
+            "qualifiers": {},
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[3]/table/style/style-rule[1]/format[2]",
+              "line": 2138
+            }
+          },
+          {
+            "element": "axis",
+            "attr": "tick-color",
+            "value": "#00000000",
+            "qualifiers": {},
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[3]/table/style/style-rule[1]/format[3]",
+              "line": 2139
+            }
+          },
+          {
+            "element": "axis",
+            "attr": "title",
+            "value": "",
+            "qualifiers": {
+              "class": "0",
+              "field": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:Calculation_467529988195790848:qk]",
+              "scope": "rows"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[3]/table/style/style-rule[1]/format[4]",
+              "line": 2140
+            }
+          },
+          {
+            "element": "axis",
+            "attr": "title",
+            "value": "",
+            "qualifiers": {
+              "class": "0",
+              "field": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[tmn:date:qk]",
+              "scope": "cols"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[3]/table/style/style-rule[1]/format[5]",
+              "line": 2141
+            }
+          },
+          {
+            "element": "pane",
+            "attr": "border-width",
+            "value": "0",
+            "qualifiers": {
+              "data-class": "total"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[3]/table/style/style-rule[2]/format[1]",
+              "line": 2144
+            }
+          },
+          {
+            "element": "pane",
+            "attr": "border-style",
+            "value": "none",
+            "qualifiers": {
+              "data-class": "total"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[3]/table/style/style-rule[2]/format[2]",
+              "line": 2145
+            }
+          },
+          {
+            "element": "dropline",
+            "attr": "stroke-size",
+            "value": "0",
+            "qualifiers": {},
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[3]/table/style/style-rule[3]/format[1]",
+              "line": 2148
+            }
+          },
+          {
+            "element": "dropline",
+            "attr": "line-visibility",
+            "value": "off",
+            "qualifiers": {},
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[3]/table/style/style-rule[3]/format[2]",
+              "line": 2149
+            }
+          },
+          {
+            "element": "refline",
+            "attr": "stroke-size",
+            "value": "0",
+            "qualifiers": {},
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[3]/table/style/style-rule[4]/format[1]",
+              "line": 2152
+            }
+          },
+          {
+            "element": "refline",
+            "attr": "line-visibility",
+            "value": "off",
+            "qualifiers": {},
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[3]/table/style/style-rule[4]/format[2]",
+              "line": 2153
+            }
+          },
+          {
+            "element": "gridline",
+            "attr": "stroke-size",
+            "value": "0",
+            "qualifiers": {},
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[3]/table/style/style-rule[5]/format",
+              "line": 2156
+            }
+          },
+          {
+            "element": "zeroline",
+            "attr": "stroke-size",
+            "value": "0",
+            "qualifiers": {},
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[3]/table/style/style-rule[6]/format[1]",
+              "line": 2159
+            }
+          },
+          {
+            "element": "zeroline",
+            "attr": "line-visibility",
+            "value": "off",
+            "qualifiers": {},
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[3]/table/style/style-rule[6]/format[2]",
+              "line": 2160
+            }
+          }
+        ],
+        "encodings": []
+      },
+      "field_dependencies": [
+        "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Calculation_467529988195790848]",
+        "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[date]"
+      ],
+      "uuid": "3163908f-5561-470f-bb06-17ca21e3adb6",
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[3]",
+        "line": 1927
+      }
+    },
+    {
+      "name": "summary",
+      "title": null,
+      "datasources": [
+        "federated.1pcnwoo1g4pvph10ksfk00hadk1e"
+      ],
+      "column_instances": [
+        {
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "name": "[avg:cabin_staff_service:qk]",
+          "column": "[cabin_staff_service]",
+          "derivation": "Avg",
+          "type": "quantitative",
+          "pivot": "key",
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[4]/table/view/datasource-dependencies/column-instance[1]",
+            "line": 2341
+          }
+        },
+        {
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "name": "[avg:entertainment:qk]",
+          "column": "[entertainment]",
+          "derivation": "Avg",
+          "type": "quantitative",
+          "pivot": "key",
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[4]/table/view/datasource-dependencies/column-instance[2]",
+            "line": 2342
+          }
+        },
+        {
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "name": "[avg:food_beverages:qk]",
+          "column": "[food_beverages]",
+          "derivation": "Avg",
+          "type": "quantitative",
+          "pivot": "key",
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[4]/table/view/datasource-dependencies/column-instance[3]",
+            "line": 2343
+          }
+        },
+        {
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "name": "[avg:ground_service:qk]",
+          "column": "[ground_service]",
+          "derivation": "Avg",
+          "type": "quantitative",
+          "pivot": "key",
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[4]/table/view/datasource-dependencies/column-instance[4]",
+            "line": 2344
+          }
+        },
+        {
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "name": "[avg:rating:qk]",
+          "column": "[rating]",
+          "derivation": "Avg",
+          "type": "quantitative",
+          "pivot": "key",
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[4]/table/view/datasource-dependencies/column-instance[5]",
+            "line": 2345
+          }
+        },
+        {
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "name": "[avg:seat_comfort:qk]",
+          "column": "[seat_comfort]",
+          "derivation": "Avg",
+          "type": "quantitative",
+          "pivot": "key",
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[4]/table/view/datasource-dependencies/column-instance[6]",
+            "line": 2346
+          }
+        },
+        {
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "name": "[avg:value_for_money:qk]",
+          "column": "[value_for_money]",
+          "derivation": "Avg",
+          "type": "quantitative",
+          "pivot": "key",
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[4]/table/view/datasource-dependencies/column-instance[7]",
+            "line": 2347
+          }
+        },
+        {
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "name": "[none:Continent:nk]",
+          "column": "[Continent]",
+          "derivation": "None",
+          "type": "nominal",
+          "pivot": "key",
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[4]/table/view/datasource-dependencies/column-instance[8]",
+            "line": 2353
+          }
+        },
+        {
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "name": "[none:seat_type:nk]",
+          "column": "[seat_type]",
+          "derivation": "None",
+          "type": "nominal",
+          "pivot": "key",
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[4]/table/view/datasource-dependencies/column-instance[9]",
+            "line": 2354
+          }
+        },
+        {
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "name": "[none:traveller_type:nk]",
+          "column": "[traveller_type]",
+          "derivation": "None",
+          "type": "nominal",
+          "pivot": "key",
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[4]/table/view/datasource-dependencies/column-instance[10]",
+            "line": 2355
+          }
+        },
+        {
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "name": "[tmn:date:ok]",
+          "column": "[date]",
+          "derivation": "Month-Trunc",
+          "type": "ordinal",
+          "pivot": "key",
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[4]/table/view/datasource-dependencies/column-instance[11]",
+            "line": 2360
+          }
+        },
+        {
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "name": "[tmn:date:qk]",
+          "column": "[date]",
+          "derivation": "Month-Trunc",
+          "type": "quantitative",
+          "pivot": "key",
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[4]/table/view/datasource-dependencies/column-instance[12]",
+            "line": 2361
+          }
+        }
+      ],
+      "rows": {
+        "raw": "",
+        "fields": [],
+        "operators": []
+      },
+      "cols": {
+        "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[:Measure Names]",
+        "fields": [
+          {
+            "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[:Measure Names]",
+            "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+            "instance": ":Measure Names",
+            "field": ":Measure Names",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": "measure_names"
+          }
+        ],
+        "operators": []
+      },
+      "panes": [
+        {
+          "pane_id": null,
+          "mark_class": "Automatic",
+          "mark_resolved": false,
+          "x_axis_field": null,
+          "y_axis_field": null,
+          "encodings": [
+            {
+              "channel": "text",
+              "field": {
+                "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Multiple Values]",
+                "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+                "instance": "Multiple Values",
+                "field": "Multiple Values",
+                "derivation_code": null,
+                "derivation": null,
+                "type_code": null,
+                "role_type": null,
+                "is_table_object": false,
+                "special": "measure_values"
+              },
+              "attributes": {},
+              "source": {
+                "xpath": "/workbook/worksheets/worksheet[4]/table/panes/pane/encodings/text[1]",
+                "line": 2439
+              }
+            },
+            {
+              "channel": "text",
+              "field": {
+                "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[:Measure Names]",
+                "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+                "instance": ":Measure Names",
+                "field": ":Measure Names",
+                "derivation_code": null,
+                "derivation": null,
+                "type_code": null,
+                "role_type": null,
+                "is_table_object": false,
+                "special": "measure_names"
+              },
+              "attributes": {},
+              "source": {
+                "xpath": "/workbook/worksheets/worksheet[4]/table/panes/pane/encodings/text[2]",
+                "line": 2440
+              }
+            }
+          ],
+          "tooltip": null,
+          "label": {
+            "text": "<[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Multiple Values]>\n<[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[:Measure Names]>",
+            "runs": [
+              {
+                "text": "<[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Multiple Values]>",
+                "attributes": {
+                  "bold": "true",
+                  "fontsize": "20"
+                }
+              },
+              {
+                "text": "\n<[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[:Measure Names]>",
+                "attributes": {}
+              }
+            ],
+            "field_refs": [
+              {
+                "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Multiple Values]",
+                "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+                "instance": "Multiple Values",
+                "field": "Multiple Values",
+                "derivation_code": null,
+                "derivation": null,
+                "type_code": null,
+                "role_type": null,
+                "is_table_object": false,
+                "special": "measure_values"
+              },
+              {
+                "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[:Measure Names]",
+                "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+                "instance": ":Measure Names",
+                "field": ":Measure Names",
+                "derivation_code": null,
+                "derivation": null,
+                "type_code": null,
+                "role_type": null,
+                "is_table_object": false,
+                "special": "measure_names"
+              }
+            ],
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[4]/table/panes/pane/customized-label/formatted-text",
+              "line": 2443
+            }
+          },
+          "style": {
+            "formats": [
+              {
+                "element": "cell",
+                "attr": "text-align",
+                "value": "center",
+                "qualifiers": {},
+                "source": {
+                  "xpath": "/workbook/worksheets/worksheet[4]/table/panes/pane/style/style-rule[1]/format[1]",
+                  "line": 2451
+                }
+              },
+              {
+                "element": "cell",
+                "attr": "vertical-align",
+                "value": "center",
+                "qualifiers": {},
+                "source": {
+                  "xpath": "/workbook/worksheets/worksheet[4]/table/panes/pane/style/style-rule[1]/format[2]",
+                  "line": 2452
+                }
+              },
+              {
+                "element": "mark",
+                "attr": "mark-labels-show",
+                "value": "true",
+                "qualifiers": {},
+                "source": {
+                  "xpath": "/workbook/worksheets/worksheet[4]/table/panes/pane/style/style-rule[2]/format[1]",
+                  "line": 2455
+                }
+              },
+              {
+                "element": "mark",
+                "attr": "mark-labels-cull",
+                "value": "true",
+                "qualifiers": {},
+                "source": {
+                  "xpath": "/workbook/worksheets/worksheet[4]/table/panes/pane/style/style-rule[2]/format[2]",
+                  "line": 2456
+                }
+              },
+              {
+                "element": "pane",
+                "attr": "minwidth",
+                "value": "-1",
+                "qualifiers": {},
+                "source": {
+                  "xpath": "/workbook/worksheets/worksheet[4]/table/panes/pane/style/style-rule[3]/format[1]",
+                  "line": 2459
+                }
+              },
+              {
+                "element": "pane",
+                "attr": "maxwidth",
+                "value": "-1",
+                "qualifiers": {},
+                "source": {
+                  "xpath": "/workbook/worksheets/worksheet[4]/table/panes/pane/style/style-rule[3]/format[2]",
+                  "line": 2460
+                }
+              }
+            ],
+            "encodings": []
+          },
+          "attributes": {
+            "selection-relaxation-option": "selection-relaxation-allow"
+          },
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[4]/table/panes/pane",
+            "line": 2433
+          }
+        }
+      ],
+      "filters": [
+        {
+          "filter_id": "summary:1",
+          "scope": "worksheet",
+          "owner": "summary",
+          "field": {
+            "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[:Measure Names]",
+            "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+            "instance": ":Measure Names",
+            "field": ":Measure Names",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": "measure_names"
+          },
+          "filter_class": "categorical",
+          "kind": "measure_names",
+          "action_name": null,
+          "enumeration": null,
+          "members": [
+            "\"[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:cabin_staff_service:qk]\"",
+            "\"[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:rating:qk]\"",
+            "\"[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:entertainment:qk]\"",
+            "\"[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:food_beverages:qk]\"",
+            "\"[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:ground_service:qk]\"",
+            "\"[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:seat_comfort:qk]\"",
+            "\"[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:value_for_money:qk]\""
+          ],
+          "range": null,
+          "groupfilter": {
+            "function": "union",
+            "level": null,
+            "member": null,
+            "attributes": {
+              "function": "union",
+              "user:op": "manual"
+            },
+            "children": [
+              {
+                "function": "member",
+                "level": "[:Measure Names]",
+                "member": "\"[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:cabin_staff_service:qk]\"",
+                "attributes": {
+                  "function": "member",
+                  "level": "[:Measure Names]",
+                  "member": "\"[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:cabin_staff_service:qk]\""
+                },
+                "children": []
+              },
+              {
+                "function": "member",
+                "level": "[:Measure Names]",
+                "member": "\"[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:rating:qk]\"",
+                "attributes": {
+                  "function": "member",
+                  "level": "[:Measure Names]",
+                  "member": "\"[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:rating:qk]\""
+                },
+                "children": []
+              },
+              {
+                "function": "member",
+                "level": "[:Measure Names]",
+                "member": "\"[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:entertainment:qk]\"",
+                "attributes": {
+                  "function": "member",
+                  "level": "[:Measure Names]",
+                  "member": "\"[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:entertainment:qk]\""
+                },
+                "children": []
+              },
+              {
+                "function": "member",
+                "level": "[:Measure Names]",
+                "member": "\"[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:food_beverages:qk]\"",
+                "attributes": {
+                  "function": "member",
+                  "level": "[:Measure Names]",
+                  "member": "\"[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:food_beverages:qk]\""
+                },
+                "children": []
+              },
+              {
+                "function": "member",
+                "level": "[:Measure Names]",
+                "member": "\"[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:ground_service:qk]\"",
+                "attributes": {
+                  "function": "member",
+                  "level": "[:Measure Names]",
+                  "member": "\"[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:ground_service:qk]\""
+                },
+                "children": []
+              },
+              {
+                "function": "member",
+                "level": "[:Measure Names]",
+                "member": "\"[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:seat_comfort:qk]\"",
+                "attributes": {
+                  "function": "member",
+                  "level": "[:Measure Names]",
+                  "member": "\"[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:seat_comfort:qk]\""
+                },
+                "children": []
+              },
+              {
+                "function": "member",
+                "level": "[:Measure Names]",
+                "member": "\"[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:value_for_money:qk]\"",
+                "attributes": {
+                  "function": "member",
+                  "level": "[:Measure Names]",
+                  "member": "\"[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:value_for_money:qk]\""
+                },
+                "children": []
+              }
+            ]
+          },
+          "attributes": {
+            "class": "categorical",
+            "column": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[:Measure Names]"
+          },
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[4]/table/view/filter[1]",
+            "line": 2365
+          }
+        },
+        {
+          "filter_id": "summary:2",
+          "scope": "worksheet",
+          "owner": "summary",
+          "field": {
+            "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (Aircraft (group))]",
+            "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+            "instance": "Action (Aircraft (group))",
+            "field": "Action (Aircraft (group))",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": "action_group"
+          },
+          "filter_class": "categorical",
+          "kind": "action",
+          "action_name": "[Action3_809D254237F0479284DABC1762A343DB]",
+          "enumeration": "all",
+          "members": [],
+          "range": null,
+          "groupfilter": {
+            "function": "level-members",
+            "level": "[Aircraft (group)]",
+            "member": null,
+            "attributes": {
+              "function": "level-members",
+              "level": "[Aircraft (group)]",
+              "user:ui-action-filter": "[Action3_809D254237F0479284DABC1762A343DB]",
+              "user:ui-enumeration": "all",
+              "user:ui-marker": "enumerate"
+            },
+            "children": []
+          },
+          "attributes": {
+            "class": "categorical",
+            "column": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (Aircraft (group))]"
+          },
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[4]/table/view/filter[2]",
+            "line": 2387
+          }
+        },
+        {
+          "filter_id": "summary:3",
+          "scope": "worksheet",
+          "owner": "summary",
+          "field": {
+            "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (MONTH(Date))]",
+            "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+            "instance": "Action (MONTH(Date))",
+            "field": "Action (MONTH(Date))",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": "action_group"
+          },
+          "filter_class": "categorical",
+          "kind": "action",
+          "action_name": "[Action1_D25CC4D590C54A01B6CDE1855BCAB3EB]",
+          "enumeration": "all",
+          "members": [],
+          "range": null,
+          "groupfilter": {
+            "function": "level-members",
+            "level": "[tmn:date:ok]",
+            "member": null,
+            "attributes": {
+              "function": "level-members",
+              "level": "[tmn:date:ok]",
+              "user:ui-action-filter": "[Action1_D25CC4D590C54A01B6CDE1855BCAB3EB]",
+              "user:ui-enumeration": "all",
+              "user:ui-marker": "enumerate"
+            },
+            "children": []
+          },
+          "attributes": {
+            "class": "categorical",
+            "column": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (MONTH(Date))]"
+          },
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[4]/table/view/filter[3]",
+            "line": 2390
+          }
+        },
+        {
+          "filter_id": "summary:4",
+          "scope": "worksheet",
+          "owner": "summary",
+          "field": {
+            "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (Place)]",
+            "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+            "instance": "Action (Place)",
+            "field": "Action (Place)",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": "action_group"
+          },
+          "filter_class": "categorical",
+          "kind": "action",
+          "action_name": "[Action2_60AF29553D0E48678329F444BEA25D5C]",
+          "enumeration": "all",
+          "members": [],
+          "range": null,
+          "groupfilter": {
+            "function": "level-members",
+            "level": "[place]",
+            "member": null,
+            "attributes": {
+              "function": "level-members",
+              "level": "[place]",
+              "user:ui-action-filter": "[Action2_60AF29553D0E48678329F444BEA25D5C]",
+              "user:ui-enumeration": "all",
+              "user:ui-marker": "enumerate"
+            },
+            "children": []
+          },
+          "attributes": {
+            "class": "categorical",
+            "column": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (Place)]"
+          },
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[4]/table/view/filter[4]",
+            "line": 2393
+          }
+        }
+      ],
+      "sorts": [
+        {
+          "kind": "manual-sort",
+          "field": {
+            "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[:Measure Names]",
+            "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+            "instance": ":Measure Names",
+            "field": ":Measure Names",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": "measure_names"
+          },
+          "direction": "ASC",
+          "by_field": null,
+          "order": [
+            "\"[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:rating:qk]\"",
+            "\"[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:cabin_staff_service:qk]\"",
+            "\"[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:entertainment:qk]\"",
+            "\"[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:food_beverages:qk]\"",
+            "\"[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:ground_service:qk]\"",
+            "\"[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:seat_comfort:qk]\"",
+            "\"[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[avg:value_for_money:qk]\""
+          ],
+          "attributes": {
+            "column": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[:Measure Names]",
+            "direction": "ASC"
+          },
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[4]/table/view/manual-sort",
+            "line": 2376
+          }
+        }
+      ],
+      "slices": [
+        {
+          "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Aircraft (group)]",
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "instance": "Aircraft (group)",
+          "field": "Aircraft (group)",
+          "derivation_code": null,
+          "derivation": null,
+          "type_code": null,
+          "role_type": null,
+          "is_table_object": false,
+          "special": null
+        },
+        {
+          "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:seat_type:nk]",
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "instance": "none:seat_type:nk",
+          "field": "seat_type",
+          "derivation_code": "none",
+          "derivation": "None",
+          "type_code": "nk",
+          "role_type": "nominal",
+          "is_table_object": false,
+          "special": null
+        },
+        {
+          "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:traveller_type:nk]",
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "instance": "none:traveller_type:nk",
+          "field": "traveller_type",
+          "derivation_code": "none",
+          "derivation": "None",
+          "type_code": "nk",
+          "role_type": "nominal",
+          "is_table_object": false,
+          "special": null
+        },
+        {
+          "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[tmn:date:qk]",
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "instance": "tmn:date:qk",
+          "field": "date",
+          "derivation_code": "tmn",
+          "derivation": "Month-Trunc",
+          "type_code": "qk",
+          "role_type": "quantitative",
+          "is_table_object": false,
+          "special": null
+        },
+        {
+          "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[:Measure Names]",
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "instance": ":Measure Names",
+          "field": ":Measure Names",
+          "derivation_code": null,
+          "derivation": null,
+          "type_code": null,
+          "role_type": null,
+          "is_table_object": false,
+          "special": "measure_names"
+        },
+        {
+          "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (Aircraft (group))]",
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "instance": "Action (Aircraft (group))",
+          "field": "Action (Aircraft (group))",
+          "derivation_code": null,
+          "derivation": null,
+          "type_code": null,
+          "role_type": null,
+          "is_table_object": false,
+          "special": "action_group"
+        },
+        {
+          "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (Place)]",
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "instance": "Action (Place)",
+          "field": "Action (Place)",
+          "derivation_code": null,
+          "derivation": null,
+          "type_code": null,
+          "role_type": null,
+          "is_table_object": false,
+          "special": "action_group"
+        },
+        {
+          "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[none:Continent:nk]",
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "instance": "none:Continent:nk",
+          "field": "Continent",
+          "derivation_code": "none",
+          "derivation": "None",
+          "type_code": "nk",
+          "role_type": "nominal",
+          "is_table_object": false,
+          "special": null
+        },
+        {
+          "raw": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Action (MONTH(Date))]",
+          "datasource": "federated.1pcnwoo1g4pvph10ksfk00hadk1e",
+          "instance": "Action (MONTH(Date))",
+          "field": "Action (MONTH(Date))",
+          "derivation_code": null,
+          "derivation": null,
+          "type_code": null,
+          "role_type": null,
+          "is_table_object": false,
+          "special": "action_group"
+        }
+      ],
+      "aggregated": true,
+      "mapsources": [],
+      "style": {
+        "formats": [
+          {
+            "element": "cell",
+            "attr": "width",
+            "value": "152",
+            "qualifiers": {
+              "field": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[:Measure Names]"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[4]/table/style/style-rule[1]/format[1]",
+              "line": 2411
+            }
+          },
+          {
+            "element": "cell",
+            "attr": "text-format",
+            "value": "n#,##0.0;-#,##0.0",
+            "qualifiers": {
+              "field": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Multiple Values]"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[4]/table/style/style-rule[1]/format[2]",
+              "line": 2412
+            }
+          },
+          {
+            "element": "label",
+            "attr": "display",
+            "value": "false",
+            "qualifiers": {
+              "field": "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[:Measure Names]"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[4]/table/style/style-rule[2]/format",
+              "line": 2415
+            }
+          },
+          {
+            "element": "pane",
+            "attr": "border-width",
+            "value": "0",
+            "qualifiers": {
+              "data-class": "subtotal"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[4]/table/style/style-rule[3]/format[1]",
+              "line": 2418
+            }
+          },
+          {
+            "element": "pane",
+            "attr": "border-style",
+            "value": "none",
+            "qualifiers": {
+              "data-class": "subtotal"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[4]/table/style/style-rule[3]/format[2]",
+              "line": 2419
+            }
+          },
+          {
+            "element": "table",
+            "attr": "background-color",
+            "value": "#013220",
+            "qualifiers": {},
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[4]/table/style/style-rule[4]/format",
+              "line": 2422
+            }
+          },
+          {
+            "element": "worksheet",
+            "attr": "color",
+            "value": "#ffffff",
+            "qualifiers": {},
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[4]/table/style/style-rule[5]/format",
+              "line": 2425
+            }
+          },
+          {
+            "element": "table-div",
+            "attr": "stroke-size",
+            "value": "0",
+            "qualifiers": {
+              "scope": "rows"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[4]/table/style/style-rule[6]/format[1]",
+              "line": 2428
+            }
+          },
+          {
+            "element": "table-div",
+            "attr": "line-visibility",
+            "value": "off",
+            "qualifiers": {
+              "scope": "rows"
+            },
+            "source": {
+              "xpath": "/workbook/worksheets/worksheet[4]/table/style/style-rule[6]/format[2]",
+              "line": 2429
+            }
+          }
+        ],
+        "encodings": []
+      },
+      "field_dependencies": [
+        "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[:Measure Names]",
+        "[federated.1pcnwoo1g4pvph10ksfk00hadk1e].[Multiple Values]"
+      ],
+      "uuid": "f6f09e71-320d-4b2a-9b38-55aa50da48bb",
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[4]",
+        "line": 2185
+      }
+    }
+  ]
+}

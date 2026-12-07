@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<!-- SYNTHETIC TEST FIXTURE (hand-written, NOT a Tableau export, contains no data).
+     Purpose: a conventional Tableau layout - one tiled root (layout-basic) holding
+     nested flow containers, plus floating objects drawn over it. Exercises every
+     component type the layout engine supports and the box model. -->
+<workbook version='18.1' source-build='synthetic' source-platform='test' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <datasources>
+    <datasource name='Parameters' hasconnection='false' inline='true'>
+      <column caption='Top N' datatype='integer' name='[Parameter 1]' param-domain-type='range' role='measure' type='quantitative' value='10'>
+        <calculation class='tableau' formula='10'/>
+        <range granularity='1' max='50' min='1'/>
+      </column>
+    </datasource>
+    <datasource caption='sales' inline='true' name='federated.syn2'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='db' name='postgres.syn2'>
+            <connection class='postgres' dbname='synthetic' server='example.invalid'/>
+          </named-connection>
+        </named-connections>
+        <relation connection='postgres.syn2' name='orders' table='[public].[orders]' type='table'/>
+      </connection>
+      <column caption='Region' datatype='string' name='[region]' role='dimension' type='nominal'/>
+      <column caption='Sales' datatype='real' name='[sales]' role='measure' type='quantitative'/>
+      <column caption='Top Sales' datatype='real' name='[Calculation_1]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='IF RANK(SUM([sales])) &lt;= [Parameters].[Parameter 1] THEN SUM([sales]) END'/>
+      </column>
+    </datasource>
+  </datasources>
+  <shared-views>
+    <shared-view name='federated.syn2'>
+      <datasources><datasource caption='sales' name='federated.syn2'/></datasources>
+      <filter class='categorical' column='[federated.syn2].[none:region:nk]'>
+        <groupfilter function='level-members' level='[none:region:nk]' user:ui-enumeration='all' user:ui-marker='enumerate'/>
+      </filter>
+    </shared-view>
+  </shared-views>
+  <worksheets>
+    <worksheet name='Bars'>
+      <table>
+        <view><datasources><datasource caption='sales' name='federated.syn2'/></datasources><aggregation value='true'/></view>
+        <panes><pane><mark class='Bar'/></pane></panes>
+        <rows>[federated.syn2].[none:region:nk]</rows>
+        <cols>[federated.syn2].[sum:Calculation_1:qk]</cols>
+      </table>
+    </worksheet>
+    <worksheet name='Lines'>
+      <table>
+        <view><datasources><datasource caption='sales' name='federated.syn2'/></datasources><aggregation value='true'/></view>
+        <panes><pane><mark class='Line'/></pane></panes>
+        <rows>[federated.syn2].[sum:sales:qk]</rows>
+        <cols>[federated.syn2].[none:region:nk]</cols>
+      </table>
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard name='Overview'>
+      <size maxheight='800' maxwidth='1000' minheight='800' minwidth='1000' sizing-mode='fixed'/>
+      <zones>
+        <zone h='100000' id='1' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98000' id='2' param='horz' type-v2='layout-flow' w='98400' x='800' y='1000'>
+            <zone h='98000' id='3' param='vert' type-v2='layout-flow' w='73800' x='800' y='1000'>
+              <zone h='49000' id='4' name='Bars' w='73800' x='800' y='1000'/>
+              <zone h='49000' id='5' name='Lines' w='73800' x='800' y='50000'/>
+            </zone>
+            <zone h='98000' id='6' param='vert' type-v2='layout-flow' w='24600' x='74600' y='1000' is-fixed='true' fixed-size='246'>
+              <zone h='24500' id='7' name='Bars' param='[federated.syn2].[sum:Calculation_1:qk]' type-v2='color' w='24600' x='74600' y='1000'/>
+              <zone h='24500' id='8' name='Bars' param='[federated.syn2].[none:region:nk]' type-v2='filter' mode='checkdropdown' w='24600' x='74600' y='25500'>
+                <zone-style>
+                  <format attr='padding' value='8'/>
+                  <format attr='padding-top' value='2'/>
+                  <format attr='border-width-left' value='3'/>
+                  <format attr='border-color-left' value='#ff0000'/>
+                  <format attr='border-style-left' value='solid'/>
+                  <format attr='halign' value='center'/>
+                  <format attr='background-transparency' value='255'/>
+                </zone-style>
+              </zone>
+              <zone h='24500' id='9' mode='slider' param='[Parameters].[Parameter 1]' type-v2='paramctrl' w='24600' x='74600' y='50000'/>
+              <zone h='24500' id='10' type-v2='bitmap' image-file-url='logo.png' is-scaled='true' w='24600' x='74600' y='74500'/>
+            </zone>
+          </zone>
+        </zone>
+        <zone h='5000' id='11' type-v2='text' w='40000' x='30000' y='0'>
+          <formatted-text><run bold='true' fontsize='14'>Overview for top </run><run>&lt;[Parameters].[Parameter 1]&gt;</run></formatted-text>
+          <zone-style><format attr='background-color' value='#ffffff'/></zone-style>
+        </zone>
+        <zone h='10000' id='12' type-v2='web' url='https://example.invalid/help' w='20000' x='5000' y='85000'/>
+        <zone h='10000' id='13' type-v2='empty' w='15000' x='20000' y='88000'/>
+      </zones>
+    </dashboard>
+  </dashboards>
+</workbook>

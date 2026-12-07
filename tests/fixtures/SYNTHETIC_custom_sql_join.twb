@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<!-- SYNTHETIC TEST FIXTURE (hand-written, NOT a Tableau export, no data).
+     A classic physical LEFT JOIN between a Custom SQL relation (Postgres dialect) and a table.
+     Tests that custom SQL is extracted verbatim, preserved, embedded as a CTE, and that the
+     query is never claimed to be schema-bound or executable without the real database. -->
+<workbook version='18.1' source-build='synthetic' source-platform='test' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <datasources>
+    <datasource caption='crm' inline='true' name='federated.syn6'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='crm db' name='postgres.syn6'>
+            <connection class='postgres' dbname='crm' server='example.invalid'/>
+          </named-connection>
+        </named-connections>
+        <relation join='left' type='join'>
+          <clause type='join'>
+            <expression op='='>
+              <expression op='[Custom SQL Query].[cust_id]'/>
+              <expression op='[customers].[cust_id]'/>
+            </expression>
+          </clause>
+          <relation connection='postgres.syn6' name='Custom SQL Query' type='text'>SELECT o.cust_id, o.amount::numeric AS amount
+FROM sales.orders o
+WHERE o.amount &gt; 0</relation>
+          <relation connection='postgres.syn6' name='customers' table='[public].[customers]' type='table'/>
+        </relation>
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>cust_id</remote-name><local-name>[cust_id]</local-name><parent-name>[Custom SQL Query]</parent-name>
+            <local-type>integer</local-type><contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>amount</remote-name><local-name>[amount]</local-name><parent-name>[Custom SQL Query]</parent-name>
+            <local-type>real</local-type><contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>cust_id</remote-name><local-name>[cust_id (customers)]</local-name><parent-name>[customers]</parent-name>
+            <local-type>integer</local-type><contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>segment</remote-name><local-name>[segment]</local-name><parent-name>[customers]</parent-name>
+            <local-type>string</local-type><contains-null>true</contains-null>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <column caption='Amount' datatype='real' name='[amount]' role='measure' type='quantitative'/>
+      <column caption='Segment' datatype='string' name='[segment]' role='dimension' type='nominal'/>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='AmountBySegment'>
+      <table>
+        <view>
+          <datasources><datasource caption='crm' name='federated.syn6'/></datasources>
+          <aggregation value='true'/>
+        </view>
+        <panes><pane><mark class='Bar'/></pane></panes>
+        <rows>[federated.syn6].[none:segment:nk]</rows>
+        <cols>[federated.syn6].[sum:amount:qk]</cols>
+      </table>
+      <simple-id uuid='{33333333-0000-0000-0000-000000000001}'/>
+    </worksheet>
+  </worksheets>
+</workbook>

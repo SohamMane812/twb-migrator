@@ -1,0 +1,676 @@
+{
+  "schema_version": "0.1.0",
+  "generator": "twb-migrator/extractor 0.1.0",
+  "source": {
+    "file": "SYNTHETIC_sales_semantics.twb",
+    "sha256": "31023591b03bb871afc99ed457051f1b416078e8d71f50fa1bb0c4bdd2151f5d",
+    "bytes": 17802,
+    "tableau_version": "18.1",
+    "original_version": null,
+    "source_build": "synthetic",
+    "source_platform": "test"
+  },
+  "datasources": [
+    {
+      "datasource_id": "Parameters",
+      "caption": null,
+      "is_parameters": true,
+      "connections": [],
+      "tables": [],
+      "fields": [],
+      "calculations": [],
+      "relationships": [],
+      "action_groups": [],
+      "extract": null,
+      "has_custom_sql": false,
+      "physical_joins": [],
+      "unions": [],
+      "start_of_week": null,
+      "attributes": {
+        "hasconnection": "false",
+        "inline": "true",
+        "name": "Parameters"
+      },
+      "source": {
+        "xpath": "/workbook/datasources/datasource[1]",
+        "line": 8
+      }
+    },
+    {
+      "datasource_id": "federated.syn5",
+      "caption": "sales+",
+      "is_parameters": false,
+      "connections": [
+        {
+          "name": "textscan.syn5",
+          "caption": "sales",
+          "connection_class": "textscan",
+          "directory": "C:/synthetic",
+          "filename": "orders.csv",
+          "attributes": {
+            "class": "textscan",
+            "directory": "C:/synthetic",
+            "filename": "orders.csv"
+          },
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/connection/named-connections/named-connection/connection",
+            "line": 18
+          }
+        }
+      ],
+      "tables": [
+        {
+          "name": "orders.csv",
+          "table": "[orders#csv]",
+          "connection": "textscan.syn5",
+          "object_id": "orders.csv_AAA111",
+          "columns": [
+            {
+              "name": "order_id",
+              "datatype": "integer",
+              "ordinal": 0
+            },
+            {
+              "name": "order_date",
+              "datatype": "date",
+              "ordinal": 1
+            },
+            {
+              "name": "region",
+              "datatype": "string",
+              "ordinal": 2
+            },
+            {
+              "name": "segment",
+              "datatype": "string",
+              "ordinal": 3
+            },
+            {
+              "name": "product",
+              "datatype": "string",
+              "ordinal": 4
+            },
+            {
+              "name": "sales",
+              "datatype": "real",
+              "ordinal": 5
+            },
+            {
+              "name": "quantity",
+              "datatype": "integer",
+              "ordinal": 6
+            }
+          ],
+          "text_format": {
+            "character-set": "UTF-8",
+            "header": "yes",
+            "locale": "en_US",
+            "separator": ","
+          },
+          "declared_location": "C:/synthetic/orders.csv",
+          "data_availability": "not_embedded",
+          "relation_type": "table",
+          "custom_sql": null,
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[1]",
+            "line": 22
+          }
+        },
+        {
+          "name": "regions.csv",
+          "table": "[regions#csv]",
+          "connection": "textscan.syn5",
+          "object_id": "regions.csv_BBB222",
+          "columns": [
+            {
+              "name": "Region",
+              "datatype": "string",
+              "ordinal": 0
+            },
+            {
+              "name": "Zone",
+              "datatype": "string",
+              "ordinal": 1
+            }
+          ],
+          "text_format": {
+            "character-set": "UTF-8",
+            "header": "yes",
+            "locale": "en_US",
+            "separator": ","
+          },
+          "declared_location": "C:/synthetic/regions.csv",
+          "data_availability": "not_embedded",
+          "relation_type": "table",
+          "custom_sql": null,
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[2]",
+            "line": 33
+          }
+        }
+      ],
+      "fields": [
+        {
+          "name": "[order_id]",
+          "caption": null,
+          "datatype": "integer",
+          "role": null,
+          "type": null,
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "physical",
+          "table": "orders.csv",
+          "object_id": "orders.csv_AAA111",
+          "remote_name": "order_id",
+          "default_aggregation": "Sum",
+          "contains_null": true,
+          "collation": {},
+          "profiling_hints": {},
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[1]",
+              "line": 41
+            }
+          ]
+        },
+        {
+          "name": "[order_date]",
+          "caption": "Order Date",
+          "datatype": "date",
+          "role": "dimension",
+          "type": "ordinal",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "physical",
+          "table": "orders.csv",
+          "object_id": "orders.csv_AAA111",
+          "remote_name": "order_date",
+          "default_aggregation": "Count",
+          "contains_null": true,
+          "collation": {},
+          "profiling_hints": {},
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[2]",
+              "line": 47
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[6]",
+              "line": 116
+            }
+          ]
+        },
+        {
+          "name": "[region]",
+          "caption": "Region",
+          "datatype": "string",
+          "role": "dimension",
+          "type": "nominal",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "physical",
+          "table": "orders.csv",
+          "object_id": "orders.csv_AAA111",
+          "remote_name": "region",
+          "default_aggregation": "Count",
+          "contains_null": true,
+          "collation": {
+            "flag": "0",
+            "name": "LEN_RGB"
+          },
+          "profiling_hints": {},
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[3]",
+              "line": 53
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[7]",
+              "line": 117
+            }
+          ]
+        },
+        {
+          "name": "[segment]",
+          "caption": "Segment",
+          "datatype": "string",
+          "role": "dimension",
+          "type": "nominal",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "physical",
+          "table": "orders.csv",
+          "object_id": "orders.csv_AAA111",
+          "remote_name": "segment",
+          "default_aggregation": "Count",
+          "contains_null": true,
+          "collation": {
+            "flag": "0",
+            "name": "LEN_RGB"
+          },
+          "profiling_hints": {},
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[4]",
+              "line": 59
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[8]",
+              "line": 118
+            }
+          ]
+        },
+        {
+          "name": "[product]",
+          "caption": "Product",
+          "datatype": "string",
+          "role": "dimension",
+          "type": "nominal",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "physical",
+          "table": "orders.csv",
+          "object_id": "orders.csv_AAA111",
+          "remote_name": "product",
+          "default_aggregation": "Count",
+          "contains_null": true,
+          "collation": {
+            "flag": "0",
+            "name": "LEN_RGB"
+          },
+          "profiling_hints": {},
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[5]",
+              "line": 65
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[9]",
+              "line": 119
+            }
+          ]
+        },
+        {
+          "name": "[sales]",
+          "caption": "Sales",
+          "datatype": "real",
+          "role": "measure",
+          "type": "quantitative",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "physical",
+          "table": "orders.csv",
+          "object_id": "orders.csv_AAA111",
+          "remote_name": "sales",
+          "default_aggregation": "Sum",
+          "contains_null": true,
+          "collation": {},
+          "profiling_hints": {},
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[6]",
+              "line": 71
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[10]",
+              "line": 120
+            }
+          ]
+        },
+        {
+          "name": "[quantity]",
+          "caption": "Quantity",
+          "datatype": "integer",
+          "role": "measure",
+          "type": "quantitative",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "physical",
+          "table": "orders.csv",
+          "object_id": "orders.csv_AAA111",
+          "remote_name": "quantity",
+          "default_aggregation": "Sum",
+          "contains_null": true,
+          "collation": {},
+          "profiling_hints": {},
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[7]",
+              "line": 77
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[11]",
+              "line": 121
+            }
+          ]
+        },
+        {
+          "name": "[Region]",
+          "caption": null,
+          "datatype": "string",
+          "role": null,
+          "type": null,
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "physical",
+          "table": "regions.csv",
+          "object_id": "regions.csv_BBB222",
+          "remote_name": "Region",
+          "default_aggregation": "Count",
+          "contains_null": true,
+          "collation": {
+            "flag": "0",
+            "name": "LEN_RGB"
+          },
+          "profiling_hints": {},
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[8]",
+              "line": 83
+            }
+          ]
+        },
+        {
+          "name": "[Zone]",
+          "caption": null,
+          "datatype": "string",
+          "role": "dimension",
+          "type": "nominal",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "physical",
+          "table": "regions.csv",
+          "object_id": "regions.csv_BBB222",
+          "remote_name": "Zone",
+          "default_aggregation": "Count",
+          "contains_null": true,
+          "collation": {
+            "flag": "0",
+            "name": "LEN_RGB"
+          },
+          "profiling_hints": {},
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[9]",
+              "line": 89
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[12]",
+              "line": 122
+            }
+          ]
+        },
+        {
+          "name": "[Product (group)]",
+          "caption": null,
+          "datatype": "string",
+          "role": "dimension",
+          "type": "nominal",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "group",
+          "table": null,
+          "object_id": null,
+          "remote_name": null,
+          "default_aggregation": null,
+          "contains_null": null,
+          "collation": {},
+          "profiling_hints": {},
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[1]",
+              "line": 97
+            }
+          ]
+        },
+        {
+          "name": "[Calculation_picked]",
+          "caption": "Picked",
+          "datatype": "real",
+          "role": "measure",
+          "type": "quantitative",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "calculated",
+          "table": null,
+          "object_id": null,
+          "remote_name": null,
+          "default_aggregation": null,
+          "contains_null": null,
+          "collation": {},
+          "profiling_hints": {},
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[2]",
+              "line": 108
+            }
+          ]
+        },
+        {
+          "name": "[Calculation_rank]",
+          "caption": "Sales Rank",
+          "datatype": "integer",
+          "role": "measure",
+          "type": "quantitative",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "calculated",
+          "table": null,
+          "object_id": null,
+          "remote_name": null,
+          "default_aggregation": null,
+          "contains_null": null,
+          "collation": {},
+          "profiling_hints": {},
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[3]",
+              "line": 111
+            }
+          ]
+        },
+        {
+          "name": "[__tableau_internal_object_id__].[orders.csv_AAA111]",
+          "caption": "orders.csv",
+          "datatype": "table",
+          "role": "measure",
+          "type": "quantitative",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "table_object",
+          "table": null,
+          "object_id": null,
+          "remote_name": null,
+          "default_aggregation": null,
+          "contains_null": null,
+          "collation": {},
+          "profiling_hints": {},
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[4]",
+              "line": 114
+            }
+          ]
+        },
+        {
+          "name": "[__tableau_internal_object_id__].[regions.csv_BBB222]",
+          "caption": "regions.csv",
+          "datatype": "table",
+          "role": "measure",
+          "type": "quantitative",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "table_object",
+          "table": null,
+          "object_id": null,
+          "remote_name": null,
+          "default_aggregation": null,
+          "contains_null": null,
+          "collation": {},
+          "profiling_hints": {},
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[5]",
+              "line": 115
+            }
+          ]
+        }
+      ],
+      "calculations": [
+        {
+          "field": "[Product (group)]",
+          "caption": null,
+          "datasource": "federated.syn5",
+          "calc_class": "categorical-bin",
+          "datatype": "string",
+          "role": "dimension",
+          "type": "nominal",
+          "formula": null,
+          "base_column": "[product]",
+          "bins": [
+            {
+              "value": "Widgets",
+              "value_raw": "\"Widgets\"",
+              "default_name": "false",
+              "members": [
+                "Widget A",
+                "Widget B"
+              ],
+              "members_raw": [
+                "\"Widget A\"",
+                "\"Widget B\""
+              ]
+            },
+            {
+              "value": "Gadgets",
+              "value_raw": "\"Gadgets\"",
+              "default_name": "false",
+              "members": [
+                "Gadget"
+              ],
+              "members_raw": [
+                "\"Gadget\""
+              ]
+            }
+          ],
+          "referenced_fields": [],
+          "references_parameters": [],
+          "parse_status": "not_parsed",
+          "notes": [
+            "Tableau group (categorical-bin). Members are matched exactly (case- and whitespace-sensitive). Tableau's documented default is that values not listed in any bin keep their own value as the label; no 'Other' bin is declared here. Coverage must be validated against the source data."
+          ],
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/column[1]",
+            "line": 97
+          }
+        },
+        {
+          "field": "[Calculation_picked]",
+          "caption": "Picked",
+          "datasource": "federated.syn5",
+          "calc_class": "tableau",
+          "datatype": "real",
+          "role": "measure",
+          "type": "quantitative",
+          "formula": "CASE [Parameters].[Parameter 1]\nWHEN 'Sales' THEN [sales]\nWHEN 'Quantity' THEN [quantity]\nEND",
+          "base_column": null,
+          "bins": [],
+          "referenced_fields": [
+            "[Parameters].[Parameter 1]",
+            "[sales]",
+            "[quantity]"
+          ],
+          "references_parameters": [
+            "[Parameters].[Parameter 1]"
+          ],
+          "parse_status": "not_parsed",
+          "notes": [],
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/column[2]",
+            "line": 108
+          }
+        },
+        {
+          "field": "[Calculation_rank]",
+          "caption": "Sales Rank",
+          "datasource": "federated.syn5",
+          "calc_class": "tableau",
+          "datatype": "integer",
+          "role": "measure",
+          "type": "quantitative",
+          "formula": "RANK(SUM([sales]))",
+          "base_column": null,
+          "bins": [],
+          "referenced_fields": [
+            "[sales]"
+          ],
+          "references_parameters": [],
+          "parse_status": "not_parsed",
+          "notes": [],
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/column[3]",
+            "line": 111
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "logical",
+          "operator": "=",
+          "left_field": "[region]",
+          "right_field": "[Region]",
+          "left_object_id": "orders.csv_AAA111",
+          "right_object_id": "regions.csv_BBB222",
+          "left_table": "orders.csv",
+          "right_table": "regions.csv",
+          "left_endpoint": {
+            "object-id": "orders.csv_AAA111"
+          },
+          "right_endpoint": {
+            "object-id": "regions.csv_BBB222"
+          },
+          "validation_status": "needs_data",
+          "notes": [
+            "Tableau logical relationship (join type and cardinality resolved per query at runtime); not equivalent to a fixed physical join - validate cardinality against data."
+          ],
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/object-graph/relationships/relationship",
+            "line": 133
+          }
+        }
+      ],
+      "action_groups": [
+        {
+          "name": "[Action (Region)]",
+          "caption": "Action (Region)",
+          "level": "[region]",
+          "attributes": {
+            "caption": "Action (Region)",
+            "hidden": "true",
+            "name": "[Action (Region)]",
+            "name-style": "unqualified",
+            "user:auto-column": "sheet_link"
+          },
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/group",
+            "line": 123
+          }
+        }
+      ],
+      "extract": null,
+      "has_custom_sql": false,
+      "physical_joins": [],
+      "unions": [],
+      "start_of_week": "monday",
+      "attributes": {
+        "caption": "sales+",
+        "inline": "true",
+        "name": "federated.syn5"
+      },
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]",
+        "line": 14
+      }
+    }
+  ]
+}

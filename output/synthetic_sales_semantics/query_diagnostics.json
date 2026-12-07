@@ -1,0 +1,348 @@
+{
+  "schema_version": "0.3.0",
+  "source": {
+    "file": "SYNTHETIC_sales_semantics.twb",
+    "sha256": "31023591b03bb871afc99ed457051f1b416078e8d71f50fa1bb0c4bdd2151f5d",
+    "bytes": 17802,
+    "tableau_version": "18.1",
+    "original_version": null,
+    "source_build": "synthetic",
+    "source_platform": "test"
+  },
+  "summary": {
+    "queries": 6,
+    "by_status": {
+      "executable": 0,
+      "blocked_missing_data": 5,
+      "unsupported": 1
+    },
+    "levels": {
+      "ByRegion": {
+        "metadata_extracted": true,
+        "sql_generated": true,
+        "sql_syntax_validated": true,
+        "sql_schema_bound": true,
+        "sql_execution_validated": false,
+        "results_validated_against_tableau": false
+      },
+      "ByMonth": {
+        "metadata_extracted": true,
+        "sql_generated": true,
+        "sql_syntax_validated": true,
+        "sql_schema_bound": true,
+        "sql_execution_validated": false,
+        "results_validated_against_tableau": false
+      },
+      "Kpis": {
+        "metadata_extracted": true,
+        "sql_generated": true,
+        "sql_syntax_validated": true,
+        "sql_schema_bound": true,
+        "sql_execution_validated": false,
+        "results_validated_against_tableau": false
+      },
+      "ByZone": {
+        "metadata_extracted": true,
+        "sql_generated": true,
+        "sql_syntax_validated": true,
+        "sql_schema_bound": true,
+        "sql_execution_validated": false,
+        "results_validated_against_tableau": false
+      },
+      "ByGroup": {
+        "metadata_extracted": true,
+        "sql_generated": true,
+        "sql_syntax_validated": true,
+        "sql_schema_bound": true,
+        "sql_execution_validated": false,
+        "results_validated_against_tableau": false
+      },
+      "Ranked": {
+        "metadata_extracted": true,
+        "sql_generated": false,
+        "sql_syntax_validated": false,
+        "sql_schema_bound": false,
+        "sql_execution_validated": false,
+        "results_validated_against_tableau": false
+      }
+    },
+    "diagnostics_by_severity": {
+      "blocker": 2,
+      "error": 1,
+      "warning": 14,
+      "info": 6
+    }
+  },
+  "diagnostics": [
+    {
+      "code": "CUSTOM_SQL_NONE",
+      "severity": "info",
+      "subject": "workbook",
+      "message": "No custom SQL relations in any datasource; every query is reconstructed from worksheet and datasource metadata. Tableau's runtime SQL is not stored in a TWB.",
+      "query_id": null,
+      "details": {},
+      "source": null
+    },
+    {
+      "code": "SOURCE_DATA_MISSING",
+      "severity": "blocker",
+      "subject": "table:orders.csv",
+      "message": "orders.csv is not in the workbook (declared at C:/synthetic/orders.csv); queries cannot execute until it is supplied with --data-dir.",
+      "query_id": null,
+      "details": {},
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[1]",
+        "line": 22
+      }
+    },
+    {
+      "code": "TEXT_FILE_LOCALE",
+      "severity": "warning",
+      "subject": "table:orders.csv",
+      "message": "Tableau reads orders.csv with locale 'en_US'; dates must be parsed the same way when the file is loaded (use --date-format if auto-detection differs).",
+      "query_id": null,
+      "details": {},
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[1]",
+        "line": 22
+      }
+    },
+    {
+      "code": "SOURCE_DATA_MISSING",
+      "severity": "blocker",
+      "subject": "table:regions.csv",
+      "message": "regions.csv is not in the workbook (declared at C:/synthetic/regions.csv); queries cannot execute until it is supplied with --data-dir.",
+      "query_id": null,
+      "details": {},
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[2]",
+        "line": 33
+      }
+    },
+    {
+      "code": "TEXT_FILE_LOCALE",
+      "severity": "warning",
+      "subject": "table:regions.csv",
+      "message": "Tableau reads regions.csv with locale 'en_US'; dates must be parsed the same way when the file is loaded (use --date-format if auto-detection differs).",
+      "query_id": null,
+      "details": {},
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[2]",
+        "line": 33
+      }
+    },
+    {
+      "code": "RELATIONSHIP_CARDINALITY_UNDECLARED",
+      "severity": "warning",
+      "subject": "relationship:orders.csv.[region]=regions.csv.[Region]",
+      "message": "No unique-key / guaranteed-value options are declared, so neither key uniqueness nor referential integrity is known. Check with the data: is the related key unique, and do all base keys match?",
+      "query_id": null,
+      "details": {},
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/object-graph/relationships/relationship",
+        "line": 133
+      }
+    },
+    {
+      "code": "UNUSUAL_WHITESPACE",
+      "severity": "warning",
+      "subject": "bin:[Product (group)]:Widgets",
+      "message": "Member 'Widget\\xa0B' contains NO-BREAK SPACE; match exactly.",
+      "query_id": null,
+      "details": {
+        "origin": "phase1"
+      },
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/column[1]",
+        "line": 97
+      }
+    },
+    {
+      "code": "RELATIONSHIP_FILTER_UNVERIFIED",
+      "severity": "warning",
+      "subject": "worksheet:ByRegion",
+      "message": "Filter on regions_csv reaches orders_csv through relationship [region]=[Region] (semi-join). Key matching is exact; base rows without a match are excluded only while the filter is restricted.",
+      "query_id": "q_11111111-0000-0000-0000-000000000001",
+      "details": {
+        "join_id": "rel:orders_csv->regions_csv:semi"
+      },
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/object-graph/relationships/relationship",
+        "line": 133
+      }
+    },
+    {
+      "code": "DEFAULT_SORT_ASSUMED",
+      "severity": "info",
+      "subject": "worksheet:ByRegion",
+      "message": "Dimensions ['none_region'] are ordered ascending with NULLs last; Tableau's exact default order (and NULL placement) is not verified.",
+      "query_id": "q_11111111-0000-0000-0000-000000000001",
+      "details": {},
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[1]",
+        "line": 168
+      }
+    },
+    {
+      "code": "RELATIONSHIP_FILTER_UNVERIFIED",
+      "severity": "warning",
+      "subject": "worksheet:ByMonth",
+      "message": "Filter on regions_csv reaches orders_csv through relationship [region]=[Region] (semi-join). Key matching is exact; base rows without a match are excluded only while the filter is restricted.",
+      "query_id": "q_11111111-0000-0000-0000-000000000002",
+      "details": {
+        "join_id": "rel:orders_csv->regions_csv:semi"
+      },
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/object-graph/relationships/relationship",
+        "line": 133
+      }
+    },
+    {
+      "code": "DEFAULT_SORT_ASSUMED",
+      "severity": "info",
+      "subject": "worksheet:ByMonth",
+      "message": "Dimensions ['tmn_order_date'] are ordered ascending with NULLs last; Tableau's exact default order (and NULL placement) is not verified.",
+      "query_id": "q_11111111-0000-0000-0000-000000000002",
+      "details": {},
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[2]",
+        "line": 182
+      }
+    },
+    {
+      "code": "MEASURE_NAMES_PIVOT",
+      "severity": "info",
+      "subject": "worksheet:Kpis",
+      "message": "Measure Names/Values: 3 measures are returned as columns of one row per mark; measure_names gives their display order.",
+      "query_id": "q_11111111-0000-0000-0000-000000000003",
+      "details": {},
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[3]/table/view/filter[2]",
+        "line": 205
+      }
+    },
+    {
+      "code": "RELATIONSHIP_FILTER_UNVERIFIED",
+      "severity": "warning",
+      "subject": "worksheet:Kpis",
+      "message": "Filter on regions_csv reaches orders_csv through relationship [region]=[Region] (semi-join). Key matching is exact; base rows without a match are excluded only while the filter is restricted.",
+      "query_id": "q_11111111-0000-0000-0000-000000000003",
+      "details": {
+        "join_id": "rel:orders_csv->regions_csv:semi"
+      },
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/object-graph/relationships/relationship",
+        "line": 133
+      }
+    },
+    {
+      "code": "RELATIONSHIP_JOIN_UNVERIFIED",
+      "severity": "warning",
+      "subject": "worksheet:ByZone",
+      "message": "LEFT JOIN regions_csv through relationship [region]=[Region]: exact only if the related key is unique, which needs the data.",
+      "query_id": "q_11111111-0000-0000-0000-000000000004",
+      "details": {
+        "join_id": "rel:orders_csv->regions_csv:left"
+      },
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/object-graph/relationships/relationship",
+        "line": 133
+      }
+    },
+    {
+      "code": "DEFAULT_SORT_ASSUMED",
+      "severity": "info",
+      "subject": "worksheet:ByZone",
+      "message": "Dimensions ['none_zone'] are ordered ascending with NULLs last; Tableau's exact default order (and NULL placement) is not verified.",
+      "query_id": "q_11111111-0000-0000-0000-000000000004",
+      "details": {},
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[4]",
+        "line": 228
+      }
+    },
+    {
+      "code": "RELATIONSHIP_FILTER_UNVERIFIED",
+      "severity": "warning",
+      "subject": "worksheet:ByGroup",
+      "message": "Filter on regions_csv reaches orders_csv through relationship [region]=[Region] (semi-join). Key matching is exact; base rows without a match are excluded only while the filter is restricted.",
+      "query_id": "q_11111111-0000-0000-0000-000000000005",
+      "details": {
+        "join_id": "rel:orders_csv->regions_csv:semi"
+      },
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/object-graph/relationships/relationship",
+        "line": 133
+      }
+    },
+    {
+      "code": "DEFAULT_SORT_ASSUMED",
+      "severity": "info",
+      "subject": "worksheet:ByGroup",
+      "message": "Dimensions ['product_group'] are ordered ascending with NULLs last; Tableau's exact default order (and NULL placement) is not verified.",
+      "query_id": "q_11111111-0000-0000-0000-000000000005",
+      "details": {},
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[5]",
+        "line": 241
+      }
+    },
+    {
+      "code": "UNSUPPORTED_SEMANTICS",
+      "severity": "error",
+      "subject": "worksheet:Ranked",
+      "message": "calculation 'Sales Rank' cannot be translated: table calculation RANK() depends on Tableau partitioning/addressing",
+      "query_id": "q_11111111-0000-0000-0000-000000000006",
+      "details": {},
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[6]",
+        "line": 257
+      }
+    },
+    {
+      "code": "COLLATION_SEMANTICS_UNVERIFIED",
+      "severity": "warning",
+      "subject": "field:[federated.syn5].[Region]",
+      "message": "Region is compared exactly (case- and whitespace-sensitive) in ['relationship [region]=[Region]']. Tableau's collation {'flag': '0', 'name': 'LEN_RGB'} is not documented; if it is case-insensitive, Tableau could match more values.",
+      "query_id": null,
+      "details": {},
+      "source": null
+    },
+    {
+      "code": "COLLATION_SEMANTICS_UNVERIFIED",
+      "severity": "warning",
+      "subject": "field:[federated.syn5].[Zone]",
+      "message": "Zone is compared exactly (case- and whitespace-sensitive) in ['filter Zone']. Tableau's collation {'flag': '0', 'name': 'LEN_RGB'} is not documented; if it is case-insensitive, Tableau could match more values.",
+      "query_id": null,
+      "details": {},
+      "source": null
+    },
+    {
+      "code": "COLLATION_SEMANTICS_UNVERIFIED",
+      "severity": "warning",
+      "subject": "field:[federated.syn5].[product]",
+      "message": "Product is compared exactly (case- and whitespace-sensitive) in ['group Product (group)']. Tableau's collation {'flag': '0', 'name': 'LEN_RGB'} is not documented; if it is case-insensitive, Tableau could match more values.",
+      "query_id": null,
+      "details": {},
+      "source": null
+    },
+    {
+      "code": "COLLATION_SEMANTICS_UNVERIFIED",
+      "severity": "warning",
+      "subject": "field:[federated.syn5].[region]",
+      "message": "Region is compared exactly (case- and whitespace-sensitive) in ['action Region', 'relationship [region]=[Region]']. Tableau's collation {'flag': '0', 'name': 'LEN_RGB'} is not documented; if it is case-insensitive, Tableau could match more values.",
+      "query_id": null,
+      "details": {},
+      "source": null
+    },
+    {
+      "code": "COLLATION_SEMANTICS_UNVERIFIED",
+      "severity": "warning",
+      "subject": "field:[federated.syn5].[segment]",
+      "message": "Segment is compared exactly (case- and whitespace-sensitive) in ['filter Segment']. Tableau's collation {'flag': '0', 'name': 'LEN_RGB'} is not documented; if it is case-insensitive, Tableau could match more values.",
+      "query_id": null,
+      "details": {},
+      "source": null
+    }
+  ]
+}

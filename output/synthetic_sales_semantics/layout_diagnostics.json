@@ -1,0 +1,72 @@
+{
+  "schema_version": "0.2.0",
+  "source": {
+    "file": "SYNTHETIC_sales_semantics.twb",
+    "sha256": "31023591b03bb871afc99ed457051f1b416078e8d71f50fa1bb0c4bdd2151f5d",
+    "bytes": 17802,
+    "tableau_version": "18.1",
+    "original_version": null,
+    "source_build": "synthetic",
+    "source_platform": "test"
+  },
+  "summary": {
+    "dashboards": {
+      "Sales": {
+        "components": 13,
+        "by_type": {
+          "container": 4,
+          "filter_control": 3,
+          "parameter_control": 1,
+          "visualization": 5
+        },
+        "by_positioning": {
+          "floating": 2,
+          "tiled": 11
+        },
+        "containers": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "reference_canvas": {
+          "width": 1000,
+          "height": 600
+        },
+        "coordinate_units": "normalized",
+        "with_pixel_geometry": 13,
+        "checks": {
+          "unexpected_overlaps": 0,
+          "floating_overlaps": 0,
+          "expected_overlaps": 2,
+          "child_outside_parent": 0,
+          "near_gaps": 0,
+          "canvas_edge_gaps": 0
+        },
+        "diagnostics_by_severity": {
+          "info": 1
+        }
+      }
+    }
+  },
+  "diagnostics": [
+    {
+      "code": "POSITIONING_INFERRED",
+      "severity": "info",
+      "dashboard": "Sales",
+      "subject": "dashboard.zones",
+      "message": "2 top-level zone(s) classified floating by Tableau's serialization convention (the TWB schema has no floating attribute). Confirm against a Tableau rendering if layering matters.",
+      "details": {
+        "tiled_root": "1",
+        "floating": [
+          "13",
+          "14"
+        ]
+      },
+      "source": {
+        "xpath": "/workbook/dashboards/dashboard/zones",
+        "line": 274
+      }
+    }
+  ]
+}

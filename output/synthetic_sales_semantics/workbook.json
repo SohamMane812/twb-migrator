@@ -1,0 +1,2601 @@
+{
+  "schema_version": "0.1.0",
+  "generator": "twb-migrator/extractor 0.1.0",
+  "source": {
+    "file": "SYNTHETIC_sales_semantics.twb",
+    "sha256": "31023591b03bb871afc99ed457051f1b416078e8d71f50fa1bb0c4bdd2151f5d",
+    "bytes": 17802,
+    "tableau_version": "18.1",
+    "original_version": null,
+    "source_build": "synthetic",
+    "source_platform": "test"
+  },
+  "dashboards": [
+    {
+      "name": "Sales",
+      "size": {
+        "sizing_mode": "fixed",
+        "width_px": 1000,
+        "height_px": 600,
+        "attributes": {
+          "maxheight": "600",
+          "maxwidth": "1000",
+          "minheight": "600",
+          "minwidth": "1000",
+          "sizing-mode": "fixed"
+        }
+      },
+      "root_zone_ids": [
+        "1",
+        "13",
+        "14"
+      ],
+      "zones": {
+        "1": {
+          "zone_id": "1",
+          "kind": "layout-basic",
+          "role": "container",
+          "category": "layout",
+          "parent_id": null,
+          "children": [
+            "2"
+          ],
+          "depth": 0,
+          "order": 0,
+          "worksheet": null,
+          "show_title": null,
+          "control_field": null,
+          "control_mode": null,
+          "control_sheet": null,
+          "linked_filter_id": null,
+          "linked_filter_scope": null,
+          "linked_parameter_id": null,
+          "container_orientation": null,
+          "layout": {
+            "raw": {
+              "x": 0.0,
+              "y": 0.0,
+              "w": 100000.0,
+              "h": 100000.0
+            },
+            "coordinate_scale": 100000
+          },
+          "style": {},
+          "style_sources": [],
+          "text": null,
+          "attributes": {
+            "h": "100000",
+            "id": "1",
+            "type-v2": "layout-basic",
+            "w": "100000",
+            "x": "0",
+            "y": "0"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[1]",
+            "line": 275
+          }
+        },
+        "2": {
+          "zone_id": "2",
+          "kind": "layout-flow",
+          "role": "container",
+          "category": "layout",
+          "parent_id": "1",
+          "children": [
+            "3",
+            "4"
+          ],
+          "depth": 1,
+          "order": 0,
+          "worksheet": null,
+          "show_title": null,
+          "control_field": null,
+          "control_mode": null,
+          "control_sheet": null,
+          "linked_filter_id": null,
+          "linked_filter_scope": null,
+          "linked_parameter_id": null,
+          "container_orientation": "horizontal",
+          "layout": {
+            "raw": {
+              "x": 0.0,
+              "y": 0.0,
+              "w": 100000.0,
+              "h": 100000.0
+            },
+            "coordinate_scale": 100000
+          },
+          "style": {},
+          "style_sources": [],
+          "text": null,
+          "attributes": {
+            "h": "100000",
+            "id": "2",
+            "param": "horz",
+            "type-v2": "layout-flow",
+            "w": "100000",
+            "x": "0",
+            "y": "0"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[1]/zone",
+            "line": 276
+          }
+        },
+        "3": {
+          "zone_id": "3",
+          "kind": "layout-flow",
+          "role": "container",
+          "category": "layout",
+          "parent_id": "2",
+          "children": [
+            "20",
+            "21",
+            "22",
+            "23"
+          ],
+          "depth": 2,
+          "order": 0,
+          "worksheet": null,
+          "show_title": null,
+          "control_field": null,
+          "control_mode": null,
+          "control_sheet": null,
+          "linked_filter_id": null,
+          "linked_filter_scope": null,
+          "linked_parameter_id": null,
+          "container_orientation": "vertical",
+          "layout": {
+            "raw": {
+              "x": 0.0,
+              "y": 0.0,
+              "w": 20000.0,
+              "h": 100000.0
+            },
+            "coordinate_scale": 100000
+          },
+          "style": {},
+          "style_sources": [],
+          "text": null,
+          "attributes": {
+            "h": "100000",
+            "id": "3",
+            "param": "vert",
+            "type-v2": "layout-flow",
+            "w": "20000",
+            "x": "0",
+            "y": "0"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[1]/zone/zone[1]",
+            "line": 277
+          }
+        },
+        "20": {
+          "zone_id": "20",
+          "kind": "paramctrl",
+          "role": "parameter_control",
+          "category": "control",
+          "parent_id": "3",
+          "children": [],
+          "depth": 3,
+          "order": 0,
+          "worksheet": null,
+          "show_title": null,
+          "control_field": {
+            "raw": "[Parameters].[Parameter 1]",
+            "datasource": "Parameters",
+            "instance": "Parameter 1",
+            "field": "Parameter 1",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": null
+          },
+          "control_mode": "list",
+          "control_sheet": null,
+          "linked_filter_id": null,
+          "linked_filter_scope": null,
+          "linked_parameter_id": "[Parameters].[Parameter 1]",
+          "container_orientation": null,
+          "layout": {
+            "raw": {
+              "x": 0.0,
+              "y": 0.0,
+              "w": 20000.0,
+              "h": 25000.0
+            },
+            "coordinate_scale": 100000
+          },
+          "style": {},
+          "style_sources": [],
+          "text": null,
+          "attributes": {
+            "h": "25000",
+            "id": "20",
+            "mode": "list",
+            "param": "[Parameters].[Parameter 1]",
+            "type-v2": "paramctrl",
+            "w": "20000",
+            "x": "0",
+            "y": "0"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[1]/zone/zone[1]/zone[1]",
+            "line": 278
+          }
+        },
+        "21": {
+          "zone_id": "21",
+          "kind": "filter",
+          "role": "filter_control",
+          "category": "control",
+          "parent_id": "3",
+          "children": [],
+          "depth": 3,
+          "order": 1,
+          "worksheet": null,
+          "show_title": null,
+          "control_field": {
+            "raw": "[federated.syn5].[none:segment:nk]",
+            "datasource": "federated.syn5",
+            "instance": "none:segment:nk",
+            "field": "segment",
+            "derivation_code": "none",
+            "derivation": "None",
+            "type_code": "nk",
+            "role_type": "nominal",
+            "is_table_object": false,
+            "special": null
+          },
+          "control_mode": null,
+          "control_sheet": "ByRegion",
+          "linked_filter_id": "shared:federated.syn5:1",
+          "linked_filter_scope": "datasource",
+          "linked_parameter_id": null,
+          "container_orientation": null,
+          "layout": {
+            "raw": {
+              "x": 0.0,
+              "y": 25000.0,
+              "w": 20000.0,
+              "h": 25000.0
+            },
+            "coordinate_scale": 100000
+          },
+          "style": {},
+          "style_sources": [],
+          "text": null,
+          "attributes": {
+            "h": "25000",
+            "id": "21",
+            "name": "ByRegion",
+            "param": "[federated.syn5].[none:segment:nk]",
+            "type-v2": "filter",
+            "w": "20000",
+            "x": "0",
+            "y": "25000"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[1]/zone/zone[1]/zone[2]",
+            "line": 279
+          }
+        },
+        "22": {
+          "zone_id": "22",
+          "kind": "filter",
+          "role": "filter_control",
+          "category": "control",
+          "parent_id": "3",
+          "children": [],
+          "depth": 3,
+          "order": 2,
+          "worksheet": null,
+          "show_title": null,
+          "control_field": {
+            "raw": "[federated.syn5].[tmn:order_date:qk]",
+            "datasource": "federated.syn5",
+            "instance": "tmn:order_date:qk",
+            "field": "order_date",
+            "derivation_code": "tmn",
+            "derivation": "Month-Trunc",
+            "type_code": "qk",
+            "role_type": "quantitative",
+            "is_table_object": false,
+            "special": null
+          },
+          "control_mode": null,
+          "control_sheet": "ByRegion",
+          "linked_filter_id": "shared:federated.syn5:2",
+          "linked_filter_scope": "datasource",
+          "linked_parameter_id": null,
+          "container_orientation": null,
+          "layout": {
+            "raw": {
+              "x": 0.0,
+              "y": 50000.0,
+              "w": 20000.0,
+              "h": 25000.0
+            },
+            "coordinate_scale": 100000
+          },
+          "style": {},
+          "style_sources": [],
+          "text": null,
+          "attributes": {
+            "h": "25000",
+            "id": "22",
+            "name": "ByRegion",
+            "param": "[federated.syn5].[tmn:order_date:qk]",
+            "type-v2": "filter",
+            "w": "20000",
+            "x": "0",
+            "y": "50000"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[1]/zone/zone[1]/zone[3]",
+            "line": 280
+          }
+        },
+        "23": {
+          "zone_id": "23",
+          "kind": "filter",
+          "role": "filter_control",
+          "category": "control",
+          "parent_id": "3",
+          "children": [],
+          "depth": 3,
+          "order": 3,
+          "worksheet": null,
+          "show_title": null,
+          "control_field": {
+            "raw": "[federated.syn5].[none:Zone:nk]",
+            "datasource": "federated.syn5",
+            "instance": "none:Zone:nk",
+            "field": "Zone",
+            "derivation_code": "none",
+            "derivation": "None",
+            "type_code": "nk",
+            "role_type": "nominal",
+            "is_table_object": false,
+            "special": null
+          },
+          "control_mode": null,
+          "control_sheet": "ByRegion",
+          "linked_filter_id": "shared:federated.syn5:3",
+          "linked_filter_scope": "datasource",
+          "linked_parameter_id": null,
+          "container_orientation": null,
+          "layout": {
+            "raw": {
+              "x": 0.0,
+              "y": 75000.0,
+              "w": 20000.0,
+              "h": 25000.0
+            },
+            "coordinate_scale": 100000
+          },
+          "style": {},
+          "style_sources": [],
+          "text": null,
+          "attributes": {
+            "h": "25000",
+            "id": "23",
+            "name": "ByRegion",
+            "param": "[federated.syn5].[none:Zone:nk]",
+            "type-v2": "filter",
+            "w": "20000",
+            "x": "0",
+            "y": "75000"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[1]/zone/zone[1]/zone[4]",
+            "line": 281
+          }
+        },
+        "4": {
+          "zone_id": "4",
+          "kind": "layout-flow",
+          "role": "container",
+          "category": "layout",
+          "parent_id": "2",
+          "children": [
+            "10",
+            "11",
+            "12"
+          ],
+          "depth": 2,
+          "order": 1,
+          "worksheet": null,
+          "show_title": null,
+          "control_field": null,
+          "control_mode": null,
+          "control_sheet": null,
+          "linked_filter_id": null,
+          "linked_filter_scope": null,
+          "linked_parameter_id": null,
+          "container_orientation": "vertical",
+          "layout": {
+            "raw": {
+              "x": 20000.0,
+              "y": 0.0,
+              "w": 80000.0,
+              "h": 100000.0
+            },
+            "coordinate_scale": 100000
+          },
+          "style": {},
+          "style_sources": [],
+          "text": null,
+          "attributes": {
+            "h": "100000",
+            "id": "4",
+            "param": "vert",
+            "type-v2": "layout-flow",
+            "w": "80000",
+            "x": "20000",
+            "y": "0"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[1]/zone/zone[2]",
+            "line": 283
+          }
+        },
+        "10": {
+          "zone_id": "10",
+          "kind": "worksheet",
+          "role": "visualization",
+          "category": "card",
+          "parent_id": "4",
+          "children": [],
+          "depth": 3,
+          "order": 0,
+          "worksheet": "Kpis",
+          "show_title": null,
+          "control_field": null,
+          "control_mode": null,
+          "control_sheet": null,
+          "linked_filter_id": null,
+          "linked_filter_scope": null,
+          "linked_parameter_id": null,
+          "container_orientation": null,
+          "layout": {
+            "raw": {
+              "x": 20000.0,
+              "y": 0.0,
+              "w": 80000.0,
+              "h": 20000.0
+            },
+            "coordinate_scale": 100000
+          },
+          "style": {},
+          "style_sources": [],
+          "text": null,
+          "attributes": {
+            "h": "20000",
+            "id": "10",
+            "name": "Kpis",
+            "w": "80000",
+            "x": "20000",
+            "y": "0"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[1]/zone/zone[2]/zone[1]",
+            "line": 284
+          }
+        },
+        "11": {
+          "zone_id": "11",
+          "kind": "worksheet",
+          "role": "visualization",
+          "category": "card",
+          "parent_id": "4",
+          "children": [],
+          "depth": 3,
+          "order": 1,
+          "worksheet": "ByRegion",
+          "show_title": null,
+          "control_field": null,
+          "control_mode": null,
+          "control_sheet": null,
+          "linked_filter_id": null,
+          "linked_filter_scope": null,
+          "linked_parameter_id": null,
+          "container_orientation": null,
+          "layout": {
+            "raw": {
+              "x": 20000.0,
+              "y": 20000.0,
+              "w": 80000.0,
+              "h": 40000.0
+            },
+            "coordinate_scale": 100000
+          },
+          "style": {},
+          "style_sources": [],
+          "text": null,
+          "attributes": {
+            "h": "40000",
+            "id": "11",
+            "name": "ByRegion",
+            "w": "80000",
+            "x": "20000",
+            "y": "20000"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[1]/zone/zone[2]/zone[2]",
+            "line": 285
+          }
+        },
+        "12": {
+          "zone_id": "12",
+          "kind": "worksheet",
+          "role": "visualization",
+          "category": "card",
+          "parent_id": "4",
+          "children": [],
+          "depth": 3,
+          "order": 2,
+          "worksheet": "ByMonth",
+          "show_title": null,
+          "control_field": null,
+          "control_mode": null,
+          "control_sheet": null,
+          "linked_filter_id": null,
+          "linked_filter_scope": null,
+          "linked_parameter_id": null,
+          "container_orientation": null,
+          "layout": {
+            "raw": {
+              "x": 20000.0,
+              "y": 60000.0,
+              "w": 80000.0,
+              "h": 40000.0
+            },
+            "coordinate_scale": 100000
+          },
+          "style": {},
+          "style_sources": [],
+          "text": null,
+          "attributes": {
+            "h": "40000",
+            "id": "12",
+            "name": "ByMonth",
+            "w": "80000",
+            "x": "20000",
+            "y": "60000"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[1]/zone/zone[2]/zone[3]",
+            "line": 286
+          }
+        },
+        "13": {
+          "zone_id": "13",
+          "kind": "worksheet",
+          "role": "visualization",
+          "category": "card",
+          "parent_id": null,
+          "children": [],
+          "depth": 0,
+          "order": 1,
+          "worksheet": "ByGroup",
+          "show_title": null,
+          "control_field": null,
+          "control_mode": null,
+          "control_sheet": null,
+          "linked_filter_id": null,
+          "linked_filter_scope": null,
+          "linked_parameter_id": null,
+          "container_orientation": null,
+          "layout": {
+            "raw": {
+              "x": 70000.0,
+              "y": 80000.0,
+              "w": 30000.0,
+              "h": 20000.0
+            },
+            "coordinate_scale": 100000
+          },
+          "style": {},
+          "style_sources": [],
+          "text": null,
+          "attributes": {
+            "h": "20000",
+            "id": "13",
+            "name": "ByGroup",
+            "w": "30000",
+            "x": "70000",
+            "y": "80000"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[2]",
+            "line": 290
+          }
+        },
+        "14": {
+          "zone_id": "14",
+          "kind": "worksheet",
+          "role": "visualization",
+          "category": "card",
+          "parent_id": null,
+          "children": [],
+          "depth": 0,
+          "order": 2,
+          "worksheet": "Ranked",
+          "show_title": null,
+          "control_field": null,
+          "control_mode": null,
+          "control_sheet": null,
+          "linked_filter_id": null,
+          "linked_filter_scope": null,
+          "linked_parameter_id": null,
+          "container_orientation": null,
+          "layout": {
+            "raw": {
+              "x": 0.0,
+              "y": 85000.0,
+              "w": 20000.0,
+              "h": 15000.0
+            },
+            "coordinate_scale": 100000
+          },
+          "style": {},
+          "style_sources": [],
+          "text": null,
+          "attributes": {
+            "h": "15000",
+            "id": "14",
+            "name": "Ranked",
+            "w": "20000",
+            "x": "0",
+            "y": "85000"
+          },
+          "source": {
+            "xpath": "/workbook/dashboards/dashboard/zones/zone[3]",
+            "line": 291
+          }
+        }
+      },
+      "datasources": [],
+      "viewpoints": {},
+      "uuid": "22222222-0000-0000-0000-000000000001",
+      "source": {
+        "xpath": "/workbook/dashboards/dashboard",
+        "line": 272
+      }
+    }
+  ],
+  "worksheets": [
+    {
+      "name": "ByRegion",
+      "title": null,
+      "datasources": [
+        "federated.syn5",
+        "Parameters"
+      ],
+      "column_instances": [],
+      "rows": {
+        "raw": "[federated.syn5].[none:region:nk]",
+        "fields": [
+          {
+            "raw": "[federated.syn5].[none:region:nk]",
+            "datasource": "federated.syn5",
+            "instance": "none:region:nk",
+            "field": "region",
+            "derivation_code": "none",
+            "derivation": "None",
+            "type_code": "nk",
+            "role_type": "nominal",
+            "is_table_object": false,
+            "special": null
+          }
+        ],
+        "operators": []
+      },
+      "cols": {
+        "raw": "[federated.syn5].[sum:sales:qk]",
+        "fields": [
+          {
+            "raw": "[federated.syn5].[sum:sales:qk]",
+            "datasource": "federated.syn5",
+            "instance": "sum:sales:qk",
+            "field": "sales",
+            "derivation_code": "sum",
+            "derivation": "Sum",
+            "type_code": "qk",
+            "role_type": "quantitative",
+            "is_table_object": false,
+            "special": null
+          }
+        ],
+        "operators": []
+      },
+      "panes": [
+        {
+          "pane_id": null,
+          "mark_class": "Automatic",
+          "mark_resolved": false,
+          "x_axis_field": null,
+          "y_axis_field": null,
+          "encodings": [],
+          "tooltip": null,
+          "label": null,
+          "style": {
+            "formats": [],
+            "encodings": []
+          },
+          "attributes": {},
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[1]/table/panes/pane",
+            "line": 176
+          }
+        }
+      ],
+      "filters": [],
+      "sorts": [
+        {
+          "kind": "shelf-sort-v2",
+          "field": {
+            "raw": "[federated.syn5].[none:region:nk]",
+            "datasource": "federated.syn5",
+            "instance": "none:region:nk",
+            "field": "region",
+            "derivation_code": "none",
+            "derivation": "None",
+            "type_code": "nk",
+            "role_type": "nominal",
+            "is_table_object": false,
+            "special": null
+          },
+          "direction": "DESC",
+          "by_field": {
+            "raw": "[federated.syn5].[sum:sales:qk]",
+            "datasource": "federated.syn5",
+            "instance": "sum:sales:qk",
+            "field": "sales",
+            "derivation_code": "sum",
+            "derivation": "Sum",
+            "type_code": "qk",
+            "role_type": "quantitative",
+            "is_table_object": false,
+            "special": null
+          },
+          "order": [],
+          "attributes": {
+            "dimension-to-sort": "[federated.syn5].[none:region:nk]",
+            "direction": "DESC",
+            "is-on-innermost-dimension": "true",
+            "measure-to-sort-by": "[federated.syn5].[sum:sales:qk]",
+            "shelf": "rows"
+          },
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[1]/table/view/shelf-sorts/shelf-sort-v2",
+            "line": 172
+          }
+        }
+      ],
+      "slices": [],
+      "aggregated": true,
+      "mapsources": [],
+      "style": {
+        "formats": [],
+        "encodings": []
+      },
+      "field_dependencies": [
+        "[federated.syn5].[region]",
+        "[federated.syn5].[sales]"
+      ],
+      "uuid": "11111111-0000-0000-0000-000000000001",
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[1]",
+        "line": 168
+      }
+    },
+    {
+      "name": "ByMonth",
+      "title": null,
+      "datasources": [
+        "federated.syn5",
+        "Parameters"
+      ],
+      "column_instances": [],
+      "rows": {
+        "raw": "[federated.syn5].[avg:Calculation_picked:qk]",
+        "fields": [
+          {
+            "raw": "[federated.syn5].[avg:Calculation_picked:qk]",
+            "datasource": "federated.syn5",
+            "instance": "avg:Calculation_picked:qk",
+            "field": "Calculation_picked",
+            "derivation_code": "avg",
+            "derivation": "Avg",
+            "type_code": "qk",
+            "role_type": "quantitative",
+            "is_table_object": false,
+            "special": null
+          }
+        ],
+        "operators": []
+      },
+      "cols": {
+        "raw": "[federated.syn5].[tmn:order_date:qk]",
+        "fields": [
+          {
+            "raw": "[federated.syn5].[tmn:order_date:qk]",
+            "datasource": "federated.syn5",
+            "instance": "tmn:order_date:qk",
+            "field": "order_date",
+            "derivation_code": "tmn",
+            "derivation": "Month-Trunc",
+            "type_code": "qk",
+            "role_type": "quantitative",
+            "is_table_object": false,
+            "special": null
+          }
+        ],
+        "operators": []
+      },
+      "panes": [
+        {
+          "pane_id": null,
+          "mark_class": "Automatic",
+          "mark_resolved": false,
+          "x_axis_field": null,
+          "y_axis_field": null,
+          "encodings": [],
+          "tooltip": null,
+          "label": null,
+          "style": {
+            "formats": [],
+            "encodings": []
+          },
+          "attributes": {},
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[2]/table/panes/pane",
+            "line": 192
+          }
+        }
+      ],
+      "filters": [
+        {
+          "filter_id": "ByMonth:1",
+          "scope": "worksheet",
+          "owner": "ByMonth",
+          "field": {
+            "raw": "[federated.syn5].[Action (Region)]",
+            "datasource": "federated.syn5",
+            "instance": "Action (Region)",
+            "field": "Action (Region)",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": "action_group"
+          },
+          "filter_class": "categorical",
+          "kind": "action",
+          "action_name": "[ActionRegion_1]",
+          "enumeration": "all",
+          "members": [],
+          "range": null,
+          "groupfilter": {
+            "function": "level-members",
+            "level": "[region]",
+            "member": null,
+            "attributes": {
+              "function": "level-members",
+              "level": "[region]",
+              "user:ui-action-filter": "[ActionRegion_1]",
+              "user:ui-enumeration": "all",
+              "user:ui-marker": "enumerate"
+            },
+            "children": []
+          },
+          "attributes": {
+            "class": "categorical",
+            "column": "[federated.syn5].[Action (Region)]"
+          },
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[2]/table/view/filter",
+            "line": 186
+          }
+        }
+      ],
+      "sorts": [],
+      "slices": [],
+      "aggregated": true,
+      "mapsources": [],
+      "style": {
+        "formats": [],
+        "encodings": []
+      },
+      "field_dependencies": [
+        "[federated.syn5].[Calculation_picked]",
+        "[federated.syn5].[order_date]"
+      ],
+      "uuid": "11111111-0000-0000-0000-000000000002",
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[2]",
+        "line": 182
+      }
+    },
+    {
+      "name": "Kpis",
+      "title": null,
+      "datasources": [
+        "federated.syn5",
+        "Parameters"
+      ],
+      "column_instances": [],
+      "rows": {
+        "raw": "",
+        "fields": [],
+        "operators": []
+      },
+      "cols": {
+        "raw": "[federated.syn5].[:Measure Names]",
+        "fields": [
+          {
+            "raw": "[federated.syn5].[:Measure Names]",
+            "datasource": "federated.syn5",
+            "instance": ":Measure Names",
+            "field": ":Measure Names",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": "measure_names"
+          }
+        ],
+        "operators": []
+      },
+      "panes": [
+        {
+          "pane_id": null,
+          "mark_class": "Automatic",
+          "mark_resolved": false,
+          "x_axis_field": null,
+          "y_axis_field": null,
+          "encodings": [
+            {
+              "channel": "text",
+              "field": {
+                "raw": "[federated.syn5].[Multiple Values]",
+                "datasource": "federated.syn5",
+                "instance": "Multiple Values",
+                "field": "Multiple Values",
+                "derivation_code": null,
+                "derivation": null,
+                "type_code": null,
+                "role_type": null,
+                "is_table_object": false,
+                "special": "measure_values"
+              },
+              "attributes": {},
+              "source": {
+                "xpath": "/workbook/worksheets/worksheet[3]/table/panes/pane/encodings/text",
+                "line": 222
+              }
+            }
+          ],
+          "tooltip": null,
+          "label": null,
+          "style": {
+            "formats": [],
+            "encodings": []
+          },
+          "attributes": {},
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[3]/table/panes/pane",
+            "line": 222
+          }
+        }
+      ],
+      "filters": [
+        {
+          "filter_id": "Kpis:1",
+          "scope": "worksheet",
+          "owner": "Kpis",
+          "field": {
+            "raw": "[federated.syn5].[Action (Region)]",
+            "datasource": "federated.syn5",
+            "instance": "Action (Region)",
+            "field": "Action (Region)",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": "action_group"
+          },
+          "filter_class": "categorical",
+          "kind": "action",
+          "action_name": "[ActionRegion_1]",
+          "enumeration": "all",
+          "members": [],
+          "range": null,
+          "groupfilter": {
+            "function": "level-members",
+            "level": "[region]",
+            "member": null,
+            "attributes": {
+              "function": "level-members",
+              "level": "[region]",
+              "user:ui-action-filter": "[ActionRegion_1]",
+              "user:ui-enumeration": "all",
+              "user:ui-marker": "enumerate"
+            },
+            "children": []
+          },
+          "attributes": {
+            "class": "categorical",
+            "column": "[federated.syn5].[Action (Region)]"
+          },
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[3]/table/view/filter[1]",
+            "line": 202
+          }
+        },
+        {
+          "filter_id": "Kpis:2",
+          "scope": "worksheet",
+          "owner": "Kpis",
+          "field": {
+            "raw": "[federated.syn5].[:Measure Names]",
+            "datasource": "federated.syn5",
+            "instance": ":Measure Names",
+            "field": ":Measure Names",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": "measure_names"
+          },
+          "filter_class": "categorical",
+          "kind": "measure_names",
+          "action_name": null,
+          "enumeration": null,
+          "members": [
+            "\"[federated.syn5].[avg:quantity:qk]\"",
+            "\"[federated.syn5].[sum:sales:qk]\"",
+            "\"[federated.syn5].[__tableau_internal_object_id__].[cnt:orders.csv_AAA111:qk]\""
+          ],
+          "range": null,
+          "groupfilter": {
+            "function": "union",
+            "level": null,
+            "member": null,
+            "attributes": {
+              "function": "union",
+              "user:op": "manual"
+            },
+            "children": [
+              {
+                "function": "member",
+                "level": "[:Measure Names]",
+                "member": "\"[federated.syn5].[avg:quantity:qk]\"",
+                "attributes": {
+                  "function": "member",
+                  "level": "[:Measure Names]",
+                  "member": "\"[federated.syn5].[avg:quantity:qk]\""
+                },
+                "children": []
+              },
+              {
+                "function": "member",
+                "level": "[:Measure Names]",
+                "member": "\"[federated.syn5].[sum:sales:qk]\"",
+                "attributes": {
+                  "function": "member",
+                  "level": "[:Measure Names]",
+                  "member": "\"[federated.syn5].[sum:sales:qk]\""
+                },
+                "children": []
+              },
+              {
+                "function": "member",
+                "level": "[:Measure Names]",
+                "member": "\"[federated.syn5].[__tableau_internal_object_id__].[cnt:orders.csv_AAA111:qk]\"",
+                "attributes": {
+                  "function": "member",
+                  "level": "[:Measure Names]",
+                  "member": "\"[federated.syn5].[__tableau_internal_object_id__].[cnt:orders.csv_AAA111:qk]\""
+                },
+                "children": []
+              }
+            ]
+          },
+          "attributes": {
+            "class": "categorical",
+            "column": "[federated.syn5].[:Measure Names]"
+          },
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[3]/table/view/filter[2]",
+            "line": 205
+          }
+        }
+      ],
+      "sorts": [
+        {
+          "kind": "manual-sort",
+          "field": {
+            "raw": "[federated.syn5].[:Measure Names]",
+            "datasource": "federated.syn5",
+            "instance": ":Measure Names",
+            "field": ":Measure Names",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": "measure_names"
+          },
+          "direction": "ASC",
+          "by_field": null,
+          "order": [
+            "\"[federated.syn5].[sum:sales:qk]\"",
+            "\"[federated.syn5].[__tableau_internal_object_id__].[cnt:orders.csv_AAA111:qk]\"",
+            "\"[federated.syn5].[avg:quantity:qk]\""
+          ],
+          "attributes": {
+            "column": "[federated.syn5].[:Measure Names]",
+            "direction": "ASC"
+          },
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[3]/table/view/manual-sort",
+            "line": 212
+          }
+        }
+      ],
+      "slices": [],
+      "aggregated": true,
+      "mapsources": [],
+      "style": {
+        "formats": [],
+        "encodings": []
+      },
+      "field_dependencies": [
+        "[federated.syn5].[:Measure Names]",
+        "[federated.syn5].[Multiple Values]"
+      ],
+      "uuid": "11111111-0000-0000-0000-000000000003",
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[3]",
+        "line": 198
+      }
+    },
+    {
+      "name": "ByZone",
+      "title": null,
+      "datasources": [
+        "federated.syn5",
+        "Parameters"
+      ],
+      "column_instances": [],
+      "rows": {
+        "raw": "[federated.syn5].[none:Zone:nk]",
+        "fields": [
+          {
+            "raw": "[federated.syn5].[none:Zone:nk]",
+            "datasource": "federated.syn5",
+            "instance": "none:Zone:nk",
+            "field": "Zone",
+            "derivation_code": "none",
+            "derivation": "None",
+            "type_code": "nk",
+            "role_type": "nominal",
+            "is_table_object": false,
+            "special": null
+          }
+        ],
+        "operators": []
+      },
+      "cols": {
+        "raw": "[federated.syn5].[sum:sales:qk]",
+        "fields": [
+          {
+            "raw": "[federated.syn5].[sum:sales:qk]",
+            "datasource": "federated.syn5",
+            "instance": "sum:sales:qk",
+            "field": "sales",
+            "derivation_code": "sum",
+            "derivation": "Sum",
+            "type_code": "qk",
+            "role_type": "quantitative",
+            "is_table_object": false,
+            "special": null
+          }
+        ],
+        "operators": []
+      },
+      "panes": [
+        {
+          "pane_id": null,
+          "mark_class": "Automatic",
+          "mark_resolved": false,
+          "x_axis_field": null,
+          "y_axis_field": null,
+          "encodings": [],
+          "tooltip": null,
+          "label": null,
+          "style": {
+            "formats": [],
+            "encodings": []
+          },
+          "attributes": {},
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[4]/table/panes/pane",
+            "line": 235
+          }
+        }
+      ],
+      "filters": [],
+      "sorts": [],
+      "slices": [],
+      "aggregated": true,
+      "mapsources": [],
+      "style": {
+        "formats": [],
+        "encodings": []
+      },
+      "field_dependencies": [
+        "[federated.syn5].[Zone]",
+        "[federated.syn5].[sales]"
+      ],
+      "uuid": "11111111-0000-0000-0000-000000000004",
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[4]",
+        "line": 228
+      }
+    },
+    {
+      "name": "ByGroup",
+      "title": null,
+      "datasources": [
+        "federated.syn5",
+        "Parameters"
+      ],
+      "column_instances": [],
+      "rows": {
+        "raw": "[federated.syn5].[Product (group)]",
+        "fields": [
+          {
+            "raw": "[federated.syn5].[Product (group)]",
+            "datasource": "federated.syn5",
+            "instance": "Product (group)",
+            "field": "Product (group)",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": null
+          }
+        ],
+        "operators": []
+      },
+      "cols": {
+        "raw": "[federated.syn5].[__tableau_internal_object_id__].[cnt:orders.csv_AAA111:qk]",
+        "fields": [
+          {
+            "raw": "[federated.syn5].[__tableau_internal_object_id__].[cnt:orders.csv_AAA111:qk]",
+            "datasource": "federated.syn5",
+            "instance": "cnt:orders.csv_AAA111:qk",
+            "field": "orders.csv_AAA111",
+            "derivation_code": "cnt",
+            "derivation": "Count",
+            "type_code": "qk",
+            "role_type": "quantitative",
+            "is_table_object": true,
+            "special": null
+          }
+        ],
+        "operators": []
+      },
+      "panes": [
+        {
+          "pane_id": null,
+          "mark_class": "Automatic",
+          "mark_resolved": false,
+          "x_axis_field": null,
+          "y_axis_field": null,
+          "encodings": [],
+          "tooltip": null,
+          "label": null,
+          "style": {
+            "formats": [],
+            "encodings": []
+          },
+          "attributes": {},
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[5]/table/panes/pane",
+            "line": 251
+          }
+        }
+      ],
+      "filters": [
+        {
+          "filter_id": "ByGroup:1",
+          "scope": "worksheet",
+          "owner": "ByGroup",
+          "field": {
+            "raw": "[federated.syn5].[Action (Region)]",
+            "datasource": "federated.syn5",
+            "instance": "Action (Region)",
+            "field": "Action (Region)",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": "action_group"
+          },
+          "filter_class": "categorical",
+          "kind": "action",
+          "action_name": "[ActionRegion_1]",
+          "enumeration": "all",
+          "members": [],
+          "range": null,
+          "groupfilter": {
+            "function": "level-members",
+            "level": "[region]",
+            "member": null,
+            "attributes": {
+              "function": "level-members",
+              "level": "[region]",
+              "user:ui-action-filter": "[ActionRegion_1]",
+              "user:ui-enumeration": "all",
+              "user:ui-marker": "enumerate"
+            },
+            "children": []
+          },
+          "attributes": {
+            "class": "categorical",
+            "column": "[federated.syn5].[Action (Region)]"
+          },
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[5]/table/view/filter",
+            "line": 245
+          }
+        }
+      ],
+      "sorts": [],
+      "slices": [],
+      "aggregated": true,
+      "mapsources": [],
+      "style": {
+        "formats": [],
+        "encodings": []
+      },
+      "field_dependencies": [
+        "[federated.syn5].[Product (group)]",
+        "[federated.syn5].[orders.csv_AAA111]"
+      ],
+      "uuid": "11111111-0000-0000-0000-000000000005",
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[5]",
+        "line": 241
+      }
+    },
+    {
+      "name": "Ranked",
+      "title": null,
+      "datasources": [
+        "federated.syn5",
+        "Parameters"
+      ],
+      "column_instances": [],
+      "rows": {
+        "raw": "[federated.syn5].[none:region:nk]",
+        "fields": [
+          {
+            "raw": "[federated.syn5].[none:region:nk]",
+            "datasource": "federated.syn5",
+            "instance": "none:region:nk",
+            "field": "region",
+            "derivation_code": "none",
+            "derivation": "None",
+            "type_code": "nk",
+            "role_type": "nominal",
+            "is_table_object": false,
+            "special": null
+          }
+        ],
+        "operators": []
+      },
+      "cols": {
+        "raw": "[federated.syn5].[usr:Calculation_rank:qk]",
+        "fields": [
+          {
+            "raw": "[federated.syn5].[usr:Calculation_rank:qk]",
+            "datasource": "federated.syn5",
+            "instance": "usr:Calculation_rank:qk",
+            "field": "Calculation_rank",
+            "derivation_code": "usr",
+            "derivation": "User",
+            "type_code": "qk",
+            "role_type": "quantitative",
+            "is_table_object": false,
+            "special": null
+          }
+        ],
+        "operators": []
+      },
+      "panes": [
+        {
+          "pane_id": null,
+          "mark_class": "Automatic",
+          "mark_resolved": false,
+          "x_axis_field": null,
+          "y_axis_field": null,
+          "encodings": [],
+          "tooltip": null,
+          "label": null,
+          "style": {
+            "formats": [],
+            "encodings": []
+          },
+          "attributes": {},
+          "source": {
+            "xpath": "/workbook/worksheets/worksheet[6]/table/panes/pane",
+            "line": 264
+          }
+        }
+      ],
+      "filters": [],
+      "sorts": [],
+      "slices": [],
+      "aggregated": true,
+      "mapsources": [],
+      "style": {
+        "formats": [],
+        "encodings": []
+      },
+      "field_dependencies": [
+        "[federated.syn5].[region]",
+        "[federated.syn5].[Calculation_rank]"
+      ],
+      "uuid": "11111111-0000-0000-0000-000000000006",
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[6]",
+        "line": 257
+      }
+    }
+  ],
+  "datasources": [
+    {
+      "datasource_id": "Parameters",
+      "caption": null,
+      "is_parameters": true,
+      "connections": [],
+      "tables": [],
+      "fields": [],
+      "calculations": [],
+      "relationships": [],
+      "action_groups": [],
+      "extract": null,
+      "has_custom_sql": false,
+      "physical_joins": [],
+      "unions": [],
+      "start_of_week": null,
+      "attributes": {
+        "hasconnection": "false",
+        "inline": "true",
+        "name": "Parameters"
+      },
+      "source": {
+        "xpath": "/workbook/datasources/datasource[1]",
+        "line": 8
+      }
+    },
+    {
+      "datasource_id": "federated.syn5",
+      "caption": "sales+",
+      "is_parameters": false,
+      "connections": [
+        {
+          "name": "textscan.syn5",
+          "caption": "sales",
+          "connection_class": "textscan",
+          "directory": "C:/synthetic",
+          "filename": "orders.csv",
+          "attributes": {
+            "class": "textscan",
+            "directory": "C:/synthetic",
+            "filename": "orders.csv"
+          },
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/connection/named-connections/named-connection/connection",
+            "line": 18
+          }
+        }
+      ],
+      "tables": [
+        {
+          "name": "orders.csv",
+          "table": "[orders#csv]",
+          "connection": "textscan.syn5",
+          "object_id": "orders.csv_AAA111",
+          "columns": [
+            {
+              "name": "order_id",
+              "datatype": "integer",
+              "ordinal": 0
+            },
+            {
+              "name": "order_date",
+              "datatype": "date",
+              "ordinal": 1
+            },
+            {
+              "name": "region",
+              "datatype": "string",
+              "ordinal": 2
+            },
+            {
+              "name": "segment",
+              "datatype": "string",
+              "ordinal": 3
+            },
+            {
+              "name": "product",
+              "datatype": "string",
+              "ordinal": 4
+            },
+            {
+              "name": "sales",
+              "datatype": "real",
+              "ordinal": 5
+            },
+            {
+              "name": "quantity",
+              "datatype": "integer",
+              "ordinal": 6
+            }
+          ],
+          "text_format": {
+            "character-set": "UTF-8",
+            "header": "yes",
+            "locale": "en_US",
+            "separator": ","
+          },
+          "declared_location": "C:/synthetic/orders.csv",
+          "data_availability": "not_embedded",
+          "relation_type": "table",
+          "custom_sql": null,
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[1]",
+            "line": 22
+          }
+        },
+        {
+          "name": "regions.csv",
+          "table": "[regions#csv]",
+          "connection": "textscan.syn5",
+          "object_id": "regions.csv_BBB222",
+          "columns": [
+            {
+              "name": "Region",
+              "datatype": "string",
+              "ordinal": 0
+            },
+            {
+              "name": "Zone",
+              "datatype": "string",
+              "ordinal": 1
+            }
+          ],
+          "text_format": {
+            "character-set": "UTF-8",
+            "header": "yes",
+            "locale": "en_US",
+            "separator": ","
+          },
+          "declared_location": "C:/synthetic/regions.csv",
+          "data_availability": "not_embedded",
+          "relation_type": "table",
+          "custom_sql": null,
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[2]",
+            "line": 33
+          }
+        }
+      ],
+      "fields": [
+        {
+          "name": "[order_id]",
+          "caption": null,
+          "datatype": "integer",
+          "role": null,
+          "type": null,
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "physical",
+          "table": "orders.csv",
+          "object_id": "orders.csv_AAA111",
+          "remote_name": "order_id",
+          "default_aggregation": "Sum",
+          "contains_null": true,
+          "collation": {},
+          "profiling_hints": {},
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[1]",
+              "line": 41
+            }
+          ]
+        },
+        {
+          "name": "[order_date]",
+          "caption": "Order Date",
+          "datatype": "date",
+          "role": "dimension",
+          "type": "ordinal",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "physical",
+          "table": "orders.csv",
+          "object_id": "orders.csv_AAA111",
+          "remote_name": "order_date",
+          "default_aggregation": "Count",
+          "contains_null": true,
+          "collation": {},
+          "profiling_hints": {},
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[2]",
+              "line": 47
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[6]",
+              "line": 116
+            }
+          ]
+        },
+        {
+          "name": "[region]",
+          "caption": "Region",
+          "datatype": "string",
+          "role": "dimension",
+          "type": "nominal",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "physical",
+          "table": "orders.csv",
+          "object_id": "orders.csv_AAA111",
+          "remote_name": "region",
+          "default_aggregation": "Count",
+          "contains_null": true,
+          "collation": {
+            "flag": "0",
+            "name": "LEN_RGB"
+          },
+          "profiling_hints": {},
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[3]",
+              "line": 53
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[7]",
+              "line": 117
+            }
+          ]
+        },
+        {
+          "name": "[segment]",
+          "caption": "Segment",
+          "datatype": "string",
+          "role": "dimension",
+          "type": "nominal",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "physical",
+          "table": "orders.csv",
+          "object_id": "orders.csv_AAA111",
+          "remote_name": "segment",
+          "default_aggregation": "Count",
+          "contains_null": true,
+          "collation": {
+            "flag": "0",
+            "name": "LEN_RGB"
+          },
+          "profiling_hints": {},
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[4]",
+              "line": 59
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[8]",
+              "line": 118
+            }
+          ]
+        },
+        {
+          "name": "[product]",
+          "caption": "Product",
+          "datatype": "string",
+          "role": "dimension",
+          "type": "nominal",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "physical",
+          "table": "orders.csv",
+          "object_id": "orders.csv_AAA111",
+          "remote_name": "product",
+          "default_aggregation": "Count",
+          "contains_null": true,
+          "collation": {
+            "flag": "0",
+            "name": "LEN_RGB"
+          },
+          "profiling_hints": {},
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[5]",
+              "line": 65
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[9]",
+              "line": 119
+            }
+          ]
+        },
+        {
+          "name": "[sales]",
+          "caption": "Sales",
+          "datatype": "real",
+          "role": "measure",
+          "type": "quantitative",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "physical",
+          "table": "orders.csv",
+          "object_id": "orders.csv_AAA111",
+          "remote_name": "sales",
+          "default_aggregation": "Sum",
+          "contains_null": true,
+          "collation": {},
+          "profiling_hints": {},
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[6]",
+              "line": 71
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[10]",
+              "line": 120
+            }
+          ]
+        },
+        {
+          "name": "[quantity]",
+          "caption": "Quantity",
+          "datatype": "integer",
+          "role": "measure",
+          "type": "quantitative",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "physical",
+          "table": "orders.csv",
+          "object_id": "orders.csv_AAA111",
+          "remote_name": "quantity",
+          "default_aggregation": "Sum",
+          "contains_null": true,
+          "collation": {},
+          "profiling_hints": {},
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[7]",
+              "line": 77
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[11]",
+              "line": 121
+            }
+          ]
+        },
+        {
+          "name": "[Region]",
+          "caption": null,
+          "datatype": "string",
+          "role": null,
+          "type": null,
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "physical",
+          "table": "regions.csv",
+          "object_id": "regions.csv_BBB222",
+          "remote_name": "Region",
+          "default_aggregation": "Count",
+          "contains_null": true,
+          "collation": {
+            "flag": "0",
+            "name": "LEN_RGB"
+          },
+          "profiling_hints": {},
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[8]",
+              "line": 83
+            }
+          ]
+        },
+        {
+          "name": "[Zone]",
+          "caption": null,
+          "datatype": "string",
+          "role": "dimension",
+          "type": "nominal",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "physical",
+          "table": "regions.csv",
+          "object_id": "regions.csv_BBB222",
+          "remote_name": "Zone",
+          "default_aggregation": "Count",
+          "contains_null": true,
+          "collation": {
+            "flag": "0",
+            "name": "LEN_RGB"
+          },
+          "profiling_hints": {},
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/connection/metadata-records/metadata-record[9]",
+              "line": 89
+            },
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[12]",
+              "line": 122
+            }
+          ]
+        },
+        {
+          "name": "[Product (group)]",
+          "caption": null,
+          "datatype": "string",
+          "role": "dimension",
+          "type": "nominal",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "group",
+          "table": null,
+          "object_id": null,
+          "remote_name": null,
+          "default_aggregation": null,
+          "contains_null": null,
+          "collation": {},
+          "profiling_hints": {},
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[1]",
+              "line": 97
+            }
+          ]
+        },
+        {
+          "name": "[Calculation_picked]",
+          "caption": "Picked",
+          "datatype": "real",
+          "role": "measure",
+          "type": "quantitative",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "calculated",
+          "table": null,
+          "object_id": null,
+          "remote_name": null,
+          "default_aggregation": null,
+          "contains_null": null,
+          "collation": {},
+          "profiling_hints": {},
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[2]",
+              "line": 108
+            }
+          ]
+        },
+        {
+          "name": "[Calculation_rank]",
+          "caption": "Sales Rank",
+          "datatype": "integer",
+          "role": "measure",
+          "type": "quantitative",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "calculated",
+          "table": null,
+          "object_id": null,
+          "remote_name": null,
+          "default_aggregation": null,
+          "contains_null": null,
+          "collation": {},
+          "profiling_hints": {},
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[3]",
+              "line": 111
+            }
+          ]
+        },
+        {
+          "name": "[__tableau_internal_object_id__].[orders.csv_AAA111]",
+          "caption": "orders.csv",
+          "datatype": "table",
+          "role": "measure",
+          "type": "quantitative",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "table_object",
+          "table": null,
+          "object_id": null,
+          "remote_name": null,
+          "default_aggregation": null,
+          "contains_null": null,
+          "collation": {},
+          "profiling_hints": {},
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[4]",
+              "line": 114
+            }
+          ]
+        },
+        {
+          "name": "[__tableau_internal_object_id__].[regions.csv_BBB222]",
+          "caption": "regions.csv",
+          "datatype": "table",
+          "role": "measure",
+          "type": "quantitative",
+          "semantic_role": null,
+          "hidden": null,
+          "origin": "table_object",
+          "table": null,
+          "object_id": null,
+          "remote_name": null,
+          "default_aggregation": null,
+          "contains_null": null,
+          "collation": {},
+          "profiling_hints": {},
+          "sources": [
+            {
+              "xpath": "/workbook/datasources/datasource[2]/column[5]",
+              "line": 115
+            }
+          ]
+        }
+      ],
+      "calculations": [
+        {
+          "field": "[Product (group)]",
+          "caption": null,
+          "datasource": "federated.syn5",
+          "calc_class": "categorical-bin",
+          "datatype": "string",
+          "role": "dimension",
+          "type": "nominal",
+          "formula": null,
+          "base_column": "[product]",
+          "bins": [
+            {
+              "value": "Widgets",
+              "value_raw": "\"Widgets\"",
+              "default_name": "false",
+              "members": [
+                "Widget A",
+                "Widget B"
+              ],
+              "members_raw": [
+                "\"Widget A\"",
+                "\"Widget B\""
+              ]
+            },
+            {
+              "value": "Gadgets",
+              "value_raw": "\"Gadgets\"",
+              "default_name": "false",
+              "members": [
+                "Gadget"
+              ],
+              "members_raw": [
+                "\"Gadget\""
+              ]
+            }
+          ],
+          "referenced_fields": [],
+          "references_parameters": [],
+          "parse_status": "not_parsed",
+          "notes": [
+            "Tableau group (categorical-bin). Members are matched exactly (case- and whitespace-sensitive). Tableau's documented default is that values not listed in any bin keep their own value as the label; no 'Other' bin is declared here. Coverage must be validated against the source data."
+          ],
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/column[1]",
+            "line": 97
+          }
+        },
+        {
+          "field": "[Calculation_picked]",
+          "caption": "Picked",
+          "datasource": "federated.syn5",
+          "calc_class": "tableau",
+          "datatype": "real",
+          "role": "measure",
+          "type": "quantitative",
+          "formula": "CASE [Parameters].[Parameter 1]\nWHEN 'Sales' THEN [sales]\nWHEN 'Quantity' THEN [quantity]\nEND",
+          "base_column": null,
+          "bins": [],
+          "referenced_fields": [
+            "[Parameters].[Parameter 1]",
+            "[sales]",
+            "[quantity]"
+          ],
+          "references_parameters": [
+            "[Parameters].[Parameter 1]"
+          ],
+          "parse_status": "not_parsed",
+          "notes": [],
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/column[2]",
+            "line": 108
+          }
+        },
+        {
+          "field": "[Calculation_rank]",
+          "caption": "Sales Rank",
+          "datasource": "federated.syn5",
+          "calc_class": "tableau",
+          "datatype": "integer",
+          "role": "measure",
+          "type": "quantitative",
+          "formula": "RANK(SUM([sales]))",
+          "base_column": null,
+          "bins": [],
+          "referenced_fields": [
+            "[sales]"
+          ],
+          "references_parameters": [],
+          "parse_status": "not_parsed",
+          "notes": [],
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/column[3]",
+            "line": 111
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "logical",
+          "operator": "=",
+          "left_field": "[region]",
+          "right_field": "[Region]",
+          "left_object_id": "orders.csv_AAA111",
+          "right_object_id": "regions.csv_BBB222",
+          "left_table": "orders.csv",
+          "right_table": "regions.csv",
+          "left_endpoint": {
+            "object-id": "orders.csv_AAA111"
+          },
+          "right_endpoint": {
+            "object-id": "regions.csv_BBB222"
+          },
+          "validation_status": "needs_data",
+          "notes": [
+            "Tableau logical relationship (join type and cardinality resolved per query at runtime); not equivalent to a fixed physical join - validate cardinality against data."
+          ],
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/object-graph/relationships/relationship",
+            "line": 133
+          }
+        }
+      ],
+      "action_groups": [
+        {
+          "name": "[Action (Region)]",
+          "caption": "Action (Region)",
+          "level": "[region]",
+          "attributes": {
+            "caption": "Action (Region)",
+            "hidden": "true",
+            "name": "[Action (Region)]",
+            "name-style": "unqualified",
+            "user:auto-column": "sheet_link"
+          },
+          "source": {
+            "xpath": "/workbook/datasources/datasource[2]/group",
+            "line": 123
+          }
+        }
+      ],
+      "extract": null,
+      "has_custom_sql": false,
+      "physical_joins": [],
+      "unions": [],
+      "start_of_week": "monday",
+      "attributes": {
+        "caption": "sales+",
+        "inline": "true",
+        "name": "federated.syn5"
+      },
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]",
+        "line": 14
+      }
+    }
+  ],
+  "parameters": [
+    {
+      "parameter_id": "[Parameters].[Parameter 1]",
+      "name": "[Parameter 1]",
+      "caption": "Measure pick",
+      "datatype": "string",
+      "domain_type": "list",
+      "current_value": "Sales",
+      "current_value_raw": "\"Sales\"",
+      "members": [
+        {
+          "value": "Sales",
+          "value_raw": "\"Sales\"",
+          "alias": null
+        },
+        {
+          "value": "Quantity",
+          "value_raw": "\"Quantity\"",
+          "alias": null
+        }
+      ],
+      "range": null,
+      "used_by_calculations": [
+        "[federated.syn5].[Calculation_picked]"
+      ],
+      "source": {
+        "xpath": "/workbook/datasources/datasource[1]/column",
+        "line": 9
+      }
+    }
+  ],
+  "shared_filters": [
+    {
+      "filter_id": "shared:federated.syn5:1",
+      "scope": "datasource",
+      "owner": "federated.syn5",
+      "field": {
+        "raw": "[federated.syn5].[none:segment:nk]",
+        "datasource": "federated.syn5",
+        "instance": "none:segment:nk",
+        "field": "segment",
+        "derivation_code": "none",
+        "derivation": "None",
+        "type_code": "nk",
+        "role_type": "nominal",
+        "is_table_object": false,
+        "special": null
+      },
+      "filter_class": "categorical",
+      "kind": "categorical",
+      "action_name": null,
+      "enumeration": "all",
+      "members": [],
+      "range": null,
+      "groupfilter": {
+        "function": "level-members",
+        "level": "[none:segment:nk]",
+        "member": null,
+        "attributes": {
+          "function": "level-members",
+          "level": "[none:segment:nk]",
+          "user:ui-enumeration": "all",
+          "user:ui-marker": "enumerate"
+        },
+        "children": []
+      },
+      "attributes": {
+        "class": "categorical",
+        "column": "[federated.syn5].[none:segment:nk]"
+      },
+      "source": {
+        "xpath": "/workbook/shared-views/shared-view/filter[1]",
+        "line": 145
+      }
+    },
+    {
+      "filter_id": "shared:federated.syn5:2",
+      "scope": "datasource",
+      "owner": "federated.syn5",
+      "field": {
+        "raw": "[federated.syn5].[tmn:order_date:qk]",
+        "datasource": "federated.syn5",
+        "instance": "tmn:order_date:qk",
+        "field": "order_date",
+        "derivation_code": "tmn",
+        "derivation": "Month-Trunc",
+        "type_code": "qk",
+        "role_type": "quantitative",
+        "is_table_object": false,
+        "special": null
+      },
+      "filter_class": "quantitative",
+      "kind": "quantitative",
+      "action_name": null,
+      "enumeration": null,
+      "members": [],
+      "range": {
+        "min": "#2024-01-01 00:00:00#",
+        "max": "#2024-03-01 00:00:00#",
+        "included_values": "in-range"
+      },
+      "groupfilter": null,
+      "attributes": {
+        "class": "quantitative",
+        "column": "[federated.syn5].[tmn:order_date:qk]",
+        "included-values": "in-range"
+      },
+      "source": {
+        "xpath": "/workbook/shared-views/shared-view/filter[2]",
+        "line": 148
+      }
+    },
+    {
+      "filter_id": "shared:federated.syn5:3",
+      "scope": "datasource",
+      "owner": "federated.syn5",
+      "field": {
+        "raw": "[federated.syn5].[none:Zone:nk]",
+        "datasource": "federated.syn5",
+        "instance": "none:Zone:nk",
+        "field": "Zone",
+        "derivation_code": "none",
+        "derivation": "None",
+        "type_code": "nk",
+        "role_type": "nominal",
+        "is_table_object": false,
+        "special": null
+      },
+      "filter_class": "categorical",
+      "kind": "categorical",
+      "action_name": null,
+      "enumeration": "all",
+      "members": [],
+      "range": null,
+      "groupfilter": {
+        "function": "level-members",
+        "level": "[none:Zone:nk]",
+        "member": null,
+        "attributes": {
+          "function": "level-members",
+          "level": "[none:Zone:nk]",
+          "user:ui-enumeration": "all",
+          "user:ui-marker": "enumerate"
+        },
+        "children": []
+      },
+      "attributes": {
+        "class": "categorical",
+        "column": "[federated.syn5].[none:Zone:nk]"
+      },
+      "source": {
+        "xpath": "/workbook/shared-views/shared-view/filter[3]",
+        "line": 152
+      }
+    },
+    {
+      "filter_id": "shared:federated.syn5:4",
+      "scope": "datasource",
+      "owner": "federated.syn5",
+      "field": {
+        "raw": "[federated.syn5].[Product (group)]",
+        "datasource": "federated.syn5",
+        "instance": "Product (group)",
+        "field": "Product (group)",
+        "derivation_code": null,
+        "derivation": null,
+        "type_code": null,
+        "role_type": null,
+        "is_table_object": false,
+        "special": null
+      },
+      "filter_class": "categorical",
+      "kind": "categorical",
+      "action_name": null,
+      "enumeration": "all",
+      "members": [],
+      "range": null,
+      "groupfilter": {
+        "function": "level-members",
+        "level": "[Product (group)]",
+        "member": null,
+        "attributes": {
+          "function": "level-members",
+          "level": "[Product (group)]",
+          "user:ui-enumeration": "all",
+          "user:ui-marker": "enumerate"
+        },
+        "children": []
+      },
+      "attributes": {
+        "class": "categorical",
+        "column": "[federated.syn5].[Product (group)]"
+      },
+      "source": {
+        "xpath": "/workbook/shared-views/shared-view/filter[4]",
+        "line": 155
+      }
+    }
+  ],
+  "actions": [
+    {
+      "name": "[ActionRegion_1]",
+      "caption": "Filter by region",
+      "activation": "on-select",
+      "auto_clear": true,
+      "source_dashboard": "Sales",
+      "source_worksheet": "ByRegion",
+      "source_type": "sheet",
+      "command": "tsc:tsl-filter",
+      "behavior": "filter",
+      "params": {
+        "special-fields": "all",
+        "target": "Sales"
+      },
+      "target_dashboard": "Sales",
+      "excluded_sheets": [],
+      "field_mapping": "all",
+      "effective_targets": [
+        {
+          "worksheet": "ByMonth",
+          "filter_field": {
+            "raw": "[federated.syn5].[Action (Region)]",
+            "datasource": "federated.syn5",
+            "instance": "Action (Region)",
+            "field": "Action (Region)",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": "action_group"
+          },
+          "level": "[region]",
+          "evidence": {
+            "xpath": "/workbook/worksheets/worksheet[2]/table/view/filter",
+            "line": 186
+          }
+        },
+        {
+          "worksheet": "Kpis",
+          "filter_field": {
+            "raw": "[federated.syn5].[Action (Region)]",
+            "datasource": "federated.syn5",
+            "instance": "Action (Region)",
+            "field": "Action (Region)",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": "action_group"
+          },
+          "level": "[region]",
+          "evidence": {
+            "xpath": "/workbook/worksheets/worksheet[3]/table/view/filter[1]",
+            "line": 202
+          }
+        },
+        {
+          "worksheet": "ByGroup",
+          "filter_field": {
+            "raw": "[federated.syn5].[Action (Region)]",
+            "datasource": "federated.syn5",
+            "instance": "Action (Region)",
+            "field": "Action (Region)",
+            "derivation_code": null,
+            "derivation": null,
+            "type_code": null,
+            "role_type": null,
+            "is_table_object": false,
+            "special": "action_group"
+          },
+          "level": "[region]",
+          "evidence": {
+            "xpath": "/workbook/worksheets/worksheet[5]/table/view/filter",
+            "line": 245
+          }
+        }
+      ],
+      "source": {
+        "xpath": "/workbook/actions/action",
+        "line": 161
+      }
+    }
+  ],
+  "dynamic_bindings": [],
+  "flags": [
+    {
+      "code": "DATA_NOT_EMBEDDED",
+      "severity": "blocker",
+      "subject": "table:orders.csv",
+      "message": "Row data for 'orders.csv' is not in the .twb (declared at C:/synthetic/orders.csv). Queries cannot run until the file is supplied.",
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[1]",
+        "line": 22
+      }
+    },
+    {
+      "code": "TEXT_FILE_LOCALE",
+      "severity": "warning",
+      "subject": "table:orders.csv",
+      "message": "Tableau reads this text file with locale 'en_US' (separator ',', charset 'UTF-8'); date/number parsing in the migration must use the same locale.",
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[1]",
+        "line": 22
+      }
+    },
+    {
+      "code": "DATA_NOT_EMBEDDED",
+      "severity": "blocker",
+      "subject": "table:regions.csv",
+      "message": "Row data for 'regions.csv' is not in the .twb (declared at C:/synthetic/regions.csv). Queries cannot run until the file is supplied.",
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[2]",
+        "line": 33
+      }
+    },
+    {
+      "code": "TEXT_FILE_LOCALE",
+      "severity": "warning",
+      "subject": "table:regions.csv",
+      "message": "Tableau reads this text file with locale 'en_US' (separator ',', charset 'UTF-8'); date/number parsing in the migration must use the same locale.",
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/connection/relation/relation[2]",
+        "line": 33
+      }
+    },
+    {
+      "code": "LOCAL_PATH",
+      "severity": "info",
+      "subject": "connection:textscan.syn5",
+      "message": "Connection points to an author-machine path: C:/synthetic",
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/connection/named-connections/named-connection/connection",
+        "line": 18
+      }
+    },
+    {
+      "code": "RELATIONSHIP_NEEDS_VALIDATION",
+      "severity": "warning",
+      "subject": "relationship:[region]=[Region]",
+      "message": "Logical relationship; cardinality/null behaviour must be validated against data before choosing equivalent SQL.",
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/object-graph/relationships/relationship",
+        "line": 133
+      }
+    },
+    {
+      "code": "CALCULATION_NOT_PARSED",
+      "severity": "info",
+      "subject": "calc:[Product (group)]",
+      "message": "categorical-bin calculation kept raw; expression compilation is Phase 3.",
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/column[1]",
+        "line": 97
+      }
+    },
+    {
+      "code": "UNUSUAL_WHITESPACE",
+      "severity": "info",
+      "subject": "bin:[Product (group)]:Widgets",
+      "message": "Member 'Widget\\xa0B' contains NO-BREAK SPACE; match exactly.",
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/column[1]",
+        "line": 97
+      }
+    },
+    {
+      "code": "CALCULATION_NOT_PARSED",
+      "severity": "info",
+      "subject": "calc:Picked",
+      "message": "tableau calculation kept raw; expression compilation is Phase 3.",
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/column[2]",
+        "line": 108
+      }
+    },
+    {
+      "code": "CALCULATION_NOT_PARSED",
+      "severity": "info",
+      "subject": "calc:Sales Rank",
+      "message": "tableau calculation kept raw; expression compilation is Phase 3.",
+      "source": {
+        "xpath": "/workbook/datasources/datasource[2]/column[3]",
+        "line": 111
+      }
+    },
+    {
+      "code": "MARK_TYPE_UNRESOLVED",
+      "severity": "warning",
+      "subject": "worksheet:ByRegion:pane:default",
+      "message": "Mark class 'Automatic': Tableau picks the mark at render time; chart type must be confirmed against a Tableau rendering.",
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[1]/table/panes/pane",
+        "line": 176
+      }
+    },
+    {
+      "code": "MARK_TYPE_UNRESOLVED",
+      "severity": "warning",
+      "subject": "worksheet:ByMonth:pane:default",
+      "message": "Mark class 'Automatic': Tableau picks the mark at render time; chart type must be confirmed against a Tableau rendering.",
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[2]/table/panes/pane",
+        "line": 192
+      }
+    },
+    {
+      "code": "MARK_TYPE_UNRESOLVED",
+      "severity": "warning",
+      "subject": "worksheet:Kpis:pane:default",
+      "message": "Mark class 'Automatic': Tableau picks the mark at render time; chart type must be confirmed against a Tableau rendering.",
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[3]/table/panes/pane",
+        "line": 222
+      }
+    },
+    {
+      "code": "MARK_TYPE_UNRESOLVED",
+      "severity": "warning",
+      "subject": "worksheet:ByZone:pane:default",
+      "message": "Mark class 'Automatic': Tableau picks the mark at render time; chart type must be confirmed against a Tableau rendering.",
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[4]/table/panes/pane",
+        "line": 235
+      }
+    },
+    {
+      "code": "MARK_TYPE_UNRESOLVED",
+      "severity": "warning",
+      "subject": "worksheet:ByGroup:pane:default",
+      "message": "Mark class 'Automatic': Tableau picks the mark at render time; chart type must be confirmed against a Tableau rendering.",
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[5]/table/panes/pane",
+        "line": 251
+      }
+    },
+    {
+      "code": "MARK_TYPE_UNRESOLVED",
+      "severity": "warning",
+      "subject": "worksheet:Ranked:pane:default",
+      "message": "Mark class 'Automatic': Tableau picks the mark at render time; chart type must be confirmed against a Tableau rendering.",
+      "source": {
+        "xpath": "/workbook/worksheets/worksheet[6]/table/panes/pane",
+        "line": 264
+      }
+    }
+  ],
+  "unsupported": [],
+  "counts": {
+    "dashboards": 1,
+    "worksheets": 6,
+    "dashboard_zones": 13,
+    "actions": 1,
+    "datasources": 2,
+    "physical_tables": 2,
+    "parameters": 1,
+    "calculations": 3,
+    "shared_filters": 4,
+    "worksheet_filters": 4,
+    "dynamic_bindings": 0,
+    "zones_role_container": 4,
+    "zones_role_filter_control": 3,
+    "zones_role_parameter_control": 1,
+    "zones_role_visualization": 5
+  }
+}

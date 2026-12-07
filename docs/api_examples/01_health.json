@@ -1,0 +1,32 @@
+{
+  "status": "ok",
+  "version": "0.4.0",
+  "configuration": {
+    "ok": true,
+    "file": "backend_config.json",
+    "default_limit": 1000,
+    "max_rows": 5000
+  },
+  "workbooks": [
+    {
+      "workbook_id": "british_airways_reviews",
+      "status": "ok",
+      "error": null,
+      "problems": [],
+      "dashboards": 1,
+      "queries": 4,
+      "data_label": "user-supplied",
+      "data_dir_configured": true
+    },
+    {
+      "workbook_id": "synthetic_sales_semantics",
+      "status": "ok",
+      "error": null,
+      "problems": [],
+      "dashboards": 1,
+      "queries": 6,
+      "data_label": "synthetic-fixture",
+      "data_dir_configured": true
+    }
+  ]
+}

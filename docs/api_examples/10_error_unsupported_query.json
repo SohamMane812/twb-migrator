@@ -1,0 +1,12 @@
+{
+  "error": {
+    "code": "unsupported_query",
+    "message": "query q_11111111-0000-0000-0000-000000000006 has no SQL: its Tableau semantics are not reproduced",
+    "details": {
+      "reasons": [
+        "calculation 'Sales Rank' cannot be translated: table calculation RANK() depends on Tableau partitioning/addressing"
+      ],
+      "worksheet": "Ranked"
+    }
+  }
+}
